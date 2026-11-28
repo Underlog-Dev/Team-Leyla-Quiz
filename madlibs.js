@@ -36,9 +36,7 @@
   /* ---------- home (art buttons) ---------- */
   function renderHomeScreen(app) {
     App.setBackdrop('mlhome');
-    app.innerHTML = '<div class="v-mode v-mlhome">' + App.hud() +
-      '<button class="hit hit-mlplay" data-act="ml-play" aria-label="Play Mad Libs Theatre"></button>' +
-      '<button class="hit hit-mlback" data-act="go-mode" aria-label="Back to main menu"></button></div>';
+    app.innerHTML = '<div class="v-mode v-mlhome">' + App.hud() + App.homeHits({ play: 'ml-play', resume: 'ml-resume', has: !!App.mgame, board: 'ml-stats' }) + '</div>';
   }
   App.actions['pick-madlibs'] = function () { go('mlhome'); };
   App.actions['ml-home'] = function () { go('mlhome'); };

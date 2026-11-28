@@ -3,7 +3,7 @@
   'use strict';
   var App = window.App, Core = App.Core, esc = App.esc, store = App.store;
   var BANK = window.HANGMAN_BANK || [], BY = {}; BANK.forEach(function (w) { BY[w.id] = w; });
-  var HV = App.HVIEWS = { hsetup: 1, hplay: 1, hresults: 1, hleader: 1 };
+  var HV = App.HVIEWS = { hhome: 1, hsetup: 1, hplay: 1, hresults: 1, hleader: 1 };
   var tick = null, ALL = ['easy', 'medium', 'hard'];
   var ROWS = ['QWERTYUIOP', 'ASDFGHJKL', 'ZXCVBNM'];
 
@@ -42,7 +42,13 @@
 
   /* ---------- navigation ---------- */
   function go(v) { clearInterval(tick); App.view = v; App.resetScroll = true; App.render(); window.scrollTo(0, 0); }
-  App.actions['pick-hangman'] = function () { go('hsetup'); };
+  App.actions['pick-hangman'] = function () { go('hhome'); };
+  App.actions['h-home'] = function () { go('hhome'); };
+  App.actions['h-play'] = function () { go('hsetup'); };
+  function renderHHome(app) {
+    App.setBackdrop('hhome');
+    app.innerHTML = '<div class="v-mode v-hhome">' + App.hud() + App.homeHits({ play: 'h-play', resume: 'h-resume', has: !!App.hgame, board: 'h-go-leader' }) + '</div>';
+  }
   App.actions['h-go-setup'] = function () { go('hsetup'); };
   App.actions['h-go-leader'] = function () { go('hleader'); };
   App.actions['h-resume'] = function () { go(App.hgame.finished ? 'hresults' : 'hplay'); };
@@ -555,7 +561,8 @@
   var prev = App.renderRiddle;
   App.renderRiddle = function (v, app) {
     if (!HV[v]) { prev(v, app); return; }
-    if (v === 'hsetup') renderHSetup(app);
+    if (v === 'hhome') renderHHome(app);
+    else if (v === 'hsetup') renderHSetup(app);
     else if (v === 'hplay') renderHPlay(app);
     else if (v === 'hresults') renderHResults(app);
     else if (v === 'hleader') renderHLeader(app);

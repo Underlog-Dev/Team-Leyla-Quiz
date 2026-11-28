@@ -49,10 +49,7 @@
   }
   function renderRHome(app) {
     App.setBackdrop('rhome');
-    var resume = App.rgame ? '<button class="btn yellow" data-act="r-resume">▶ Resume riddles</button>' : '';
-    app.innerHTML = '<div class="v-rhome">' + App.hud() + '<div class="zone">' +
-      '<button class="btn yellow play-btn" data-act="r-go-setup">▶ Play</button>' +
-      '<div class="home-links">' + resume + '<button class="btn" data-act="r-go-leader">🏆 Leaderboard</button><button class="btn" data-act="go-mode">🔀 Switch game</button></div></div></div>';
+    app.innerHTML = '<div class="v-mode v-rhome">' + App.hud() + App.homeHits({ play: 'r-go-setup', resume: 'r-resume', has: !!App.rgame, board: 'r-go-leader' }) + '</div>';
   }
 
   /* ---------- setup ---------- */

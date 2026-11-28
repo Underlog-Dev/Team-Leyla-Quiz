@@ -94,13 +94,13 @@
     nature: ['bg-nature.jpg'], science: ['bg-science.jpg'], history: ['bg-history.jpg'], movies: ['bg-movies.jpg'],
     tv: ['bg-tv.jpg', 'bg-tv2.jpg'], music: ['bg-music.jpg'], celebrities: ['bg-celebrities.jpg'], gaming: ['bg-gaming.jpg'],
     food: ['bg-food.jpg'], tech: ['bg-tech.jpg'], space: ['bg-space.jpg'],
-    mode: ['bg-mode.jpg'], rhome: ['bg-rhome.jpg'], rsetup: ['bg-rsetup.jpg'], rleader: ['bg-rleader.jpg'], riddle: ['bg-riddle.jpg'], hangman: ['bg-hangman.jpg'], hsetup: ['bg-hangman.jpg'], hleader: ['bg-hangman.jpg']
+    mode: ['bg-mode.jpg'], rhome: ['bg-rhome.jpg'], rsetup: ['bg-rsetup.jpg'], rleader: ['bg-rleader.jpg'], riddle: ['bg-riddle.jpg'], hangman: ['bg-hangman.jpg'], hhome: ['bg-hhome.jpg'], hsetup: ['bg-hangman.jpg'], hleader: ['bg-hangman.jpg']
   };
   /* Mad Libs Theatre artwork comes from data/madlibs-config.js (null = red-and-gold placeholder styling) */
   var MLK = window.ML_ART || {};
   Object.keys(MLK).forEach(function (k) { IMG[k] = [MLK[k].wide || '']; if (!THEMES[k]) THEMES[k] = { label: 'Mad Libs Theatre', icon: '🎭', c1: (window.ML_THEME || {}).c1 || '#8f1230', c2: (window.ML_THEME || {}).c2 || '#2a0610', decor: ['🎭','⭐','🎤'] }; });
   function mlArt(key, tall) { return MLK[key] ? (tall ? MLK[key].tall : MLK[key].wide) ? IMGDIR + (tall ? MLK[key].tall : MLK[key].wide) : '' : null; }
-  var BANNER = { home: 1, setup: 1, leader: 1, mode: 1, rhome: 1, rsetup: 1, rleader: 1 };
+  var BANNER = { hhome: 1, home: 1, setup: 1, leader: 1, mode: 1, rhome: 1, rsetup: 1, rleader: 1 };
   var bgOn = 'bgA', lastKey = null, preloaded = {};
   var portraitMQ = window.matchMedia ? window.matchMedia('(orientation: portrait)') : null, lastArgs = null;
   function isPortrait() { return !!(portraitMQ && portraitMQ.matches); }
@@ -125,6 +125,9 @@
   }
   function setArt() { var vw = window.innerWidth, vh = window.innerHeight, sc = Math.max(vw / 900, vh / 1599), W = 900 * sc, H = 1599 * sc, st = document.documentElement.style;
     st.setProperty('--ax', ((vw - W) / 2) + 'px'); st.setProperty('--ay', ((vh - H) / 2) + 'px'); st.setProperty('--aw', W + 'px'); st.setProperty('--ah', H + 'px'); }
+  function setArt2() { var vw = window.innerWidth, vh = window.innerHeight, sc = Math.max(vw / 851, vh / 1848), W = 851 * sc, H = 1848 * sc, st = document.documentElement.style;
+    st.setProperty('--bx', ((vw - W) / 2) + 'px'); st.setProperty('--by', ((vh - H) / 2) + 'px'); st.setProperty('--bw', W + 'px'); st.setProperty('--bh', H + 'px'); }
+  setArt2(); window.addEventListener('resize', setArt2);
   setArt(); window.addEventListener('resize', setArt); window.addEventListener('orientationchange', setArt);
   if (portraitMQ) { var onOri = function () { if (lastArgs) { lastKey = null; App.setBackdrop(lastArgs[0], lastArgs[1]); } };
     if (portraitMQ.addEventListener) portraitMQ.addEventListener('change', onOri); else if (portraitMQ.addListener) portraitMQ.addListener(onOri); }
@@ -153,7 +156,7 @@
     if (im.complete) show();
   };
   /* warm the cache with the page backgrounds so Home/Setup/Leaderboard appear instantly */
-  setTimeout(function () { ['mode', 'home', 'setup', 'leader', 'rsetup', 'hangman', 'hsetup'].forEach(function (k) { App.preload(k); }); }, 1500);
+  setTimeout(function () { ['mode', 'home', 'rhome', 'hhome', 'setup', 'leader', 'rsetup', 'hangman', 'hsetup'].forEach(function (k) { App.preload(k); }); }, 1500);
 
   /* ---------- pools ---------- */
   App.poolBank = function (s) {
@@ -171,12 +174,23 @@
   };
 
   /* ---------- shell ---------- */
+  /* the four buttons painted on every game's home artwork (Play / Resume / Leaderboard / Switch game) */
+  App.homeHits = function (o) {
+    return '<button class="hit h-play" data-act="' + o.play + '" aria-label="Play"></button>' +
+      '<button class="hit h-res" data-act="' + (o.has ? o.resume : 'no-resume') + '" aria-label="Resume"></button>' +
+      '<button class="hit h-lb" data-act="' + o.board + '" aria-label="Leaderboard"></button>' +
+      '<button class="hit h-sw" data-act="go-mode" aria-label="Switch game"></button>';
+  };
+  App.actions['no-resume'] = function () { App.toast('Nothing to resume yet – press Play to start!'); };
   App.hud = function (extra) {
     var v = App.view, rv = !!(App.RVIEWS && App.RVIEWS[v]), hv = !!(App.HVIEWS && App.HVIEWS[v]);
     var h = '';
-    /* 🏠 = the game's own home (quiz home / riddles home); 🎮 = Game Night, the main home screen */
-    if (v !== 'mode' && v !== 'home' && v !== 'rhome' && !hv) h += '<button class="icon-btn" data-act="' + (rv ? 'r-home' : 'go-home') + '" aria-label="Game home">🏠</button>';
-    if (v !== 'mode') h += '<button class="icon-btn txt" data-act="go-mode" aria-label="Back to the game menu">🎮 Menu</button>';
+    /* ‹ Back on a game's selection screen = that game's home; 🏠 elsewhere inside a game. (The main menu is reached with Switch game on each home screen.) */
+    var home = rv ? 'r-home' : (hv && /^h/.test(v)) ? 'h-home' : 'go-home';
+    var isHome = v === 'mode' || v === 'home' || v === 'rhome' || v === 'hhome' || /^ml/.test(v);
+    if (!isHome) h += (v === 'setup' || v === 'rsetup' || v === 'hsetup')
+      ? '<button class="icon-btn txt" data-act="' + home + '" aria-label="Back to the game home">‹ Back</button>'
+      : '<button class="icon-btn" data-act="' + home + '" aria-label="Game home">🏠</button>';
     if (!App.embed) h += '<button class="icon-btn txt" data-act="open-stream-shell" aria-label="Streamer mode: switch on">🎥 Streamer</button>';
     var stats = (App.MVIEWS && App.MVIEWS[v]) ? 'ml-stats' : (rv && v !== 'mode') ? 'r-stats' : hv ? 'h-stats' : 'open-stats';
     return '<div class="hud">' + (extra || '') + h +
@@ -224,11 +238,7 @@
 
   /* ---------- home ---------- */
   function renderHome(app) {
-    var resume = App.game ? '<button class="btn yellow" data-act="resume">▶ Resume quiz</button>' : '';
-    app.innerHTML = '<div class="v-home">' + App.hud() + '<div class="zone">' +
-      '<button class="btn yellow play-btn" data-act="go-setup">▶ Play</button>' +
-      '<div class="home-links">' + resume + '<button class="btn" data-act="go-leader">🏆 Leaderboard</button><button class="btn" data-act="go-mode">🔀 Switch game</button></div>' +
-      '</div></div>';
+    app.innerHTML = '<div class="v-mode v-home">' + App.hud() + App.homeHits({ play: 'go-setup', resume: 'resume', has: !!App.game, board: 'go-leader' }) + '</div>';
   }
 
   /* ---------- game selection ---------- */

@@ -349,12 +349,6 @@ body.streamer.riddle .v-stream .lbl,body.riddle .v-stream .lbl{color:#9dffbf}
 /* wide layout */
 @media (min-width:560px) and (orientation:landscape){
   .v-mode .hit{border-radius:6%}
-  .v-mode .hit-quiz{left:24.8%;top:39.3%;width:15.4%;height:32%}
-  .v-mode .hit-riddles{left:41.3%;top:39.3%;width:15.3%;height:32%}
-  .v-mode .hit-hangman{left:57.5%;top:39.3%;width:15.3%;height:32%}
-  .v-mode .hit-madlibs{left:73.7%;top:39.3%;width:15.7%;height:32%}
-  .v-mlhome .hit-mlplay{left:45%;top:59.7%;width:34.1%;height:15.9%;border-radius:999px}
-  .v-mlhome .hit-mlback{left:46.2%;top:77.4%;width:32.1%;height:13.5%;border-radius:999px}
   .v-rhome .zone{left:36%;right:36%;top:45%;bottom:20%;display:flex;flex-direction:column;justify-content:center}
   .v-rsetup .zone{left:27%;right:19%;top:35.5%;bottom:30.5%}
   .v-rsetup .setup-actions{position:absolute;left:30%;right:20%;bottom:21%;height:8%;margin:0;padding:0 .6em;z-index:3}
@@ -373,12 +367,6 @@ body.streamer.riddle .v-stream .lbl,body.riddle .v-stream .lbl{color:#9dffbf}
 }
 /* portrait layout (phones held upright), zones follow the art's blank frame */
 @media (orientation:portrait){
-  .v-mode .hit-quiz{left:calc(var(--ax,0px) + var(--aw,100vw)*.191);top:calc(var(--ay,0px) + var(--ah,100vh)*.227);width:calc(var(--aw,100vw)*.616);height:calc(var(--ah,100vh)*.081)}
-  .v-mode .hit-riddles{left:calc(var(--ax,0px) + var(--aw,100vw)*.189);top:calc(var(--ay,0px) + var(--ah,100vh)*.320);width:calc(var(--aw,100vw)*.627);height:calc(var(--ah,100vh)*.084)}
-  .v-mode .hit-hangman{left:calc(var(--ax,0px) + var(--aw,100vw)*.183);top:calc(var(--ay,0px) + var(--ah,100vh)*.410);width:calc(var(--aw,100vw)*.644);height:calc(var(--ah,100vh)*.087)}
-  .v-mode .hit-madlibs{left:calc(var(--ax,0px) + var(--aw,100vw)*.18);top:calc(var(--ay,0px) + var(--ah,100vh)*.504);width:calc(var(--aw,100vw)*.65);height:calc(var(--ah,100vh)*.112)}
-  .v-mlhome .hit-mlplay{left:calc(var(--ax,0px) + var(--aw,100vw)*.168);top:calc(var(--ay,0px) + var(--ah,100vh)*.752);width:calc(var(--aw,100vw)*.666);height:calc(var(--ah,100vh)*.104)}
-  .v-mlhome .hit-mlback{left:calc(var(--ax,0px) + var(--aw,100vw)*.2);top:calc(var(--ay,0px) + var(--ah,100vh)*.866);width:calc(var(--aw,100vw)*.603);height:calc(var(--ah,100vh)*.078)}
   .v-rhome .zone{left:calc(var(--ax,0px) + var(--aw,100vw)*.12);top:calc(var(--ay,0px) + var(--ah,100vh)*.385);width:calc(var(--aw,100vw)*.76);height:auto;right:auto;bottom:auto;overflow:visible;display:flex;flex-direction:column}
   .v-rhome .play-btn{font-size:1.4em;margin:.2em auto .5em}
   .v-rhome .home-links{width:54%;margin-left:auto;flex-direction:column;align-items:stretch}
@@ -788,3 +776,50 @@ body.madlibs .sctl{background:rgba(42,6,16,.78);border-color:rgba(255,217,61,.5)
 .ml-pn .ml-ansrow input{height:2.4em;font-size:max(16px,5.4cqmin);color:#3a0610;text-align:center}
 .ml-pn .ml-ansrow .ml-ib{width:2.4em;height:2.4em;min-width:38px;min-height:38px;font-size:max(15px,4.6cqmin)}
 .ml-strip.done b{font-size:1.1em}
+
+/* ---- hit areas on the new artwork (generated from the supplied images) ---- */
+.v-mode .h-play,.v-mode .h-res,.v-mode .h-lb,.v-mode .h-sw{border-radius:999px}
+@media (min-width:560px) and (orientation:landscape){
+  .v-home .h-play{left:3.71%;top:78.43%;width:23.09%;height:13.82%}
+  .v-home .h-res{left:27.21%;top:78.43%;width:21.95%;height:13.82%}
+  .v-home .h-lb{left:49.64%;top:78.43%;width:23.03%;height:13.82%}
+  .v-home .h-sw{left:73.09%;top:78.43%;width:23.21%;height:13.82%}
+  .v-rhome .h-play{left:3.71%;top:80.55%;width:22.91%;height:12.96%}
+  .v-rhome .h-res{left:27.03%;top:80.55%;width:21.71%;height:12.96%}
+  .v-rhome .h-lb{left:49.16%;top:80.55%;width:23.21%;height:12.96%}
+  .v-rhome .h-sw{left:72.97%;top:80.55%;width:23.44%;height:12.96%}
+  .v-mlhome .h-play{left:3.71%;top:79.17%;width:23.21%;height:13.07%}
+  .v-mlhome .h-res{left:27.39%;top:79.17%;width:21.65%;height:13.07%}
+  .v-mlhome .h-lb{left:49.52%;top:79.17%;width:23.15%;height:13.07%}
+  .v-mlhome .h-sw{left:73.09%;top:79.17%;width:23.33%;height:13.07%}
+  .v-hhome .h-play{left:3.71%;top:80.77%;width:22.91%;height:12.75%}
+  .v-hhome .h-res{left:27.03%;top:80.77%;width:21.71%;height:12.75%}
+  .v-hhome .h-lb{left:49.16%;top:80.77%;width:23.21%;height:12.75%}
+  .v-hhome .h-sw{left:72.85%;top:80.77%;width:23.44%;height:12.75%}
+  .v-mode .hit-quiz{left:8.25%;top:32.73%;width:16.39%;height:31.24%;border-radius:8%}
+  .v-mode .hit-riddles{left:25.42%;top:34.54%;width:15.25%;height:28.16%;border-radius:8%}
+  .v-mode .hit-hangman{left:59.09%;top:34.22%;width:15.37%;height:28.69%;border-radius:8%}
+  .v-mode .hit-madlibs{left:75.36%;top:32.41%;width:16.63%;height:31.35%;border-radius:8%}
+}
+@media (orientation:portrait){
+  .v-home .h-play{left:calc(var(--bx,0px) + var(--bw,100vw)*0.0999);top:calc(var(--by,0px) + var(--bh,100vh)*0.5779);width:calc(var(--bw,100vw)*0.7991);height:calc(var(--bh,100vh)*0.1012)}
+  .v-home .h-res{left:calc(var(--bx,0px) + var(--bw,100vw)*0.1528);top:calc(var(--by,0px) + var(--bh,100vh)*0.6883);width:calc(var(--bw,100vw)*0.6910);height:calc(var(--bh,100vh)*0.0671)}
+  .v-home .h-lb{left:calc(var(--bx,0px) + var(--bw,100vw)*0.1387);top:calc(var(--by,0px) + var(--bh,100vh)*0.7603);width:calc(var(--bw,100vw)*0.7192);height:calc(var(--bh,100vh)*0.0703)}
+  .v-home .h-sw{left:calc(var(--bx,0px) + var(--bw,100vw)*0.1234);top:calc(var(--by,0px) + var(--bh,100vh)*0.8360);width:calc(var(--bw,100vw)*0.7462);height:calc(var(--bh,100vh)*0.0731)}
+  .v-rhome .h-play{left:calc(var(--bx,0px) + var(--bw,100vw)*0.1234);top:calc(var(--by,0px) + var(--bh,100vh)*0.6429);width:calc(var(--bw,100vw)*0.7521);height:calc(var(--bh,100vh)*0.0920)}
+  .v-rhome .h-res{left:calc(var(--bx,0px) + var(--bw,100vw)*0.1469);top:calc(var(--by,0px) + var(--bh,100vh)*0.7403);width:calc(var(--bw,100vw)*0.7051);height:calc(var(--bh,100vh)*0.0590)}
+  .v-rhome .h-lb{left:calc(var(--bx,0px) + var(--bw,100vw)*0.1410);top:calc(var(--by,0px) + var(--bh,100vh)*0.8036);width:calc(var(--bw,100vw)*0.7145);height:calc(var(--bh,100vh)*0.0568)}
+  .v-rhome .h-sw{left:calc(var(--bx,0px) + var(--bw,100vw)*0.1316);top:calc(var(--by,0px) + var(--bh,100vh)*0.8642);width:calc(var(--bw,100vw)*0.7321);height:calc(var(--bh,100vh)*0.0649)}
+  .v-mlhome .h-play{left:calc(var(--bx,0px) + var(--bw,100vw)*0.1269);top:calc(var(--by,0px) + var(--bh,100vh)*0.6239);width:calc(var(--bw,100vw)*0.7450);height:calc(var(--bh,100vh)*0.0958)}
+  .v-mlhome .h-res{left:calc(var(--bx,0px) + var(--bw,100vw)*0.1504);top:calc(var(--by,0px) + var(--bh,100vh)*0.7224);width:calc(var(--bw,100vw)*0.6980);height:calc(var(--bh,100vh)*0.0584)}
+  .v-mlhome .h-lb{left:calc(var(--bx,0px) + var(--bw,100vw)*0.1434);top:calc(var(--by,0px) + var(--bh,100vh)*0.7846);width:calc(var(--bw,100vw)*0.7121);height:calc(var(--bh,100vh)*0.0557)}
+  .v-mlhome .h-sw{left:calc(var(--bx,0px) + var(--bw,100vw)*0.1316);top:calc(var(--by,0px) + var(--bh,100vh)*0.8442);width:calc(var(--bw,100vw)*0.7321);height:calc(var(--bh,100vh)*0.0703)}
+  .v-hhome .h-play{left:calc(var(--bx,0px) + var(--bw,100vw)*0.0964);top:calc(var(--by,0px) + var(--bh,100vh)*0.5779);width:calc(var(--bw,100vw)*0.8085);height:calc(var(--bh,100vh)*0.1012)}
+  .v-hhome .h-res{left:calc(var(--bx,0px) + var(--bw,100vw)*0.1293);top:calc(var(--by,0px) + var(--bh,100vh)*0.6845);width:calc(var(--bw,100vw)*0.7403);height:calc(var(--bh,100vh)*0.0666)}
+  .v-hhome .h-lb{left:calc(var(--bx,0px) + var(--bw,100vw)*0.1175);top:calc(var(--by,0px) + var(--bh,100vh)*0.7560);width:calc(var(--bw,100vw)*0.7579);height:calc(var(--bh,100vh)*0.0682)}
+  .v-hhome .h-sw{left:calc(var(--bx,0px) + var(--bw,100vw)*0.1140);top:calc(var(--by,0px) + var(--bh,100vh)*0.8306);width:calc(var(--bw,100vw)*0.7697);height:calc(var(--bh,100vh)*0.0731)}
+  .v-mode .hit-quiz{left:calc(var(--ax,0px) + var(--aw,100vw)*0.2019);top:calc(var(--ay,0px) + var(--ah,100vh)*0.5861);width:calc(var(--aw,100vw)*0.5898);height:calc(var(--ah,100vh)*0.0706)}
+  .v-mode .hit-riddles{left:calc(var(--ax,0px) + var(--aw,100vw)*0.1615);top:calc(var(--ay,0px) + var(--ah,100vh)*0.6657);width:calc(var(--aw,100vw)*0.6695);height:calc(var(--ah,100vh)*0.0772)}
+  .v-mode .hit-hangman{left:calc(var(--ax,0px) + var(--aw,100vw)*0.1296);top:calc(var(--ay,0px) + var(--ah,100vh)*0.7476);width:calc(var(--aw,100vw)*0.7333);height:calc(var(--ah,100vh)*0.0867)}
+  .v-mode .hit-madlibs{left:calc(var(--ax,0px) + var(--aw,100vw)*0.1084);top:calc(var(--ay,0px) + var(--ah,100vh)*0.8403);width:calc(var(--aw,100vw)*0.7790);height:calc(var(--ah,100vh)*0.0999)}
+}
