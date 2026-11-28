@@ -90,6 +90,7 @@
     var start = '<button class="btn primary" data-act="h-start"' + (f.ok ? '' : ' disabled') + '>Start Hangman 🔤</button>';
     var links = resume + '<button class="btn" data-act="h-go-leader">🏆 Leaderboard</button>';
     if (s.mode === 'stream' && !App.embed) { renderStreamLobby(app, s, f, start, links); return; }
+    if (App.embed) { App.embedSetup(app, 'hsetup', '🔤 Getting ready…', 'Hangman is about to begin!', '<div class="ml-sf">' + start + f.msg + '</div><div class="ml-su"><div class="ml-sh"><button class="btn small" data-act="h-home">‹ Back</button><h2>🔤 Game selection</h2></div><div class="setup-grid">' + f.cols + '</div><div class="row">' + links + '</div></div>'); return; }
     app.innerHTML = '<div class="v-hsetup">' + App.hud() + '<div class="zone hm-panel hm-dark"><section aria-label="Hangman game selection"><div class="setup-grid">' + f.cols + '</div></section></div>' +
       '<div class="hm-tray">' + f.msg + start + '<div class="row hm-links">' + links + '</div></div></div>';
   }

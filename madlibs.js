@@ -48,7 +48,7 @@
     App.setBackdrop('mlsetup');
     var s = App.mlsetup, n = +s.actors, list = avail(s), all = avail(s, false);
     var catChips = chip('ml-set', 'cat', 'any', '🎲 Random', s.cat === 'any') + cats().map(function (c) { return chip('ml-set', 'cat', c, (CAT_ICON[c] || '🎭') + ' ' + esc(c), s.cat === c); }).join('');
-    var nameInputs = ''; for (var i = 0; i < n; i++) nameInputs += '<input type="text" maxlength="24" placeholder="Actor ' + (i + 1) + '" value="' + esc(s.names[i] || '') + '" data-input="mlname" data-i="' + i + '" autocomplete="off" autocapitalize="words" aria-label="Actor ' + (i + 1) + ' name">';
+    var nameInputs = ''; for (var i = 0; i < n; i++) nameInputs += '<input type="text" maxlength="24" id="ml-nm' + i + '" placeholder="Actor ' + (i + 1) + '" value="' + esc(s.names[i] || '') + '" data-input="mlname" data-i="' + i + '" autocomplete="off" autocapitalize="words" aria-label="Actor ' + (i + 1) + ' name">';
     var msg;
     if (!all.length) msg = '<span class="notice warn">No scripts match these settings yet. Try another length, category or actor count.</span>';
     else if (!list.length) msg = '<span class="notice warn">You have played every script for these settings. <button class="btn small" data-act="ml-reset-sel">Reset this selection</button></span>';
@@ -63,10 +63,17 @@
       '<div><div class="lbl">Scenario</div><div class="seg">' + catChips + '</div>' +
       '<div class="lbl">Options</div><div class="seg">' + chip('ml-set', 'randActing', 1, '🎬 Extra random acting', s.randActing ? true : false).replace('data-v="1"', 'data-v="' + (s.randActing ? 0 : 1) + '"') + chip('ml-set', 'noRepeat', 1, '♻️ No repeats', s.noRepeat ? true : false).replace('data-v="1"', 'data-v="' + (s.noRepeat ? 0 : 1) + '"') + '</div>' + modeSeg + '</div></div><div class="row"><button class="btn small" data-act="ml-reset-hist">♻️ Reset played history</button></div></div>';
     var foot = '<div class="ml-sf">' + msg + '<button class="btn primary big" data-act="ml-start"' + (list.length ? '' : ' disabled') + '>🎭 Start the show</button></div>';
+    if (App.embed) {   /* streamer mode: viewers see a tidy "setting the stage" card; every setting lives in the private panel */
+      var who = []; for (var q = 0; q < n; q++) if ((s.names[q] || '').trim()) who.push(esc(s.names[q].trim()));
+      var wait = '<div class="ml-wait"><div class="ml-wbig">🎭 Setting the stage…</div><div class="ml-wsm">' + (who.length ? 'Tonight’s cast: <b>' + who.join(' &amp; ') + '</b>' : 'Mad Libs Theatre is about to begin!') + '</div></div>';
+      App.streamOut(app, box('mlsetup', '', zone('z-setup', wait)), '<div class="sctl ml-sside">' + foot + body + '</div>');
+      return;
+    }
     app.innerHTML = '<div class="v-ml s-setup">' + App.hud() + zone('z-setup', body) + zone('z-setupf', foot) + '</div>';
   }
+  function readNames() { for (var i = 0; i < 4; i++) { var e = document.getElementById('ml-nm' + i); if (e) App.mlsetup.names[i] = e.value; } }
   App.actions['ml-set'] = function (el) {
-    var k = el.dataset.k, v = el.dataset.v, s = App.mlsetup;
+    readNames(); var k = el.dataset.k, v = el.dataset.v, s = App.mlsetup;
     s[k] = (k === 'actors' || k === 'randActing' || k === 'noRepeat') ? parseInt(v, 10) : v; save(); App.render();
   };
   App.inputs.mlname = function (el) { App.mlsetup.names[parseInt(el.dataset.i, 10)] = el.value; store.set('mlsetup', App.mlsetup); };
@@ -84,6 +91,7 @@
     App.mgame = g; App.mlast = script.id; save();
   }
   App.actions['ml-start'] = function () {
+    readNames();
     var list = avail(App.mlsetup); if (!list.length) { App.toast('No unplayed scripts for these settings'); return; }
     begin(ML.pickScript(list, null, App.mlast)); go('mlplay');
   };

@@ -82,6 +82,7 @@
     var s = App.rsetup; s.difficulty = diffList(s); if (!s.pointsMode) s.pointsMode = 'diff';
     var f = setupCols(s), start = '<button class="btn primary" data-act="r-start"' + (f.avail === 0 ? ' disabled' : '') + '>Start riddles 🧩</button>';
     if (s.mode === 'stream' && !App.embed) { renderStreamLobby(app, s, f, start); return; }
+    if (App.embed) { App.embedSetup(app, 'rsetup', '🧩 Getting ready…', 'Riddles Theatre is about to begin!', '<div class="ml-sf">' + start + f.msg + '</div><div class="ml-su"><div class="ml-sh"><button class="btn small" data-act="r-home">‹ Back</button><h2>🧩 Game selection</h2></div><div class="setup-grid">' + f.cols + '</div></div>'); return; }
     app.innerHTML = '<div class="v-rsetup">' + App.hud() + '<div class="zone"><section class="glass" aria-label="Riddle game selection"><div class="setup-grid">' + f.cols + '</div></section></div><div class="setup-actions">' + f.msg + start + '</div></div>';
   }
   App.actions.rset = function (el) {

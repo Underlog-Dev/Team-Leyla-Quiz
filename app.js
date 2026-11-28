@@ -40,6 +40,12 @@
     if (App.embed) { document.body.classList.add('embedded'); app.innerHTML = '<div class="v-stream"><div class="sb-wrap">' + box + '</div></div>'; App.embedPost(ctl); return; }
     app.innerHTML = '<div class="v-stream"><div class="sb-wrap">' + box + '<div class="sb-note">\uD83D\uDCFA Capture this box only. Everything else is private.</div></div>' + ctl + '</div>';
   };
+  /* streamer capture box during game selection: a tidy card for viewers; every setting + the Start button sits in the host's private panel */
+  App.embedSetup = function (app, key, title, sub, side) {
+    var u = App.tallImg(key);
+    var box = '<div class="sbox stgbox" id="sbox"' + (u ? ' style="background-image:url(\'' + u + '\')"' : '') + '><div class="stg-wait"><div class="stg-big">' + title + '</div><div class="stg-sm">' + sub + '</div></div></div>';
+    App.streamOut(app, box, '<div class="sctl ml-sside">' + side + '</div>');
+  };
   var toastT;
   App.toast = function (msg) {
     if (App.embed) { try { parent.postMessage({ t: 'toast', msg: msg }, location.origin); } catch (e) {} return; }
@@ -293,6 +299,7 @@
       (subHtml ? '<details style="margin-top:.5em"><summary class="help">Narrow by subcategory (optional)</summary>' + subHtml + '</details>' : '') + '</div></div>';
     var startBtn = '<button class="btn primary" data-act="start"' + (avail === 0 ? ' disabled' : '') + '>Start quiz 🐣</button>';
     if (s.mode === 'stream' && !App.embed) { App.renderStreamLobby(app, s, cols, msg, startBtn, dl, want); return; }
+    if (App.embed) { App.embedSetup(app, 'setup', '🎮 Getting ready…', 'Team Leyla Quiz is about to begin!', '<div class="ml-sf">' + startBtn + msg + '</div><div class="ml-su"><div class="ml-sh"><button class="btn small" data-act="go-home">‹ Back</button><h2>🎮 Game selection</h2></div><div class="setup-grid">' + cols + '</div></div>'); return; }
     app.innerHTML = '<div class="v-setup">' + App.hud() + '<div class="zone"><section class="glass" aria-label="Game selection"><div class="setup-grid">' + cols +
       '</section></div><div class="setup-actions">' + msg + startBtn + '</div></div>';
   }
@@ -440,6 +447,7 @@
   });
 
   window.addEventListener('message', function (ev) {
+    if (App.embed && ev.origin === location.origin && ev.data && ev.data.t === 'inp') { var fi = App.inputs[ev.data.input]; if (fi) fi({ dataset: ev.data.dataset || {}, value: ev.data.value || '' }); return; }
     if (!App.embed || ev.origin !== location.origin || !ev.data || ev.data.t !== 'act') return;
     var m = ev.data, holder = document.createElement('div'); holder.style.display = 'none';
     Object.keys(m.values || {}).forEach(function (id) { var i = document.createElement('input'); i.id = id; i.value = m.values[id]; holder.appendChild(i); });
