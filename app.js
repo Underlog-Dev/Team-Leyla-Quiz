@@ -418,6 +418,7 @@
       '<label class="row" style="margin-top:8px"><input type="checkbox" id="s-edit"' + (App.settings.editBeforeCopy ? ' checked' : '') + ' style="width:22px;height:22px"> Show an edit box before copying</label>' +
       '<h3 style="margin-top:16px">Copy templates</h3><p class="help">Questions always read “Question X: …” and answers “CORRECT! The answer is … Onto question X”. Comments are kept within TikTok’s 150-character limit.</p>' +
       f('hint', 'Hint') + f('leadIntro', 'Leaderboard intro') +
+      '<p class="help" style="margin-top:14px">Credits: many questions come from Open Trivia DB (opentdb.com) and OpenTriviaQA (github.com/uberspot/OpenTriviaQA), both CC BY-SA 4.0, and The Trivia API (the-trivia-api.com), CC BY-NC 4.0. Wording and difficulty may have been adjusted.</p>' +
       '<div class="row" style="margin-top:12px"><button class="btn primary grow" data-act="save-settings">Save</button><button class="btn" data-act="reset-templates">Reset templates</button></div>');
   };
   App.actions['save-settings'] = function () {
