@@ -370,7 +370,8 @@
   /* switching between streamer mode and private mode mid-game keeps the show going */
   document.addEventListener('DOMContentLoaded', function () {
     var f = false; try { f = sessionStorage.getItem('tl-switch'); sessionStorage.removeItem('tl-switch'); } catch (e) {}
-    if (f && App.mgame && !App.game) { App.view = 'mlplay'; App.render(); }
+    if (f && f !== '1') { App.view = f; App.render(); }
+    else if (f === '1' && App.mgame && !App.game) { App.view = 'mlplay'; App.render(); }
   });
 
   /* ---------- router ---------- */

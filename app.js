@@ -362,7 +362,7 @@
     App.copy(Core.leaderboardCopy(h.players.map(function (p, i) { return { id: 'h' + i, name: p.name, score: p.score }; }), App.templates), 'leaderboard');
   };
   App.actions['clear-lb'] = function () { if (window.confirm('Clear saved leaderboards on this device?')) { App.hist = []; App.alltime = {}; store.set('hist', []); store.set('alltime', {}); App.render(); } };
-  App.actions['open-stream-shell'] = function () { try { sessionStorage.setItem('tl-switch', '1'); } catch (e) {} location.href = 'stream.html'; };
+  App.actions['open-stream-shell'] = function () { try { sessionStorage.setItem('tl-switch', App.view || '1'); } catch (e) {} location.href = 'stream.html'; };
   App.actions['go-home'] = function () { App.view = 'home'; App.render(); window.scrollTo(0, 0); };
   App.actions['go-setup'] = function () { App.view = 'setup'; App.render(); window.scrollTo(0, 0); };
   App.actions['go-leader'] = function () { App.view = 'leader'; App.render(); window.scrollTo(0, 0); };
