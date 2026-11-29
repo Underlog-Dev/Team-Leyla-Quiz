@@ -34,11 +34,19 @@
 
   /* Streamer shell: stream.html shows this app in a 9:16 iframe (?embed=1) = the capture box; private controls live beside it */
   App.embed = /[?&]embed=1/.test(location.search);
-  App.embedPost = function (ctl) { try { parent.postMessage({ t: 'ctl', html: ctl || '', cls: document.body.className }, location.origin); } catch (e) {} };
+  /* desktop artwork of the game being shown, so the streamer page can use it behind the capture box */
+  App.deskArt = function () {
+    var v = App.view;
+    if (App.MVIEWS && App.MVIEWS[v]) return 'bg-ml-home.jpg';
+    if (App.HVIEWS && App.HVIEWS[v]) return 'bg-hhome.jpg';
+    if (v !== 'mode' && App.RVIEWS && App.RVIEWS[v]) return 'bg-rhome.jpg';
+    return v === 'mode' ? 'bg-mode.jpg' : 'bg-home.jpg';
+  };
+  App.embedPost = function (ctl) { try { parent.postMessage({ t: 'ctl', html: ctl || '', cls: document.body.className, bg: App.deskArt() }, location.origin); } catch (e) {} };
   App.streamOut = function (app, box, ctl) {
     document.body.classList.add('streamer');
     if (App.embed) { document.body.classList.add('embedded'); app.innerHTML = '<div class="v-stream"><div class="sb-wrap">' + box + '</div></div>'; App.embedPost(ctl); return; }
-    app.innerHTML = '<div class="v-stream"><div class="sb-wrap">' + box + '<div class="sb-note">\uD83D\uDCFA Capture this box only. Everything else is private.</div></div>' + ctl + '</div>';
+    app.innerHTML = '<button class="icon-btn txt stream-fab" data-act="open-stream-shell" aria-label="Streamer mode: switch on">\uD83C\uDFA5 Streamer</button><div class="v-stream"><div class="sb-wrap">' + box + '<div class="sb-note">\uD83D\uDCFA Capture this box only. Everything else is private.</div></div>' + ctl + '</div>';
   };
   /* streamer capture box during game selection: a tidy card for viewers; every setting + the Start button sits in the host's private panel */
   App.embedSetup = function (app, key, title, sub, side) {

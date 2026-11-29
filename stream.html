@@ -17,6 +17,7 @@
   window.addEventListener('message',function(ev){
     if(ev.origin!==location.origin||ev.source!==f.contentWindow||!ev.data)return; var m=ev.data;
     if(m.t==='ctl'){
+      if(m.bg&&/^bg-[a-z-]+\.jpg$/.test(m.bg))document.body.style.backgroundImage='linear-gradient(rgba(10,3,30,.35),rgba(10,3,30,.35)),url('+m.bg+')';
       var had=document.activeElement&&document.activeElement.id, val=had&&document.activeElement.value;
       side.innerHTML=TOP+(m.html||'<div class="shell-note">Nothing private on this screen – use the box.</div>');
       var cls=(m.cls||'').split(/\s+/).filter(function(c){return c&&c!=='embedded'}); document.body.className='shell '+cls.join(' ');
