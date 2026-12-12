@@ -37,12 +37,13 @@
   /* desktop artwork of the game being shown, so the streamer page can use it behind the capture box */
   App.deskArt = function () {
     var v = App.view;
+    if (App.TVIEWS && App.TVIEWS[v]) { var ta = (window.TT_ART || {})[App.ttArtKey ? App.ttArtKey() : 'tthome']; return ta && ta.wide ? ta.wide : ''; }
     if (App.MVIEWS && App.MVIEWS[v]) return 'bg-ml-home.jpg';
     if (App.HVIEWS && App.HVIEWS[v]) return 'bg-hhome.jpg';
     if (v !== 'mode' && App.RVIEWS && App.RVIEWS[v]) return 'bg-rhome.jpg';
     return v === 'mode' ? 'bg-mode.jpg' : 'bg-home.jpg';
   };
-  App.embedPost = function (ctl) { try { parent.postMessage({ t: 'ctl', html: ctl || '', cls: document.body.className, bg: App.deskArt() }, location.origin); } catch (e) {} };
+  App.embedPost = function (ctl) { var x = App.embedExtra || {}; App.embedExtra = null; try { parent.postMessage({ t: 'ctl', html: ctl || '', cls: document.body.className, bg: App.deskArt(), clear: x.clear, focus: x.focus }, location.origin); } catch (e) {} };
   App.streamOut = function (app, box, ctl) {
     document.body.classList.add('streamer');
     if (App.embed) { document.body.classList.add('embedded'); app.innerHTML = '<div class="v-stream"><div class="sb-wrap">' + box + '</div></div>'; App.embedPost(ctl); return; }
@@ -111,8 +112,8 @@
     mode: ['bg-mode.jpg'], rhome: ['bg-rhome.jpg'], rsetup: ['bg-rsetup.jpg'], rleader: ['bg-rleader.jpg'], riddle: ['bg-riddle.jpg'], hangman: ['bg-hangman.jpg'], hhome: ['bg-hhome.jpg'], hsetup: ['bg-hangman.jpg'], hleader: ['bg-hangman.jpg']
   };
   /* Mad Libs Theatre artwork comes from data/madlibs-config.js (null = red-and-gold placeholder styling) */
-  var MLK = window.ML_ART || {};
-  Object.keys(MLK).forEach(function (k) { IMG[k] = [MLK[k].wide || '']; if (!THEMES[k]) THEMES[k] = { label: 'Mad Libs Theatre', icon: '🎭', c1: (window.ML_THEME || {}).c1 || '#8f1230', c2: (window.ML_THEME || {}).c2 || '#2a0610', decor: ['🎭','⭐','🎤'] }; });
+  var MLK = window.ML_ART || {}; Object.keys(window.TT_ART || {}).forEach(function (k) { MLK[k] = window.TT_ART[k]; });
+  Object.keys(MLK).forEach(function (k) { IMG[k] = [MLK[k].wide || '']; if (!THEMES[k]) THEMES[k] = /^tt/.test(k) ? { label: 'Top Ten', icon: '🔟', c1: (window.TT_THEME || {}).c1 || '#d96a00', c2: (window.TT_THEME || {}).c2 || '#3d1700', decor: ['🔟','⭐','🏆'] } : { label: 'Mad Libs Theatre', icon: '🎭', c1: (window.ML_THEME || {}).c1 || '#8f1230', c2: (window.ML_THEME || {}).c2 || '#2a0610', decor: ['🎭','⭐','🎤'] }; });
   function mlArt(key, tall) { return MLK[key] ? (tall ? MLK[key].tall : MLK[key].wide) ? IMGDIR + (tall ? MLK[key].tall : MLK[key].wide) : '' : null; }
   var BANNER = { hhome: 1, home: 1, setup: 1, leader: 1, mode: 1, rhome: 1, rsetup: 1, rleader: 1 };
   var bgOn = 'bgA', lastKey = null, preloaded = {};
@@ -200,20 +201,21 @@
     var v = App.view, rv = !!(App.RVIEWS && App.RVIEWS[v]), hv = !!(App.HVIEWS && App.HVIEWS[v]);
     var h = '';
     /* ‹ Back on a game's selection screen = that game's home; 🏠 elsewhere inside a game. (The main menu is reached with Switch game on each home screen.) */
-    var home = rv ? 'r-home' : (hv && /^h/.test(v)) ? 'h-home' : 'go-home';
-    var isHome = v === 'mode' || v === 'home' || v === 'rhome' || v === 'hhome' || /^ml/.test(v);
-    if (!isHome) h += (v === 'setup' || v === 'rsetup' || v === 'hsetup')
+    var tv = !!(App.TVIEWS && App.TVIEWS[v]);
+    var home = tv ? 'tt-home' : rv ? 'r-home' : (hv && /^h/.test(v)) ? 'h-home' : 'go-home';
+    var isHome = v === 'mode' || v === 'home' || v === 'rhome' || v === 'hhome' || v === 'tthome' || /^ml/.test(v);
+    if (!isHome) h += (v === 'setup' || v === 'rsetup' || v === 'hsetup' || v === 'ttsetup')
       ? '<button class="icon-btn txt" data-act="' + home + '" aria-label="Back to the game home">‹ Back</button>'
       : '<button class="icon-btn" data-act="' + home + '" aria-label="Game home">🏠</button>';
     if (!App.embed) h += '<button class="icon-btn txt" data-act="open-stream-shell" aria-label="Streamer mode: switch on">🎥 Streamer</button>';
-    var stats = (App.MVIEWS && App.MVIEWS[v]) ? 'ml-stats' : (rv && v !== 'mode') ? 'r-stats' : hv ? 'h-stats' : 'open-stats';
+    var stats = tv ? 'tt-stats' : (App.MVIEWS && App.MVIEWS[v]) ? 'ml-stats' : (rv && v !== 'mode') ? 'r-stats' : hv ? 'h-stats' : 'open-stats';
     return '<div class="hud">' + (extra || '') + h +
       '<button class="icon-btn" data-act="' + stats + '" aria-label="Statistics">📊</button>' +
       '<button class="icon-btn" data-act="open-settings" aria-label="Settings">⚙️</button></div>';
   };
   App.topbar = App.hud;
 
-  var SCROLLERS = '.ml-scroll, .zone, .hm-tray, .sctl, .setup-grid .col, .drawer-in, .lb-scroll, .qcard, .modal';
+  var SCROLLERS = '.ml-scroll, .zone, .hm-tray, .sctl, .setup-grid .col, .drawer-in, .lb-scroll, .qcard, .modal, .tta-panel, .tt-dock';
   App.render = function () {
     var app = document.getElementById('app');
     /* keep scroll positions when a click only refreshes the same screen */
@@ -238,8 +240,11 @@
     var isR = isH || !!(App.RVIEWS && App.RVIEWS[v] && App.renderRiddle);
     document.body.classList.toggle('riddle', isR && !isH && v !== 'mode');
     var isM = !!(App.MVIEWS && App.MVIEWS[v]);
-    document.body.classList.toggle('hangman', isH && !isM);
-    document.body.classList.toggle('madlibs', isM);
+    var isT = !!(App.TVIEWS && App.TVIEWS[v]);
+    document.body.classList.toggle('topten', isT);
+    document.body.classList.toggle('ttstage', isT || v === 'mode');
+    document.body.classList.toggle('hangman', isH && !isM && !isT);
+    document.body.classList.toggle('madlibs', isM && !isT);
     if ((v === 'play' || v === 'results') && !App.game) v = App.view = 'home';
     if (isR) App.renderRiddle(v, app);
     else if (v === 'play') App.renderPlay(app);

@@ -40,12 +40,10 @@
 
   /* ---------- mode selection + riddle home ---------- */
   function renderMode(app) {
+    /* the 5-game main menu is drawn by js/topten.js (your artwork + invisible hit areas) */
+    if (App.ttMode) { App.ttMode(app); return; }
     App.setBackdrop('mode');
-    app.innerHTML = '<div class="v-mode">' + App.hud() +
-      '<button class="hit hit-quiz" data-act="pick-quiz" aria-label="Play Quiz"></button>' +
-      '<button class="hit hit-riddles" data-act="pick-riddles" aria-label="Play Riddles"></button>' +
-      '<button class="hit hit-hangman" data-act="pick-hangman" aria-label="Play Hangman"></button>' +
-      '<button class="hit hit-madlibs" data-act="pick-madlibs" aria-label="Play Mad Libs Theatre"></button></div>';
+    app.innerHTML = '<div class="v-mode">' + App.hud() + '</div>';
   }
   function renderRHome(app) {
     App.setBackdrop('rhome');

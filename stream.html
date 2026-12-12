@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Team Leyla – Streamer mode</title>
-<link rel="icon" href="icon-192.png"><link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon-192.png"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="topten.css">
 <style>body>.shell-top{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap}html,body{overflow:auto!important;height:auto!important}body.shell{background:linear-gradient(rgba(10,3,30,.5),rgba(10,3,30,.5)),#12062f url(bg-mode.jpg) center/cover fixed;position:static!important}</style></head>
 <body class="shell"><div class="shell-top" id="top"><button class="btn primary menu" data-shell="menu">🎮 Return to menu</button><a class="btn small cam" href="index.html" onclick="try{var w=document.getElementById('game').contentWindow;sessionStorage.setItem('tl-switch',(w.App&&w.App.view)||'1')}catch(e){}" title="Switch streamer mode off">🎥 Streamer ON – tap to switch off</a></div><div class="shell-wrap">
 <div class="shell-box"><iframe id="game" src="index.html?embed=1" title="Team Leyla game"></iframe></div>
@@ -23,12 +23,14 @@
       var cls=(m.cls||'').split(/\s+/).filter(function(c){return c&&c!=='embedded'}); document.body.className='shell '+cls.join(' ');
       if(had){var e=document.getElementById(had);if(e&&'value' in e){e.value=val;try{e.focus()}catch(x){}}}
       if(!m.html) side.innerHTML=IDLE;
+      (m.clear||[]).forEach(function(id){var e=document.getElementById(id);if(e)e.value=''});
+      if(m.focus){var fe=document.getElementById(m.focus);if(fe){try{fe.focus()}catch(x){}}}
     } else if(m.t==='toast') toast(m.msg);
     else if(m.t==='copy') copy(m.text);
   });
-  side.addEventListener('click',function(ev){var sm=ev.target.closest('[data-shell=menu]');if(sm){ev.preventDefault();send('go-mode',{},{});return}var el=ev.target.closest('[data-act]');if(!el)return;ev.preventDefault();send(el.dataset.act,Object.assign({},el.dataset),values())});
+  side.addEventListener('click',function(ev){var fl=ev.target.closest('[data-fill]');if(fl){ev.preventDefault();var ft=document.getElementById(fl.dataset.fillTo);if(ft){ft.value=fl.dataset.fill;var nf=document.getElementById(fl.dataset.focus);try{(nf||ft).focus()}catch(x){}}return}var sm=ev.target.closest('[data-shell=menu]');if(sm){ev.preventDefault();send('go-mode',{},{});return}var el=ev.target.closest('[data-act]');if(!el)return;ev.preventDefault();send(el.dataset.act,Object.assign({},el.dataset),values())});
   side.addEventListener('input',function(ev){var t=ev.target;if(t&&t.dataset&&t.dataset.input)f.contentWindow.postMessage({t:'inp',input:t.dataset.input,dataset:Object.assign({},t.dataset),value:t.value},location.origin)});
-  side.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&ev.target.dataset&&ev.target.dataset.enter){ev.preventDefault();send(ev.target.dataset.enter,Object.assign({},ev.target.dataset),values())}});
+  side.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&ev.target.dataset&&ev.target.dataset.enterFocus){ev.preventDefault();var nf2=document.getElementById(ev.target.dataset.enterFocus);if(nf2)nf2.focus();return}if(ev.key==='Enter'&&ev.target.dataset&&ev.target.dataset.enter){ev.preventDefault();send(ev.target.dataset.enter,Object.assign({},ev.target.dataset),values())}});
   side.innerHTML=IDLE;
 })();
 </script></body></html>
