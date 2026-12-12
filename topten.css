@@ -158,3 +158,5 @@ body.tt-align .tta [data-ak]::after{content:attr(data-ak);position:absolute;left
 .tt-setup .tt-num{margin:.5em 0;padding:.5em;border-radius:10px;border:2px solid #ffc83d;width:10em;font:inherit}.tt-setup .tt-theme small{opacity:.7;margin-left:.2em}
 .sctl .tt-setup .tt-warn{background:rgba(255,80,40,.25);border:1px solid #ff7a50;border-radius:10px;padding:.5em .7em;margin:.6em 0}.sctl .tt-setup .tt-hint{opacity:.85;margin:.6em 0}.tt-sf{margin:.5em 0}.tt-sf .btn.big{width:100%}
 .tta-ans.narrow span{padding-left:0;text-align:center;line-height:1}
+
+.tt-setup .tt-numi{margin:0;width:6.2em;padding:.35em .5em;text-align:center}

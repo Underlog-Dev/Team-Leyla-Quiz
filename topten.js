@@ -9,6 +9,7 @@
   var DIFFS = [['mixed', 'Mixed'], ['easy', 'Easy'], ['medium', 'Medium'], ['hard', 'Hard']];
 
   App.ttsetup = Object.assign(TT.defaults(), { off: [], dmode: 'mixed' }, store.get('ttsetup', {}));
+  if (App.ttsetup.rounds === 'custom') App.ttsetup.rounds = Math.max(1, Math.min(100, parseInt(App.ttsetup.custom, 10) || 5));
   App.ttgame = store.get('ttgame', null);
   App.tthist = store.get('tthist', null) || TT.newHistory();
   App.ttall = store.get('ttall', []);
@@ -163,11 +164,11 @@
       var a = av[t.id] || { left: 0, total: 0 }, on = s.off.indexOf(t.id) === -1; if (on) { left += a.left; tot += a.total; }
       return '<button class="chip tt-theme" data-act="tt-theme" data-id="' + esc(t.id) + '" aria-pressed="' + on + '">' + t.icon + ' ' + esc(t.label) + ' <small>' + a.left + '</small></button>';
     }).join('');
-    var rc = [3, 5, 10, 15, 20].map(function (n) { return chip('tt-set', 'rounds', n, n, String(s.rounds) === String(n)); }).join('') + chip('tt-set', 'rounds', 'custom', 'Custom', s.rounds === 'custom');
-    var bc = [['0', 'None'], ['1', '1'], ['2', '2'], ['3', '3'], ['5', '5']].map(function (b) { return chip('tt-set', 'bonus', b[0], b[1], String(s.bonus) === b[0]); }).join('');
+    var RP = [3, 5, 7, 10], BP = [0, 1, 2, 3], rn = rounds, bn = Number(s.bonus) || 0;
+    var rc = RP.map(function (n) { return chip('tt-set', 'rounds', n, n, rn === n); }).join('') + '<input class="tt-num tt-numi" type="number" min="1" max="100" inputmode="numeric" placeholder="Custom" value="' + (RP.indexOf(rn) === -1 ? rn : '') + '" data-input="ttrounds" aria-label="Custom number of normal rounds">';
+    var bc = BP.map(function (n) { return chip('tt-set', 'bonus', n, n ? n : 'None', bn === n); }).join('') + '<input class="tt-num tt-numi" type="number" min="1" max="50" inputmode="numeric" placeholder="Custom" value="' + (BP.indexOf(bn) === -1 ? bn : '') + '" data-input="ttbonus" aria-label="Custom number of bonus rounds">';
     var warn = !sel.length ? '<div class="tt-warn">Pick at least one theme.</div>' : left < rounds ? '<div class="tt-warn">Only ' + left + ' unused question' + (left === 1 ? '' : 's') + ' left in these themes – the game will stop early. Reset the history below, or add themes.</div>' : '';
     return '<div class="tt-setup"><div class="lbl">Normal rounds</div><div class="seg">' + rc + '</div>' +
-      (s.rounds === 'custom' ? '<input class="tt-num" type="number" min="1" max="100" inputmode="numeric" placeholder="How many rounds?" value="' + esc(s.custom) + '" data-input="ttcustom">' : '') +
       '<div class="lbl">Bonus rounds (double points, played after the normal rounds)</div><div class="seg">' + bc + '</div>' +
       '<div class="lbl">Difficulty</div><div class="seg">' + DIFFS.map(function (d) { return chip('tt-set', 'dmode', d[0], d[1], s.dmode === d[0]); }).join('') + '</div>' +
       '<div class="lbl">Themes for the normal rounds <small>(bonus rounds can pick from every theme)</small></div>' +
@@ -185,10 +186,18 @@
   }
   App.actions['tt-set'] = function (el) {
     var s = App.ttsetup, k = el.dataset.k, v = el.dataset.v;
-    s[k] = (k === 'bonus') ? parseInt(v, 10) : (k === 'elim' || k === 'hostPlay') ? !!parseInt(v, 10) : (k === 'rounds' && v !== 'custom') ? parseInt(v, 10) : v;
+    s[k] = (k === 'bonus' || k === 'rounds') ? parseInt(v, 10) : (k === 'elim' || k === 'hostPlay') ? !!parseInt(v, 10) : v;
     save(); App.render();
   };
-  App.inputs.ttcustom = function (el) { App.ttsetup.custom = el.value; save(); };
+  /* typed round counts: update the settings and the chip highlights in place (no re-render, so the keyboard stays open) */
+  function typedCount(k, el, max, presets) {
+    var n = parseInt(el.value, 10); if (!(n >= (k === 'bonus' ? 0 : 1))) return;
+    n = Math.min(n, max); App.ttsetup[k] = n; save();
+    var q = document.querySelectorAll('[data-act="tt-set"][data-k="' + k + '"]'); for (var i = 0; i < q.length; i++) q[i].setAttribute('aria-pressed', String(Number(q[i].dataset.v) === n && presets.indexOf(n) !== -1));
+    var h = document.querySelector('.tt-hint'); if (h) h.textContent = h.textContent.replace(/· \d+ round(s?)( \+ \d+ bonus)?/, '· ' + (k === 'rounds' ? n : TT.roundCount(engSettings())) + ' round' + ((k === 'rounds' ? n : TT.roundCount(engSettings())) === 1 ? '' : 's') + (Number(App.ttsetup.bonus) ? ' + ' + App.ttsetup.bonus + ' bonus' : ''));
+  }
+  App.inputs.ttrounds = function (el) { typedCount('rounds', el, 100, [3, 5, 7, 10]); };
+  App.inputs.ttbonus = function (el) { typedCount('bonus', el, 50, [0, 1, 2, 3]); };
   App.actions['tt-theme'] = function (el) { var s = App.ttsetup, id = el.dataset.id, i = s.off.indexOf(id); if (i === -1) s.off.push(id); else s.off.splice(i, 1); save(); App.render(); };
   App.actions['tt-themes-all'] = function () { App.ttsetup.off = []; App.ttsetup.dmode = App.ttsetup.dmode; save(); App.render(); };
   App.actions['tt-themes-none'] = function () { App.ttsetup.off = TT.themes().map(function (t) { return t.id; }); save(); App.render(); };
@@ -579,5 +588,14 @@
     if (v === 'mode') { App.ttMode(app); return; }
     if (!TV[v]) { prev(v, app); return; }
     if (v === 'tthome') renderHome(app); else if (v === 'ttsetup') renderSetup(app); else if (v === 'ttleader') renderLeader(app); else renderPlay(app);
+  };
+  /* No blank flash: when a redraw shows the SAME artwork as before, keep the picture that is already loaded and decoded
+     instead of letting the browser fetch and decode a brand-new <img> (that gap was the "background goes blank" bug). */
+  var baseRender = App.render;
+  App.render = function () {
+    var old = document.querySelector('.tta-img'), src = old && old.src;
+    var r = baseRender.apply(this, arguments);
+    try { var nu = src && document.querySelector('.tta-img'); if (nu && nu !== old && nu.src === src && old.complete && old.naturalWidth) nu.parentNode.replaceChild(old, nu); } catch (e) {}
+    return r;
   };
 })();
