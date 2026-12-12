@@ -1,0 +1,17 @@
+TopTen.addPack({ theme: { id: 'entertainment', label: 'Entertainment', icon: '🎭' }, questions: [
+{ id: 'ent-001', sub: 'Eurovision', diff: 'hard', q: 'Name the winning songs of the ten Eurovision Song Contests held from 2015 to 2025 (no contest in 2020), in order.',
+    a: ['Heroes', '1944', ['Amar pelos dois', 'Amar Pelos Dois'], 'Toy', 'Arcade', ['Zitti e buoni', 'Zitti e Buoni'], 'Stefania', 'Tattoo', 'The Code', 'Wasted Love'],
+    src: 'eurovision.tv: past winners', date: 'Fixed list', note: '2015 Sweden, 2016 Ukraine, 2017 Portugal, 2018 Israel, 2019 Netherlands, 2021 Italy, 2022 Ukraine, 2023 Sweden, 2024 Switzerland, 2025 Austria.' },
+{ id: 'ent-002', sub: 'Eurovision', diff: 'hard', q: 'Name the winning songs of the ten Eurovision Song Contests from 2005 to 2014, in order.',
+    a: ['My Number One', ['Hard Rock Hallelujah', 'Hard Rock Hallelujah (I Love It)'], 'Molitva', 'Believe', 'Fairytale', 'Satellite', 'Running Scared', 'Euphoria', 'Only Teardrops', 'Rise Like a Phoenix'],
+    src: 'eurovision.tv: past winners', date: 'Fixed list', note: '2005 Greece, 2006 Finland (Lordi), 2007 Serbia, 2008 Russia, 2009 Norway, 2010 Germany (Lena), 2011 Azerbaijan, 2012 Sweden (Loreen), 2013 Denmark, 2014 Austria (Conchita).' },
+  { id: 'ent-003', sub: 'Eurovision', diff: 'hard', q: 'Name the winning songs of the ten Eurovision Song Contests from 1995 to 2004, in order.',
+    a: ['Nocturne', 'The Voice', 'Love Shine a Light', 'Diva', 'Take Me to Your Heaven', 'Fly on the Wings of Love', 'Everybody', 'I Wanna', 'Everyway That I Can', 'Wild Dances'],
+    src: 'eurovision.tv: past winners', date: 'Fixed list', note: '1995 Norway, 1996 Ireland, 1997 UK, 1998 Israel, 1999 Sweden, 2000 Denmark, 2001 Estonia, 2002 Latvia, 2003 Turkey, 2004 Ukraine.' },
+  { id: 'ent-004', sub: 'Box office', diff: 'medium', q: 'Name the ten highest-grossing films of all time worldwide (not adjusted for inflation), in order, as listed in December 2026.',
+    a: ['Avatar', ['Avengers: Endgame', 'Endgame'], ['Spider-Man: Brand New Day', 'Brand New Day'], ['Avatar: The Way of Water', 'The Way of Water'], 'Titanic', ['Ne Zha 2', 'Ne Zha II'], ['Star Wars: The Force Awakens', 'The Force Awakens'], ['Avengers: Infinity War', 'Infinity War'], ['Spider-Man: No Way Home', 'No Way Home'], ['Zootopia 2', 'Zootropolis 2']],
+    src: 'Wikipedia: List of highest-grossing films (retrieved Dec 2026)', date: 'December 2026', note: 'Gross approx: Avatar $2.92bn, Endgame $2.80bn, Brand New Day $2.45bn, Way of Water $2.33bn, Titanic $2.26bn, Ne Zha 2 $2.22bn, Force Awakens $2.07bn, Infinity War $2.05bn, No Way Home $1.92bn, Zootopia 2 $1.87bn. Recent releases may still be moving. Best checked against the live list before use.' },
+  { id: 'ent-005', sub: 'Streaming', diff: 'medium', q: 'Name the ten most-streamed songs of all time on Spotify, in order (as of October 2026).',
+    a: ['Blinding Lights', 'Shape of You', 'Sweater Weather', 'Starboy', 'As It Was', 'One Dance', 'Sunflower', ['Someone You Loved', 'Someone You Love'], 'Perfect', 'Stay'],
+    src: 'Wikipedia: List of Spotify streaming records (as of 24 Oct 2026)', date: 'October 2026', note: 'Blinding Lights 5.65bn, Shape of You 5.16bn, Sweater Weather 4.98bn, Starboy 4.83bn, As It Was 4.69bn, One Dance 4.53bn, Sunflower 4.53bn, Someone You Loved 4.48bn, Perfect 4.16bn, Stay 4.12bn. One Dance and Sunflower are almost level. Changes over time.' }
+] });

@@ -1,0 +1,23 @@
+TopTen.addPack({ theme: { id: 'british', label: 'British Culture', icon: '🇬🇧' }, questions: [
+{ id: 'brt-001', sub: 'TV talent', diff: 'medium', q: 'Name the winners of Strictly Come Dancing series 1 to 10 (2004 to 2012), in order.',
+    a: ['Natasha Kaplinsky', 'Jill Halfpenny', 'Darren Gough', 'Mark Ramprakash', 'Alesha Dixon', 'Tom Chambers', 'Chris Hollins', 'Kara Tointon', 'Harry Judd', 'Louis Smith'],
+    src: 'bbc.co.uk: Strictly Come Dancing past winners', date: 'Fixed list', note: 'Series 1 (2004) to series 10 (2012).' },
+  { id: 'brt-002', sub: 'TV talent', diff: 'medium', q: 'Name the winners of The Great British Bake Off series 1 to 10 (2010 to 2019), in order.',
+    a: ['Edd Kimber', 'Joanne Wheatley', 'John Whaite', 'Frances Quinn', 'Nancy Birtwhistle', 'Nadiya Hussain', 'Candice Brown', 'Sophie Faldo', 'Rahul Mandal', 'David Atherton'],
+    src: 'bbc.co.uk: Great British Bake Off winners', date: 'Fixed list', note: 'Series 1 to 10; series 1-7 aired on BBC, 8-10 moved to Channel 4 from series 8.' },
+  { id: 'brt-003', sub: 'TV talent', diff: 'medium', q: 'Name the winners of The X Factor UK series 1 to 10 (2004 to 2013), in order.',
+    a: ['Steve Brookstein', 'Shayne Ward', 'Leona Lewis', 'Leon Jackson', 'Alexandra Burke', 'Joe McElderry', 'Matt Cardle', 'Little Mix', 'James Arthur', 'Sam Bailey'],
+    src: 'itv.com: The X Factor winners', date: 'Fixed list', note: 'Series 1 (2004) to series 10 (2013).' },
+{ id: 'brt-004', sub: 'TV talent', diff: 'medium', q: 'Name the winners of Strictly Come Dancing series 11 to 20 (2013 to 2022), in order.',
+    a: ['Abbey Clancy', 'Caroline Flack', 'Jay McGuiness', 'Ore Oduba', 'Joe McFadden', 'Stacey Dooley', 'Kelvin Fletcher', 'Bill Bailey', 'Rose Ayling-Ellis', 'Hamza Yassin'],
+    src: 'bbc.co.uk: Strictly Come Dancing past winners', date: 'Fixed list', note: 'Series 11 (2013) to series 20 (2022).' },
+  { id: 'brt-005', sub: 'Shipping Forecast', diff: 'hard', q: 'Name the first ten Shipping Forecast sea areas, in the order they are read out, starting with Viking.',
+    a: ['Viking', 'North Utsire', 'South Utsire', 'Forties', 'Cromarty', 'Forth', 'Tyne', 'Dogger', 'Fisher', 'German Bight'],
+    src: 'Met Office: Shipping Forecast sea areas', date: 'Fixed list', note: 'Order as broadcast on BBC Radio 4.' },
+  { id: 'brt-006', sub: 'Shipping Forecast', diff: 'hard', q: 'Name the 11th to 20th Shipping Forecast sea areas, in broadcast order, starting with Humber.',
+    a: ['Humber', 'Thames', 'Dover', 'Wight', 'Portland', 'Plymouth', 'Biscay', 'Trafalgar', 'FitzRoy', 'Sole'],
+    src: 'Met Office: Shipping Forecast sea areas', date: 'Fixed list', note: 'FitzRoy was called Finisterre until 2002.' },
+  { id: 'brt-007', sub: 'Shipping Forecast', diff: 'hard', q: 'Name the 21st to 30th Shipping Forecast sea areas, in broadcast order, starting with Lundy.',
+    a: ['Lundy', 'Fastnet', 'Irish Sea', 'Shannon', 'Rockall', 'Malin', 'Hebrides', 'Bailey', 'Fair Isle', ['Faeroes', 'Faroes']],
+    src: 'Met Office: Shipping Forecast sea areas', date: 'Fixed list', note: 'Southeast Iceland is the 31st and last.' }
+] });

@@ -1,0 +1,5 @@
+TopTen.addPack({ theme: { id: 'transport', label: 'Transport', icon: '🚆' }, questions: [
+{ id: 'trn-001', sub: 'Airports', diff: 'medium', q: 'Name the ten busiest airports in the world by total passengers in 2024, in order.',
+    a: [['Hartsfield–Jackson Atlanta', 'Atlanta', 'Hartsfield-Jackson'], ['Dubai International', 'Dubai', 'DXB'], ['Dallas Fort Worth', 'Dallas/Fort Worth', 'DFW'], ['Tokyo Haneda', 'Haneda', 'Tokyo'], ['London Heathrow', 'Heathrow'], ['Denver International', 'Denver'], ['Istanbul Airport', 'Istanbul'], ['Chicago O’Hare', 'O’Hare', 'OHare', 'O Hare', 'Chicago'], ['Delhi Indira Gandhi', 'Indira Gandhi', 'Delhi'], ['Shanghai Pudong', 'Pudong', 'Shanghai']],
+    src: 'Wikipedia: List of busiest airports by passenger traffic (ACI 2024 figures)', date: '2024 figures', note: 'Atlanta 108.1m, Dubai 92.3m, DFW 87.8m, Haneda 85.9m, Heathrow 83.9m, Denver 82.4m, Istanbul 80.07m, O’Hare 80.04m, Delhi 77.8m, Shanghai Pudong 76.8m. Istanbul and O’Hare are very close. Rankings change yearly.' }
+] });

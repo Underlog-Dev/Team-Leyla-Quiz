@@ -1,5 +1,20 @@
 TopTen.addPack({ theme: { id: 'sports', label: 'Other Sports', icon: '🏅' }, questions: [
   { id: 'spt-001', sub: 'Olympics', diff: 'medium', q: 'Name the host cities of the ten Summer Olympic Games from 1984 to 2020, in order.',
     a: [['Los Angeles', 'LA'], 'Seoul', 'Barcelona', 'Atlanta', 'Sydney', 'Athens', ['Beijing', 'Peking'], 'London', ['Rio de Janeiro', 'Rio'], 'Tokyo'],
-    src: 'olympics.com: Summer Games host cities', date: 'Fixed list', note: 'Games of 1984, 88, 92, 96, 2000, 04, 08, 12, 16 and 2020 (held 2021).' }
+    src: 'olympics.com: Summer Games host cities', date: 'Fixed list', note: 'Games of 1984, 88, 92, 96, 2000, 04, 08, 12, 16 and 2020 (held 2021).' },
+{ id: 'spt-002', sub: 'Olympics', diff: 'hard', q: 'Name the host cities of the ten Summer Olympic Games from 1936 to 1980, in order.',
+    a: ['Berlin', 'London', 'Helsinki', 'Melbourne', 'Rome', 'Tokyo', 'Mexico City', 'Munich', 'Montreal', 'Moscow'],
+    src: 'olympics.com: Summer Games host cities', date: 'Fixed list', note: 'No Games in 1940 or 1944. 1936, 48, 52, 56, 60, 64, 68, 72, 76, 80.' },
+  { id: 'spt-003', sub: 'Olympics', diff: 'medium', q: 'Name the host cities of the ten Winter Olympic Games from 1992 to 2026, in order.',
+    a: ['Albertville', 'Lillehammer', 'Nagano', 'Salt Lake City', 'Turin', 'Vancouver', 'Sochi', ['Pyeongchang', 'PyeongChang'], 'Beijing', ['Milan Cortina', 'Milan', 'Cortina d’Ampezzo', 'Milano Cortina']],
+    src: 'olympics.com: Winter Games host cities', date: 'Fixed list', note: '1992, 94, 98, 2002, 06, 10, 14, 18, 22, 26.' },
+  { id: 'spt-004', sub: 'Olympics', diff: 'hard', q: 'Name the ten top nations in the Paris 2024 Olympic medal table (ranked by gold medals), in order.',
+    a: [['United States', 'USA', 'US', 'America'], 'China', 'Japan', 'Australia', 'France', ['Netherlands', 'Holland'], ['Great Britain', 'GB', 'Britain', 'United Kingdom', 'UK'], ['South Korea', 'Korea'], 'Italy', 'Germany'],
+    src: 'olympics.com: Paris 2024 medal table', date: 'Final table, August 2024', note: 'USA and China both 40 golds (USA first on silver). Italy and Germany both 12 golds; Italy ahead on silver/bronze.' },
+  { id: 'spt-005', sub: 'Olympics', diff: 'hard', q: 'Name the ten top nations in the Tokyo 2020 Olympic medal table (ranked by gold medals), in order.',
+    a: [['United States', 'USA', 'US', 'America'], 'China', 'Japan', ['Great Britain', 'GB', 'Britain', 'United Kingdom', 'UK'], ['ROC', 'Russian Olympic Committee', 'Russia'], 'Australia', ['Netherlands', 'Holland'], 'France', 'Germany', 'Italy'],
+    src: 'olympics.com: Tokyo 2020 medal table', date: 'Final table, August 2021', note: 'Netherlands, France, Germany and Italy all won 10 golds; order set by silver then bronze.' },
+{ id: 'spt-006', sub: 'Commonwealth Games', diff: 'hard', q: 'Name the host cities of the ten Commonwealth Games from 1986 to 2022, in order.',
+    a: ['Edinburgh', 'Auckland', 'Victoria', 'Kuala Lumpur', 'Manchester', 'Melbourne', ['Delhi', 'New Delhi'], 'Glasgow', 'Gold Coast', 'Birmingham'],
+    src: 'thecgf.com: Commonwealth Games history', date: 'Fixed list', note: '1986, 90, 94, 98, 2002, 06, 10, 14, 18, 22. Glasgow is also due to host in 2026.' }
 ] });

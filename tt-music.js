@@ -4,5 +4,20 @@ TopTen.addPack({ theme: { id: 'music', label: 'Music', icon: '🎵' }, questions
     src: 'thebeatles.com discography (UK Parlophone releases)', date: 'Fixed list (1963 to 1969)', note: 'Abbey Road and Let It Be were the 11th and 12th.' },
   { id: 'mus-002', sub: 'Taylor Swift', diff: 'medium', q: 'Name Taylor Swift’s first ten studio albums, in order of release.',
     a: ['Taylor Swift', 'Fearless', 'Speak Now', 'Red', '1989', ['Reputation', 'reputation'], 'Lover', 'Folklore', 'Evermore', 'Midnights'],
-    src: 'taylorswift.com discography', date: 'Fixed list (2006 to 2022)', note: 'Original releases only, not the re-recorded Taylor’s Versions.' }
+    src: 'taylorswift.com discography', date: 'Fixed list (2006 to 2022)', note: 'Original releases only, not the re-recorded Taylor’s Versions.' },
+{ id: 'mus-003', sub: 'Albums', diff: 'hard', q: 'Name Pink Floyd’s first ten studio albums, in order of release.',
+    a: ['The Piper at the Gates of Dawn', 'A Saucerful of Secrets', 'More', 'Ummagumma', 'Atom Heart Mother', 'Meddle', 'Obscured by Clouds', 'The Dark Side of the Moon', 'Wish You Were Here', 'Animals'],
+    src: 'pinkfloyd.com discography', date: 'Fixed list', note: '1967 to 1977; The Wall follows in 1979.' },
+  { id: 'mus-004', sub: 'Albums', diff: 'hard', q: 'Name David Bowie’s first ten studio albums, in order of release (counting the 1967 debut).',
+    a: ['David Bowie', ['Space Oddity', 'David Bowie (Space Oddity)'], 'The Man Who Sold the World', 'Hunky Dory', ['The Rise and Fall of Ziggy Stardust and the Spiders from Mars', 'Ziggy Stardust'], 'Aladdin Sane', 'Pin Ups', 'Diamond Dogs', 'Young Americans', 'Station to Station'],
+    src: 'davidbowie.com discography', date: 'Fixed list', note: '1967 to 1976.' },
+  { id: 'mus-005', sub: 'Albums', diff: 'medium', q: 'Name Coldplay’s ten studio albums, in order of release.',
+    a: ['Parachutes', 'A Rush of Blood to the Head', 'X&Y', 'Viva la Vida or Death and All His Friends', 'Mylo Xyloto', 'Ghost Stories', 'A Head Full of Dreams', 'Everyday Life', 'Music of the Spheres', 'Moon Music'],
+    src: 'coldplay.com discography', date: 'As of 2024', note: '2000 to 2024; accepts “Viva la Vida”.' },
+{ id: 'mus-006', sub: 'Albums', diff: 'hard', q: 'Name U2’s first ten studio albums, in order of release.',
+    a: ['Boy', 'October', 'War', 'The Unforgettable Fire', 'The Joshua Tree', 'Rattle and Hum', 'Achtung Baby', 'Zooropa', 'Pop', 'All That You Can’t Leave Behind'],
+    src: 'u2.com discography', date: 'Fixed list', note: '1980 to 2000.' },
+  { id: 'mus-007', sub: 'Albums', diff: 'hard', q: 'Name Metallica’s first ten studio albums of original material, in order of release.',
+    a: ['Kill ’Em All', 'Ride the Lightning', 'Master of Puppets', '…And Justice for All', 'Metallica', 'Load', 'ReLoad', 'St. Anger', 'Death Magnetic', 'Hardwired… to Self-Destruct'],
+    src: 'metallica.com discography', date: 'Fixed list', note: '1983 to 2016. Cover and live albums (Garage Inc., S&M, Lulu) not counted. “Metallica” is the Black Album. 72 Seasons (2023) is the 11th.' }
 ] });

@@ -1,5 +1,20 @@
 TopTen.addPack({ theme: { id: 'disney', label: 'Disney & Animation', icon: '🏰' }, questions: [
   { id: 'dis-001', sub: 'Pixar', diff: 'medium', q: 'Name the first ten Pixar feature films, in order of release (Toy Story to Up).',
     a: ['Toy Story', ['A Bug’s Life', 'Bugs Life'], 'Toy Story 2', ['Monsters, Inc.', 'Monsters Inc', 'Monsters Incorporated'], 'Finding Nemo', 'The Incredibles', 'Cars', 'Ratatouille', ['WALL-E', 'Wall E', 'Wall-E'], 'Up'],
-    src: 'Pixar.com / Disney: Pixar feature film list', date: 'Fixed list (1995 to 2009)', note: 'Ranked by release year.' }
+    src: 'Pixar.com / Disney: Pixar feature film list', date: 'Fixed list (1995 to 2009)', note: 'Ranked by release year.' },
+{ id: 'dis-002', sub: 'Pixar', diff: 'medium', q: 'Name the 11th to 20th Pixar feature films, in order of release (Toy Story 3 to Incredibles 2).',
+    a: ['Toy Story 3', 'Cars 2', 'Brave', 'Monsters University', 'Inside Out', 'The Good Dinosaur', 'Finding Dory', 'Cars 3', 'Coco', 'Incredibles 2'],
+    src: 'pixar.com: films in release order', date: 'Fixed list', note: '2010 to 2018. Inside Out and The Good Dinosaur were both 2015 (June, then November).' },
+  { id: 'dis-003', sub: 'Disney animated classics', diff: 'medium', q: 'Name the 12th to 21st Walt Disney Animated Classics, in order, starting with Cinderella.',
+    a: ['Cinderella', ['Alice in Wonderland', 'Alice'], 'Peter Pan', ['Lady and the Tramp', 'Lady & the Tramp'], 'Sleeping Beauty', ['One Hundred and One Dalmatians', '101 Dalmatians'], 'The Sword in the Stone', 'The Jungle Book', 'The Aristocats', 'Robin Hood'],
+    src: 'Disney Animation: Walt Disney Animated Classics canon list', date: 'Fixed list', note: '1950 to 1973.' },
+  { id: 'dis-004', sub: 'Disney animated classics', diff: 'hard', q: 'Name the 22nd to 31st Walt Disney Animated Classics, in order, from Winnie the Pooh to Aladdin.',
+    a: [['The Many Adventures of Winnie the Pooh', 'Winnie the Pooh'], 'The Rescuers', 'The Fox and the Hound', 'The Black Cauldron', 'The Great Mouse Detective', 'Oliver & Company', 'The Little Mermaid', 'The Rescuers Down Under', 'Beauty and the Beast', 'Aladdin'],
+    src: 'Disney Animation: Walt Disney Animated Classics canon list', date: 'Fixed list', note: '1977 to 1992.' },
+  { id: 'dis-005', sub: 'Disney animated classics', diff: 'hard', q: 'Name the 32nd to 41st Walt Disney Animated Classics, in order, from The Lion King to Atlantis.',
+    a: ['The Lion King', 'Pocahontas', ['The Hunchback of Notre Dame', 'Hunchback of Notre Dame'], 'Hercules', 'Mulan', 'Tarzan', 'Fantasia 2000', 'Dinosaur', 'The Emperor’s New Groove', ['Atlantis: The Lost Empire', 'Atlantis']],
+    src: 'Disney Animation: Walt Disney Animated Classics canon list', date: 'Fixed list', note: '1994 to 2001. Fantasia 2000 is the 38th; Dinosaur 39th.' },
+{ id: 'dis-006', sub: 'Disney Princesses', diff: 'medium', q: 'Name the first ten Disney Princesses in order of their film’s release, from Snow White (1937).',
+    a: [['Snow White'], ['Cinderella'], ['Aurora', 'Sleeping Beauty'], ['Ariel', 'The Little Mermaid'], ['Belle', 'Beauty'], ['Jasmine'], ['Pocahontas'], ['Mulan'], ['Tiana'], ['Rapunzel']],
+    src: 'Disney Princess franchise: official line-up by film release', date: 'Fixed list', note: 'Snow White 1937, Cinderella 1950, Aurora 1959, Ariel 1989, Belle 1991, Jasmine 1992, Pocahontas 1995, Mulan 1998, Tiana 2009, Rapunzel 2010. Merida and Moana follow.' }
 ] });

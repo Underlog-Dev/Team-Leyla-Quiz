@@ -7,5 +7,14 @@ TopTen.addPack({ theme: { id: 'words', label: 'Languages & Words', icon: '🔤' 
     src: 'Britannica: Greek alphabet', date: 'Fixed list', note: 'Alpha to Kappa.' },
   { id: 'wor-003', sub: 'World Languages', diff: 'medium', q: 'Name the ten most spoken languages in the world by total speakers (native plus second language).',
     a: ['English', ['Mandarin Chinese', 'Mandarin', 'Chinese'], 'Hindi', ['Spanish', 'Espanol'], ['Standard Arabic', 'Arabic'], ['French', 'Francais'], 'Bengali', ['Portuguese', 'Portugues'], 'Russian', 'Urdu'],
-    src: 'Ethnologue 2024 (27th edition): most spoken languages', date: '2024', note: 'Total speakers (L1 + L2). Indonesian is 11th. Figures differ between sources; Hindi and Spanish are close.' }
+    src: 'Ethnologue 2024 (27th edition): most spoken languages', date: '2024', note: 'Total speakers (L1 + L2). Indonesian is 11th. Figures differ between sources; Hindi and Spanish are close.' },
+{ id: 'wor-004', sub: 'Alphabets', diff: 'medium', q: 'Name the Greek letters from 11th to 20th, in order (Lambda to Upsilon).',
+    a: [['Lambda'], ['Mu'], ['Nu'], ['Xi'], ['Omicron'], ['Pi'], ['Rho'], ['Sigma'], ['Tau'], ['Upsilon']],
+    src: 'Greek alphabet', date: 'Fixed list', note: 'Alpha to Kappa are letters 1 to 10; Phi, Chi, Psi, Omega follow.' },
+  { id: 'wor-005', sub: 'Alphabets', diff: 'easy', q: 'Name the words of the NATO phonetic alphabet from K to T, in order.',
+    a: ['Kilo', 'Lima', 'Mike', 'November', 'Oscar', 'Papa', 'Quebec', 'Romeo', 'Sierra', 'Tango'],
+    src: 'ICAO / NATO phonetic alphabet', date: 'Fixed list', note: 'Letters K to T.' },
+  { id: 'wor-006', sub: 'Alphabets', diff: 'hard', q: 'Name the first ten letters of the Hebrew alphabet, in order.',
+    a: [['Aleph', 'Alef'], ['Bet', 'Beth'], ['Gimel'], ['Dalet', 'Daleth'], ['He', 'Heh'], ['Vav', 'Waw'], ['Zayin'], ['Het', 'Chet', 'Heth'], ['Tet', 'Teth'], ['Yod', 'Yodh']],
+    src: 'Hebrew alphabet', date: 'Fixed list', note: 'Spellings vary; common transliterations accepted.' }
 ] });
