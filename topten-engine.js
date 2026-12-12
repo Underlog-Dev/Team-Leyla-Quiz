@@ -82,7 +82,7 @@
   };
 
   /* ---------- scoring ---------- */
-  TT.points = function (idx, bonus) { return (idx + 1) * (bonus ? 2 : 1); };
+  TT.points = function (idx, bonus) { return (10 - idx) * (bonus ? 2 : 1); };
   TT.maxPoints = function (bonus) { return 55 * (bonus ? 2 : 1); };
 
   /* ---------- randomness ---------- */
