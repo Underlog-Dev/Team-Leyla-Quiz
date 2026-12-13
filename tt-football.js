@@ -149,5 +149,14 @@ TopTen.addPack({ theme: { id: 'football', label: 'Football', icon: '⚽' }, ques
     src: 'Editorial top 10 (compiled by Claude, not survey data)', date: 'Editorial', note: 'Editorial list ordered by how commonly people would name these. It is not survey data, so the host can judge close calls.' },
   { id: 'edfootball-028', sub: 'Players', diff: 'easy', q: 'Name ten of the most famous midfielders in football history.',
     a: [['Zinedine Zidane', 'Zidane'], 'Xavi', ['Andrés Iniesta', 'Andres Iniesta', 'Iniesta'], ['Andrea Pirlo', 'Pirlo'], ['Steven Gerrard', 'Gerrard'], ['Frank Lampard', 'Lampard'], ['Paul Scholes', 'Scholes'], ['Roy Keane', 'Keane'], ['Kevin De Bruyne', 'De Bruyne'], ['Johan Cruyff', 'Cruyff']],
-    src: 'Editorial top 10 (compiled by Claude, not survey data)', date: 'Editorial', note: 'Editorial list ordered by how commonly people would name these. It is not survey data, so the host can judge close calls.' }
+    src: 'Editorial top 10 (compiled by Claude, not survey data)', date: 'Editorial', note: 'Editorial list ordered by how commonly people would name these. It is not survey data, so the host can judge close calls.' },
+{ id: 'srcfootball-001', sub: 'Premier League records', diff: 'medium', q: 'Name the Premier League’s ten all-time top goalscorers up to the end of 2025-26, highest first.',
+    a: [['Alan Shearer', 'Shearer'], ['Harry Kane', 'Kane'], ['Wayne Rooney', 'Rooney'], ['Mohamed Salah', 'Salah', 'Mo Salah'], ['Andy Cole', 'Cole'], ['Sergio Agüero', 'Aguero', 'Kun Aguero'], ['Frank Lampard', 'Lampard'], ['Thierry Henry', 'Henry'], ['Robbie Fowler', 'Fowler'], ['Jermain Defoe', 'Defoe']],
+    src: 'Wikipedia: Premier League records (all-time table)', date: 'To end of 2025-26', note: 'Goals: 260, 213, 208, 193, 187, 184, 177, 175, 163, 162. Totals change as active players score.' },
+  { id: 'srcfootball-002', sub: 'Premier League records', diff: 'hard', q: 'Name the ten players with the most Premier League appearances up to the end of 2025-26, most first.',
+    a: [['James Milner', 'Milner'], ['Gareth Barry', 'Barry'], ['Ryan Giggs', 'Giggs'], ['Frank Lampard', 'Lampard'], 'David James', ['Gary Speed', 'Speed'], ['Emile Heskey', 'Heskey'], ['Mark Schwarzer', 'Schwarzer'], ['Jamie Carragher', 'Carragher'], 'Phil Neville'],
+    src: 'Wikipedia: Premier League records (all-time table)', date: 'To end of 2025-26', note: 'Appearances: 658, 653, 632, 609, 572, 535, 516, 514, 508, 505.' },
+  { id: 'srcfootball-003', sub: 'Premier League records', diff: 'medium', q: 'Which ten clubs have won the most Premier League matches in total, most wins first (to end of 2025-26)?',
+    a: [['Manchester United', 'Man United', 'Man Utd'], 'Arsenal', 'Liverpool', 'Chelsea', ['Manchester City', 'Man City'], ['Tottenham Hotspur', 'Tottenham', 'Spurs'], 'Everton', ['Newcastle United', 'Newcastle'], ['Aston Villa', 'Villa'], ['West Ham United', 'West Ham']],
+    src: 'Wikipedia: Premier League records (all-time table)', date: 'To end of 2025-26', note: 'Wins: 775, 719, 694, 681, 573, 561, 463, 453, 430, 381.' }
 ] });

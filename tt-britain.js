@@ -148,5 +148,8 @@ TopTen.addPack({ theme: { id: 'britain', label: 'British Life', icon: '🇬🇧'
     src: 'Editorial top 10 (compiled by Claude, not survey data)', date: 'Editorial', note: 'Editorial list ordered by how commonly people would name these. It is not survey data, so the host can judge close calls.' },
   { id: 'edbritain-041', sub: 'Nature', diff: 'easy', q: 'Name ten British wild flowers.',
     a: ['Daisy', 'Dandelion', 'Buttercup', 'Bluebell', 'Foxglove', 'Poppy', 'Primrose', 'Cowslip', 'Daffodil', 'Thistle'],
-    src: 'Editorial top 10 (compiled by Claude, not survey data)', date: 'Editorial', note: 'Editorial list ordered by how commonly people would name these. It is not survey data, so the host can judge close calls.' }
+    src: 'Editorial top 10 (compiled by Claude, not survey data)', date: 'Editorial', note: 'Editorial list ordered by how commonly people would name these. It is not survey data, so the host can judge close calls.' },
+{ id: 'srcbritain-001', sub: 'Names', diff: 'easy', q: 'Name the ten most common surnames in Britain, most common first.',
+    a: ['Smith', 'Jones', 'Williams', 'Brown', 'Taylor', 'Davies', 'Wilson', 'Evans', 'Thomas', 'Johnson'],
+    src: 'britishsurnames.uk: Top British Surnames', date: 'Checked Dec 2026', note: 'Close places can vary between surveys; Smith and Jones are always first and second.' }
 ] });

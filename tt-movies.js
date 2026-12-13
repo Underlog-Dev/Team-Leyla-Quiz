@@ -148,5 +148,11 @@ TopTen.addPack({ theme: { id: 'movies', label: 'Movies & TV', icon: '🎬' }, qu
     src: 'Editorial top 10 (compiled by Claude, not survey data)', date: 'Editorial', note: 'Editorial list ordered by how commonly people would name these. It is not survey data, so the host can judge close calls.' },
   { id: 'edmovies-023', sub: 'TV', diff: 'easy', q: 'Name ten American sitcoms.',
     a: ['Friends', 'Seinfeld', ['The Big Bang Theory', 'Big Bang Theory'], 'Frasier', ['The Office', 'The Office US'], 'Modern Family', ['How I Met Your Mother', 'HIMYM'], 'Cheers', ['Parks and Recreation', 'Parks & Recreation'], ['Brooklyn Nine-Nine', 'Brooklyn 99']],
-    src: 'Editorial top 10 (compiled by Claude, not survey data)', date: 'Editorial', note: 'Editorial list ordered by how commonly people would name these. It is not survey data, so the host can judge close calls.' }
+    src: 'Editorial top 10 (compiled by Claude, not survey data)', date: 'Editorial', note: 'Editorial list ordered by how commonly people would name these. It is not survey data, so the host can judge close calls.' },
+{ id: 'srcmovies-001', sub: 'UK box office', diff: 'medium', q: 'Name the ten highest-grossing films at the UK box office (not adjusted for inflation), highest first.',
+    a: [['Star Wars: The Force Awakens', 'The Force Awakens', 'Force Awakens'], 'Skyfall', ['Spider-Man: Brand New Day', 'Brand New Day'], 'No Time to Die', ['Spider-Man: No Way Home', 'No Way Home'], 'Avatar', 'Barbie', 'Spectre', ['Avengers: Endgame', 'Endgame'], ['The Odyssey', 'Odyssey']],
+    src: 'Wikipedia: List of highest-grossing films in the United Kingdom', date: 'Snapshot Dec 2026', note: 'Gross in £m: 123.3, 102.8, 99.0, 98.0, 97.2, 96.7, 95.7, 95.2, 88.7, 85.8. Recent releases may still move.' },
+  { id: 'srcmovies-002', sub: 'UK cinema', diff: 'hard', q: 'Name the ten most-attended sound films in UK cinemas during the 20th century (BFI admissions), most first.',
+    a: ['Gone with the Wind', ['The Sound of Music', 'Sound of Music'], ['Snow White and the Seven Dwarfs', 'Snow White'], 'Star Wars', 'Spring in Park Lane', ['The Best Years of Our Lives', 'Best Years of Our Lives'], ['The Jungle Book', 'Jungle Book'], 'Titanic', ['The Wicked Lady', 'Wicked Lady'], ['The Seventh Veil', 'Seventh Veil']],
+    src: 'Wikipedia: List of highest-grossing films in the United Kingdom (BFI top 50 sound films of the 20th century)', date: 'BFI figures', note: 'Admissions in millions: 35.0, 30.0, 28.0, 20.76, 20.5, 20.4, 19.8, 18.91, 18.4, 17.9.' }
 ] });
