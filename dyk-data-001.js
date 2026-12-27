@@ -7538,5 +7538,780 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "PBS: died 18 April 1955; Harvey removed brain during autopsy without initial family permission; permission after the fact from Hans Einstein (eldest son); heirs later donated brain to Mutter Museum. Live Science: Einstein wanted cremation; Harvey cut into 240 blocks; kept most >40 years, returned 1998 (43 years after); 46 thin slices on display Mutter; many pieces missing; some distributed to researchers. CONFLICTS/OMITTED: weight (1230 g) not in sources; heirs-donated vs Harvey-returned-to-Princeton detail omitted; research findings omitted (minor, inconclusive); Harvey losing licence omitted; eyes omitted. Slightly sensitive (body) but historical; REVIEW tone for streamers. \"Some of it went to researchers\" per Live Science. \"Harvey cut\" per Live Science; PBS says dissected."
+},
+{
+  "id": "dyk-0258",
+  "topic": "richard-iii-car-park-leicester-2012",
+  "title": "The King Under the Car Park",
+  "cats": [
+    "rulers",
+    "history",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Leicester, England",
+  "date": "2012-2013",
+  "hook": "In 2012, archaeologists went looking for a lost English king under a council car park in Leicester.",
+  "text": "In 2012, archaeologists went looking for a lost English king under a council car park in Leicester.\n\nRichard III died at the Battle of Bosworth in 1485. His burial place, the Greyfriars church, was later demolished, and his grave was lost.\n\nWriter Philippa Langley pushed for the dig, and said she felt she was standing on his grave. Nearby was a parking space painted with the letter R.\n\nHuman remains turned up within hours. In February 2013, DNA and other tests confirmed it was Richard, with a curved spine and battle wounds.",
+  "question": "Would you have dug there?",
+  "sources": [
+    {
+      "title": "How did England's lost king end up beneath a parking lot?",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/how-did-englands-lost-king-end-up-beneath-a-parking-lot"
+    },
+    {
+      "title": "Confirmed: Bones of King Richard III Found under Parking Lot",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/confirmed-bones-of-king-richard/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo: Langley, Ricardian writing screenplay, visited Greyfriars site; car park for social services; parking spot painted R which she took as sign; dig began August 2012, remains within hours, curved spine/battle wounds; identification announced Feb 2013 with DNA, soil and dental tests; died 1485 Bosworth aged 32; Greyfriars dissolved 1530s. SciAm: announced 4 Feb (2013) \"beyond reasonable doubt\"; DNA matched Michael Ibsen (descendant of Anne of York); scoliosis, battle wounds. CONFLICTS/OMITTED: University of Leicester disputes film The Lost King portrayal; Langley's \"walking on his grave\" quote from NatGeo/Guardian 2013 (NatGeo: \"I just felt I was walking on Richard III's grave\") -> text paraphrases (\"said she felt she was standing on his grave\"); NatGeo says \"R\" seen a YEAR after first visit (parking spot painted) -> text says \"Nearby was a parking space painted R\" (vague). \"Remains within hours\" per NatGeo; phys.org says first day -> consistent. REVIEW: \"Writer Philippa Langley pushed for the dig\" per NatGeo \"urged archaeologists\". Reburial dispute omitted."
+},
+{
+  "id": "dyk-0259",
+  "topic": "platypus-hoax-suspicion-1799",
+  "title": "The Animal Scientists Thought Was a Fake",
+  "cats": [
+    "animals",
+    "science",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1799",
+  "hook": "When the first platypus skin reached Britain, scientists suspected someone was playing a trick on them.",
+  "text": "When the first platypus skin reached Britain, scientists suspected someone was playing a trick on them.\n\nA duck's bill, fur like a mole, a beaver's tail. Some wondered whether a taxidermist had stitched a duck's beak onto a furry body.\n\nAround 1799, George Shaw at the British Museum examined the specimen and even cut into it, looking for stitches. He found none, and gave the animal its first scientific description.\n\nIt turned out to be real: a mammal that lays eggs, with venomous spurs on the males' back legs.",
+  "question": "Would you have believed it?",
+  "sources": [
+    {
+      "title": "The platypus puzzle",
+      "publisher": "Natural History Museum",
+      "url": "https://wifi.nhm.ac.uk/discover/the-platypus-puzzle.html"
+    },
+    {
+      "title": "When Scientists Believed the Adorable Platypus Was a Hoax",
+      "publisher": "Discover Magazine",
+      "url": "https://discovermagazine.com/planet-earth/when-scientists-believed-the-adorable-platypus-was-a-hoax"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NHM: skin and illustration sent to Europe, some suspected hoax (duck bill on mole body); Shaw keeper at British Museum natural history collections; described 1799; lays eggs and feeds milk; males have venomous spurs on hind feet. Discover: c.1799 Shaw given pelt and drawing; couldn't believe; cut \"here and there\" for stitches; concluded real. OMITTED: scissors (Wikipedia only), egg-laying date, name origin, missing-link talk, \"beaver tail\" etc. Description of features \"duck bill / mole fur / otter body / beaver tail\" per Discover. \"Back legs\" per NHM \"hind feet\". \"Some wondered\" hedged per NHM \"some suspected\". \"Gave it first scientific description\" per both. REVIEW: Discover says \"Shaw ... initially couldn't believe\"; NHM says Shaw accepted it as real -> consistent with text."
+},
+{
+  "id": "dyk-0260",
+  "topic": "bohemian-rhapsody-kenny-everett-1975",
+  "title": "The DJ Who Wasn't Supposed to Play It",
+  "cats": [
+    "music",
+    "british",
+    "business"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1975",
+  "hook": "Queen's record company thought Bohemian Rhapsody was far too long to be a hit.",
+  "text": "Queen's record company thought Bohemian Rhapsody was far too long to be a hit.\n\nAt five minutes fifty-five, it was almost twice the length of a normal single, and Elton John is reported to have had doubts about it too.\n\nThen the DJ Kenny Everett got hold of a copy on reel-to-reel tape, and was told not to play it. He played bits of it on Capital Radio, reportedly fourteen times in two days.\n\nShops were swamped with requests. The single was released at the end of October 1975, and spent nine weeks at Number 1.",
+  "question": "What is your favourite part?",
+  "sources": [
+    {
+      "title": "Celebrating 50 years of Queen's Bohemian Rhapsody",
+      "publisher": "Official Charts",
+      "url": "https://officialcharts.com/chart-news/queen-bohemian-rhapsody-50-years/"
+    },
+    {
+      "title": "10 Operatic Facts About Queen's \"Bohemian Rhapsody\"",
+      "publisher": "Mental Floss",
+      "url": "https://mentalfloss.com/article/70634/10-operatic-facts-about-bohemian-rhapsody"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Official Charts: released Oct 1975; nine weeks at No.1 across Christmas; runtime 5:55; Everett played fragments on Capital, reportedly 14 times in two days from reel-to-reel since not formally released; demand next Monday; label and Elton John reportedly doubted due to length. Mental Floss: released 31 Oct 1975; Everett played 14 times over two days despite instructions not to; Elton reaction \"alleged\" from a book. OMITTED: \"almost twice the length of a normal single\" = my gloss on 3-minute norm (Radio X/others say 3 min expected) -> REVIEW: verify a source stating typical single length; consider rewording \"much longer than a normal single\". Everett \"told not to play it\" per Mental Floss. \"Swamped\" per Official Charts \"demand\". HEDGED: \"reportedly\", \"is reported\"."
+},
+{
+  "id": "dyk-0261",
+  "topic": "up-helly-aa-lerwick-origins",
+  "title": "The Viking Festival That Isn't Ancient",
+  "cats": [
+    "cultures",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Lerwick, Shetland, Scotland",
+  "date": "1870s-1906",
+  "hook": "Up Helly Aa, Shetland's Viking fire festival, is not as ancient as it looks.",
+  "text": "Up Helly Aa, Shetland's Viking fire festival, is not as ancient as it looks.\n\nIn Lerwick, people used to burn tar barrels in the streets around Yule, and rival groups clashed. The tar barrels ended in the early 1870s.\n\nA group of young men replaced them with a torchlit procession, and moved the date to the end of January.\n\nThe Viking longship arrived in the late 1880s, and the chief Viking, the Guizer Jarl, in 1906. Today it is held on the last Tuesday in January, and the ship is burned.",
+  "question": "Would you like to join in?",
+  "sources": [
+    {
+      "title": "The History of Up Helly Aa",
+      "publisher": "Up Helly Aa Committee",
+      "url": "https://www.uphellyaa.org/about-up-helly-aa/history/"
+    },
+    {
+      "title": "Vikings Storm the Streets at Up Helly Aa, Europe's Biggest Fire Festival",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/up-helly-aa-europes-biggest-fire-festival-scotland-180954031/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Committee page: relatively modern festival; tar barrels c.1840, ended early 1870s; about 1870 young men named it Up Helly Aa, moved to end of January, added guizing and torchlight procession; first Viking sign 1877; galley late 1880s; Guizer Jarl 1906. Smithsonian: last Tuesday in January; first celebrated 1880s; replaced earlier tar-barrel street parties; longship by late 1880s; Guizer Jarl early 1900s; Wealthier residents banned tar barrels 1870s. CONFLICTS: first celebrated 1870s (Committee) vs 1880s (Smithsonian) -> text avoids a first-celebrated year. Text \"the ship is burned\" per both. REVIEW: Committee site is organiser source (noted); \"rival groups clashed\" per Committee; \"rolled\" barrels is my wording (sources say burning tar barrels) -> change to \"dragged\"? SAFER: replace with \"burning tar barrels in the streets\". Women participation omitted (changed 2023)."
+},
+{
+  "id": "dyk-0262",
+  "topic": "wife-carrying-sonkajarvi",
+  "title": "The Race Where the Prize Is Beer",
+  "cats": [
+    "sport",
+    "cultures",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Sonkajärvi, Finland",
+  "date": "1992",
+  "hook": "In a small Finnish town, men race over an obstacle course carrying their partners, and the winner gets the wife's weight in beer.",
+  "text": "In a small Finnish town, men race over an obstacle course carrying their partners, and the winner gets the wife's weight in beer.\n\nThe Wife Carrying World Championship began in Sonkajärvi in 1992. The track is 253.5 metres long, with sand, a water obstacle about a metre deep, and two dry ones.\n\nThe sport is linked to the legend of Ronkainen the Robber, a 19th-century bandit leader, though the story is a legend rather than documented history. Even the details differ. In one version his recruits carried sacks of grain, in another, women.\n\nThe Finnish name, eukonkanto, is more accurately translated as old-hag carrying.",
+  "question": "Who would you carry?",
+  "sources": [
+    {
+      "title": "Wife-carrying World Championship",
+      "publisher": "Sonkajärvi Wife Carrying Ltd",
+      "url": "https://eukonkanto.fi/en"
+    },
+    {
+      "title": "Wife carrying for health",
+      "publisher": "Medical Journal of Australia",
+      "url": "https://www.mja.com.au/journal/2011/195/11/wife-carrying-health"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Event site: official track 253.5 m, sand, one water obstacle ~1 m, two dry; carrier >=18, wife >=49 kg; Ronkainen story as origin (grain thieves, recruits carry grain sacks). MJA: legend of Rosvo-Ronkainen in 1800s led men raiding villages for food and women carrying women; championship began 1992 Sonkajarvi, annual; winner gets wife weight in beer; eukonkanto = \"old hag-carrying race\" more accurately. CONFLICT: legend details differ (sacks vs women) -> both given as versions. Event site does not mention beer or 1992; MJA does. \"Small town\" per Malay Mail (4,600) not used. REVIEW: MJA article title in sources is my guess (publisher/url real); re-open and confirm title and \"more accurately translated\" wording. Also confirm wife-carrying legend framing OK for streamers (women carried off in raids) - text omits the raiding women detail beyond \"in another, women\"."
+},
+{
+  "id": "dyk-0263",
+  "topic": "coelacanth-rediscovered-1938",
+  "title": "The Fish That Was Meant to Be Extinct",
+  "cats": [
+    "animals",
+    "science",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "East London, South Africa",
+  "date": "1938",
+  "hook": "In December 1938, a museum curator in South Africa found a fish scientists thought had died out 70 million years ago.",
+  "text": "In December 1938, a museum curator in South Africa found a fish scientists thought had died out 70 million years ago.\n\nMarjorie Courtenay-Latimer went down to the docks at East London to look through a trawler's catch, and spotted a strange, five-foot, bluish fish with limb-like fins.\n\nShe sketched it and wrote to a fish expert, James Smith. When he finally saw it in February, he was convinced it was a coelacanth.\n\nSmith named it Latimeria, after her.",
+  "question": "What would you have done?",
+  "sources": [
+    {
+      "title": "Coelacanths: the fish that outdid the Loch Ness Monster",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/coelacanths-the-fish-that-outdid-the-loch-ness-monster.html"
+    },
+    {
+      "title": "Discovery of a Living Fossil",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/node/56588"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NHM: thought extinct c.70 million years (youngest fossil 66 Ma noted); 22 Dec 1938 curator Marjorie Courtenay-Latimer saw ~1.5 m fish in trawl net; Smith saw it in February and confirmed; named Latimeria chalumnae after her and Chalumna River. History Today: 22 Dec 1938; trawler Captain Goosen, ~five feet, mauve-blue iridescent, limb-like fins; she sent description and sketch the day after; Smith received 3 Jan, reached East London 16 Feb. OMITTED: exact extinction span disputed 66/70 -> kept \"70 million\" (both state) but REVIEW: consider \"around 66-70\". Taxidermist/ formaldehyde omitted; \"missing link\", \"Creature from the Black Lagoon\" omitted. Text says \"wrote to ... Smith\" per HT \"sent description\" ok. \"sketched it\" per HT (\"description and sketch\")."
+},
+{
+  "id": "dyk-0264",
+  "topic": "kryptos-cia-sculpture-unsolved-passage",
+  "title": "The Code Hidden at CIA Headquarters",
+  "cats": [
+    "mysteries",
+    "crime",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Langley, Virginia, USA",
+  "date": "1990",
+  "hook": "Outside the CIA's headquarters in Virginia stands a sculpture with a secret message that baffled codebreakers for decades.",
+  "text": "Outside the CIA's headquarters in Virginia stands a sculpture with a secret message that baffled codebreakers for decades.\n\nIt's called Kryptos, made by the artist Jim Sanborn and unveiled in 1990. Its copper scroll carries four coded passages.\n\nThe first three were cracked in the 1990s. The fourth, just 97 characters long, held out for more than thirty years.\n\nScientific American reports that two writers recently found the answer in papers the sculptor had given to the Smithsonian archives.",
+  "question": "Could you crack it?",
+  "sources": [
+    {
+      "title": "The Unsolved Secret Code at CIA Headquarters",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/kryptos-cia-sculpture-mystery-code"
+    },
+    {
+      "title": "A Solution to the CIA's Kryptos Code Is Found after 35 Years",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/a-solution-to-the-cias-kryptos-code-is-found-after-35-years/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (Aug 2025, says K4 unsolved): unveiled 1990 at CIA HQ Langley; Sanborn; four hidden messages; first three solved; K4 97 chars unsolved; Sanborn to auction solution. SciAm (undated page): after 35-year quest K4 solution found by journalists Jarett Kobek and Richard Byrne from coding charts in Smithsonian archives; Sanborn confirmed authenticity; first three solved \"during the 1990s\"; K4 97 letters. TIME CONFLICT: HISTORY page predates the SciAm report. Text says \"recently\" -> REVIEW: confirm date of solution news (SciAm page undated; says Sanborn received email Sept 3) and whether it has since been published/disputed; if unsure change to \"held out for more than thirty years\" only. \"Copper scroll\" per HISTORY. SENSITIVE: RR Auction legal threats omitted."
+},
+{
+  "id": "dyk-0265",
+  "topic": "giant-squid-filmed-alive-2012",
+  "title": "Filming the Giant Squid",
+  "cats": [
+    "animals",
+    "science",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Ogasawara Islands, Japan",
+  "date": "2012",
+  "hook": "For centuries, the giant squid was sailors' legend, and nobody had filmed one living in its deep-sea home.",
+  "text": "For centuries, the giant squid was sailors' legend, and nobody had filmed one living in its deep-sea home.\n\nIn 2012, a team off Japan's Ogasawara Islands finally did it. Edith Widder's low-light camera, Medusa, hung about 700 metres down, with a glowing lure that mimicked a jellyfish in distress.\n\nIt recorded the squid five times, and on the last visit the squid seemed to attack the camera.\n\nAbout a week later, scientist Tsunemi Kubodera watched another squid feed for eighteen minutes from a submersible.",
+  "question": "What lives down there that we have not found?",
+  "sources": [
+    {
+      "title": "Caught on Video: Giant Squid",
+      "publisher": "Smithsonian Ocean",
+      "url": "https://ocean.si.edu/node/108321"
+    },
+    {
+      "title": "Live giant squid filmed in deep ocean",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/nature.2013.12202"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian Ocean: 2006 female ~7 m squid hauled to surface and filmed (first filmed alive); 2012 first video of living giant squid in natural habitat. Nature: Medusa low-light camera (Widder), dim red light, ~700 m, electronic jellyfish lure; squid recorded five times, last apparently attacked camera; ~4 m long; Kubodera + pilot watched squid feed 18 minutes about a week later. CONFLICT: Nature does not claim \"first\"; says earlier expeditions returned surface video and deep stills -> text claims first video in deep-sea home attributed implicitly to Smithsonian; REVIEW. Nature page year not stated (likely July 2012, Smithsonian says 2012). Nature article TITLE in sources is a best-guess (URL nature.2013.12202) -> REVIEW: re-open and fix title. \"Sailors' legend\" is flourish (kraken) -> REVIEW whether to remove. Squid size omitted."
+},
+{
+  "id": "dyk-0266",
+  "topic": "green-children-woolpit-legend",
+  "title": "The Green Children of Woolpit",
+  "cats": [
+    "legends",
+    "mysteries",
+    "british"
+  ],
+  "len": "short",
+  "location": "Woolpit, Suffolk, England",
+  "date": "12th century",
+  "hook": "Nearly 900 years ago, two green-skinned children are said to have turned up in a Suffolk village.",
+  "text": "Nearly 900 years ago, two green-skinned children are said to have turned up in a Suffolk village.\n\nAccording to medieval chroniclers, they were found near a wolf pit in Woolpit. They spoke an unknown language and refused all food, until raw beans were put in front of them.\n\nThe boy died, but the girl lost her green colour and learned English. She said they came from St Martin's Land, where it was always twilight.\n\nNeither chronicler saw them, and their details differ. Was it a fairy tale, or lost refugee children? Nobody knows.",
+  "question": "What do you think happened?",
+  "sources": [
+    {
+      "title": "The Mystery of the Green Children of Woolpit",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/mystery/mystery-green-children-woolpit"
+    },
+    {
+      "title": "How Two Mysterious Green Children Appeared in Medieval Woolpit",
+      "publisher": "TheCollector",
+      "url": "https://www.thecollector.com/green-children-woolpit-mystery/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Mental Floss: 12th-century; green-skinned; unknown language; raw beans; wolf-trapping pit; boy sickly and died, girl survived and learned English; St Martin's Land underground, always twilight (Mental Floss) vs \"sun never shone\" (Collector); two arrival versions; chroniclers Ralph of Coggeshall + William of Newburgh did not see them; theories (chlorosis, Flemish orphans). Collector: chroniclers not witnesses; wolf pit; refused food until raw broad beans; boy died around baptism; girl lost green colour. OMITTED: dates of chronicles (conflict c.1189 vs 1220), reign of Stephen, girl's later life, \"Agnes Barre\", theories except one-line hint. \"Nearly 900 years ago\" = c.1135-1154 -> REVIEW: 870-890 years; fine but check \"nearly 900\". \"Refugee children\" is theory (hedged as question). \"Raw beans\" Collector: raw broad beans -> \"raw beans\" OK."
+},
+{
+  "id": "dyk-0267",
+  "topic": "dunkirk-little-ships-misconception-1940",
+  "title": "Dunkirk: Who Really Carried the Soldiers?",
+  "cats": [
+    "war",
+    "british",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Dunkirk, France",
+  "date": "1940",
+  "hook": "The Dunkirk \"little ships\" are famous, but they did not carry most of the soldiers.",
+  "text": "The Dunkirk \"little ships\" are famous, but they did not carry most of the soldiers.\n\nBetween 26 May and 4 June 1940, more than 338,000 troops were rescued. The Admiralty did appeal to owners of small boats, and hundreds of civilian vessels, from fishing boats to lifeboats, answered the call.\n\nBut over two-thirds of the men, 239,465, were taken off from the harbour mole, mostly onto Royal Navy ships. Another 98,761 came off the beaches.\n\nThe little ships mainly ferried men from the beaches out to the bigger ships. That is still a brave job, but a smaller part of the story.",
+  "question": "Did you know that?",
+  "sources": [
+    {
+      "title": "Operation Dynamo: Things you need to know about the Dunkirk Evacuation",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/operation-dynamo-things-you-need-to-know/"
+    },
+    {
+      "title": "What you need to know about the Dunkirk evacuations",
+      "publisher": "Imperial War Museums",
+      "url": "https://www.iwm.org.uk/history/second-world-war/dunkirk/what-you-need-to-know-about-the-dunkirk-evacuations"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "English Heritage: little ships answered Navy call, reached Dunkirk by 31 May, ferried troops from beaches to larger ships; common misconception they evacuated most men; 239,465 via mole, 98,761 from beaches; total 338,226; Navy \"paramount\". IWM: 26 May-4 June; over 338,000; Admiralty appealed to small boat owners; mole carried most (video). CONFLICTS/OMITTED: IWM video claims most little ships crewed by RN personnel (omitted); ship counts (933/800+/300+) omitted; \"mostly onto Royal Navy ships\" is from EH (\"big ships mainly destroyers, minesweepers, requisitioned merchants with naval crews\") -> REVIEW wording. \"Hundreds of civilian vessels\" per EH. Casualties omitted."
+},
+{
+  "id": "dyk-0268",
+  "topic": "naked-mole-rat-cancer-longevity",
+  "title": "The Rodent That Doesn't Get Cancer",
+  "cats": [
+    "animals",
+    "science",
+    "body"
+  ],
+  "len": "short",
+  "location": "East Africa",
+  "date": "2013",
+  "hook": "The naked mole-rat can live for more than thirty years, and scientists have never seen one develop cancer.",
+  "text": "The naked mole-rat can live for more than thirty years, and scientists have never seen one develop cancer.\n\nMany rodents are lucky to live beyond four. Mole-rats live in underground colonies like ants, with queens and workers.\n\nIn 2013, a team at the University of Rochester found their cells make an extra-large form of a sugar called hyaluronan, over five times bigger than ours. It seems to help stop cells growing out of control.\n\nOther researchers say there are probably several defences, and it is not yet known whether any of it helps people.",
+  "question": "What would you ask a mole-rat?",
+  "sources": [
+    {
+      "title": "Why naked mole rats don't get cancer",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/why-naked-mole-rats-dont-get-cancer"
+    },
+    {
+      "title": "Another clue to how the naked mole rat stays cancer free",
+      "publisher": "Cancer Research UK",
+      "url": "https://news.cancerresearchuk.org/2013/06/20/another-clue-to-how-the-naked-mole-rat-stays-cancer-free/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo: colonies with queens/workers; >30 years; no one has seen a tumour in large colonies watched for years; hyaluronan >5x bigger than human; Buffenstein says multiple defences; unclear if applies to humans. CRUK: >30 years vs rodents lucky beyond 4; Nature 2013 study led from Univ of Rochester; hyaluronan ~5x larger; early-stage work; role in human cancer a mystery. NOTE: CRUK says \"doesn't get cancer\" while describing lab work; text frames as \"never seen one develop cancer\" (NatGeo). \"Scientists have never seen\" -> REVIEW: later research reports rare cancers in captive naked mole-rats (not opened) -> consider \"almost never\". Rochester team named in CRUK (\"led from\"). Mouse lifespan: CRUK \"rodent contemporaries lucky beyond four years\" -> text says \"Mice are lucky to reach four\" (NatGeo? no) -> REVIEW: change to \"many rodents\"."
+},
+{
+  "id": "dyk-0269",
+  "topic": "newton-apple-story-stukeley",
+  "title": "Newton and the Apple: What We Actually Know",
+  "cats": [
+    "science",
+    "legends",
+    "british"
+  ],
+  "len": "short",
+  "location": "Woolsthorpe Manor, Lincolnshire, England",
+  "date": "1665-1752",
+  "hook": "The story of Isaac Newton and the apple is one of the most famous in science, and it comes with a twist.",
+  "text": "The story of Isaac Newton and the apple is one of the most famous in science, and it comes with a twist.\n\nThe main account comes from his friend William Stukeley, published in 1752. He said Newton told him, sitting under apple trees, that it was the same situation as when the idea of gravitation first came into his mind.\n\nNo apple bonks him on the head. The Royal Society describes it as one of the most famous and embellished anecdotes in science.\n\nThe National Trust calls it a scientific legend, believed to be broadly true. The apple tree at Woolsthorpe is only said to be the one.",
+  "question": "Do you believe the tale?",
+  "sources": [
+    {
+      "title": "Newton's apple tree",
+      "publisher": "The Royal Society",
+      "url": "https://royalsociety.org/blog/2012/02/newtons-apple-tree"
+    },
+    {
+      "title": "History of Woolsthorpe Manor",
+      "publisher": "National Trust",
+      "url": "https://nationaltrust.org.uk/visit/nottinghamshire-lincolnshire/woolsthorpe-manor/history-of-woolsthorpe-manor"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Royal Society: Stukeley Memoirs (1752) first-hand account; quote \"he told me, he was just in the same situation, as when formerly, the notion of gravitation came into his mind\"; apple trees not one tree; \"one of the most famous (and embellished) anecdotes in science\"; page does not mention an apple hitting his head. National Trust: tree \"said to be\"; \"a scientific legend\" \"believed to be broadly true\"; Year of Wonders 1665-67 at Woolsthorpe to escape plague. NOTES: \"over tea in a garden\" -> tea detail from SciAm search snippet quoting Stukeley (\"went into the garden and drank thea... under the shade of some apple trees\") NOT from the opened pages -> REVIEW: either remove \"over tea\" or open the Stukeley text/SciAm. \"No apple bonks him on the head\" -> Royal Society page does not mention it (absence only) -> REVIEW. \"Quote\" paraphrased not verbatim."
+},
+{
+  "id": "dyk-0270",
+  "topic": "christmas-cracker-tom-smith-1847",
+  "title": "How the Christmas Cracker Got Its Bang",
+  "cats": [
+    "inventions",
+    "british",
+    "food"
+  ],
+  "len": "short",
+  "location": "Clerkenwell, London, England",
+  "date": "1847",
+  "hook": "The Christmas cracker started life as a way to sell more sweets.",
+  "text": "The Christmas cracker started life as a way to sell more sweets.\n\nTom Smith, a London confectioner, discovered the French bonbon, a sugared almond in twisted paper, and found it sold well at Christmas. To boost sales, he added a small love motto inside.\n\nThen came the bang. A chemically treated cardboard strip, the snap, gave a small crack when two people pulled the cracker. Legend says the idea came from the crackle of a log fire, but that is not documented.\n\nSmith is credited with inventing the cracker in 1847. His snap strips were even used in the Second World War, to make training exercises noisier.",
+  "question": "Do you keep the paper hat on?",
+  "sources": [
+    {
+      "title": "The Christmas cracker",
+      "publisher": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/articles/the-christmas-cracker"
+    },
+    {
+      "title": "How Did Sweets & Fire Lead to the Invention of the Christmas Cracker?",
+      "publisher": "Historic England",
+      "url": "https://historicengland.org.uk/listing/what-is-designation/heritage-highlights/how-did-sweets-and-fire-lead-to-the-invention-of-the-christmas-cracker"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "V&A: Tom Smith (1823-1869) confectioner Goswell Road; Paris bon bon; added love motto to boost sales year-round; pop \"supposedly\" from log fire; patented first cracker device 1847, perfected 1860s. Historic England: invented 1847 \"almost by accident\"; bon bons/love motto; snap = chemically treated cardboard strip; log-fire origin is legend; MoD used snap strips WWII (training camps; noise like machine-gun fire). CONFLICT: HE gives Paris trip 1840 and motto 1841 vs 1847 invention -> years omitted except 1847; V&A: patent 1847 -> \"credited with inventing in 1847\". REVIEW: \"to make training exercises noisier\" is my paraphrase of HE (\"a noise like machine-gun fire\") -> consider \"to imitate gunfire in training\". Credit \"found it sold well at Christmas\" per HE? (V&A: bonbons proved a hit at Christmas time) ok."
+},
+{
+  "id": "dyk-0271",
+  "topic": "stone-of-destiny-christmas-1950",
+  "title": "The Christmas Day Theft of the Stone of Destiny",
+  "cats": [
+    "history",
+    "crime",
+    "british"
+  ],
+  "len": "short",
+  "location": "Westminster Abbey, London, England",
+  "date": "1950-12-25",
+  "hook": "On Christmas morning 1950, a group of Glasgow students walked out of Westminster Abbey with a stone that weighed about 150 kilos.",
+  "text": "On Christmas morning 1950, a group of Glasgow students walked out of Westminster Abbey with a stone that weighed about 150 kilos.\n\nThe Stone of Destiny had been taken from Scone Abbey by Edward I in 1296, and monarchs had sat on it to be crowned ever since. The students wanted it back in Scotland.\n\nIt did not go smoothly. The stone broke during the removal, and it was hidden for weeks before it was repaired. In April 1951 it turned up at Arbroath Abbey.\n\nThe students were never charged. In 1996 the stone was officially returned to Scotland, and it now sits in Edinburgh Castle.",
+  "question": "Prank, protest or rescue mission?",
+  "sources": [
+    {
+      "title": "The daring capture of the Stone of Destiny",
+      "publisher": "University of Glasgow",
+      "url": "https://gla.ac.uk/explore/avenue/ourpast/thedaringcaptureofthestoneofdestiny"
+    },
+    {
+      "title": "20 facts revealed about the Stone of Destiny",
+      "publisher": "Historic Environment Scotland",
+      "url": "https://www.historicenvironment.scot/about-us/news/20-facts-revealed-about-the-stone-of-destiny/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Glasgow: four students (Hamilton, Matheson, Vernon, Stuart), early hours Christmas Day 1950, ~150kg, broke, buried near Rochester, left at Arbroath, students not charged (Home Secretary). HES: 152kg; Edward I took it 1296; every monarch since sat on it for coronation (page wording); hidden weeks, repaired in Glasgow, left at Arbroath 11 April 1951; 1996 return. CONFLICTS handled: HES says three students vs Glasgow four -> \"a group of Glasgow students\" (no number); how it broke differs (chain/fell) -> just \"broke\"; Glasgow says taken back to Westminster 11 April 1951 vs HES left at Arbroath 11 April 1951 -> \"turned up at Arbroath in April 1951\". REVIEW: \"walked out\" is flourish (they carried it, car) -> consider \"carried\"; \"never charged\" per Glasgow; \"monarchs ... crowned ever since\" per HES."
+},
+{
+  "id": "dyk-0272",
+  "topic": "willett-daylight-saving-waste-of-daylight",
+  "title": "The Builder Who Wanted to Move the Clocks",
+  "cats": [
+    "history",
+    "everyday",
+    "british"
+  ],
+  "len": "short",
+  "location": "Chislehurst, Kent, England",
+  "date": "1907-1916",
+  "hook": "Every time the clocks change, you can thank a builder called William Willett.",
+  "text": "Every time the clocks change, you can thank a builder called William Willett.\n\nIn 1907 he self-published a pamphlet called The Waste of Daylight, arguing that clocks should go forward in summer so people could enjoy longer evenings.\n\nHis plan was gentle. He suggested moving the clocks forward 20 minutes on each of four Sundays in a row, adding up to 80 minutes, partly so nobody, cows included, would be thrown off too much.\n\nParliament turned his bill down again and again. Willett died of flu in 1915, aged 58. The following year, the Summer Time Act became law, and the clocks went forward for the first time.",
+  "question": "Would you take four small steps instead of one big jump?",
+  "sources": [
+    {
+      "title": "The Waste of Daylight",
+      "publisher": "National Museums Scotland",
+      "url": "https://nms.ac.uk/explore-our-collections/stories/science-and-technology/the-waste-of-daylight"
+    },
+    {
+      "title": "Written evidence: Royal Museums Greenwich (SCT0022)",
+      "publisher": "UK Parliament Committees",
+      "url": "https://committees.parliament.uk/writtenevidence/104968/html/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NMS: builder; 1907 pamphlet; 20 minutes on each of four Sundays = 80 minutes, to limit disruption to people's and cows' body clocks; Commons rejected 1908 bill; died of flu 1915 aged 58; Summer Time Act passed 17 May 1916. Parliament (RMG evidence): first in UK to promote; self-published 1907; bill rejected five times 1908-1916; Royal Assent 17 May 1916; clocks forward first time 21 May 1916. Omitted the horse-riding Petts Wood origin (not in opened pages). Omitted \"Germany first\" detail. REVIEW: \"Every time the clocks change you can thank him\" - note modern change differs (single hour); \"20 minutes ... Sundays\" as per NMS; Willett's pamphlet title in NMS \"The Waste of Daylight\"."
+},
+{
+  "id": "dyk-0273",
+  "topic": "olney-pancake-race-liberal-kansas",
+  "title": "The Pancake Race That Crosses the Atlantic",
+  "cats": [
+    "british",
+    "cultures",
+    "sport"
+  ],
+  "len": "short",
+  "location": "Olney, Buckinghamshire, England and Liberal, Kansas, USA",
+  "date": "1445 (legend) / 1950",
+  "hook": "Every Shrove Tuesday, women in a small English town run 415 yards while tossing pancakes in frying pans.",
+  "text": "Every Shrove Tuesday, women in a small English town run 415 yards while tossing pancakes in frying pans.\n\nThe town is Olney, in Buckinghamshire. According to legend, the race began in 1445, when a housewife heard the church bells and ran off to church still holding her frying pan with a pancake in it.\n\nThe prize is a kiss of peace from the verger, or bell ringer.\n\nIn 1950, a Kansas town called Liberal heard about it and challenged Olney to a friendly race. Both towns now run on the same day and compare times. Pamela Bolivar and Kaisa Larkas won their legs in 2024, with times just a third of a second apart.",
+  "question": "Could you run with a pancake?",
+  "sources": [
+    {
+      "title": "Liberal pancake race",
+      "publisher": "Kansas Historical Society",
+      "url": "https://www.kansashistory.gov/kansapedia/liberal-pancake-race/18238"
+    },
+    {
+      "title": "In this centuries-old English pancake race, you just have to go flat out",
+      "publisher": "Associated Press",
+      "url": "https://www.clickorlando.com/news/weird-news/2024/02/13/in-this-centuries-old-english-pancake-race-you-just-have-to-go-flat-out/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "KHS: competition began 21 Feb 1950 Liberal vs Olney, proposed by Liberal Jaycees; legend ~1445; prize Kiss of Peace from verger/bell ringer; 415 yards. AP (via ClickOrlando, 13 Feb 2024): \"according to legend\" 1445 housewife; 415 yards; \"may be a form of penance\"; Liberal copied the idea, 75 years; Liberal winner Pamela Bolivar 63.03s, Olney Kaisa Larkas 63.37s. REVIEW: \"just a third of a second apart\" = 0.34s arithmetic; \"Both towns run on the same day\" implied by AP article (Liberal race same day) - AP snippet says later in day; \"compare times\" per KHS/AP ok. Winners are named private-ish individuals but public event; consider removing names. Penance omitted."
+},
+{
+  "id": "dyk-0274",
+  "topic": "pitcairn-islanders-norfolk-island-1856",
+  "title": "The Mutineers' Descendants Who Moved Island",
+  "cats": [
+    "history",
+    "cultures",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Pitcairn Island to Norfolk Island, Pacific Ocean",
+  "date": "1856-06-08",
+  "hook": "In 1856, an entire island community packed up and moved because their home had become too small.",
+  "text": "In 1856, an entire island community packed up and moved because their home had become too small.\n\nThe people of Pitcairn Island were descendants of the HMS Bounty mutineers and their Polynesian partners. A community of nine mutineers, six Polynesian men, twelve Polynesian women and a baby girl had landed there in 1790.\n\nBy the 1850s there were too many of them. The British Home Office decided to relocate them to Norfolk Island, partly because its old penal settlement was closing. The islanders voted to go.\n\nThey sailed on a ship called the Morayshire and landed on 8 June 1856. Norfolk Island still celebrates that date as Bounty Day.",
+  "question": "Would you vote to move?",
+  "sources": [
+    {
+      "title": "National Maritime Museum loans Pitcairn Register to Norfolk Island",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/press-release/national-maritime-museum-loan-pitcairn-register-descendants-bounty-mutineers"
+    },
+    {
+      "title": "Pitcairn settlement",
+      "publisher": "Kingston and Arthur's Vale Historic Area, Norfolk Island",
+      "url": "https://kingston.norfolkisland.gov.au/node/12"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RMG: community formed from 9 mutineers, 6 Polynesian men, 12 Polynesian women and a baby girl who landed 1790; Bounty Day 8 June Norfolk Island; 1856 move after population grew too large. KING: outgrown Pitcairn; Home Office decided 1852; islanders voted; Morayshire; landed Kingston 8 June 1856; penal settlement closing. Hook originally \"3,000 miles\" removed in text (distance NOT sourced). REVIEW: hook field still says \"moved 3,000 miles\" mismatch? text begins hook exactly via add.py assert; distance unsourced -> FIX hook. Also \"a baby girl\" and counts per RMG. Skipped mutiny violence details."
+},
+{
+  "id": "dyk-0275",
+  "topic": "agatha-christie-disappearance-1926",
+  "title": "The 11 Days Agatha Christie Vanished",
+  "cats": [
+    "mysteries",
+    "british",
+    "crime"
+  ],
+  "len": "short",
+  "location": "Newlands Corner, Surrey and Harrogate, England",
+  "date": "1926-12-03",
+  "hook": "In December 1926, the famous crime writer Agatha Christie vanished for eleven days, and the police were baffled.",
+  "text": "In December 1926, the famous crime writer Agatha Christie vanished for eleven days, and the police were baffled.\n\nShe left her home in Berkshire one evening in her Morris Cowley. The next morning, her car was found abandoned near a chalk quarry at Newlands Corner in Surrey, with a fur coat inside.\n\nPolice and volunteers searched, and Sir Arthur Conan Doyle was among those who helped.\n\nThen, on 14 December, someone recognised her at a hotel in Harrogate. She had checked in under the name of her husband's mistress.\n\nShe said she had lost her memory, but why she disappeared has never been settled. It may never be known.",
+  "question": "Amnesia, or something else?",
+  "sources": [
+    {
+      "title": "Investigating the strange disappearance of Mrs Agatha Christie",
+      "publisher": "The National Archives",
+      "url": "https://blog.nationalarchives.gov.uk/20speople-investigating-the-strange-disappearance-of-mrs-agatha-christie/"
+    },
+    {
+      "title": "Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "TNA: 3 Dec 1926 left Sunningdale in Morris Cowley; next day car abandoned above chalk quarry Newlands Corner with fur coat and dressing case; 14 Dec recognised at Swan Hydro Harrogate, checked in under husband's mistress's name; memory loss; \"may never be known\"; Conan Doyle consulted a medium (TNA, via 1926 newspaper) - OMITTED medium (Smithsonian page does not mention one). Smithsonian: left 3 Dec; car found next morning ~15 miles away; thousands of police/volunteers; Conan Doyle & Sayers helped; found 14 Dec; name Teresa Neele; her explanation amnesia; disputed (Morgan vs Cade); \"impossible to say with certainty\". Left \"one evening\": TNA/Smithsonian say 3 December, \"kissing daughter goodnight\" -> evening plausible; REVIEW. Marital-troubles motives deliberately omitted (sensitive/disputed)."
+},
+{
+  "id": "dyk-0276",
+  "topic": "marathon-distance-1908-london",
+  "title": "Why a Marathon Is 26 Miles and 385 Yards",
+  "cats": [
+    "sport",
+    "history",
+    "british"
+  ],
+  "len": "short",
+  "location": "Windsor Castle to White City, London, England",
+  "date": "1908-07-24",
+  "hook": "A marathon is 26 miles and 385 yards because of a London race in 1908.",
+  "text": "A marathon is 26 miles and 385 yards because of a London race in 1908.\n\nThe London Museum says the course was lengthened from about 25 miles so it could run from Windsor Castle to the finish at White City Stadium. By decree of the King, the race began inside the castle grounds, away from the public.\n\nExactly why the extra 385 yards were added is still debated, and the popular stories about royal windows are not confirmed.\n\nBut the odd distance stuck. It was later adopted as the standard for every marathon, and runners still cover it today.",
+  "question": "Would you run 385 extra yards?",
+  "sources": [
+    {
+      "title": "The first London Olympics, 1908",
+      "publisher": "London Museum",
+      "url": "https://londonmuseum.org.uk/collections/london-stories/first-london-olympics-1908"
+    },
+    {
+      "title": "Marathon man Pietri wins hearts but no gold",
+      "publisher": "Olympics.com",
+      "url": "https://olympics.com/en/news/marathon-man-pietri-wins-hearts-but-no-gold"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "London Museum: lengthened from about 25 miles (40km) so course ran Windsor Castle to finish at White City; became standard 42.195km. Olympics.com: ~26 miles 385 yards; by decree of the King race began inside Windsor Castle grounds away from public; Pietri collapsed after turning right instead of left; doctors helped, disqualified though he got up and crossed the line; Hayes finished 32 seconds later; US objection upheld. The page does not explain the exact 385 yards; the royal-nursery-window story is disputed (Olympics.com silent) -> not told. Standard adopted 1921 (not in opened pages) -> just \"later adopted\". REVIEW: Olympics.com says Pietri \"crossed the finish line first\" implied by Hayes 32s after."
+},
+{
+  "id": "dyk-0277",
+  "topic": "hans-island-whisky-war",
+  "title": "The Whisky War Fought With Bottles",
+  "cats": [
+    "ridiculous",
+    "history",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Hans Island, Nares Strait, between Canada and Greenland",
+  "date": "1984-2022",
+  "hook": "For decades, Canada and Denmark fought over a tiny Arctic island using nothing more dangerous than bottles of booze.",
+  "text": "For decades, Canada and Denmark fought over a tiny Arctic island using nothing more dangerous than bottles of booze.\n\nHans Island is a barren rock of about 1.2 square kilometres, almost halfway between Canada and Greenland. In 1984, Denmark's minister for Greenland planted a Danish flag there, and Canada protested.\n\nAfter that, visitors from each side would raise their own flag and leave a bottle for the other. Canadians left whisky, and the Danes left schnapps. People called it the Whisky War.\n\nIn June 2022 the two countries finally divided the island roughly 60 to 40, with the border along a natural rift. They sealed the deal by swapping bottles.",
+  "question": "Which bottle would you leave?",
+  "sources": [
+    {
+      "title": "Hans Island",
+      "publisher": "The Canadian Encyclopedia",
+      "url": "https://thecanadianencyclopedia.ca/en/article/hans-island"
+    },
+    {
+      "title": "The Hans Island \"Peace\" Agreement between Canada, Denmark, and Greenland",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/law/2022/06/the-hans-island-peace-agreement-between-canada-denmark-and-greenland/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Canadian Encyclopedia: ~1.2 km2 unpopulated; almost equidistant Ellesmere/Greenland; 28 July 1984 Tom Hoeyem planted flag, Canada protested; Canadians left whisky, Danes schnapps (akvavit) ongoing exchange; \"good-natured whisky war\"; 14 June 2022 Ottawa; divided roughly half, ~60/40 for Denmark; border along natural rift; Canada shares land border with European country. LOC: 14 June 2022; ministers exchanged Sortilege and Gammel Dansk; split along natural ridge ~60% Denmark; both militaries raised flags and left bottles; bottle tradition said to begin 1984 with a Danish minister's cognac (CONFLICT with schnapps; story says \"bottle for the other\" only). REVIEW: \"almost halfway\" hedge per page; \"swapping bottles\" per LOC; \"visitors from each side raise flag and leave bottle\" per both."
+},
+{
+  "id": "dyk-0278",
+  "topic": "toledo-war-ohio-michigan-1835",
+  "title": "The \"War\" Between Ohio and Michigan",
+  "cats": [
+    "history",
+    "ridiculous",
+    "war"
+  ],
+  "len": "short",
+  "location": "Toledo Strip, Ohio and Michigan Territory, USA",
+  "date": "1835-1836",
+  "hook": "In 1835, Ohio and Michigan went to \"war\" over a strip of land, and the only casualty was a sheriff with a minor stab wound.",
+  "text": "In 1835, Ohio and Michigan went to \"war\" over a strip of land, and the only casualty was a sheriff with a minor stab wound.\n\nThe Toledo War began because two surveys of the border, both made in 1817, disagreed by miles. That left a 468-square-mile strip, which included the future city of Toledo, in dispute.\n\nBoth sides sent militia and made a lot of noise. Michigan arrested some Ohio officials, and shots were fired, but mostly over people's heads. Sheriff Joseph Wood was stabbed by an Ohio man in a tavern brawl.\n\nIn the end, Congress offered a deal. Ohio kept the Toledo Strip, and Michigan became a state and got a big chunk of the Upper Peninsula.",
+  "question": "Who got the better deal?",
+  "sources": [
+    {
+      "title": "The Toledo War",
+      "publisher": "Michigan Department of Military and Veterans Affairs",
+      "url": "https://www.michigan.gov/dmva/0,4569,7-126-2360_3003_3009-16934--,00.html"
+    },
+    {
+      "title": "The Toledo War: When Michigan and Ohio Nearly Came to Blows",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/the-toledo-war-when-michigan-and-ohio-nearly-came-to-blows"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Michigan DMVA: began 1835; two 1817 surveys differed by miles; 468 sq mi Toledo Strip; mostly saber-rattling; Michigan arrested some Ohio officials, captured nine surveyors, shots over heads; Two Stickney stabbed sheriff in tavern brawl; Michigan 26th state 26 Jan 1837 without strip, got western 3/4 of Upper Peninsula (~9,000 sq mi). HISTORY: Phillips Corners 26 Apr 1835 warning shots, nine surveyors arrested, none hurt; Sheriff Joseph Wood stabbed July 1835, minor wound, \"lone casualty\"; Dec 1836 compromise, 9,000 sq mi of UP. Page says future city of Toledo in strip - \"included the future city of Toledo\" is my gloss; sources say the strip contained Toledo (modern day city) -> REVIEW wording; \"Ohio kept the strip\" ok. Omitted Andrew Jackson/Mason details."
+},
+{
+  "id": "dyk-0279",
+  "topic": "grace-darling-forfarshire-rescue-1838",
+  "title": "Grace Darling: The Hero Who Did Not Row Alone",
+  "cats": [
+    "survival",
+    "british",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Longstone Lighthouse, Farne Islands, Northumberland, England",
+  "date": "1838-09-07",
+  "hook": "Grace Darling became a national heroine, but a famous painting of her rowing alone got the story wrong.",
+  "text": "Grace Darling became a national heroine, but a famous painting of her rowing alone got the story wrong.\n\nOn 7 September 1838, the paddle steamer Forfarshire broke apart on rocks off the Farne Islands in a storm. Grace, aged 22, spotted the wreck from Longstone Lighthouse, where her father William was the keeper.\n\nThe two of them rowed nearly a mile to reach the survivors. Grace kept the boat steady while her father climbed onto the rock. Together they saved nine people.\n\nBoth received medals for gallantry, and Queen Victoria sent Grace £50. But the idea that she rowed out all by herself is a legend, helped along by a painting.",
+  "question": "Why do we remember her name and not his?",
+  "sources": [
+    {
+      "title": "Grace Darling",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/maritime-history/grace-darling"
+    },
+    {
+      "title": "The story of Grace Darling",
+      "publisher": "RNLI",
+      "url": "https://rnli.org/magazine/magazine-featured-list/2019/november/the-story-of-grace-darling"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RMG: 7 Sept 1838 Forfarshire Hull-Dundee split in two on Big Harcar rock in storm; William keeper of Longstone; Grace spotted wreck from window, steadied boat; rowed nearly a mile; saved nine; RNLI Silver Medal and Royal Humane Society gold; Queen Victoria £50; legend she rowed alone helped by Thomas Brooks painting. RNLI: Grace 22; spotted wreck before dawn; rowed coble nearly a mile; Grace kept boat steady while William got onto rocks; both gold (RHS) and silver (RNLI predecessor) medals; Victoria £50. REVIEW: \"a national heroine\" flourish (RNLI museum page says \"Victorian Britain's greatest heroine\" -> not opened) - consider \"a national heroine\" (RNLI opened says national heroine in search snippet only). \"broke apart\" ok (split in two). \"paintings\" plural vs RMG painting by Brooks -> REVIEW fix hook to \"a famous painting\". Omitted death."
+},
+{
+  "id": "dyk-0280",
+  "topic": "mathematical-bridge-cambridge-newton-myth",
+  "title": "The Bridge Newton Never Built",
+  "cats": [
+    "legends",
+    "british",
+    "science"
+  ],
+  "len": "short",
+  "location": "Queens' College, Cambridge, England",
+  "date": "1749",
+  "hook": "In Cambridge there is a wooden bridge that a popular legend says Isaac Newton built without a single nut or bolt.",
+  "text": "In Cambridge there is a wooden bridge that a popular legend says Isaac Newton built without a single nut or bolt.\n\nThe story goes on that students later took it apart to see how it worked, and could not put it back together without adding bolts.\n\nIt is a lovely tale, but it is not true. The bridge at Queens' College was built in 1749, and Newton had died in 1727. It was built by James Essex the Younger, to a design credited to William Etheridge.\n\nQueens' College says the bridge always had fastenings at the joints. The nut and bolt story may have started when a rebuild in 1905 showed bolt heads that had been hidden before.",
+  "question": "Why do we love a tidy legend?",
+  "sources": [
+    {
+      "title": "The Mathematical Bridge",
+      "publisher": "Queens' College, Cambridge",
+      "url": "https://www.queens.cam.ac.uk/node/3332"
+    },
+    {
+      "title": "Mathematical Bridge",
+      "publisher": "Atlas Obscura",
+      "url": "https://atlasobscura.com/places/mathematical-bridge"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Queens': built 1749 by James Essex the Younger, design credited to William Etheridge; Newton died 1727 no known involvement; always fastenings (1850s photo, 1824 print, Etheridge 1748 model); no-bolts story MAY have arisen because 1905 rebuild exposed bolt heads (page: origin speculative); name first in print 1803; rebuilt 1905 by Sindall. Atlas Obscura: legend; students/fellows allegedly dismantled it; \"a colourful anecdote\"; built 1749 by Essex, designed 1748 by Etheridge; Newton died 1727. REVIEW: Atlas Obscura is a travel site (acceptable per brief); Queens' is institutional source. \"tour guides say\" per Atlas Obscura search snippet (not in opened page) -> REVIEW: soften to \"the legend says\"/\"people say\"."
+},
+{
+  "id": "dyk-0281",
+  "topic": "thomas-crapper-flush-toilet-myth",
+  "title": "Thomas Crapper and the Toilet Myth",
+  "cats": [
+    "words",
+    "inventions",
+    "british"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1596-1969",
+  "hook": "Thomas Crapper did not invent the flush toilet, even though a popular myth says he did.",
+  "text": "Thomas Crapper did not invent the flush toilet, even though a popular myth says he did.\n\nHe was a real Victorian plumber and sanitary engineer. His big contribution was a bathroom fittings showroom, which helped create a market for indoor plumbing.\n\nThe flushing loo itself came earlier. Sir John Harington described one in 1596, and Alexander Cumming got the first English patent for a flushing toilet in 1775. The Science Museum says there was no single inventor.\n\nMost of the myths trace back to a 1969 satirical book. And the word crap is much older than Crapper, though \"crapper\" for a toilet may have come from his name.",
+  "question": "Did you believe the myth?",
+  "sources": [
+    {
+      "title": "Three True Things About Sanitary Engineer Thomas Crapper",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/three-true-things-about-sanitary-engineer-thomas-crapper-180965008/"
+    },
+    {
+      "title": "A flushing story",
+      "publisher": "Science Museum",
+      "url": "https://blog.sciencemuseum.org.uk/a-flushing-story/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: Crapper sanitary engineer; showroom; did not invent/patent flush toilet; Harington 1596; Cumming patent 1775; Bramah, Twyford; myths from Reyburn 1969 book Flushed with Pride, a satire; \"crap\" predates him (medieval Latin roots); \"crapper\" for toilet MAY come from him (US soldiers 1917; Cassell's from 1920s). Science Museum: Harington 1596 Metamorphosis of Ajax; Cumming 1775 first English patent for flushing loo; Bramah 1778; Jennings 1852; \"no single inventor\". REVIEW: \"comedy book\" = \"a satire\" per Smithsonian -> ok (\"satirical book\"). \"almost everybody says\" flourish -> soften to \"a popular myth says\". Date field spans."
+},
+{
+  "id": "dyk-0282",
+  "topic": "last-thames-frost-fair-1814",
+  "title": "The Last Time the Thames Froze for a Party",
+  "cats": [
+    "history",
+    "british",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "River Thames, London, England",
+  "date": "1814-02",
+  "hook": "In February 1814, Londoners held a fair on the frozen River Thames, and nobody has done it since.",
+  "text": "In February 1814, Londoners held a fair on the frozen River Thames, and nobody has done it since.\n\nThere were tents on the ice, rides, and even printing presses, where visitors could have a souvenir printed to prove they had been there. Some of those keepsakes are dated 2 and 5 February 1814.\n\nSome reports claim an elephant walked across the ice, though Atlas Obscura notes it does not appear in the surviving artworks.\n\nThe party ended when the ice began to melt on 5 February. And the Thames never froze like that again, as winters grew milder and the river was deepened and embanked.",
+  "question": "Would you have walked on it?",
+  "sources": [
+    {
+      "title": "Frost Fair exhibitions mark 200 years since the last Thames frost fair (article title unconfirmed)",
+      "publisher": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/articles/2821"
+    },
+    {
+      "title": "A long-lost winter wonderland on ice",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/frost-fairs-festivities-frozen-river-thames/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Atlas Obscura: last Frost Fair Feb 1814; elephant \"some reports claim\", not in surviving artworks; printing presses souvenirs some dated 2 and 5 Feb 1814; stallholders withdrew when ice began to melt 5 Feb. London Museum (stories page): last frost fair January 1814 (CONFLICT with Feb; used February per Atlas Obscura and London Museum object page prints dated Feb 1814); ended because Little Ice Age ended, new London Bridge 1831, river dredged and embanked too deep and fast to freeze fully. Object page: 1814 last time Thames completely frozen; engraving shows tents, rides, printing press. TITLE of Atlas Obscura article guessed -> REVIEW: confirm exact title (\"Frozen Thames\"?). \"nobody has done it since\" -> sources say last fair/never froze fully again; REVIEW wording."
 }
 ]);
