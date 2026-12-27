@@ -4997,5 +4997,780 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "BSO (Swafford): Mozart worked on Requiem last five months, died 5 Dec 1791, unfinished; Süssmayr completed the typically-performed version; Walsegg commissioned anonymously intending to pass off as own; first complete performance 14 Dec 1793 at Wiener Neustadt billed as Walsegg's; Constanze first asked another student. Classical Music: July 1791 stranger via middleman, secrecy, initial payment; Walsegg \"prime suspect\"; Constanze in debt; Süssmayr completed; Walsegg premiered 14 Dec 1793. CONFLICT/omitted: BSO \"worked on last five months\" vs July start (kept \"last months\"); stranger described \"masked\" in one summary (omitted); poisoning/funeral-music legend omitted; how much is Mozart debated (omitted); \"refused to say who it was for\" per both (anonymity). REVIEW: \"is said to have wanted to pass off\" hedged since BSO states intention flatly, classical-music hedges."
+},
+{
+  "id": "dyk-0176",
+  "topic": "tichborne-claimant-butcher-1871",
+  "title": "The Butcher Who Claimed to Be a Baronet",
+  "cats": [
+    "crime",
+    "british",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Wagga Wagga, Australia and London, England",
+  "date": "1854 to 1874",
+  "hook": "In the 1860s, a butcher from Wagga Wagga in Australia claimed to be the lost heir to a Hampshire baronetcy.",
+  "text": "In the 1860s, a butcher from Wagga Wagga in Australia claimed to be the lost heir to a Hampshire baronetcy.\n\nSir Roger Tichborne had sailed from Rio de Janeiro in 1854, on a ship called the Bella that was lost at sea. His mother, Lady Tichborne, never gave up hope, and when the butcher came forward, she accepted him as her son.\n\nHe was heavier than Roger, with lighter hair, and he spoke no French, although Roger had been raised in France.\n\nThe courts rejected his claim, and in 1874 he was convicted of perjury and sentenced to fourteen years. Prosecutors said he was a butcher's son from Wapping named Arthur Orton.",
+  "question": "Why would a mother want to believe?",
+  "sources": [
+    {
+      "title": "The Tichborne case",
+      "publisher": "State Library of New South Wales",
+      "url": "https://www2.sl.nsw.gov.au/archive/discover_collections/history_nation/justice/felons/tichborne/index.html"
+    },
+    {
+      "title": "The mysterious disappearance and reappearance of Roger Tichborne",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/mystery/mysterious-disappearance-and-reappearance-roger-tichborne"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "SLNSW: Roger raised mainly in France, boarded Bella 1854, lost within a week; Lady Tichborne; claimant Wagga Wagga butcher \"Tom Castro\"; heavier, lighter hair, no French; accepted; civil trial 11 May 1871 - 5 Mar 1872; perjury 1873-74, convicted Feb 1874, 14 years; family found he was Arthur Orton. Mental Floss: boarded Bella at Rio 20 April 1854; claimant Castro of Wagga Wagga; Lady Tichborne accepted him; jury rejected claim; perjury convicted, 14 years, served 10; Orton identification is prosecution position. CONFLICT/omitted: Orton identification attributed to prosecutors (not stated as fact); trial length (\"188 court days\" vs \"six months\") omitted; his confessions omitted; wreck details; DNA claim omitted. REVIEW: \"courts rejected his claim\" = civil jury (MF) and SLNSW trial."
+},
+{
+  "id": "dyk-0177",
+  "topic": "herculaneum-scroll-vesuvius-challenge-2024",
+  "title": "Reading a Scroll Burned by Vesuvius",
+  "cats": [
+    "ancient",
+    "science",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Herculaneum, Italy",
+  "date": "AD 79 to 2024",
+  "hook": "A scroll burned to charcoal by Mount Vesuvius almost two thousand years ago has finally been read, without being opened.",
+  "text": "A scroll burned to charcoal by Mount Vesuvius almost two thousand years ago has finally been read, without being opened.\n\nIt was found in a luxury Roman villa at Herculaneum, buried when Vesuvius erupted in the year 79. The scrolls are too fragile to unroll, so a contest called the Vesuvius Challenge asked people to read them using scans and computer learning.\n\nIn February 2024, three students shared the seven hundred thousand dollar prize for revealing more than fifteen columns of Greek text.\n\nIt appears to talk about pleasure, including music, and the taste of capers.",
+  "question": "Would you want to know what the rest says?",
+  "sources": [
+    {
+      "title": "How AI is revealing lost secrets of the Roman Empire",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/ai-scrolls-ancient-rome"
+    },
+    {
+      "title": "AI unravels ancient Roman scroll charred by volcano",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/ai-unravels-ancient-roman-scrolls-charred-by-volcano/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo: carbonised AD 79, villa at Herculaneum, about a thousand scrolls recovered 1700s, Challenge prizes, Farritor/Nader/Schilliger won $700,000 for 15 columns, text meditation on pleasure likely Philodemus. SciAm: Challenge launched March 2023; three students share $700,000; announced 5 Feb 2024; more than 15 columns, about 5% of one scroll; discusses music, taste of capers, colour purple; authorship preliminary. CONFLICT/omitted: authorship (Philodemus) omitted; scroll count (1,000 vs 280 intact) omitted; \"almost two thousand years\" computed from 79 AD (REVIEW); 2026 later reading achievements not used (not opened)."
+},
+{
+  "id": "dyk-0178",
+  "topic": "edward-viii-abdication-1936",
+  "title": "The King Who Gave Up the Crown",
+  "cats": [
+    "rulers",
+    "love",
+    "british"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "10 and 11 December 1936",
+  "hook": "In December 1936, King Edward VIII gave up the throne so that he could marry the woman he loved.",
+  "text": "In December 1936, King Edward VIII gave up the throne so that he could marry the woman he loved.\n\nHe had become king that January, when his father, George V, died. But the woman he wanted to marry, Wallis Simpson, was an American who had been divorced.\n\nOn 10 December, Edward signed the papers, with his three younger brothers as witnesses. His reign had lasted less than a year, and he was never crowned.\n\nHis brother Albert became King George VI. Edward married Wallis in France in June 1937.",
+  "question": "Would you give up a crown for love?",
+  "sources": [
+    {
+      "title": "Edward VIII (Jan-Dec 1936)",
+      "publisher": "The Royal Family (royal.uk)",
+      "url": "https://www.royal.uk/edward-viii?page=1"
+    },
+    {
+      "title": "This month in history: Edward VIII abdication crisis",
+      "publisher": "The Gazette",
+      "url": "https://www.thegazette.co.uk/awards-and-accreditation/content/103449"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "royal.uk: reign Jan-Dec 1936, 325 days, never crowned, met Mrs Simpson 1930, Instrument of Abdication 10 Dec 1936 effective next day, brother Albert became George VI. Gazette: George V died 20 Jan 1936; abdication papers signed 10 Dec 1936 witnessed by three younger brothers; Wallis American divorcee; married in France 3 June 1937; reign 326 days. CONFLICT/omitted: reign length 325 vs 326 -> \"less than a year\"; signing place (Fort Belvedere) not on opened pages -> omitted; broadcast quote and 11 Dec date omitted; lover date omitted. REVIEW: \"so that he could marry\" is the widely stated reason; neither opened page says it in so many words (Gazette context: could not marry and remain king)."
+},
+{
+  "id": "dyk-0179",
+  "topic": "mallory-irvine-everest-1924",
+  "title": "Did Mallory Reach the Top of Everest?",
+  "cats": [
+    "mysteries",
+    "deaths",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Mount Everest, Tibet",
+  "date": "8 June 1924",
+  "hook": "On 8 June 1924, two British climbers, George Mallory and Sandy Irvine, were last seen heading for the top of Mount Everest.",
+  "text": "On 8 June 1924, two British climbers, George Mallory and Sandy Irvine, were last seen heading for the top of Mount Everest.\n\nThe geologist Noel Odell saw them high on the mountain, as a tiny black spot against the snow. Nobody saw them alive again.\n\nMallory's body was found in 1999. In 2024, a film crew found a boot and a sock stitched with the name A.C. Irvine.\n\nA small camera that one of them was believed to be carrying has never been found. Nobody knows whether they reached the summit.",
+  "question": "Would you want the camera to turn up?",
+  "sources": [
+    {
+      "title": "Final sighting of George Mallory on Mount Everest",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/June-8/final-sighting-george-mallory-mount-everest-1924"
+    },
+    {
+      "title": "Will the discovery of Sandy Irvine lead to solving Everest's greatest mystery?",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/adventure/article/sandy-irvine-everest-mystery-what-it-means"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY: Odell saw them 8 June 1924, \"tiny black spot\", last seen alive; Mallory body found 1999; camera not found; Irvine boot and sock \"A.C. Irvine\" found Sept 2024 by National Geographic documentary team. NatGeo: vanished June 1924, Mallory found 1999, 2024 find believed Irvine's (not confirmed), Kodak Vest Pocket camera \"reportedly\" with Irvine. CONFLICT/omitted: whose camera (Mallory per HISTORY vs Irvine per NatGeo) -> text says \"thought to be carrying\" Irvine hedged; boot \"believed\" to be Irvine's (text states \"stitched with the name A.C. Irvine\"); Chinese removal rumour omitted; altitude figures omitted. REVIEW: camera owner conflict; film-crew phrasing."
+},
+{
+  "id": "dyk-0180",
+  "topic": "mary-seacole-british-hotel-crimea-1855",
+  "title": "Mary Seacole Paid Her Own Way to the Crimean War",
+  "cats": [
+    "history",
+    "war",
+    "british"
+  ],
+  "len": "short",
+  "location": "Balaclava, Crimea",
+  "date": "1855",
+  "hook": "When the War Office turned her down, Mary Seacole paid her own way to the Crimean War.",
+  "text": "When the War Office turned her down, Mary Seacole paid her own way to the Crimean War.\n\nShe was born in Jamaica in 1805, and had learned herbal healing from her mother. She had treated cholera and yellow fever, but her offers to help in the Crimea, including joining Florence Nightingale's nurses, were turned down.\n\nSo in 1855, she travelled there herself, and set up the British Hotel near Balaclava. It was really a storehouse, canteen and resting place, where she sold supplies and medicines.\n\nSoldiers called her Mother Seacole.",
+  "question": "Would you have given up after the first no?",
+  "sources": [
+    {
+      "title": "Mary Seacole, the Doctress of the Crimean War",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/mary-seacole-doctress-crimean-war/"
+    },
+    {
+      "title": "Mary Seacole",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/link/e997b677e7b14343b37429b5cccc0287.aspx"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "London Museum: born Jamaica 1805, Creole mother \"doctress\", treated fevers, cholera, yellow fever; War Office application unsuccessful, also offer to join Nightingale; funded own trip 1855 with Thomas Day; British Hotel near Balaclava storehouse/canteen/resting place; sold supplies and medicines; soldiers called her Mother Seacole. English Heritage: born Jamaica, healing from mother, cholera in Jamaica and Panama, turned away from Nightingale team, sailed alone, arrived Balaklava Feb 1855, British Hotel with Day by April; blue plaque 14 Soho Square. CONFLICT/omitted: reason for rejection (colour, tentative) omitted; \"first woman into Sevastopol\" single-sourced omitted; bankruptcy and appeals omitted; most knowledge from her own autobiography (noted). REVIEW: \"treated cholera and yellow fever\" per both; \"offers ... were turned down\" from both."
+},
+{
+  "id": "dyk-0181",
+  "topic": "ice-cream-cone-1904-worlds-fair",
+  "title": "The Ice Cream Cone Debate",
+  "cats": [
+    "food",
+    "history",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "St. Louis, Missouri, USA",
+  "date": "1904",
+  "hook": "Who invented the ice cream cone? Several people claimed it at the 1904 World's Fair in St. Louis.",
+  "text": "Who invented the ice cream cone? Several people claimed it at the 1904 World's Fair in St. Louis.\n\nThe best-known story belongs to Ernest Hamwi, a sixteen-year-old Syrian immigrant who sold waffle-like pastries. When a neighbouring ice cream stand ran out of dishes, he said, he rolled one of his pastries into a funnel.\n\nBut the cone may not have started there. An Italian immigrant in New York patented a cone mould in 1903, a year earlier.\n\nOne historian says the fair did not invent the cone, but it certainly made it popular.",
+  "question": "Do you prefer a cone or a tub?",
+  "sources": [
+    {
+      "title": "How the 1904 World's Fair showcased new American foods",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/1904-st-louis-worlds-fair-new-american-foods"
+    },
+    {
+      "title": "At the World's Fair of 1904, St. Louis showed off the best and worst of America",
+      "publisher": "St. Louis Public Radio",
+      "url": "https://www.stlpr.org/culture-history/2021-09-21/at-the-worlds-fair-of-1904-st-louis-showed-off-the-best-and-worst-of-america"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY: several people claimed to have invented cone at fair incl. Hamwi; Hamwi at 16 recent Syrian immigrant selling zalabias, neighbour ran out of dishes, rolled into funnel (later recollection); Italo Marchiony patented a cone mould in 1903 and claimed cones since 1896; cone popular after fair. STLPR/KCUR: Hamwi story is popular lore; first cone patent to Italian immigrant 1903; Vaccaro says cone \"cannot be proven to have been invented there\", fair \"popularized\" it. CONFLICT/omitted: Marchiony name/1896 claim omitted (single); 1903 design arguably a cup (STLPR); other claimants (Menches, Doumar) omitted; Hamwi age 16 (some say older) per HISTORY. REVIEW: \"patented a cone mould\" HISTORY vs \"first ice cream cone patent\" STLPR - text uses mould."
+},
+{
+  "id": "dyk-0182",
+  "topic": "dorando-pietri-1908-marathon",
+  "title": "The Marathon Runner Who Won and Lost",
+  "cats": [
+    "sport",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "White City Stadium, London",
+  "date": "24 July 1908",
+  "hook": "At the 1908 London Olympics, the first man to cross the marathon finish line was disqualified.",
+  "text": "At the 1908 London Olympics, the first man to cross the marathon finish line was disqualified.\n\nThe Italian runner Dorando Pietri entered the stadium in the lead, but he was dazed and went the wrong way. His legs buckled several times, and each time he was helped to his feet.\n\nThen the American Johnny Hayes ran into the stadium, and officials helped Pietri over the line.\n\nHe was disqualified for receiving help, and Hayes won. But the crowd had fallen for Pietri, and Queen Alexandra gave him a cup as a reward for his courage.",
+  "question": "Would you have helped him?",
+  "sources": [
+    {
+      "title": "Marathon man Pietri wins hearts but no gold",
+      "publisher": "Olympics.com (IOC)",
+      "url": "https://olympics.com/en/news/marathon-man-pietri-wins-hearts-but-no-gold"
+    },
+    {
+      "title": "Dorando's arrival at the stadium",
+      "publisher": "London Museum",
+      "url": "https://londonmuseum.org.uk/collections/v/object-295420/dorandos-arrival-at-the-stadium"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Olympics.com: 24 July 1908; Pietri entered stadium in lead, nearly unconscious, wrong way, collapsed, attendants helped, disqualified, Hayes 32 seconds later, US objection upheld, Queen to give Gold Cup. London Museum: first athlete into White City Stadium, dazed, headed wrong way, legs buckled several times each time helped up, Hayes ran in, officials lifted him over line, disqualified, Queen Alexandra silver cup next day. CONFLICT/omitted: cup material (gold vs silver) -> \"a cup\"; whether officials helped before/after Hayes arrived (sources order differs slightly; text follows London Museum); Olympics.com \"medical attention\" vs \"outside aid\"; Pietri crossing before Hayes and whether he finished first. REVIEW: \"reward for his courage\" paraphrase; \"crowd had fallen for him\" paraphrase of public hero."
+},
+{
+  "id": "dyk-0183",
+  "topic": "barry-marshall-drank-h-pylori",
+  "title": "The Doctor Who Drank Bacteria",
+  "cats": [
+    "body",
+    "science",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Perth, Australia",
+  "date": "1980s",
+  "hook": "To prove that stomach bacteria could cause illness, the Australian doctor Barry Marshall drank a dish of them.",
+  "text": "To prove that stomach bacteria could cause illness, the Australian doctor Barry Marshall drank a dish of them.\n\nAt the time, ulcers were usually blamed on stress and spicy food, and many doctors thought germs could not survive stomach acid. After experiments on animals failed, Marshall drank a culture of the bacterium Helicobacter pylori.\n\nHe soon developed painful gastritis, with days of vomiting, and he later cured himself with antibiotics.\n\nIn 2005, he and his colleague Robin Warren shared the Nobel Prize in Medicine.",
+  "question": "Would you do that for science?",
+  "sources": [
+    {
+      "title": "Barry J. Marshall: Nobel Prize Conversations",
+      "publisher": "The Nobel Prize",
+      "url": "https://nobelprize.org/prizes/medicine/2005/marshall/podcast"
+    },
+    {
+      "title": "Gut Instincts: A profile of Nobel laureate Barry Marshall",
+      "publisher": "Penn State University",
+      "url": "https://www.psu.edu/news/research/story/gut-instincts-profile-nobel-laureate-barry-marshall"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Nobel podcast: Marshall drank H. pylori culture, baseline endoscopy, felt fine then vomiting attacks for a few days, developed gastritis, later treated with antibiotics (host summary); 2005 Nobel shared with Warren; date uncertain (10 July 1984 vs 7 April) -> year omitted (\"1980s\" in date field per Wikipedia snippet: REVIEW, Nobel page does not give year). PSU: ulcers blamed on stress/spicy food; belief microbes could not survive acid; drank petri dish after pig experiments failed; painful gastritis, about two weeks vomiting; antibiotics; shared Nobel. CONFLICT/omitted: duration of vomiting (few days vs two weeks) -> \"days\"; exact date omitted; \"told his wife\" omitted. REVIEW: date field \"1980s\" not from opened pages (1984 only in Wikipedia snippet)."
+},
+{
+  "id": "dyk-0184",
+  "topic": "haydn-farewell-symphony-1772",
+  "title": "The Symphony That Walked Out",
+  "cats": [
+    "music",
+    "history",
+    "rulers"
+  ],
+  "len": "short",
+  "location": "Eszterháza, Hungary",
+  "date": "November 1772",
+  "hook": "Haydn once wrote a symphony in which the orchestra leaves the stage, one player at a time.",
+  "text": "Haydn once wrote a symphony in which the orchestra leaves the stage, one player at a time.\n\nIt dates from 1772. His employer, Prince Nikolaus Esterházy, loved his remote palace in Hungary and stayed there longer every year. The musicians could not bring their families, and they were homesick.\n\nIn the final movement, the story goes, each player blew out the candle on their music stand and walked off, until only two violins were left.\n\nThe Prince is said to have taken the hint, and the court left the next day. It is a lovely tale, though it is only reported, not firmly documented.",
+  "question": "Would a hint like that work on your boss?",
+  "sources": [
+    {
+      "title": "What you should know about Joseph Haydn",
+      "publisher": "London Symphony Orchestra",
+      "url": "https://www.lso.co.uk/what-you-should-know-about-joseph-haydn/"
+    },
+    {
+      "title": "Abschiedsymphonie (The Concise Oxford Dictionary of Music)",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/abschiedsymphonie"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "LSO: Farewell Symphony Nov 1772, musicians leave one by one packing up and blowing out candles, designed as hint that season over; other musicians separated from families disliked Eszterhaza. Encyclopedia.com (Concise Oxford Dictionary of Music): Symphony 45 1772; Prince stayed longer each year; musicians could not bring families; candles; only two violins (Tomasini and Haydn) remained; Prince \"reportedly\" said they might as well go; court left next day. CONFLICT/omitted: destination (LSO says Vienna; Encyclopedia.com says Vienna; other sources Eisenstadt) -> omitted; quote omitted; Haydn intent presented as \"the story goes\"; hedged as not firmly documented (other sources say verifiable via his biographers - conflict, so hedged). REVIEW: \"left the next day\" as reported."
+},
+{
+  "id": "dyk-0185",
+  "topic": "chaplin-1972-honorary-oscar-ovation",
+  "title": "Twelve Minutes of Applause",
+  "cats": [
+    "screen",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Los Angeles, USA",
+  "date": "10 April 1972",
+  "hook": "In 1972, Charlie Chaplin walked on stage at the Oscars and the audience would not sit down.",
+  "text": "In 1972, Charlie Chaplin walked on stage at the Oscars and the audience would not sit down.\n\nThe British-born star of silent films was there to collect an Honorary Award, at the 44th Academy Awards in Los Angeles on 10 April. The award was for the \"incalculable effect he has had in making motion pictures the art form of this century\".\n\nHis politics had once made him unwelcome in America, so this was a big moment. The audience gave him a standing ovation that is usually said to have lasted twelve minutes.",
+  "question": "Have you ever clapped for that long?",
+  "sources": [
+    {
+      "title": "The 44th Academy Awards (1972)",
+      "publisher": "Academy of Motion Picture Arts and Sciences (Oscars.org)",
+      "url": "https://oscars.org/oscars/ceremonies/1972"
+    },
+    {
+      "title": "The first Oscars lasted 15 minutes, plus other surprises from 95 years of awards",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2023/03/09/1162052588/oscars-academy-award-scandal-slap"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Oscars.org: 44th Academy Awards Monday 10 April 1972 Dorothy Chandler Pavilion; Honorary Award Charlie Chaplin; wording \"To Charles Chaplin for the incalculable effect he has had in making motion pictures the art form of this century\" (oscars.org/node/53141 snippet+fetch). NPR: 12-minute standing ovation; Bruce Davis says Chaplin almost driven out of country because politics too far left. CONFLICT/omitted: \"lifetime achievement\" vs \"honorary award\" -> Honorary Award; years away from US omitted (conflicting: 20 years vs a decade); Los Angeles from search snippet of oscars.org ceremonies page; \"usually said\" hedge for length; British-born common knowledge not in opened pages (REVIEW)."
+},
+{
+  "id": "dyk-0186",
+  "topic": "pepys-parmesan-great-fire-1666",
+  "title": "The Diarist Who Buried His Cheese",
+  "cats": [
+    "british",
+    "history",
+    "food"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "September 1666",
+  "hook": "When the Great Fire of London closed in, Samuel Pepys buried his Parmesan cheese in the garden.",
+  "text": "When the Great Fire of London closed in, Samuel Pepys buried his Parmesan cheese in the garden.\n\nPepys was a senior Navy official and a famous diarist. When the fire started, in September 1666, he went to Whitehall to warn the King, and he advised pulling down houses to stop the flames spreading.\n\nHe also began packing and hiding his belongings. He sent his most valuable things, including his diary, away to Bethnal Green, and he buried some items at home, including a valuable round of Parmesan.\n\nAs a result, we know exactly what a Londoner in 1666 thought was worth saving.",
+  "question": "What would you save first?",
+  "sources": [
+    {
+      "title": "London's Burning: Samuel Pepys and the Great Fire of London",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/blog/curatorial/londons-burning-samuel-pepys-great-fire-london"
+    },
+    {
+      "title": "Samuel Pepys Esqr. Secretary to the Admiralty",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/v/object-435643/samuel-pepys-esqr-secretary-to-the-admiralty/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RMG: fire began early Sunday 2 September (year from caption 1666); Pepys went to Whitehall to tell Charles II, advised pulling down houses; packed/hid/sent away possessions from Sunday evening for three days; sent most valuable items incl diary to Bethnal Green; took wife and clerk to Woolwich; buried valuable round of parmesan in garden. London Museum: Pepys Clerk of Acts to Navy Board in 1666; buried goods in garden incl wine, papers and a Parmesan cheese; house on Seething Lane untouched. CONFLICT/omitted: wine (RMG does not mention) -> \"some items\"; house survival omitted (RMG silent); \"senior Navy official\" from Clerk of the Acts (paraphrase); last line \"what a Londoner thought was worth saving\" is commentary (REVIEW)."
+},
+{
+  "id": "dyk-0187",
+  "topic": "bletchley-letter-to-churchill-1941",
+  "title": "The Letter That Bypassed the Boss",
+  "cats": [
+    "war",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Bletchley Park, England",
+  "date": "21 October 1941",
+  "hook": "In 1941, four codebreakers at Bletchley Park wrote straight to Winston Churchill to ask for help.",
+  "text": "In 1941, four codebreakers at Bletchley Park wrote straight to Winston Churchill to ask for help.\n\nThe signatories were Alan Turing, Gordon Welchman, Hugh Alexander and Stuart Milner-Barry. Churchill had visited Bletchley that September, and their Enigma work was held up by a shortage of staff. They wrote, in their words, \"entirely on our own initiative\", going around their own management.\n\nBecause the work was so secret, Milner-Barry delivered the letter by hand to 10 Downing Street.\n\nChurchill's reply to his chief of staff was marked \"Action This Day\".",
+  "question": "Would you dare write to the Prime Minister?",
+  "sources": [
+    {
+      "title": "A dramatic plea for Churchill's help from Bletchley Park",
+      "publisher": "The National Archives",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/a-dramatic-plea-for-churchills-help/"
+    },
+    {
+      "title": "Churchill and Intelligence: Golden Eggs, the Secret War 1940-1945",
+      "publisher": "International Churchill Society",
+      "url": "https://winstonchurchill.org/publications/finest-hour/finest-hour-149/churchill-and-intelligence-golden-eggs-the-secret-war-1940-1945-part-i-britain-and-america/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "National Archives (HW 1/155): letter dated 21 October 1941 from Turing, Welchman, Alexander, Milner-Barry; \"entirely on our own initiative\", bypassing management; Churchill visited Sept 1941; staff shortage bottleneck; Churchill handwritten note to General Ismay dated 22 Oct with red \"Action This Day\" sticker; Ismay's role described inconsistently. Churchill Society: first visit 6 Sept 1941; Milner-Barry delivered letter by hand to 10 Downing Street because of secrecy; note to Ismay marked Action This Day. CONFLICT/omitted: Ismay's title -> \"his chief of staff\" (REVIEW: sources inconsistent: chief military adviser/assistant/head of Defence Office; safer: \"one of his senior officers\"); outcome of staffing omitted; \"a few weeks earlier\" (6 Sept to 21 Oct ~6 weeks) -> REVIEW."
+},
+{
+  "id": "dyk-0188",
+  "topic": "marmite-origin-burton-1902",
+  "title": "Marmite and the Brewery Leftovers",
+  "cats": [
+    "food",
+    "british",
+    "business"
+  ],
+  "len": "short",
+  "location": "Burton upon Trent, England",
+  "date": "1902",
+  "hook": "Marmite began as a way to use up the leftovers from beer.",
+  "text": "Marmite began as a way to use up the leftovers from beer.\n\nIn 1902 the Marmite Food Extract Company was set up, and by that October it was in Burton upon Trent. The company used the left-over yeast from a nearby brewery, Bass.\n\nThe idea of turning brewer's yeast into a concentrated paste goes back to the German chemist Justus von Liebig.\n\nThen, after vitamins were discovered, the company noticed that Marmite contained five B vitamins and began promoting it as a healthy food.",
+  "question": "Love it or hate it?",
+  "sources": [
+    {
+      "title": "Marmite: the quintessentially British brand... made by a migrant",
+      "publisher": "Migration Museum",
+      "url": "https://www.migrationmuseum.org/marmite-the-quintessentially-british-brand-made-by-a-migrant/"
+    },
+    {
+      "title": "Object lesson no 14: Marmite",
+      "publisher": "Tes",
+      "url": "https://www.tes.com/news/object-lesson-no-14"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Migration Museum: Marmite Food Extract Company incorporated 1902; by October 1902 moved to Burton upon Trent using yeast residue from nearby Bass Brewery (page gives no source for Bass claim). Tes: 1902 businessmen rented disused malt house in Burton-on-Trent; Liebig credited with concentrated yeast paste; 1912 vitamins discovery -> promoted, five B vitamins. CONFLICT/omitted: second factory 1906 (Migration Museum, Camberwell) vs 1907 (Tes) -> omitted; Wissler role not stated -> omitted; Mincing Lane production inferred -> omitted; Liebig attribution is described by both as credit, hedged \"goes back to\". REVIEW: \"Bass\" single-sourced (Migration Museum, unsourced there) -> consider hedging; \"town full of breweries\" is general colour not in opened pages (REVIEW)."
+},
+{
+  "id": "dyk-0189",
+  "topic": "pitch-drop-experiment-1927",
+  "title": "The Experiment Nobody Has Watched Finish",
+  "cats": [
+    "science",
+    "ridiculous",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "University of Queensland, Brisbane, Australia",
+  "date": "1927",
+  "hook": "In 1927, a professor in Australia set up an experiment that has been running for about a century.",
+  "text": "In 1927, a professor in Australia set up an experiment that has been running for about a century.\n\nThomas Parnell at the University of Queensland put pitch, a thick tar, into a sealed glass funnel to show that something that looks solid can actually flow. After three years, he cut the funnel open, and the pitch began to drip. Very slowly.\n\nThe first drop took around eight years to fall, and later drops took seven to nine years each.\n\nAnd as far as the university has reported, nobody has ever actually seen a drop fall. Guinness World Records recognises it as the longest-running laboratory experiment.",
+  "question": "Would you have the patience to watch it?",
+  "sources": [
+    {
+      "title": "Explainer: the pitch drop experiment",
+      "publisher": "University of Queensland",
+      "url": "https://news.uq.edu.au/2014-11-10-explainer-pitch-drop-experiment"
+    },
+    {
+      "title": "World's longest lab experiment still chugging along",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/worlds-longest-lab-experiment-still-chugging-along"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "UQ news (2014): Parnell set up 1927; heated pitch cooled in funnel three years; stem cut October 1930; Guinness longest-running lab experiment; nobody has ever seen a drop fall; first drop about 8 years; next five 7-9 years each. CBS (Jan 2012): 1927 Parnell, sealed funnel, three years, unsealed 1930, first drop about eight years after, camera malfunctioned at 2000 drop so no one has seen one fall. CONFLICT/omitted: \"heated\" vs UQ physics museum \"ninth drop date 12 vs 24 April\" omitted; exact drop dates omitted; later drops (10th expected 2020s) not verified after 2014 -> hedged \"as far as the university has reported\"; \"about a century\" approx (1927 -> 2026 = 99 years). REVIEW: re-check whether a tenth drop has fallen since 2014 reports."
+},
+{
+  "id": "dyk-0190",
+  "topic": "shakespeare-second-best-bed-1616",
+  "title": "Shakespeare's Second-Best Bed",
+  "cats": [
+    "love",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Stratford-upon-Avon, England",
+  "date": "1616",
+  "hook": "In his will, William Shakespeare left his wife Anne his second-best bed.",
+  "text": "In his will, William Shakespeare left his wife Anne his second-best bed.\n\nShe is mentioned only once in the whole document, and that is the line: \"my second best bed with the furniture\". It has often been read as an insult.\n\nBut beds were costly heirlooms, and the best bed was often kept for guests and passed down the family. The Shakespeare Birthplace Trust says the second-best bed was probably the couple's own marriage bed.\n\nSo it may not have been a snub at all, though nobody knows exactly why it was the only thing he named for her.",
+  "question": "Would you read it as an insult?",
+  "sources": [
+    {
+      "title": "William Shakespeare: the second best bed",
+      "publisher": "The National Archives",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/william-shakespeare/"
+    },
+    {
+      "title": "The Second-Best Bed",
+      "publisher": "Shakespeare Birthplace Trust",
+      "url": "https://www.shakespeare.org.uk/explore-shakespeare/blogs/second-best-bed/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "National Archives: will 1616; Anne mentioned only once, \"my second best bed with the furniture\"; often read as insult; first-best bed normally heirloom for heir; new research suggests Anne may have been better provided for. SBT: will signed 25 March 1616 (NA snippet says 22 June in catalogue) -> date omitted, year only; furniture = curtains and bedcover; best bed often displayed downstairs and offered to guests; second best likely the marriage bed; bequest unlikely intended as snub; we do not know why. CONFLICT/omitted: signing date; \"best bed passed down the family\" (NA: heirloom left to heir; SBT: heirlooms usually passed down generations) consistent; widow third share omitted. REVIEW: \"kept for guests\" from SBT only."
+},
+{
+  "id": "dyk-0191",
+  "topic": "hundred-years-war-116-years",
+  "title": "The 116-Year Hundred Years' War",
+  "cats": [
+    "war",
+    "history",
+    "words"
+  ],
+  "len": "short",
+  "location": "England and France",
+  "date": "1337-1453",
+  "hook": "The Hundred Years' War lasted 116 years, and it was not even fought non-stop.",
+  "text": "The Hundred Years' War lasted 116 years, and it was not even fought non-stop.\n\nIt is traditionally dated from 1337 to 1453, between England and France. In reality it was a series of on-and-off conflicts, with long periods of peace in between.\n\nThe name came much later. Historians only gave it the label \"Hundred Years' War\" in the nineteenth century.\n\nIt ended in 1453 with a French victory at the Battle of Castillon, and England was left holding only Calais.",
+  "question": "Would you call that one war or many?",
+  "sources": [
+    {
+      "title": "How long was the Hundred Years' War?",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/how-long-was-the-hundred-years-war"
+    },
+    {
+      "title": "Hundred Years' War",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Hundred_Years'_War/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY: traditionally 1337-1453 = 116 years; series of intermittent conflicts; not classified as \"Hundred Years' War\" until 1823; ended with French victory at Castillon; England kept Calais until 1558. WHE: 1337-1453, 116 years, intermittent with long periods of peace, name coined in 19th century; England kept only Calais; last battle Castillon July 1453. CONFLICT/omitted: exact name-coining year (1823 HISTORY) -> \"nineteenth century\"; causes omitted; WHE internal inconsistency on peace length -> omitted. REVIEW: \"England left holding only Calais\" fine (both)."
+},
+{
+  "id": "dyk-0192",
+  "topic": "great-tea-race-1866",
+  "title": "The Race Home with the Tea",
+  "cats": [
+    "history",
+    "business",
+    "british"
+  ],
+  "len": "short",
+  "location": "Foochow (Fuzhou), China to London",
+  "date": "30 May to 6 September 1866",
+  "hook": "In 1866, fast sailing ships raced all the way from China to London, and the winner beat the runner-up by about half an hour.",
+  "text": "In 1866, fast sailing ships raced all the way from China to London, and the winner beat the runner-up by about half an hour.\n\nThey were carrying the first tea of the new season. Five serious contenders set off from Foochow at the end of May, and Taeping, Ariel and Serica all left on 30 May.\n\nOn 6 September, Taeping docked in London at 9.45 in the evening. Ariel followed at 10.15, and Serica came in later that night.\n\nThe journey took the first three ships 99 days, and the prize was shared between the first two. It was the last year that a bonus was offered for the first tea home.",
+  "question": "Could you wait 99 days for a result?",
+  "sources": [
+    {
+      "title": "The Great Tea Race of 1866",
+      "publisher": "The National Archives",
+      "url": "https://blog.nationalarchives.gov.uk/the-great-tea-race-of-1866/"
+    },
+    {
+      "title": "The Great China Race: Taeping and Ariel passing the Lizard",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://rmg.co.uk/collections/objects/rmgc-object-148519"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "National Archives blog: five contenders Fiery Cross, Ariel, Taeping, Serica, Taitsing; Fiery Cross left 29 May, Serica/Ariel/Taeping 30 May; Taeping docked London Dock 21:45 on 6 Sept, Ariel East India Dock 22:15, Serica West India Dock 23:30; lead about half an hour over Ariel; first three took 99 days; Taeping declared winner but prize shared with Ariel; 1866 last year premium offered. RMG: both Taeping and Ariel left China 30 May 1866; arrived 6 Sept 1866 at 9:45pm (London Docks) and 10:15pm (East India Dock). CONFLICT/omitted: winning margin elsewhere 20 or 28 minutes (Wikipedia snippets) -> \"about half an hour\" per NA/RMG times; tug vs draft explanation omitted; distance omitted; \"Foochow\" modern Fuzhou. REVIEW: \"Five serious contenders set off... end of May\" (Taitsing left 31 May) ok; 99 days approximate (30 May to 6 Sept = 99 days checks out)."
+},
+{
+  "id": "dyk-0193",
+  "topic": "rontgen-xray-hand-1895",
+  "title": "The Hand in the First X-Ray",
+  "cats": [
+    "inventions",
+    "body",
+    "love"
+  ],
+  "len": "short",
+  "location": "Würzburg, Germany",
+  "date": "late 1895",
+  "hook": "One of the very first X-ray pictures ever taken was of a wife's hand, complete with her ring.",
+  "text": "One of the very first X-ray pictures ever taken was of a wife's hand, complete with her ring.\n\nIn November 1895, the German physicist Wilhelm Röntgen noticed a strange glow in his lab, and he spent weeks working there, even eating and sleeping beside his equipment. Over those weeks, his wife Anna Bertha brought him meals and, when he needed a volunteer, she held her hand still over a photographic plate.\n\nThe result was a ghostly image of her bones, with a ring clearly visible on one finger.\n\nRöntgen refused to patent his discovery, saying it belonged to the world, and in 1901 he won the very first Nobel Prize in Physics.",
+  "question": "Would you have held still?",
+  "sources": [
+    {
+      "title": "Speed read: An illuminating accident",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/physics/1901/speedread/"
+    },
+    {
+      "title": "Anna Bertha Roentgen and the first X-ray image",
+      "publisher": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/articles/9619"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Nobel speed read: November 1895 noticed glowing fluorescent screen; weeks eating/sleeping in lab; first X-ray photographs incl image of wife Anna Bertha's hand with bones and ring on third finger; refused patent \"belong to the world at large\"; first Nobel Physics 1901. Atlas Obscura: about seven weeks in lab late 1895; Anna brought hot meals; helped when he needed a hand; \"Hand mit Ringen\" first radiograph; held hand a few days before Christmas (15 minutes); footnote: sources differ left vs right hand. CONFLICT/omitted: exact date (22 Dec vs 8 Nov in other sources) omitted; left/right hand omitted; \"I have seen my death\" legend omitted; \"very first\" hedged to \"one of the very first\" (Nobel says \"first X-ray photographs\"; AO says \"first radiograph\"). REVIEW: \"ring on one finger\" (Nobel: third finger)."
+},
+{
+  "id": "dyk-0194",
+  "topic": "penny-black-1840",
+  "title": "The Stamp With No Country Name",
+  "cats": [
+    "inventions",
+    "british",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "United Kingdom",
+  "date": "6 May 1840",
+  "hook": "British stamps are still the only ones in the world that do not show the name of their country.",
+  "text": "British stamps are still the only ones in the world that do not show the name of their country.\n\nThat is because Britain issued the very first postage stamp, the Penny Black, and when it came out nobody else had any stamps to tell it apart from. It showed Queen Victoria in profile, and it became valid for use on 6 May 1840.\n\nBefore this, the person receiving a letter usually paid the postage. Rowland Hill's big idea was a low, fixed price, paid in advance.\n\nThe Penny Black was cancelled with a red mark, but the red ink could be wiped off, so within a year the colours were swapped.",
+  "question": "What would you put on the next stamp?",
+  "sources": [
+    {
+      "title": "The World's First Postage Stamps",
+      "publisher": "Smithsonian National Postal Museum",
+      "url": "https://postalmuseum.si.edu/exhibition/the-queen%E2%80%99s-own-postal-reforms-that-transformed-the-mail/the-worlds-first-postage-stamps"
+    },
+    {
+      "title": "The first ever stamp: the Penny Black",
+      "publisher": "The Postal Museum (UK)",
+      "url": "https://www.postalmuseum.org/?p=24603"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "SI Postal Museum: 10 Jan 1840 1d postage half-ounce; stamps valid 6 May 1840; Hill and Cole; black ink; no country name as first stamps; British stamps still only ones without; all show reigning monarch; Queen Victoria profile (Corbould after Wyon medal). Postal Museum UK: rates before reform paid usually by recipient, by distance and sheets; Hill proposed uniform weight-based rate paid in advance; 1d on sale 1 May, valid 6 May 1840; red Maltese Cross cancellation removable so within a year ink changed to red-brown and cancellation black. CONFLICT/omitted: \"world's first\" attributed in both; sources do not state \"nobody else had stamps\" explicitly (inference from \"because first\") -> REVIEW; \"colours swapped\" = ink colour changed to red-brown stamps and black cancellation (simplified): REVIEW wording (\"the colours were swapped\" okay); \"fixed price\" = uniform rate by weight; one-penny weight half-ounce omitted."
+},
+{
+  "id": "dyk-0195",
+  "topic": "guinness-book-origin-1951",
+  "title": "The Argument Behind the Record Book",
+  "cats": [
+    "business",
+    "british",
+    "sport"
+  ],
+  "len": "short",
+  "location": "County Wexford, Ireland",
+  "date": "November 1951",
+  "hook": "The Guinness Book of Records began with a missed shot at a bird.",
+  "text": "The Guinness Book of Records began with a missed shot at a bird.\n\nIn November 1951, Sir Hugh Beaver, the managing director of the Guinness Brewery, was on a shooting trip in County Wexford, Ireland. His party argued about whether the golden plover was Europe's fastest game bird, but there was no book that could settle it.\n\nHe realised that pubs across Britain and Ireland must be full of similar arguments, so he asked the twin brothers Norris and Ross McWhirter to compile one.\n\nThe first edition came out in 1955. It was first given away free in pubs, and it kept being stolen.",
+  "question": "What argument would you want settled?",
+  "sources": [
+    {
+      "title": "Why was the Guinness World Records book first published?",
+      "publisher": "Guinness World Records",
+      "url": "https://guinnessworldrecords.com/news/2022/9/why-was-the-guinness-world-records-book-first-published-714607"
+    },
+    {
+      "title": "Guinness Book of Records debuts",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/the-guinness-book-of-records-debuts"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Guinness WR: November 1951 Beaver MD of Guinness Brewery shooting at Slob Hill County Wexford; party argued fastest game bird; golden plover; no reference book; disputes in pubs; first given away free as promotion in pubs; often stolen; McWhirter twins recommended by Chris Chataway; first book 1955 (3 Oct vs just before Christmas conflict). HISTORY: Beaver hunting trip Ireland November 1951; missing golden plover; no book; hired Norris and Ross McWhirter; meant to be given free in pubs; first edition 3 October 1955. CONFLICT/omitted: exact publication date -> 1955; \"first given away free\" per both (HISTORY: \"meant to be given away free\", GWR: \"first given away free\") hedge ok; actual fastest bird (GWR says merganser) omitted; Slob Hill vs North Slob omitted. REVIEW: \"missed shot at bird\" (HISTORY: missing a golden plover) ok; \"was stolen\" from GWR only."
+},
+{
+  "id": "dyk-0196",
+  "topic": "oldest-message-in-a-bottle-2018",
+  "title": "A Message Over 130 Years Late",
+  "cats": [
+    "mysteries",
+    "survival",
+    "science"
+  ],
+  "len": "short",
+  "location": "Western Australia",
+  "date": "1886 to 2018",
+  "hook": "In 2018, a woman on a walk in Western Australia picked up a gin bottle, and inside it was a message from 1886.",
+  "text": "In 2018, a woman on a walk in Western Australia picked up a gin bottle, and inside it was a message from 1886.\n\nTonya Illman found it while collecting rubbish on a family walk. The note had been thrown from a German ship, the Paula, in the Indian Ocean, as part of a long-running study of ocean currents.\n\nThe Western Australian Museum checked it. In Germany, researchers found the ship's own journal, with an entry for 12 June 1886 about a drift bottle being thrown overboard, matching the note.\n\nIt beat the previous record, 108 years, by more than two decades.",
+  "question": "What would you write in a bottle?",
+  "sources": [
+    {
+      "title": "World's oldest message in a bottle confirmed",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/news/2018/3/worlds-oldest-message-in-a-bottle-confirmed-132-years-after-being-thrown-overb-517329"
+    },
+    {
+      "title": "Oldest-Known Message In A Bottle Found In Australia",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/sections/thetwo-way/2018/03/06/591177889/oldest-known-message-in-a-bottle-found-in-australia"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "GWR: thrown from German ship Paula Indian Ocean 12 June 1886 in German Naval Observatory drift-bottle study (69 years); Perth resident Tonya Illman found it picking up rubbish on family walk; Dr Ross Anderson (WA Museum) authenticated; Paula meteorological journal entry 12 June 1886 matches; previous record 108 years. NPR: found January 2018 Wedge Island; gin bottle; Paula 1886; WA Museum led; previous Guinness 108 years Germany 2015; elapsed about 131 years (record depends on measuring); correction 1886 not 1866. CONFLICT/omitted: 131 vs 132 years -> title says 132 (GWR) while text avoids a number except previous record; the exact number in title REVIEW (NPR 131); Wedge Island omitted from text; \"half-buried\" from SBS/other snippet not opened pages (REVIEW: GWR says remote beach; NPR dune) -> consider \"found it in the sand dunes\"; \"beat by more than two decades\" = 23+ years (132-108=24, 131-108=23). REVIEW: title uses 132."
+},
+{
+  "id": "dyk-0197",
+  "topic": "foinavon-grand-national-1967",
+  "title": "The 100-1 Horse Who Jumped Clear",
+  "cats": [
+    "sport",
+    "british",
+    "coincidences"
+  ],
+  "len": "short",
+  "location": "Aintree, Liverpool, England",
+  "date": "8 April 1967",
+  "hook": "In the 1967 Grand National, a 100-1 outsider won because almost every other horse got stuck at one fence.",
+  "text": "In the 1967 Grand National, a 100-1 outsider won because almost every other horse got stuck at one fence.\n\nFoinavon had finished seventh out of seven in his previous race, and he was falling back through the field. His jockey, John Buckingham, had been given the ride only a few days earlier.\n\nAt the 23rd fence, a loose horse called Popham Down caused a huge pile-up. Buckingham steered wide around it, and Foinavon was the only horse to jump the fence first time.\n\nHe won by 15 lengths. That fence is now named the Foinavon fence.",
+  "question": "Skill or luck?",
+  "sources": [
+    {
+      "title": "Disaster at a thorny barricade",
+      "publisher": "Sports Illustrated Vault",
+      "url": "https://vault.si.com/vault/1967/04/17/disaster-at-a-thorny-barricade"
+    },
+    {
+      "title": "Let's talk about... Foinavon's Grand National success in 1967",
+      "publisher": "Sporting Life",
+      "url": "https://www.sportinglife.com/racing/news/lets-talk-about-foinavon/178695"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "SI Vault (1967): Aintree 8 April 1967; Foinavon 100-1 (444-1 tote), Buckingham 26 got ride four days before; 15 lengths ahead of Honey End; 44 starters 18 finishers; at 23rd fence riderless Popham Down stopped and met another riderless horse blocking path; Foinavon about 22nd, Buckingham went wide. Sporting Life: seventh of seven in Cheltenham Gold Cup previous start; fell back through field; loose Popham Down caused melee at 23rd fence; Foinavon only horse to jump first time without losing rhythm; won with large lead; 23rd fence named after him. CONFLICT/omitted: SI says \"went wide\"; Sporting Life \"only one to jump first time\" (other horses re-jumped later) hedge ok; Popham Down \"ran across the fence\" (Wikipedia) vs SI \"stopped\" -> text says \"caused a huge pile-up\" and \"ran across\" -> change to \"stopped at\"? REVIEW: use neutral \"loose horse called Popham Down caused a huge pile-up\". \"only a few days earlier\" (SI: four days). Fence naming (1984) year omitted."
+},
+{
+  "id": "dyk-0198",
+  "topic": "railway-time-greenwich-1847",
+  "title": "When Every Town Kept Its Own Time",
+  "cats": [
+    "history",
+    "british",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Britain",
+  "date": "1840s",
+  "hook": "Not so long ago, Bristol and London did not agree what time it was.",
+  "text": "Not so long ago, Bristol and London did not agree what time it was.\n\nBefore the railways, towns across Britain kept their own local time, based on the Sun. Bristol ran about ten minutes behind Greenwich, and Cardiff about thirteen.\n\nThat was a real headache for timetables. So in 1847 the Railway Clearing House recommended that every railway use one time, Greenwich Mean Time, which became known as Railway Time.\n\nNo law forced anyone to follow it. Even so, one museum estimates that by 1855 around 98 per cent of public clocks in Britain and Ireland were set to it.",
+  "question": "Would you have kept your own town's time?",
+  "sources": [
+    {
+      "title": "Greenwich Mean Time (GMT)",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/topics/greenwich-mean-time-gmt"
+    },
+    {
+      "title": "Railway Time clock",
+      "publisher": "Science Museum Group",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co224153/railway-time-clock"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RMG: Bristol Mean Time 10 min behind GMT, Cardiff 13; GMT adopted across Great Britain by Railway Clearing House December 1847, \"Railway Time\"; mid-1850s almost all public clocks; legal 1880. Science Museum: GWR Nov 1841 (other sources say 1840: omitted); RCH 1847 recommended adopting as soon as Post Office permitted; no statute required it; 98 per cent by 1855 is an ESTIMATE (hedged \"one museum estimates\"). CONFLICT/omitted: GWR first-adoption year; RMG says \"adopted\" vs SMG \"recommended\" -> \"recommended\". REVIEW: \"Not so long ago\" is loose; \"headache for timetables\" paraphrase of SMG (prevent accidents/shared tracks) mild inference."
+},
+{
+  "id": "dyk-0199",
+  "topic": "eiffel-tower-artists-protest-1887",
+  "title": "The Artists Who Wanted the Eiffel Tower Gone",
+  "cats": [
+    "history",
+    "cultures",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "14 February 1887",
+  "hook": "Before the Eiffel Tower was finished, a group of famous artists published a letter calling it monstrous.",
+  "text": "Before the Eiffel Tower was finished, a group of famous artists published a letter calling it monstrous.\n\nOn 14 February 1887, a protest appeared in the newspaper Le Temps. Its signatories included the writer Guy de Maupassant, the composer Charles Gounod and the architect Charles Garnier, who designed the Paris Opera.\n\nEiffel had only been given a permit to keep the tower for twenty years. He replied in the same paper that it would have its own beauty.\n\nIn the end, public enthusiasm helped, and so did its later use for science and radio. It is still there.",
+  "question": "Would you have signed?",
+  "sources": [
+    {
+      "title": "How the Eiffel Tower survived",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/eiffel-tower-survival"
+    },
+    {
+      "title": "The Controversial Construction of Eiffel's Tower",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/node/52699"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY: 14 Feb 1887 letter in Le Temps, Maupassant, Sully Prudhomme, Garnier, Dumas fils; called tower \"useless and monstrous\"/\"monstrous and useless\" (wording varies, \"monstrous\" safe); Eiffel 20-year permit; Eiffel defence \"have its own beauty\"; scientific use, radio (1898-1899 onwards) helped survival. History Today: Protestation des artistes, Le Temps 14 Feb 1887; 47 signatories incl. Bonnat, Bouguereau, Meissonier, Gounod, Garnier, Maupassant; public enthusiasm, over two million visitors in 1889. CONFLICT/omitted: signatory count (47 vs ~40 vs 300 elsewhere) omitted; \"monstrous and useless\" quote not used verbatim; permit terms/expiry not detailed; History Today says Gounod and Meissonier withdrew opposition (omitted). REVIEW: \"famous artists\" includes writers/composers/architect; \"its later use for science and radio\" from HISTORY only."
+},
+{
+  "id": "dyk-0200",
+  "topic": "bobby-moore-bogota-bracelet-1970",
+  "title": "The England Captain Held Over a Bracelet",
+  "cats": [
+    "sport",
+    "british",
+    "crime"
+  ],
+  "len": "short",
+  "location": "Bogotá, Colombia",
+  "date": "May 1970",
+  "hook": "Just before the 1970 World Cup, England's captain Bobby Moore was held in Colombia, accused of stealing a bracelet.",
+  "text": "Just before the 1970 World Cup, England's captain Bobby Moore was held in Colombia, accused of stealing a bracelet.\n\nThe team was staying at a hotel in Bogotá, and the accusation came from a jewellery shop inside it. Moore and Bobby Charlton were both searched, and nothing was found.\n\nOn 25 May, Moore was arrested during a stopover, and the rest of the squad flew on to Mexico without him.\n\nHe was released for lack of evidence, and a later hearing found no evidence of any theft. He flew to Mexico on 28 May and played at the finals.",
+  "question": "How would you have felt waiting at home?",
+  "sources": [
+    {
+      "title": "The English Gentleman and the bracelet",
+      "publisher": "FIFA Museum",
+      "url": "https://www.fifamuseum.com/en/explore/fifamuseumplus/blog/The-English-Gentlema"
+    },
+    {
+      "title": "Football World Cup",
+      "publisher": "The National Archives",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-topic/international-trade-and-affairs/football-world-cup/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "FIFA Museum: accused 18 May at Fuego Verde jewellery shop in Hotel Tequendama; Moore and Charlton searched, nothing found; arrested 25 May on stopover in Bogotá; rest of team left for Mexico; released for insufficient evidence, flew to Mexico City 28 May; played at finals. National Archives: team at pre-tournament camp in Bogotá; Moore accused and detained; released and joined team in Mexico; later four-day hearing at a Magistrates Court found no evidence of any theft; PM Wilson suggested diplomatic pressure. CONFLICT/omitted: witness Suárez paying/pocketless tracksuit (single-source FIFA Museum) omitted; house arrest omitted; exact \"held\" days omitted; \"later hearing\" per National Archives only. REVIEW: wording \"accused\" kept neutral."
 }
 ]);
