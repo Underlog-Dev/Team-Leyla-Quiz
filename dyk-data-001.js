@@ -1,0 +1,1104 @@
+/* Did You Know? - batch 001. Every story here was checked against two sources from two different organisations (see sources + notes). */
+DYK.add([
+{
+  id: 'dyk-0001', topic: 'emu-war-1932', title: 'When Australia Sent in the Army', cats: ['war', 'ridiculous', 'history'], len: 'short',
+  location: 'Campion, Western Australia', date: 'November 1932',
+  hook: 'In 1932, farmers in Western Australia asked their government for help, and the government sent soldiers with machine guns.',
+  text: 'In 1932, farmers in Western Australia asked their government for help, and the government sent soldiers with machine guns.\n\nThe enemy was not an invading army. It was thousands of emus, wandering across wheat fields and wrecking crops. Many of the farmers were former soldiers, struggling through drought and the Great Depression, and they appealed to the Minister for Defence, George Pearce.\n\nMajor G. P. W. Meredith of the Royal Australian Artillery arrived at Campion with a small team, machine guns and 10,000 rounds of ammunition. It did not go to plan. The emus scattered into small groups, and the trucks could not keep up with them.\n\nEstimates of the final tally vary hugely, from around fifty emus to nearly a thousand. Either way, the operation was called off as too inefficient. Bounties on emus proved far more effective than bullets.',
+  question: 'Would you have called in the army, or tried something completely different?',
+  sources: [
+    { title: 'Brigadier Gwynydd Meredith: First commanding officer of the School of Artillery', publisher: 'Sydney Harbour Federation Trust', url: 'https://www.harbourtrust.gov.au/discover-and-learn/harbour-history/historical-people-and-landmarks/brigadier-gwynydd-meredith/' },
+    { title: 'Looking back: Australia\u2019s Emu Wars', publisher: 'Australian Geographic', url: 'https://www.australiangeographic.com.au/?p=23036' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Both sources agree on: 1932, Campion WA, Pearce, Meredith, machine guns + 10,000 rounds, emus scattered/outran trucks, bounties. Kill counts conflict (Harbour Trust: Meredith estimated nearly 1,000, accuracy disputed; Aus Geographic: 50-200) so stated as a range. Dates conflict slightly (2 Nov vs 12 Nov) so only "November 1932" used. Single-source colour left out: jammed gun, medals-for-emus quote, "Minister for the Emu War", fencing, cinematographer.'
+},
+{
+  id: 'dyk-0002', topic: 'operation-mincemeat-1943', title: 'The Man Who Never Was', cats: ['war', 'history'], len: 'deep',
+  location: 'Southern Spain', date: 'April 1943',
+  hook: 'In April 1943 a body washed up on the coast of southern Spain, carrying a briefcase that British intelligence very much wanted the Germans to read.',
+  text: 'In April 1943 a body washed up on the coast of southern Spain, carrying a briefcase that British intelligence very much wanted the Germans to read.\n\nThe Allies were planning to invade Sicily, and they needed the enemy looking somewhere else. Two officers, Ewen Montagu of naval intelligence and Charles Cholmondeley of the RAF, came up with a plan. They would give a dead man a made-up life.\n\nHe became Major William Martin of the Royal Marines. In his pockets were letters, theatre ticket stubs and a receipt for an engagement ring, all the little clutter of an ordinary man. In his briefcase were papers meant to suggest that the real targets were Greece and Sardinia, with Sicily as a mere decoy.\n\nThe Prime Minister approved the plan in a letter dated 16 April 1943. In the early hours of 30 April, the submarine HMS Seraph released the body close to the Spanish coast. Spain recovered it, and the papers found their way to German intelligence.\n\nIt worked. German forces were moved towards Greece and Sardinia, and the Allies landed in Sicily on 9 July 1943. The historian Sir Michael Howard called it perhaps the most successful single deception operation of the entire war.',
+  question: 'Would you have trusted a briefcase that washed up on a beach?',
+  sources: [
+    { title: 'The War on Paper: Operation Mincemeat', publisher: 'Imperial War Museums', url: 'https://www.iwm.org.uk/history/the-war-on-paper-operation-mincemeat' },
+    { title: 'Secret Agents, Secret Armies: Operation Mincemeat', publisher: 'The National WWII Museum', url: 'https://www.nationalww2museum.org/war/articles/secret-agents-secret-armies-operation-mincemeat' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed by both: Montagu + Cholmondeley, Major William Martin RM, ring receipt, theatre tickets, Greece/Sardinia as false targets, HMS Seraph, 30 April 1943, German reinforcement of Greece/Sardinia, Sicily 9 July 1943. IWM gives PM approval letter 16 April 1943. Howard quote ("perhaps the most successful single deception operation of the entire war") from the National WWII Museum. Left out because the sources differ or only one has it: ranks (RNR vs RNVR), fiancee photo, tailor bills, battledress, Huelva/fisherman, the real man\'s name and the year it was added to his grave (1997 vs 1998 in other pages).'
+},
+{
+  id: 'dyk-0003', topic: 'christmas-truce-1914', title: 'Silent Night in No-Man\u2019s-Land', cats: ['war', 'history', 'love'], len: 'deep',
+  location: 'The Western Front', date: 'Christmas 1914',
+  hook: 'On Christmas Eve 1914, British soldiers in the trenches heard something they did not expect: the enemy opposite were singing carols.',
+  text: 'On Christmas Eve 1914, British soldiers in the trenches heard something they did not expect: the enemy opposite were singing carols.\n\nA hard frost had set in. Across the line, the Germans had lit lanterns and put small fir trees along their trenches. Messages were shouted across the gap, and in places small groups agreed to meet.\n\nOn Christmas Day, men from both sides climbed out into no-man\u2019s-land. They shook hands and swapped gifts, and cigarettes, chocolate and drink changed hands. Some played impromptu games of football, although accounts of proper matches are disputed. One British regiment\u2019s official history flatly said that no match took place.\n\nIt was not everywhere. Malcolm Brown of the Imperial War Museums estimated that the truce was observed along at least two-thirds of the British-held line, while fighting carried on in other places.\n\nMany officers were unhappy about it, worried that it would weaken fighting spirit. After 1914, the high commands on both sides took steps to prevent anything similar, and nothing like it happened again on that scale.',
+  question: 'If you had been in that trench, would you have climbed out?',
+  sources: [
+    { title: 'The real story of the Christmas Truce', publisher: 'Imperial War Museums', url: 'https://www.iwm.org.uk/history/the-real-story-of-the-christmas-truce' },
+    { title: 'The Story of the World War I Christmas Truce', publisher: 'Smithsonian Magazine', url: 'https://www.smithsonianmag.com/history/the-story-of-the-wwi-christmas-truce-11972213/' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Both sources: carols on Christmas Eve, trees/lanterns, meeting in no-man\'s-land, gifts, football accounts uncertain, not everywhere, officers/commands hostile, not repeated. Two-thirds estimate (Malcolm Brown) from Smithsonian. Rifle Brigade history denial from Smithsonian. Left out because single-source: burying the dead, photographs, scores of specific matches, Graves\' padre-referee story, duration details.'
+},
+{
+  id: 'dyk-0004', topic: 'boston-molasses-flood-1919', title: 'The Day Boston Was Hit by a Wave of Molasses', cats: ['history', 'ridiculous', 'mysteries'], len: 'short',
+  location: 'North End, Boston, USA', date: '15 January 1919',
+  hook: 'On a mild January afternoon in 1919, people in Boston heard a low rumble and a tank holding 2.3 million gallons of molasses burst open.',
+  text: 'On a mild January afternoon in 1919, people in Boston heard a low rumble and a tank holding 2.3 million gallons of molasses burst open.\n\nThe tank stood about fifty feet tall in the North End, beside the harbour, and it had been built only a few years earlier. A great wave of molasses swept down the street at around 35 miles an hour. It knocked an elevated train off its tracks, crushed buildings and pushed a fire station off its foundations.\n\nTwenty-one people were killed and around 150 were injured. Rescuers struggled because the molasses clung to everything. In the end, the clean-up crews found that salt water from the harbour helped break it down.\n\nThe company that owned the tank first blamed anarchists. But a court-appointed auditor ruled in 1925 that the company had been at fault.',
+  question: 'Would you have believed it if someone told you a wave of molasses could be dangerous?',
+  sources: [
+    { title: 'The Great Molasses Flood of 1919', publisher: 'History (A&E Television Networks)', url: 'https://www.history.com/news/the-great-molasses-flood-of-1919' },
+    { title: '100 years ago today: molasses crashes through Boston\u2019s North End', publisher: 'City of Boston', url: 'https://www.boston.gov/ar/news/100-years-ago-today-molasses-crashes-through-bostons-north-end' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: 15 Jan 1919, North End, 2.3m gallons, 50 ft tank, ~35 mph, 21 dead ~150 injured, elevated train, firehouse moved off foundation, salt water used, owners blamed anarchists/sabotage, 1925 auditor found company at fault. Left out (sources differ or single source): exact time (12:40 vs 1pm), owner name (USIA vs Purity Distilling), tank dimensions, wave depth, settlement amount, smell duration.'
+},
+{
+  id: 'dyk-0005', topic: 'london-beer-flood-1814', title: 'The Great London Beer Flood', cats: ['british', 'history', 'ridiculous'], len: 'short',
+  location: 'St Giles, London', date: '17 October 1814',
+  hook: 'In October 1814, a wave of porter burst out of a London brewery and flooded the streets of St Giles.',
+  text: 'In October 1814, a wave of porter burst out of a London brewery and flooded the streets of St Giles.\n\nThe Horse Shoe Brewery, run by Meux and Company, had a huge wooden vat about 22 feet high, holding the equivalent of around a million pints. One afternoon an iron hoop around it slipped. Not long afterwards the vat gave way, setting off a chain reaction that burst more casks.\n\nThe flood tore through the crowded streets nearby, and at least eight people were killed, many of them women and children. Everyone working inside the brewery survived.\n\nAt the hearing, the disaster was ruled an Act of God, so nobody was held responsible. The brewery was spared by getting back the excise duty it had paid on the lost beer, which one account says saved it from bankruptcy.',
+  question: 'Is it fair that nobody was blamed, or should someone have been?',
+  sources: [
+    { title: 'The London Beer Flood', publisher: 'History (A&E Television Networks)', url: 'https://www.history.com/news/london-beer-flood' },
+    { title: 'The London Beer Flood of 1814', publisher: 'Historic UK', url: 'https://historic-uk.com/HistoryUK/HistoryofBritain/The-London-Beer-Flood-of-1814/' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: 17 Oct 1814, Meux Horse Shoe Brewery, St Giles, 22 ft vat, iron hoop slipped, ~1m pints equivalent, chain reaction, at least eight dead, Act of God, excise duty relief. History.com lists nine names while saying eight, so wrote "at least eight". "Saved from bankruptcy" attributed to one account (Historic UK). Left out: clerk Crick note, 700 lb hoop, wave height, named victims, damages figures.'
+},
+{
+  id: 'dyk-0006', topic: 'dancing-plague-1518', title: 'The Town That Could Not Stop Dancing', cats: ['mysteries', 'history', 'psychology'], len: 'deep',
+  location: 'Strasbourg, then part of the Holy Roman Empire', date: 'July 1518',
+  hook: 'In July 1518 a woman stepped into a street in Strasbourg and started to dance, and within weeks dozens of others had joined her.',
+  text: 'In July 1518 a woman stepped into a street in Strasbourg and started to dance, and within weeks dozens of others had joined her.\n\nHer name was Frau Troffea. By most accounts she danced for days without stopping, apparently without music, until she collapsed. Within days more than thirty others had joined her. One chronicle says the number reached about four hundred within a month, while an older poem simply says many hundreds, so the true figure is uncertain.\n\nThe town council turned to the doctors, who decided it was a natural illness caused by overheated blood. Their cure was more dancing. Stages were built, musicians were hired, and the afflicted were encouraged to dance the fever away. It did not work.\n\nSome of the dancers collapsed from exhaustion, and some reportedly died of heart attacks or strokes. The authorities then reversed course, banned most music and dancing, and sent the worst cases to a shrine of Saint Vitus.\n\nNo one knows for certain what caused it. One leading explanation is that terrible hardship, with disease and famine all around, combined with a belief that Saint Vitus could curse people with dancing, and set off a mass stress reaction. The idea that mouldy rye was to blame has been argued against.',
+  question: 'What do you think made people join in?',
+  sources: [
+    { title: 'What Was the Dancing Plague of 1518?', publisher: 'History (A&E Television Networks)', url: 'https://www.history.com/articles/what-was-the-dancing-plague-of-1518' },
+    { title: 'The Dancing Plague of 1518', publisher: 'The Public Domain Review', url: 'https://publicdomainreview.org/essay/the-dancing-plague-of-1518/' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: July 1518 Strasbourg, Frau Troffea, danced for days, dozens joined, up to ~400 (one chronicle) vs "many hundreds" (poem), physicians blamed hot blood, stages + musicians, later ban, Saint Vitus shrine, exhaustion/heart attacks/strokes reported, cause unknown, Waller St Vitus hysteria theory, ergot disputed. Stated uncertainty openly. Left out: 14 July exact date (PDR only), 15 a day dying (PDR only), 30 miles to Saverne.'
+},
+{
+  id: 'dyk-0007', topic: 'yamaguchi-two-bombs-1945', title: 'The Man Who Survived Both Atomic Bombs', cats: ['coincidences', 'war', 'survival'], len: 'deep',
+  location: 'Hiroshima and Nagasaki, Japan', date: '6 and 9 August 1945',
+  hook: 'Tsutomu Yamaguchi was in Hiroshima on 6 August 1945, on what was meant to be his last day of a business trip, and then he went home to Nagasaki.',
+  text: 'Tsutomu Yamaguchi was in Hiroshima on 6 August 1945, on what was meant to be his last day of a business trip, and then he went home to Nagasaki.\n\nHe was a 29-year-old engineer working for Mitsubishi, and he had spent three months in Hiroshima. When the atomic bomb exploded, he was less than two miles from the centre. He was badly hurt, but he survived.\n\nThe next day he made his way through the ruined city with two colleagues, and by 8 August he had reached his hometown of Nagasaki. Seriously ill, he still turned up at work on 9 August. He was telling his bosses what he had seen in Hiroshima when a second atomic bomb went off. Once again he was within about two miles of the blast, and once again he survived.\n\nMany people are thought to have lived through both bombings, but Yamaguchi was the only one officially recognised by the Japanese government. That happened in 2009, and Guinness World Records lists him as the first confirmed person to survive two nuclear attacks.\n\nHe spent much of his later life as a campaigner against nuclear weapons. He died on 4 January 2010, aged 93.',
+  question: 'Do you think he was the luckiest man alive, or the unluckiest?',
+  sources: [
+    { title: 'The Man Who Survived Two Atomic Bombs', publisher: 'History (A&E Television Networks)', url: 'https://www.history.com/articles/the-man-who-survived-two-atomic-bombs' },
+    { title: 'First confirmed person to survive two nuclear attacks', publisher: 'Guinness World Records', url: 'https://www.guinnessworldrecords.com/world-records/first-confirmed-person-to-survive-two-nuclear-attacks' },
+    { title: 'Tsutomu Yamaguchi: The man who survived both atomic bombs', publisher: 'RNZ (from ABC News)', url: 'https://www.rnz.co.nz/news/top/569474/tsutomu-yamaguchi-the-man-who-survived-both-atomic-bombs' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Three sources opened. Agreed: Mitsubishi engineer, three months in Hiroshima, 6 Aug 1945, within ~2 miles/3 km both times, returned to Nagasaki by 8 Aug, reported to work 9 Aug and was describing Hiroshima when the second bomb went off, officially recognised 2009 as only person, died 4 Jan 2010 aged 93 (Guinness + RNZ). "Two miles" for Nagasaki is from Guinness (3 km). Campaigner for disarmament (History + RNZ). Left out: boss disbelief and quotes (RNZ only), exact injuries (sources differ in detail), cause of death, wife and son details.'
+},
+{
+  id: 'dyk-0008', topic: 'microwave-percy-spencer', title: 'The Chocolate Bar That Led to the Microwave', cats: ['inventions', 'everyday'], len: 'short',
+  location: 'Raytheon laboratory, Massachusetts, USA', date: 'mid-1940s',
+  hook: 'In the mid-1940s, an engineer called Percy Spencer was standing near a magnetron when a sweet in his pocket melted.',
+  text: 'In the mid-1940s, an engineer called Percy Spencer was standing near a magnetron when a sweet in his pocket melted.\n\nSpencer worked for Raytheon, and the magnetron was the part that produced microwaves for radar. He had left school young and taught himself most of what he knew. Instead of shrugging off a messy pocket, he started experimenting. He put popcorn kernels near the magnetron, and they sputtered and popped all over the lab.\n\nRaytheon turned the idea into the Radarange, launched in 1947. It was nearly six feet tall, weighed hundreds of pounds, and cost around five thousand dollars. A home version in 1955 cost $1,295 and hardly anyone bought it. It was not until 1967 that a compact countertop model arrived, priced at $495.\n\nThe oven was not the very first use of radio waves for heating. In the 1930s, similar technology had already been used to warm human tissue in medical treatments.',
+  question: 'What would you have done if your lunch had melted in your pocket?',
+  sources: [
+    { title: 'Who Invented the Microwave Oven?', publisher: 'History (A&E Television Networks)', url: 'https://www.history.com/news/microwave-oven-invention' },
+    { title: 'A History of the Microwave Oven', publisher: 'IEEE Spectrum', url: 'https://spectrum.ieee.org/a-history-of-the-microwave-oven' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Sources conflict on year (History says 1945, IEEE says 1946) so "mid-1940s" used. Candy bar vs chocolate bar vs peanut bar differ across sources, so "a sweet". Agreed: Raytheon, magnetron, self-taught, popcorn experiment, Radarange 1947 ~$5,000, nearly 6 ft / ~2 m tall, home model 1955 $1,295, 1967 countertop $495, not the first radio-wave heater (diathermy early 1930s - IEEE). "Left school young" is general (History: fifth grade). Weight stated vaguely as hundreds of pounds (750 lb vs 340 kg both consistent).'
+},
+{
+  id: 'dyk-0009', topic: 'anglo-zanzibar-war-1896', title: 'The War That Was Over Before Breakfast Was Cleared', cats: ['war', 'history', 'british'], len: 'short',
+  location: 'Zanzibar', date: '27 August 1896',
+  hook: 'On the morning of 27 August 1896, British warships opened fire on a palace in Zanzibar, and by most accounts it was all over in under an hour.',
+  text: 'On the morning of 27 August 1896, British warships opened fire on a palace in Zanzibar, and by most accounts it was all over in under an hour.\n\nThe trouble began when the pro-British sultan died suddenly. Khalid bin Barghash declared himself the new ruler. Under the protection arrangements, Britain was supposed to approve any successor, and the British saw this as rebellion. They sent an ultimatum and told him that if he did not do as he was told, they would open fire.\n\nKhalid stayed in the palace. After no reply came, the ships began shelling it.\n\nHistorians usually put the length of the fighting at about 38 to 45 minutes, and nobody can say exactly, because there is nothing official to go by. Either way, this is generally counted as the shortest war in history.',
+  question: 'Does a fight that short really count as a war?',
+  sources: [
+    { title: 'The Anglo-Zanzibar War', publisher: 'History Today', url: 'https://www.historytoday.com/archive/months-past/anglo-zanzibar-war' },
+    { title: 'The World\u2019s Shortest War', publisher: 'Atlas Obscura', url: 'https://www.atlasobscura.com/articles/worlds-shortest-war' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: 27 Aug 1896, sultan died suddenly, Khalid bin Barghash declared himself ruler without British approval, ultimatum, shortest war in history. Atlas Obscura: began 9am after no reply, 38-45 minutes with exact length unknowable; Cave quote paraphrased. History Today: ~38 minutes. Sources disagree on Khalid being nephew vs cousin of the dead sultan, so relationship omitted. Left out: casualties (Atlas Obscura only), defender numbers (History Today only), ship names, Khalid fleeing to the German consulate.'
+},
+{
+  id: 'dyk-0010', topic: 'pig-war-1859', title: 'The Pig That Nearly Started a War', cats: ['war', 'history', 'ridiculous'], len: 'short',
+  location: 'San Juan Island, between Washington Territory and British Columbia', date: 'June 1859',
+  hook: 'On 15 June 1859, an American settler shot a pig in his potato patch, and Britain and the United States very nearly went to war over it.',
+  text: 'On 15 June 1859, an American settler shot a pig in his potato patch, and Britain and the United States very nearly went to war over it.\n\nThe pig belonged to the Hudson\u2019s Bay Company, which ran a sheep farm on San Juan Island. The border between the two countries ran through those islands, and each side believed the island was theirs. The settler, Lyman Cutlar, refused to pay for the pig.\n\nAmerican troops were sent to the island, and the British governor sent warships in response. Soldiers and cannons built up on both sides. Then President Buchanan sent General Winfield Scott to calm things down, and by the end of 1859 the two countries had agreed to share the island under a joint military occupation.\n\nThat arrangement lasted twelve years. In 1872, an arbitration led by Germany\u2019s Kaiser Wilhelm ruled that the islands belonged to the United States. In all that time, the only casualty was the pig.',
+  question: 'Could a small argument between neighbours really have turned into a war?',
+  sources: [
+    { title: 'The Pig War', publisher: 'U.S. National Park Service, San Juan Island National Historical Park', url: 'https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm' },
+    { title: 'The Pig War (Boar War)', publisher: 'Smithsonian Magazine', url: 'https://www.smithsonianmag.com/history/boar-war-75236932/' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: 15 June 1859, Cutlar, Hudson\'s Bay Co pig, American troops landed 27 July, British warships under Governor Douglas, Winfield Scott late Oct 1859, joint occupation approved Nov 1859, 12 years, 1872 Kaiser arbitration for US, only casualty a pig. Left out (sources differ): number of US soldiers (64 vs 66 initial, 461 vs 439 later), British ship details, Baynes/Hornby refusal accounts, the $100 demand (Smithsonian only).'
+},
+{
+  id: 'dyk-0011', topic: 'great-stink-1858', title: 'The Summer London Could Not Breathe', cats: ['british', 'history', 'everyday'], len: 'short',
+  location: 'London', date: 'Summer 1858',
+  hook: 'In the hot summer of 1858, the River Thames smelled so awful that it drove politicians to action.',
+  text: 'In the hot summer of 1858, the River Thames smelled so awful that it drove politicians to action.\n\nFor years, London had poured its waste into the river. Then a heatwave arrived, the river fell low, and the sewage baked on the banks. The stench was so powerful that it became known as the Great Stink.\n\nThe Houses of Parliament sit right beside the Thames, and MPs could not escape it. Curtains were soaked in chloride of lime to try to hold the smell back, and there was even talk of moving Parliament out of Westminster altogether.\n\nAt the time, most people blamed the smell itself, which they called miasma, for spreading diseases like cholera. In fact it was the water. Either way, the stink finally got the money moving. Parliament approved a huge sum, £2.5 million, for a new sewer system designed by the engineer Joseph Bazalgette. It was completed in 1875, and much of it is still in use today.',
+  question: 'Why do you think it took a smell to get anything done?',
+  sources: [
+    { title: 'A very smelly summer in the city', publisher: 'London Museum', url: 'https://londonmuseum.org.uk/collections/london-stories/great-stink-of-1858' },
+    { title: 'The Great Stink: How the Victorians Transformed London to Solve the Problem of Waste', publisher: 'Historic England', url: 'https://historicengland.org.uk/images-books/archive/collections/photographs/the-great-stink' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: hot summer 1858, sewage in Thames, Parliament affected, talk of moving Parliament (Historic England), curtains in chloride of lime (London Museum), miasma belief vs waterborne cholera, Bazalgette, GBP 2.5 million. Completion 1875 + still used from London Museum. Left out: 18-day bill, temperature, mileage/bricks, Disraeli quote.'
+},
+{
+  id: 'dyk-0012', topic: 'pepsi-navy-1989', title: 'Did Pepsi Really Own a Navy?', cats: ['business', 'history', 'ridiculous'], len: 'short',
+  location: 'Soviet Union', date: '1989',
+  hook: 'You may have heard that Pepsi once owned the sixth-largest navy in the world, but the real story is stranger and a lot less warlike.',
+  text: 'You may have heard that Pepsi once owned the sixth-largest navy in the world, but the real story is stranger and a lot less warlike.\n\nIn 1989, PepsiCo struck a deal with the Soviet Union and ended up arranging for 17 submarines, a cruiser, a frigate and a destroyer to change hands.\n\nBut these were not a fighting fleet. The ships were old, obsolete and unseaworthy, and PepsiCo never really took possession of them. It was acting as a middleman, and the vessels went to a Norwegian firm to be broken up for scrap.\n\nA Foreign Policy writer put it plainly: in any real sense, the story is false. Pepsi never commanded a navy. The deal itself did not last long either, because the Soviet Union collapsed in 1991.',
+  question: 'Would you rather be paid in cash or in warships?',
+  sources: [
+    { title: 'How Pepsi Came to Own Soviet Submarines', publisher: 'History (A&E Television Networks)', url: 'https://www.history.com/articles/pepsi-navy-soviet-submarines' },
+    { title: 'The Pepsi Navy', publisher: 'Foreign Policy', url: 'https://foreignpolicy.com/2021/11/27/pepsi-navy-soviet-ussr' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Myth-correcting. Agreed: 1989, 17 submarines + cruiser + frigate + destroyer, PepsiCo middleman, scrapped by a Norwegian firm, never commanded a navy, "in any real sense the story is false" (Musgrave, Foreign Policy; quoted by History). Soviet collapse 1991 ended the deal (History). Left out: ship prices, 3bn 1990 deal, Jane\'s comparison.'
+},
+{
+  id: 'dyk-0013', topic: 'tambora-frankenstein-1815', title: 'The Volcano Behind Frankenstein', cats: ['butterfly', 'history', 'science'], len: 'short',
+  location: 'Sumbawa, Indonesia, and Lake Geneva, Switzerland', date: 'April 1815 to summer 1816',
+  hook: 'One of the most famous horror stories ever written may owe something to a volcano that erupted thousands of miles away.',
+  text: 'One of the most famous horror stories ever written may owe something to a volcano that erupted thousands of miles away.\n\nIn April 1815, Mount Tambora, on the Indonesian island of Sumbawa, erupted with enormous force. It was one of the largest eruptions in recorded history. The gas and ash it threw up blocked enough sunlight to disrupt the climate far from Indonesia.\n\nThe following year, 1816, became known as the Year Without a Summer. Crops failed across Europe, and in New England it was nicknamed Eighteen-hundred-and-Froze-to-Death.\n\nThat summer, Mary Shelley was staying by Lake Geneva with Percy Shelley and Lord Byron. The weather was so wet and cold that the group stayed indoors and amused one another with ghost stories. From that, Mary developed the idea that became Frankenstein.\n\nHistorians are careful to say the weather did not write the book. But it helped to create the gloomy conditions in which it was born.',
+  question: 'Do you think the book would exist without that terrible summer?',
+  sources: [
+    { title: 'Bleak skies at night: the year without a summer and Mary Shelley\u2019s Frankenstein', publisher: 'Oxford University Press (OUPblog)', url: 'https://blog.oup.com/2016/06/frankenstein-tambora-volcano-eruption/' },
+    { title: 'How Tambora Was Felt Around the World', publisher: 'JSTOR Daily', url: 'https://daily.jstor.org/tambora-volcano-felt-around-world' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: April 1815 Tambora, Sumbawa; among the largest in recorded history; climate disruption; 1816 year without a summer; Lake Geneva party; Frankenstein. Crops failed across Europe (OUP); New England freezing and nickname (JSTOR). Ghost stories (OUP). Wording hedged: "may owe something". Left out: death tolls (differ: 12,000+60,000 vs 70,000-100,000), Polidori, ghost-story contest, exact day of eruption (5 vs 10 April), temperature drop.'
+},
+{
+  id: 'dyk-0014', topic: 'onoda-lubang-1974', title: 'The Soldier Who Would Not Believe the War Was Over', cats: ['war', 'history', 'survival'], len: 'deep',
+  location: 'Lubang Island, the Philippines', date: 'December 1944 to March 1974',
+  hook: 'In December 1944, a young Japanese officer called Hiroo Onoda was sent to a small island in the Philippines, and he stayed there for almost thirty years.',
+  text: 'In December 1944, a young Japanese officer called Hiroo Onoda was sent to a small island in the Philippines, and he stayed there for almost thirty years.\n\nHis island was Lubang. He had been trained for guerrilla warfare, and his orders, from his commander, Major Yoshimi Taniguchi, were to keep fighting and never surrender. Onoda took them very seriously.\n\nWhen Japan surrendered in 1945, he did not believe it. Leaflets telling him the war was over were dismissed as fakes, and so were the letters, family photographs and newspapers that reached him later. He and the few men with him believed it was all enemy propaganda.\n\nOne by one his companions left or were killed. The last, Kinshichi Kozuka, died in 1972 in a clash with Philippine police, and Onoda was alone.\n\nIn 1974, a young Japanese adventurer called Norio Suzuki went to Lubang and found him. Onoda was friendly, but he refused to leave. He would only stop fighting on orders from his own commanding officer. So Suzuki went home and tracked down Major Taniguchi. In March 1974, Taniguchi travelled to Lubang and formally relieved Onoda of his duty. Only then did he surrender.\n\nHe received a hero\u2019s welcome back in Japan. Hiroo Onoda died in 2014, aged 91.',
+  question: 'Was Onoda loyal or stubborn?',
+  sources: [
+    { title: 'Hiroo Onoda: The Japanese Soldier Who Refused to Surrender', publisher: 'History Hit', url: 'https://www.historyhit.com/hiroo-onoda-the-japanese-soldier-who-refused-to-surrender/' },
+    { title: 'Hiroo Onoda, 1922\u20132014', publisher: 'The Week', url: 'https://theweek.com/articles/452347/hiroo-onoda-19222014' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: sent to Lubang in WWII, ordered to stay and fight, dismissed leaflets as propaganda, last comrade died 1972, Norio Suzuki 1974, surrendered only when former commander relieved him, hero\'s welcome, died 2014 aged 91 (History Hit; Week gives lifespan 1922-2014). Exact date of surrender (9 vs 10 March in different sources) left as March 1974. Commander named Taniguchi (History Hit; Week says "his former commander"). Avoided "last Japanese soldier to surrender" superlative. Left out: Brazil ranch, hara-kiri dagger, ages (conflicting), the 8,000 crowd, Marcos pardon.'
+},
+{
+  id: 'dyk-0015', topic: 'carrington-event-1859', title: 'The Day the Sun Set the Telegraph on Fire', cats: ['space', 'science', 'history'], len: 'short',
+  location: 'England and around the world', date: 'September 1859',
+  hook: 'On 1 September 1859, an English astronomer called Richard Carrington saw something nobody had ever recorded before, a flash of light on the surface of the Sun.',
+  text: 'On 1 September 1859, an English astronomer called Richard Carrington saw something nobody had ever recorded before, a flash of light on the surface of the Sun.\n\nHe was sketching sunspots when two patches of intense white light appeared, then faded within minutes. Another astronomer, Richard Hodgson, saw it too. It was the first known sighting of a solar flare.\n\nWithin about a day, the effects arrived on Earth. Telegraph systems failed across North America and Europe. Operators were given electric shocks, and some paper caught fire. In Boston, operators disconnected their batteries and found they could still send messages using only the electricity from the sky.\n\nAuroras were seen far from the poles, including as far south as Cuba and Jamaica. The event became known as the Carrington Event, and it is the largest geomagnetic storm on record.',
+  question: 'What would happen if a storm like that hit today?',
+  sources: [
+    { title: 'A Perfect Solar Superstorm: The 1859 Carrington Event', publisher: 'History (A&E Television Networks)', url: 'https://www.history.com/news/a-perfect-solar-superstorm-the-1859-carrington-event' },
+    { title: 'Storms from the Sun: The Emerging Science of Space Weather', publisher: 'U.S. National Academies Press', url: 'https://www.nationalacademies.org/read/10249/chapter/5' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: 1 Sept 1859, Carrington saw bright white light patches, Hodgson also saw it, first known solar flare sighting (National Academies), telegraph disruption across N America/Europe, Boston operators used aurora current only with batteries disconnected, auroras reached Cuba/Jamaica/Caribbean. "Within about a day": National Academies says ~18 hours; History gives a different storm timeline, so kept vague. "Largest on record": History. Left out: shocked operator names (History only), 10 billion atomic bombs claim (uncited), 2008 cost estimate, newspapers-by-aurora claim.'
+},
+{
+  id: 'dyk-0016', topic: 'sarajevo-wrong-turn-1914', title: 'The Wrong Turn in Sarajevo', cats: ['butterfly', 'history', 'war'], len: 'short',
+  location: 'Sarajevo, Bosnia', date: '28 June 1914',
+  hook: 'On 28 June 1914, a driver in Sarajevo took a wrong turn, and the car carrying Archduke Franz Ferdinand stopped almost exactly where an assassin was standing.',
+  text: 'On 28 June 1914, a driver in Sarajevo took a wrong turn, and the car carrying Archduke Franz Ferdinand stopped almost exactly where an assassin was standing.\n\nIt had already been a dramatic morning. A bomb had been thrown at the archduke\u2019s car earlier in the day. It bounced off, exploded, and wounded people in the car behind. The archduke and his wife Sophie were unhurt, and the day\u2019s programme carried on.\n\nBut the plans had changed after the town hall, and nobody had told the driver. He turned into Franz Josef Street, which was not the route he should have taken. When the passengers shouted at him, the car stopped.\n\nIt stopped close to Gavrilo Princip, a 19-year-old who had positioned himself nearby in case the original route was used. He fired two shots at close range, and both the archduke and Sophie died.\n\nA month later, Austria-Hungary declared war on Serbia, and the chain reaction towards the First World War began. The story that Princip had stopped to buy a sandwich is probably a myth.',
+  question: 'Do you think the war would have happened anyway?',
+  sources: [
+    { title: 'How a Wrong Turn Started World War I', publisher: 'History (A&E Television Networks)', url: 'https://history.com/articles/how-a-wrong-turn-started-world-war-i' },
+    { title: 'TWE Remembers: The Assassination of Archduke Franz Ferdinand', publisher: 'Council on Foreign Relations', url: 'https://www.cfr.org/articles/twe-remembers-assassination-archduke-franz-ferdinand' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: 28 June 1914 Sarajevo, earlier bomb attempt on the car that wounded people in the next car, route change not relayed to driver, wrong turn onto Franz Josef Street, car stopped near Princip, two shots at close range, both killed, Austria-Hungary declared war on Serbia 28 July. Sandwich story "probably not true" (History). Sources differ on why the route changed and whether the car stalled or was pushed back, so omitted. Left out: Princip fate, cyanide, quotes, casualty figures.'
+},
+{
+  id: 'dyk-0017', topic: 'apollo-12-lightning-1969', title: 'The Moon Rocket That Was Struck by Lightning Twice', cats: ['space', 'survival', 'science'], len: 'short',
+  location: 'Kennedy Space Center, Florida, USA', date: '14 November 1969',
+  hook: 'Thirty-six seconds after Apollo 12 left the ground in November 1969, lightning hit the rocket, and then it happened again.',
+  text: 'Thirty-six seconds after Apollo 12 left the ground in November 1969, lightning hit the rocket, and then it happened again.\n\nThe Saturn V was carrying three astronauts, Pete Conrad, Dick Gordon and Alan Bean, towards the Moon. The first strike came about 36 seconds into the flight, at around 6,400 feet. The second came about 52 seconds after launch, at around 14,400 feet. Launch controllers lost contact with the rocket\u2019s telemetry, and Conrad later said that the second strike was the one the crew had not even been aware of.\n\nIt looked as if the mission might be over. But the rocket reached Earth orbit, the electrical circuits were checked, and no significant problems were found. The crew carried on to the Moon.\n\nOn 19 November, Conrad and Bean landed in the Ocean of Storms.',
+  question: 'Would you have still wanted to go to the Moon after that?',
+  sources: [
+    { title: 'Repeat Performance: Apollo 12 Achieves Second Moon Landing', publisher: 'NASA', url: 'https://www.nasa.gov/centers-and-facilities/kennedy/repeat-performance-apollo-12-achieves-second-moon-landing/' },
+    { title: '50 Years Ago: NASA\u2019s Apollo 12 Was Struck By Lightning Right After Launch ... Twice!', publisher: 'Space.com', url: 'https://www.space.com/apollo-12-lightning-strike-twice-launch-video.html' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: 14 Nov 1969, Conrad/Gordon/Bean, two strikes ~36 s and ~52 s, mission continued, landed Ocean of Storms 19 Nov. Altitudes 6,400/14,400 ft from Space.com. Telemetry loss, Conrad remark about second strike, no significant problems found from NASA. Left out (single source): SCE reset by John Aaron, nine sensors lost, launch rule change.'
+},
+{
+  id: 'dyk-0018', topic: 'krakatoa-sound-1883', title: 'The Sound Heard Almost 3,000 Miles Away', cats: ['science', 'history', 'mysteries'], len: 'short',
+  location: 'Krakatoa, Indonesia', date: '27 August 1883',
+  hook: 'On 27 August 1883, people on an island in the Indian Ocean heard what sounded like distant heavy guns, nearly 3,000 miles from the volcano that caused it.',
+  text: 'On 27 August 1883, people on an island in the Indian Ocean heard what sounded like distant heavy guns, nearly 3,000 miles from the volcano that caused it.\n\nThat island was Rodrigues, near Mauritius. The volcano was Krakatoa, between Java and Sumatra in what is now Indonesia. It erupted with such violence that the sound travelled across the Indian Ocean. Guinness World Records lists it as the farthest distance from which a volcanic eruption has been heard.\n\nCloser to the volcano, people reported similar sounds. In the Andaman and Nicobar Islands, about 1,300 miles away, they described guns firing. In Western Australia and New Guinea, about 2,000 miles away, people heard what seemed like artillery.\n\nBy the time it reached Rodrigues, the sound was only a distant roar. Nobody had fired any guns at all.',
+  question: 'What would you have thought was making that noise?',
+  sources: [
+    { title: 'Farthest distance from which a volcanic eruption has been heard', publisher: 'Guinness World Records', url: 'https://www.guinnessworldrecords.com/world-records/74129-farthest-distance-from-which-a-volcanic-eruption-has-been-heard' },
+    { title: 'The Loudest Sound Ever Heard', publisher: 'Discover Magazine', url: 'https://www.discovermagazine.com/environment/the-loudest-sound-ever-heard' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: 27 Aug 1883, Rodrigues, "distant roar of heavy guns" description. Distance: Guinness 4,653 km (2,908 miles), Discover ~3,000 miles - written as nearly 3,000 miles. Discover: Andaman/Nicobar ~1,300 mi, W Australia/New Guinea ~2,000 mi. "Farthest distance heard" record from Guinness. Left out: 172 dB (derived), Norham Castle eardrums, circling-the-globe claims, death toll.'
+},
+{
+  id: 'dyk-0019', topic: 'halifax-explosion-1917', title: 'The Explosion That Flattened a City Before the Atomic Age', cats: ['history', 'war', 'survival'], len: 'short',
+  location: 'Halifax, Nova Scotia, Canada', date: '6 December 1917',
+  hook: 'On the morning of 6 December 1917, two ships collided in Halifax harbour, and one of them was carrying a cargo of explosives.',
+  text: 'On the morning of 6 December 1917, two ships collided in Halifax harbour, and one of them was carrying a cargo of explosives.\n\nThe French ship Mont-Blanc was loaded with munitions. The Norwegian ship Imo, on a relief mission, struck it. Fire broke out on board the Mont-Blanc, and her crew, fearing an immediate explosion, abandoned ship. The burning vessel drifted towards a pier for about twenty minutes while a crowd watched.\n\nAt 9.05 a.m., she blew up. The Richmond neighbourhood was destroyed, a tidal wave struck the shore, and fires broke out across the city. About 2,000 people died, and thousands more were injured.\n\nIt was the largest man-made explosion before the atomic bomb. Aid poured in from across Canada and beyond, even though a snowstorm made the rescue harder.',
+  question: 'What would you have done if you had seen the burning ship?',
+  sources: [
+    { title: 'Halifax Explosion National Historic Event', publisher: 'Parks Canada', url: 'https://parks.canada.ca/culture/designation/evenement-event/halifax-explosion' },
+    { title: 'The Halifax Explosion', publisher: 'The Canadian Encyclopedia', url: 'https://thecanadianencyclopedia.ca/en/article/the-halifax-explosion-feature' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: 6 Dec 1917, Mont-Blanc (French, explosives) and Imo (Norwegian relief ship), fire, ~20 min drift toward Pier 6, onlookers, Richmond destroyed, ~2,000 dead (official 1,963 per Canadian Encyclopedia), thousands injured, largest man-made explosion before the atomic bomb, aid from across Canada and beyond. 9:05 and tidal wave and abandoned ship from Parks Canada; snowstorm hampering rescue from Parks Canada. Left out: telegraph operator message, eye injuries legacy, J.C. Meyers anecdote, collision cause details, 25,000 homeless.'
+},
+{
+  id: 'dyk-0020', topic: 'shackleton-endurance-1914', title: 'Shackleton and the Crew Who All Came Home', cats: ['survival', 'history', 'british'], len: 'deep',
+  location: 'Weddell Sea, Elephant Island and South Georgia', date: '1914 to 1916',
+  hook: 'In 1914, Ernest Shackleton set sail to cross Antarctica on foot, and he ended up leading one of the most remarkable survival stories in history.',
+  text: 'In 1914, Ernest Shackleton set sail to cross Antarctica on foot, and he ended up leading one of the most remarkable survival stories in history.\n\nHis ship, Endurance, left in the summer of 1914, just as the First World War began. In January 1915 it became trapped in the ice of the Weddell Sea. For months the ice crushed it, and later that year it was lost.\n\nThe men camped on the ice, then took to three small boats when it broke up, and made it to Elephant Island. The island was hundreds of miles from the nearest inhabited land and no one was going to find them there.\n\nSo Shackleton took five men in the lifeboat James Caird and sailed about 800 miles across the Southern Ocean to South Georgia. It took roughly two weeks in terrible seas. They landed on the island\u2019s far side, so Shackleton, Frank Worsley and Tom Crean crossed it on foot, climbing across mountains and glaciers for 36 hours, to reach a whaling station.\n\nOn 30 August 1916, a Chilean ship finally reached the men left on Elephant Island. Every one of them had survived.',
+  question: 'What do you think made them keep going?',
+  sources: [
+    { title: 'The Stunning Survival Story of Ernest Shackleton and His Endurance Crew', publisher: 'History (A&E Television Networks)', url: 'https://www.history.com/articles/shackleton-endurance-survival' },
+    { title: 'Sir Ernest Shackleton', publisher: 'Royal Museums Greenwich', url: 'https://www.rmg.co.uk/stories/maritime-history/sir-ernest-shackleton' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: sailed 1914 as war began, trapped Jan 1915 (18 vs 19 Jan so month only), crushed and lost later in 1915, Elephant Island, James Caird ~800 miles with five others, landed far side of South Georgia, Shackleton/Worsley/Crean 36-hour crossing, rescue 30 Aug 1916 by Chilean ship, all survived. Voyage length 15 vs 16 days so "roughly two weeks". Crew number 27 vs 28 (stowaway) so omitted. "Far side" of South Georgia from History only (RMG describes the crossing of the unmapped island). Left out: exact sinking date, ice quote, Mrs Chippy.'
+},
+{
+  id: 'dyk-0021', topic: 'phineas-gage-1848', title: 'The Man Who Survived an Iron Bar Through His Head', cats: ['body', 'psychology', 'survival'], len: 'deep',
+  location: 'Cavendish, Vermont, USA', date: '1848',
+  hook: 'In 1848, a railway worker in Vermont was packing explosive into a rock when a three-foot iron bar shot up through his head, and he survived.',
+  text: 'In 1848, a railway worker in Vermont was packing explosive into a rock when a three-foot iron bar shot up through his head, and he survived.\n\nHis name was Phineas Gage. He was working on a new railway line in Cavendish, and the bar he was using to pack the charge was about three feet seven inches long and weighed over thirteen pounds. A spark set off the explosion. The bar went in through his left cheek, behind his eye, and out of the top of his head, destroying much of his left frontal lobe.\n\nHis doctor, John Harlow, later wrote that Gage became fitful, irreverent and grossly profane, which was not like him before. For a long time that was told as the textbook example of brain damage changing personality.\n\nBut the picture is not so simple. One researcher says the changes did not last much longer than two or three years, and a Harvard curator says Gage is now seen as having found a form of independence and social recovery. He died about twelve years after the accident, following epileptic seizures. His skull and the iron bar are kept at the Warren Anatomical Museum in Boston.',
+  question: 'Why do you think this story got exaggerated so much?',
+  sources: [
+    { title: 'Lessons of the brain: The Phineas Gage story', publisher: 'Harvard Gazette', url: 'https://news.harvard.edu/gazette/story/2015/10/lessons-of-the-brain-the-phineas-gage-story' },
+    { title: 'Why Brain Scientists Are Still Obsessed With The Curious Case Of Phineas Gage', publisher: 'NPR', url: 'https://www.npr.org/sections/health-shots/2017/05/21/528966102/why-brain-scientists-are-still-obsessed-with-the-curious-case-of-phineas-gage' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: 1848 Vermont railway, ~3 ft 7 in / 13+ lb bar, survived, Harlow described him as fitful/irreverent/profane, died ~12 years later after epileptic seizures, skull + bar at Warren Anatomical Museum. Path through skull (cheek, behind eye, out of top) and destroyed much of left frontal lobe from NPR. Date given as 1848 only because both opened pages give just the year.'
+},
+{
+  id: 'dyk-0022', topic: 'hedy-lamarr-1942', title: 'The Film Star and the Torpedo Patent', cats: ['inventions', 'screen', 'war'], len: 'short',
+  location: 'Hollywood, USA', date: '1941 to 1942',
+  hook: 'In 1941, a famous Hollywood actress and an avant-garde composer filed a patent for a system to stop enemy forces jamming radio-controlled torpedoes.',
+  text: 'In 1941, a famous Hollywood actress and an avant-garde composer filed a patent for a system to stop enemy forces jamming radio-controlled torpedoes.\n\nThe actress was Hedy Lamarr. The composer was her neighbour, George Antheil. They met in the summer of 1940. Lamarr\u2019s idea was frequency hopping, constantly changing the radio frequency so that it would be very hard to jam. Antheil worked out a way to keep the sender and receiver in step, using a mechanism similar to a piano roll to switch between 88 frequencies.\n\nThe patent was granted in August 1942, under her married name, Hedy Kiesler Markey. The US Navy thought the clockwork mechanism was too bulky, and it was not used in the war.\n\nTo be fair, Lamarr and Antheil were not the first to imagine something like it. Nikola Tesla had alluded to frequency hopping decades earlier. But their patent is still remembered as an early and original version, and the idea later reappeared in electronic systems in the 1950s.',
+  question: 'Why do you think it took so long for people to take her invention seriously?',
+  sources: [
+    { title: 'June 1941: Hedy Lamarr and George Antheil submit patent for radio frequency hopping', publisher: 'American Physical Society (APS News)', url: 'https://www.aps.org/publications/apsnews/201106/physicshistory.cfm' },
+    { title: 'The World War II-Era Actress Who Invented Wi-Fi: Hedy Lamarr', publisher: 'U.S. National Archives (Prologue blog)', url: 'https://prologue.blogs.archives.gov/?p=31675' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: Lamarr + Antheil, torpedoes, frequency hopping, patent 2,292,387, married name Hedy Kiesler Markey, Navy rejected, later electronic use in the 1950s. APS: met summer 1940 as neighbours, filed 10 June 1941 / granted 11 Aug 1942, 88 frequencies, piano-roll style, Navy found it too bulky/unreliable, Tesla alluded 1900/1903, Sylvania 1957. NARA says filed 1942 (conflict with APS 1941) - used APS. Deliberately NOT claiming she invented Wi-Fi (NARA does; APS caveats earlier ideas; Wi-Fi link not verified by an independent source).'
+},
+{
+  id: 'dyk-0023', topic: 'mary-celeste-1872', title: 'The Ship Found Sailing With Nobody on Board', cats: ['mysteries', 'history', 'survival'], len: 'short',
+  location: 'Atlantic Ocean, near the Azores', date: 'December 1872',
+  hook: 'In early December 1872, the crew of a ship called the Dei Gratia spotted another vessel drifting in the Atlantic, and there was nobody on board.',
+  text: 'In early December 1872, the crew of a ship called the Dei Gratia spotted another vessel drifting in the Atlantic, and there was nobody on board.\n\nThe ship was the Mary Celeste. She had left New York in November, bound for Genoa in Italy, carrying around 1,700 barrels of alcohol. On board had been her captain, Benjamin Briggs, his wife Sarah, their two-year-old daughter Sophia, and the crew.\n\nWhen men from the Dei Gratia climbed aboard, they found a ship that was still afloat, with some water below decks. The lifeboat was missing. The last entry in the log was from 25 November, which put her hundreds of miles from where she was found.\n\nAn inquiry at Gibraltar found no evidence of foul play. Over the years, people have suggested mutiny, pirates, even sea monsters, and one theory is that fumes from the alcohol caused a scare. Nobody knows for sure, and the mystery has never been solved.',
+  question: 'Which explanation do you find the most believable?',
+  sources: [
+    { title: 'The mystery of the Mary Celeste', publisher: 'Royal Museums Greenwich', url: 'https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste' },
+    { title: 'What Happened to the Mary Celeste?', publisher: 'History (A&E Television Networks)', url: 'https://www.history.com/articles/what-happened-to-the-mary-celeste' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: left New York 7 Nov 1872 for Genoa, ~1,700 barrels of alcohol, Briggs + Sarah + 2-year-old Sophia, found by Dei Gratia near the Azores with nobody aboard, some water in the hold, lifeboat missing, last log entry 25 Nov, no evidence of foul play, alcohol-fumes theory among others, unsolved (RMG). Sources conflict on crew size (7 vs 8) and the date found (4 vs 5 Dec), so both stated loosely. Left out: sword, pumps, chronometer theory, Cussler wreck claim, Conan Doyle.'
+},
+{
+  id: 'dyk-0024', topic: 'tunguska-1908', title: 'The Explosion Over Siberia That Left No Crater', cats: ['space', 'mysteries', 'science'], len: 'short',
+  location: 'Siberia, Russia', date: '30 June 1908',
+  hook: 'On the morning of 30 June 1908, something exploded over a remote part of Siberia with enough force to flatten trees across hundreds of square kilometres.',
+  text: 'On the morning of 30 June 1908, something exploded over a remote part of Siberia with enough force to flatten trees across hundreds of square kilometres.\n\nIt was an object from space, probably an asteroid, perhaps tens of metres across. It did not hit the ground. Instead, it blew up in the atmosphere several miles up in what scientists call an airburst. That is why the Tunguska event left no crater.\n\nWitnesses described a bright light crossing the sky, then a flash and a sound like artillery fire. The blast toppled and scorched huge numbers of trees in a radial pattern.\n\nIt was a very remote area, and the first scientific expedition, led by Leonid Kulik, did not get there until 1927, almost twenty years later. Researchers are still debating some of the details today, including exactly what the object was.',
+  question: 'What would it have been like to be standing nearby?',
+  sources: [
+    { title: 'A Cosmic Explosion Over Siberia', publisher: 'NASA Earth Observatory', url: 'https://earthobservatory.nasa.gov/images/154488/a-cosmic-explosion-over-siberia?size=large' },
+    { title: 'The Tunguska explosion rocked Siberia', publisher: 'EarthSky', url: 'https://earthsky.org/space/what-is-the-tunguska-explosion/?rand=772280' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: 30 June 1908, Siberia, airburst several miles up, object tens of metres (NASA 50-100 m, EarthSky 50-80 m), trees flattened over a very wide area, Kulik, no crater. Witness descriptions (bright light, artillery-like sound) from EarthSky. First expedition 1927 from EarthSky; NASA says Kulik expeditions in 1920s and 1930s. Debate about the object from NASA ("ongoing study and debate"). Left out: reindeer, 4 megatons, Hiroshima comparison, Lake Cheko.'
+},
+{
+  id: 'dyk-0025', topic: 'futility-titan-1898', title: 'The Novel That Seemed to Predict the Titanic', cats: ['coincidences', 'history', 'mysteries'], len: 'short',
+  location: 'North Atlantic', date: '1898 and April 1912',
+  hook: 'In 1898, fourteen years before the Titanic sank, an American writer published a novella about a huge unsinkable liner called the Titan that hits an iceberg in the North Atlantic.',
+  text: 'In 1898, fourteen years before the Titanic sank, an American writer published a novella about a huge unsinkable liner called the Titan that hits an iceberg in the North Atlantic.\n\nThe book was called Futility, by Morgan Robertson. His fictional ship was the largest afloat, carried only as many lifeboats as the rules demanded, and sank with the loss of nearly all of the roughly 3,000 people aboard. Like the Titanic, the Titan set off in April and met disaster around midnight.\n\nThere were differences, of course. Around 705 people were rescued from the Titanic, while in the novel only 13 survived.\n\nSo was it a prediction? Probably not. Robertson was a veteran sailor, and it is likely that he was simply well informed. Icebergs were a known danger, and big liners were racing to be bigger. Lifeboat rules were based on weight, so many large ships carried too few boats.\n\nThe story was reprinted in 1912 as The Wreck of the Titan, and more people read it than ever before.',
+  question: 'Is it a coincidence, or just a writer who understood ships?',
+  sources: [
+    { title: 'Futility: how a novel foreshadowed the sinking of the Titanic', publisher: 'Royal Museums Greenwich', url: 'https://www.rmg.co.uk/stories/maritime-history/library-archive/futility-how-novel-foreshadowed-sinking-titanic' },
+    { title: 'The Novel That (Seemingly) Predicted the Titanic Disaster', publisher: 'Mental Floss', url: 'https://www.mentalfloss.com/history/titanic/novel-predicted-titanic-disaster' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: 1898 novella by Morgan Robertson, Titan largest afloat, minimum lifeboats, iceberg, ~3,000 aboard, Robertson was a veteran sailor and likely well informed, 1912 reprint. Mental Floss: 14 years before, April, around midnight, 705 vs 13 survivors, lifeboat rules based on weight, "likely well informed". RMG: nearly all of 3,000 died, reprint circulated more widely. Left out: ship lengths and speeds, triple screw, edits to the text after 1912 (neither page confirms), polar bear.'
+},
+{
+  id: 'dyk-0026', topic: 'curie-notebooks-radioactive', title: 'The Notebooks You Need a Waiver to Read', cats: ['science', 'history', 'body'], len: 'short',
+  location: 'Paris, France', date: 'Still today',
+  hook: 'More than a hundred years after she wrote them, Marie Curie\u2019s notebooks are still radioactive.',
+  text: 'More than a hundred years after she wrote them, Marie Curie\u2019s notebooks are still radioactive.\n\nThey are kept at France\u2019s national library, the Bibliothèque nationale de France, and anyone who wants to read them has to follow a strict protocol. One report says they are stored in lead-lined boxes, and that visitors must wear protective clothing and sign a waiver.\n\nThe reason is simple. Curie worked with highly radioactive materials by hand, and she carried small bottles of radium and polonium around in her coat pocket and desk drawer. The powder spread onto her papers, and some of it is still active. Radium-226 has a half-life of about 1,600 years.\n\nBut the library offers some reassurance. It says the notebooks on display add no radioactivity beyond natural background levels. Ten minutes in front of them would give a visitor a dose around 5,000 times smaller than a normal day\u2019s natural background radiation.',
+  question: 'Would you sign the waiver to read them?',
+  sources: [
+    { title: 'Les cahiers de Marie Curie conserv\u00e9s \u00e0 la BnF sont-ils radioactifs ?', publisher: 'Bibliothèque nationale de France', url: 'https://www.bnf.fr/fr/les-cahiers-de-marie-curie-conserves-la-bnf-sont-ils-radioactifs' },
+    { title: 'Marie Curie: Why her papers are still radioactive', publisher: 'The Christian Science Monitor', url: 'https://www.csmonitor.com/Innovation/Horizons/2011/1107/Marie-Curie-Why-her-papers-are-still-radioactive' }
+  ],
+  verified: '2026-12-27', status: 'verified',
+  notes: 'Agreed: notebooks still contaminated/active over a century later, strict access, Paris library. CSM: lead-lined boxes, protective clothing, waiver; Curie carried polonium/radium bottles in pocket and desk drawer; radium-226 half-life 1,601 years. BnF: traces of contamination still active; display notebooks add no radioactivity beyond natural; 10 minutes = ~2 nanosieverts, ~5,000 times less than a day\'s natural background. BnF does not mention lead-lined boxes so written as "one report says". BnF is in French; read via fetch summary. Left out: coffin claims, radium named as specific contaminant by BnF (not stated), 2026 review.'
+},
+{
+  "id": "dyk-0027",
+  "topic": "computer-bug-moth-1947",
+  "title": "The Moth That Did Not Invent the Word \"Bug\"",
+  "cats": [
+    "words",
+    "inventions",
+    "history",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Harvard University, USA",
+  "date": "1947",
+  "hook": "The first computer bug really was a bug, but the word was already much older than the computer.",
+  "text": "The first computer bug really was a bug, but the word was already much older than the computer.\n\nIn 1947, engineers working on the Mark II computer at Harvard University found a moth stuck in one of its components. They taped it into the logbook and labelled it \"first actual case of bug being found.\"\n\nThat joke only works because engineers had been calling small faults in machines \"bugs\" for over a century. Thomas Edison was using the word for problems in electrical circuits in the 1870s.\n\nThe moth is often tied to Grace Hopper, the programmer and later Navy rear admiral who worked on the Mark II. But the Smithsonian says the logbook probably was not hers. She and her team simply helped to make \"computer bug\" and \"debug\" famous. The logbook, moth and all, now belongs to the Smithsonian.",
+  "question": "Why do you think the moth story stuck, when the real history of the word is so much older?",
+  "sources": [
+    {
+      "title": "Log Book With Computer Bug",
+      "publisher": "Smithsonian Institution (National Museum of American History)",
+      "url": "https://www.si.edu/object/log-book-computer-bug:nmah_334663"
+    },
+    {
+      "title": "The Bug in the Computer Bug Story",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/the-bug-in-the-computer-bug-story"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1947, Harvard Mark II, moth in component, taped in logbook with \"first actual case of bug being found\", Hopper among Mark II team, logbook probably not Hopper's, \"bug\" for faults predates it (Edison 1870s: Smithsonian; 1878 letter: JSTOR), logbook at Smithsonian NMAH. Left out: exact date 9 Sept, Relay 70 Panel F (JSTOR only), OED 1889, \"debug\" 1945 (JSTOR only)."
+},
+{
+  "id": "dyk-0028",
+  "topic": "laika-sputnik-2-1957",
+  "title": "Laika, the First Animal to Orbit the Earth",
+  "cats": [
+    "space",
+    "animals",
+    "history"
+  ],
+  "len": "short",
+  "location": "Earth orbit",
+  "date": "3 November 1957",
+  "hook": "On 3 November 1957, a dog called Laika became the first animal to orbit the Earth.",
+  "text": "On 3 November 1957, a dog called Laika became the first animal to orbit the Earth.\n\nShe flew aboard Sputnik 2, launched by the Soviet Union less than a month after the very first satellite. It was prepared in a great hurry, and nobody had designed a way to bring her home. It was always going to be a one-way trip.\n\nSupplies had been prepared for about a week. But the Science Museum says she overheated and died only a few hours after launch, and NASA also says she likely survived just a few hours. Sputnik 2 itself burned up on re-entry in April 1958.\n\nLaika was not the first animal in space, because dogs had flown shorter suborbital flights in 1951. But what scientists learned paved the way for Belka and Strelka, who orbited 18 times in 1960 and came back safely.",
+  "question": "Do you think the animals that flew first should be remembered more?",
+  "sources": [
+    {
+      "title": "60 Years Ago: The First Animal in Orbit",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/60-years-ago-the-first-animal-in-orbit/"
+    },
+    {
+      "title": "Dogs in space",
+      "publisher": "Science Museum Group",
+      "url": "https://blog.sciencemuseum.org.uk/dogs-in-space/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 3 Nov 1957, Sputnik 2, under/about a month after Sputnik 1, first animal to orbit, no recovery possible, died within a few hours (NASA \"likely\"; Science Museum \"overheated and died only a few hours after launch\"). NASA: reentry 14 April 1958 (said \"April 1958\"). Science Museum: reserve supplies about a week, Tsygan and Dezik suborbital 1951, Belka and Strelka 18 orbits 1960 returned. Left out: \"stray from Moscow\", weight, other claims (not opened in two sources); NASA does not state cause of death."
+},
+{
+  "id": "dyk-0029",
+  "topic": "wright-brothers-coin-toss-1903",
+  "title": "The Coin Toss at Kitty Hawk",
+  "cats": [
+    "inventions",
+    "history",
+    "butterfly"
+  ],
+  "len": "short",
+  "location": "Kitty Hawk, North Carolina, USA",
+  "date": "14 and 17 December 1903",
+  "hook": "The first powered flight might have been Wilbur Wright's, if only he had won a coin toss and then not crashed.",
+  "text": "The first powered flight might have been Wilbur Wright's, if only he had won a coin toss and then not crashed.\n\nIn December 1903, the Wright brothers were ready to try their Flyer at Kitty Hawk, and they tossed a coin to decide who went first. Wilbur won. On 14 December he took off, but he over-controlled the elevator, the Flyer climbed too steeply, stalled, and dived into the sand.\n\nIt needed repairs, and the next attempt came on 17 December. This time it was Orville's turn. Into a 27 mile an hour wind, he flew about 120 feet, and that counts as the first powered, controlled flight.\n\nThey made four flights that day, taking turns. The longest was Wilbur's, at 852 feet in 59 seconds.",
+  "question": "Would you rather be remembered as the first, or as the best?",
+  "sources": [
+    {
+      "title": "1903 - The First Flight",
+      "publisher": "National Park Service (Wright Brothers National Memorial)",
+      "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm"
+    },
+    {
+      "title": "The Original",
+      "publisher": "Smithsonian Magazine (Air & Space)",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/the-original-3804427/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: coin toss, Wilbur won, 14 Dec attempt failed (oversteered elevator, stalled, dived into sand), 17 Dec Orville first, 27 mph wind, ~120 ft, four flights taking turns, longest Wilbur 852 ft in 59 s. Left out: 12 seconds (Smithsonian only), exact start times (NPS 10:35 vs Smithsonian ~10:30), \"never flew again\" (Smithsonian only), \"first flight ever\" wording kept to \"first powered, controlled flight\" per Smithsonian."
+},
+{
+  "id": "dyk-0030",
+  "topic": "alexander-selkirk-1704",
+  "title": "The Real Robinson Crusoe? Not Quite",
+  "cats": [
+    "survival",
+    "legends",
+    "history"
+  ],
+  "len": "short",
+  "location": "Juan Fernández Islands, Chile",
+  "date": "1704 to 1709",
+  "hook": "Alexander Selkirk is often called the real Robinson Crusoe, but his story was different in some surprising ways.",
+  "text": "Alexander Selkirk is often called the real Robinson Crusoe, but his story was different in some surprising ways.\n\nSelkirk was a Scottish sailor on a privateering voyage. In 1704 he argued with his captain, Thomas Stradling, because he believed their ship, the Cinque Ports, was in poor condition. He refused to sail on, and he was left on an island in the Juan Fernández group, off the coast of Chile.\n\nHe was alone there for more than four years, until the English privateer Woodes Rogers rescued him in February 1709.\n\nDaniel Defoe's novel appeared in 1719, and the island is now called Robinson Crusoe Island. But Crusoe was shipwrecked, while Selkirk chose to stay. Scholars say Selkirk was not the main source for the book, and that Crusoe is a mix of many survival stories.",
+  "question": "Would you have stayed on the ship, or stayed on the island?",
+  "sources": [
+    {
+      "title": "Debunking the Myth of the ‘Real’ Robinson Crusoe",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/news/2016/09/robinson-crusoe-alexander-selkirk-history/"
+    },
+    {
+      "title": "Alexander Selkirk: The Inspiration For Robinson Crusoe",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Alexander_Selkirk/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Scottish, 1704 dispute with captain over ship condition (Cinque Ports; Stradling named by WHE), left on island in Juan Fernandez group off Chile, rescued Feb 1709 (WHE; NatGeo mentions rescue ship with Dampier), more than four years (WHE 4y4m; NatGeo ~4.5y), island renamed Robinson Crusoe Island (WHE \"now called\"; NatGeo 1960s). NatGeo: shipwreck vs chose, scholars say not main source, Crusoe a compound. WHE: Defoe 1719. Hedged \"often called\", \"scholars say\". Left out: survival details (goatskins, cats - WHE only), voluntary vs left reason conflict (WHE), uninhabited (NatGeo only), Alejandro Selkirk island, afterlife."
+},
+{
+  "id": "dyk-0031",
+  "topic": "sealand-micronation-1967",
+  "title": "The Country on a Wartime Sea Fort",
+  "cats": [
+    "british",
+    "ridiculous",
+    "history"
+  ],
+  "len": "short",
+  "location": "North Sea, off Suffolk, England",
+  "date": "1967",
+  "hook": "Off the coast of Suffolk, a family has claimed a rusty wartime fort as an independent country since 1967.",
+  "text": "Off the coast of Suffolk, a family has claimed a rusty wartime fort as an independent country since 1967.\n\nThe fort is called Roughs Tower. Britain built it in the Second World War as an anti-aircraft defence. On 2 September 1967, a former army major named Roy Bates, who had run a pirate radio station, declared it the Principality of Sealand. He became Prince Roy, and his wife Joan became a princess.\n\nIn 1978, a group of businessmen and lawyers from Germany and the Netherlands landed by helicopter and seized the fort, holding Bates's son Michael for several days. The family took it back.\n\nNo government recognises Sealand, and the UK Foreign Office has said it \"cannot constitute a separate independent state.\" Even so, Prince Michael is the current ruler, and it has one permanent resident.",
+  "question": "If you could claim your own tiny country, what would you call it?",
+  "sources": [
+    {
+      "title": "Sealand, world's smallest state, has 1 permanent resident and its own royal family",
+      "publisher": "CBS News (60 Minutes)",
+      "url": "https://www.cbsnews.com/news/sealand-royal-family-history-60-minutes"
+    },
+    {
+      "title": "World's smallest nation Sealand grapples with princess's death",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/news/world/world-s-smallest-nation-sealand-grapples-princess-death-n540621"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: WWII sea fort (HM Fort Roughs / Roughs Tower), 2 Sept 1967 Roy Bates declared it, Joan princess, pirate radio origin (CBS Radio Essex; NBC took fort from rival broadcaster), 1978 helicopter seizure by German/Dutch group, Michael held (CBS 3 days vs NBC 4 days: wrote \"several days\"), family retook it, no recognition, Michael current ruler. NBC: built 1943 (not stated), UK Foreign Office quote. CBS: one permanent resident. Hedged: \"claimed\", most history from family accounts. Left out: courts, passports, 1987 waters, sale listing, \"defence\" detail beyond anti-aircraft."
+},
+{
+  "id": "dyk-0032",
+  "topic": "cottingley-fairies-1917",
+  "title": "The Fairies That Fooled Sherlock Holmes's Creator",
+  "cats": [
+    "british",
+    "mysteries",
+    "legends",
+    "history"
+  ],
+  "len": "short",
+  "location": "Cottingley, West Yorkshire, England",
+  "date": "1917 to 1983",
+  "hook": "In 1917, two cousins in Yorkshire took photographs of fairies, and the creator of Sherlock Holmes believed them.",
+  "text": "In 1917, two cousins in Yorkshire took photographs of fairies, and the creator of Sherlock Holmes believed them.\n\nIn July that year, Elsie Wright borrowed her father's camera and photographed her cousin Frances Griffiths with dancing fairies beside Cottingley Beck. In 1920, the photographs reached Sir Arthur Conan Doyle, who called them \"epoch-making.\" He published two in The Strand Magazine that Christmas, calling the girls \"Alice\" and \"Iris\" to protect their privacy.\n\nThe fairies were cardboard cut-outs, held up with hatpins. Elsie finally confessed in a letter in 1983, more than sixty years later. In an interview two years after that, she said they had been too embarrassed to admit it: \"Two village kids and a brilliant man like Conan Doyle — well, we could only keep quiet.\"\n\nFrances, however, insisted until her death in 1986 that one of the photographs was genuine.",
+  "question": "Would you have kept the secret as long as they did?",
+  "sources": [
+    {
+      "title": "Fooled by fairies",
+      "publisher": "University of Leeds Library",
+      "url": "https://library.leeds.ac.uk/news/article/132/fooled-by-fairies"
+    },
+    {
+      "title": "Cottingley Fairies",
+      "publisher": "Science Museum Group",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co469868/cottingley-fairies"
+    },
+    {
+      "title": "The Cottingley Fairies Hoax",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/articles/cottingley-fairies-altered-photos-hoax"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: July 1917, Elsie photographed Frances with fairies by Cottingley Beck, father's camera (Leeds, SciMuseum), Doyle 1920 \"epoch-making\", Strand Christmas 1920, pseudonyms Alice and Iris (Leeds, History), cut-outs and hatpins (History), 1983 letter of confession (Leeds, History), Elsie 1985 quote (Leeds), Frances insisted one photo genuine until 1986 (History). Science Museum: more than 60 years later. Left out: ages, which photograph, Midg camera, Doyle book 1922."
+},
+{
+  "id": "dyk-0033",
+  "topic": "piltdown-man-hoax-1912",
+  "title": "The Missing Link That Fooled Scientists for 41 Years",
+  "cats": [
+    "british",
+    "science",
+    "crime",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Piltdown, Sussex, England",
+  "date": "1912 to 1953",
+  "hook": "In 1912, an amateur archaeologist in Sussex announced the \"missing link\" between apes and humans, and it turned out to be a fake.",
+  "text": "In 1912, an amateur archaeologist in Sussex announced the \"missing link\" between apes and humans, and it turned out to be a fake.\n\nCharles Dawson told Arthur Smith Woodward of the Natural History Museum about a skull he had found near Piltdown. By December, Woodward was presenting it to the Geological Society as a new early human, which they named Piltdown Man.\n\nIt was a forgery. The skull pieces were human, but the jaw came from an orangutan, and the bones had been stained with iron to look ancient. Fluorine tests in the 1940s helped show the remains were far too young, and in 1953 scientists declared it a hoax. It had fooled people for about 41 years.\n\nThe hunt for the forger goes on. Dawson, who died in 1916, is the prime suspect, but nobody has proved it beyond all doubt.",
+  "question": "Why do you think so many experts wanted to believe it?",
+  "sources": [
+    {
+      "title": "Piltdown Man hoax: How fake fossils fooled the world",
+      "publisher": "Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/piltdown-man-hoax.html"
+    },
+    {
+      "title": "Piltdown Man, Paleoanthropology’s April Fool",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/legacy_blog/piltdown-man-paleoanthropologys-april-fools/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1912 Dawson (amateur archaeologist) contacted Woodward, human skull + orangutan jaw, stained with iron, exposed 1953, Dawson prime suspect but not proven. NHM: announced 18 Dec 1912 to Geological Society, name Eoanthropus dawsoni (not used), 41 years, fluorine tests 1949. Smithsonian: fluorine test 1947 (conflict: wrote \"in the 1940s\"), skull medieval-era; NHM \"possibly medieval\" (omitted), Dawson died 1916 (Smithsonian). Left out: 2016 DNA/CT, suspects list, cricket bat, Doyle, doubts from 1913."
+},
+{
+  "id": "dyk-0034",
+  "topic": "mount-everest-naming-1865",
+  "title": "The Mountain Named After a Man Who Did Not Want It",
+  "cats": [
+    "words",
+    "history",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Himalayas, Nepal and Tibet",
+  "date": "1852 to 1865",
+  "hook": "The world's highest mountain is named after a man who asked for it not to be.",
+  "text": "The world's highest mountain is named after a man who asked for it not to be.\n\nBefore it was Mount Everest, British surveyors in India knew it as Peak XV. Andrew Waugh, who was then the Surveyor General of India, proposed naming it after his predecessor, Sir George Everest.\n\nEverest objected. He preferred local names, and he argued that people in India would struggle to pronounce his own. Waugh said the local names were unknown or unconfirmed, partly because Nepal and Tibet were closed to foreigners. Yet the Tibetan name, Chomolungma, which means \"Goddess Mother of the World\", was already out there.\n\nIn 1865, the Royal Geographical Society went ahead anyway and chose \"Mount Everest.\" George Everest died the following year.",
+  "question": "What would you have called the mountain?",
+  "sources": [
+    {
+      "title": "Who Is Mount Everest Named After?",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/articles/who-is-mount-everest-named-after"
+    },
+    {
+      "title": "Naming Mount Everest",
+      "publisher": "Montana State University (Everest project)",
+      "url": "https://montana.edu/everest/facts/naming.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Peak XV, Waugh proposed naming for predecessor Everest, Everest objected preferring local names, Tibet/Nepal closed to foreigners (History: Nepal barred survey team; Montana: Tibet and Nepal closed), Chomolungma = Goddess Mother of the World, RGS decided 1865. History: Everest died 1 Dec 1866 (wrote \"the following year\"). Montana: Waugh claimed local names unknown. Wording \"was already out there\" - Montana says Hedin later found it on 1733 D'Anville map. Left out: Sikdar, height, Sagarmatha, whether Everest saw it, pronunciation argument source (History only; used \"argued\" per History)."
+},
+{
+  "id": "dyk-0035",
+  "topic": "voyager-golden-record-1977",
+  "title": "The Message in a Bottle Flying Past the Stars",
+  "cats": [
+    "space",
+    "music",
+    "cultures",
+    "history"
+  ],
+  "len": "short",
+  "location": "Interstellar space",
+  "date": "1977",
+  "hook": "Two spacecraft launched in 1977 are carrying a gold-plated record, with greetings in 55 languages, out into interstellar space.",
+  "text": "Two spacecraft launched in 1977 are carrying a gold-plated record, with greetings in 55 languages, out into interstellar space.\n\nThe Voyager Golden Record was put together by a committee led by the astronomer Carl Sagan. They had only about six months to choose what would represent Earth.\n\nThere are more than a hundred pictures, music, and sounds of Earth, including a kiss. The greetings were left to the speakers of each language. The Amoy greeting from eastern China says, \"Friends of space, how are you all? Have you eaten yet?\" The Burmese one simply asks whether you are well. And the English one, spoken by a child, says, \"Hello from the children of planet Earth.\"\n\nNASA's own write-up points out that with so many languages, the record may be meant for people on Earth as much as for any aliens.",
+  "question": "What song or sound would you have put on the record?",
+  "sources": [
+    {
+      "title": "Howdy, Strangers: Voyager’s Golden Record",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/missions/voyager-program/howdy-strangers/"
+    },
+    {
+      "title": "What Is on Voyager’s Golden Record?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/what-is-on-voyagers-golden-record-73063839/?page=1"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1977 launch, two Voyagers, Sagan-led committee (Smithsonian: astronomers Sagan and Drake among curators), 55 languages, Amoy greeting (NASA quote), Burmese asks if well (Smithsonian), English greeting by a child (NASA quote; Smithsonian: six-year-old Nick Sagan), a kiss among sounds (NASA; Smithsonian explains it). NASA: ~six months, gold-plated discs, Amoy spoken in eastern China, caveat that many languages suggest it is for Earthlings as much as aliens. Pictures: NASA 116 vs Smithsonian 115 (wrote more than a hundred). Left out: Sagan quote about spacefaring civilisations (seen only in an unopened search snippet), whale song, Druyan brain waves, music list."
+},
+{
+  "id": "dyk-0036",
+  "topic": "emperor-norton-1859",
+  "title": "The Emperor of the United States Whom Nobody Obeyed",
+  "cats": [
+    "rulers",
+    "ridiculous",
+    "history"
+  ],
+  "len": "short",
+  "location": "San Francisco, USA",
+  "date": "1859 to 1880",
+  "hook": "On 17 September 1859, a bankrupt San Francisco businessman had a notice printed in a newspaper declaring himself Emperor of the United States.",
+  "text": "On 17 September 1859, a bankrupt San Francisco businessman had a notice printed in a newspaper declaring himself Emperor of the United States.\n\nHe was Joshua Norton, born in London and raised in South Africa, who had arrived in San Francisco in 1849 and lost his fortune in a failed gamble on rice. He later added \"Protector of Mexico\" to his title.\n\nNobody had to obey him, and nobody did. Among his decrees was an order to abolish Congress, which Congress ignored. Yet the city took him to its heart. When he was arrested for vagrancy, the public outcry was so great that he was freed, and the police saluted him afterwards.\n\nHe collapsed in the street and died on 8 January 1880. Businessmen paid for his funeral, and about 10,000 people attended.",
+  "question": "Would you have bowed to him?",
+  "sources": [
+    {
+      "title": "America’s Emperor, San Francisco’s Treasure: Who Was Emperor Norton?",
+      "publisher": "KQED",
+      "url": "https://kqed.org/news/11652705/americas-emperor-san-franciscos-treasure-who-was-emperor-norton"
+    },
+    {
+      "title": "Norton, Emperor of the United States",
+      "publisher": "Big Think",
+      "url": "https://bigthink.com/the-present/norton-emperor-of-united-states/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: proclamation 1859 (KQED: 17 Sept 1859 in San Francisco Evening Bulletin), born London raised South Africa, arrived SF 1849, rice gamble ruined him, Protector of Mexico (KQED 1861), collapsed and died 1880 (KQED 8 Jan), ~10,000 at funeral, businessmen/friends paid. Big Think: vagrancy arrest, public outcry, freed, police saluted; decrees including abolishing Congress not respected. Hedged: did not state madness (both note uncertain). Left out: $40,000 inheritance, imperial bonds, dogs, Bay Bridge."
+},
+{
+  "id": "dyk-0037",
+  "topic": "fleming-penicillin-1928",
+  "title": "The Holiday That Gave Us Penicillin",
+  "cats": [
+    "inventions",
+    "science",
+    "body",
+    "british"
+  ],
+  "len": "short",
+  "location": "St Mary's Hospital, London, England",
+  "date": "September 1928",
+  "hook": "In September 1928, a scientist came back from his holiday to find mould growing on a dish of bacteria, and it changed medicine.",
+  "text": "In September 1928, a scientist came back from his holiday to find mould growing on a dish of bacteria, and it changed medicine.\n\nThe scientist was Alexander Fleming, working at St Mary's Hospital in London. A dish of Staphylococcus had been left out while he was away, and a mould had got into it. Around the mould, the bacteria had been killed. It turned out to be a Penicillium mould, and Fleming named the substance it made \"penicillin.\"\n\nAccounts of exactly how the dish was left differ, and historians still argue over the details. What is clear is that Fleming could not extract and purify the substance, so it was not yet usable as a medicine.\n\nThat job fell to a team at Oxford led by Howard Florey, with Ernst Chain, who took up penicillin after reading Fleming's paper. In 1945, the three shared the Nobel Prize in medicine. Florey himself said there was \"a terrible lot of luck in this sort of thing.\"",
+  "question": "Would you have noticed the mould, or just thrown the dish away?",
+  "sources": [
+    {
+      "title": "Penicillin",
+      "publisher": "National Museum of Australia",
+      "url": "https://nma.gov.au/defining-moments/resources/penicillin"
+    },
+    {
+      "title": "Alexander Fleming",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/historical-profile/alexander-fleming"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1928 (NMA: September), St Mary's Hospital London, holiday, contaminated dish of Staphylococcus, Penicillium notatum, named penicillin, could not isolate, Florey/Chain developed, Nobel 1945. Conflict: NMA says dishes soaking in detergent with one uncovered; SHI says left on bench instead of incubator; SHI says accounts differ -> wrote \"left out\" and hedged. NMA: Chain read the article; Florey quote 1967. Left out: 1938 vs 1940 dates, Peoria rockmelon, bedpans, Fleming's journal date."
+},
+{
+  "id": "dyk-0038",
+  "topic": "great-fire-london-1666",
+  "title": "The Great Fire That Left So Few Recorded Deaths",
+  "cats": [
+    "british",
+    "history",
+    "survival"
+  ],
+  "len": "short",
+  "location": "City of London, England",
+  "date": "2 to 6 September 1666",
+  "hook": "The Great Fire of London destroyed more than 13,000 houses, yet only a handful of deaths were ever recorded.",
+  "text": "The Great Fire of London destroyed more than 13,000 houses, yet only a handful of deaths were ever recorded.\n\nIt began in the early hours of Sunday 2 September 1666, at a bakery on Pudding Lane belonging to a baker called Thomas Farriner. The exact cause is not known. Over the next few days it destroyed 87 churches, the old St Paul's Cathedral, and left as many as 100,000 people homeless.\n\nThe number of known deaths is tiny. The London Museum says fewer than ten are recorded, and the Royal Museums Greenwich says only six are known. The two sources explain it differently. The London Museum thinks most people had time to escape, while Royal Museums Greenwich says many deaths were likely never recorded.\n\nSo the real number may never be known.",
+  "question": "Which do you think is more likely, that nearly everyone escaped, or that many deaths went unrecorded?",
+  "sources": [
+    {
+      "title": "The Great Fire of London",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/great-fire-of-london/"
+    },
+    {
+      "title": "The Great Fire of London",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/royal-history/great-fire-london"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: began Sunday 2 Sept 1666 at Pudding Lane bakery (Thomas Farriner / Farynor spelling), 87 churches, old St Paul's destroyed (LM; RMG lists churches), ~100,000 homeless (LM \"around\", RMG \"as many as\"), houses 13,200 (LM) vs \"more than 13,000\" (RMG) -> wrote \"more than 13,000\". Deaths: LM fewer than 10 recorded, RMG six known, many likely unrecorded; LM says most had time to escape. Cause unknown (LM). Conflict: duration 4 vs 5 days on both pages -> left out. Left out: Pepys, rebuilding, Hubert, Monument, king's baker (RMG only). Wording hedged."
+},
+{
+  "id": "dyk-0039",
+  "topic": "venus-day-longer-than-year",
+  "title": "The Planet Where a Day Is Longer Than a Year",
+  "cats": [
+    "space",
+    "science"
+  ],
+  "len": "short",
+  "location": "Venus",
+  "date": "Present day",
+  "hook": "On Venus, one spin on its axis takes longer than a whole trip around the Sun.",
+  "text": "On Venus, one spin on its axis takes longer than a whole trip around the Sun.\n\nVenus turns incredibly slowly. A single rotation takes about 243 Earth days, but the planet circles the Sun in only about 225 Earth days. So by that measure, a Venus day is longer than a Venus year.\n\nIt gets stranger. Venus spins backwards compared with most planets, so the Sun would rise in the west and set in the east. And if you measure a day the way we do, from one noon to the next, it comes to about 117 Earth days.\n\nThe Natural History Museum says the backwards spin is thought to come from a massive impact that flipped the planet, although that explanation is still only a proposal.",
+  "question": "Would you celebrate your birthday every day if you lived on Venus?",
+  "sources": [
+    {
+      "title": "Venus: Facts",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/venus/facts"
+    },
+    {
+      "title": "Planet Venus",
+      "publisher": "Natural History Museum, London",
+      "url": "https://wifi.nhm.ac.uk/discover/planet-venus.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: rotation ~243 Earth days, orbit ~225, day longer than year, retrograde spin, Sun rises in west, 117 days. Definition: NHM defines 243 as sidereal day and 117 as solar day (Sun returns to same place); NASA words 117 as sunrise to sunset - used NHM wording \"noon to noon\". NHM: impact flip is proposed not confirmed (hedged)."
+},
+{
+  "id": "dyk-0040",
+  "topic": "trojan-room-coffee-pot-1991",
+  "title": "The First Webcam Watched a Coffee Pot",
+  "cats": [
+    "inventions",
+    "british",
+    "ridiculous",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "University of Cambridge, England",
+  "date": "1991 to 2001",
+  "hook": "The world's first webcam was pointed at a coffee pot in Cambridge, so that thirsty researchers would not climb the stairs for nothing.",
+  "text": "The world's first webcam was pointed at a coffee pot in Cambridge, so that thirsty researchers would not climb the stairs for nothing.\n\nIn late 1991, researchers in the University of Cambridge Computer Laboratory shared a coffee machine in a spot called the Trojan Room. People working elsewhere in the building kept climbing the stairs to find the pot empty, because the Trojan Room regulars had drunk the fresh coffee first.\n\nSo Paul Jardetzky and Quentin Stafford-Fraser pointed a camera at the pot and wrote software to show the picture on everyone's screens. MIT Technology Review says the set-up took about a day.\n\nIn November 1993 it was connected to the Web, and it became the first webcam. Millions of people are said to have watched it, until it was switched off on 22 August 2001, when the lab moved.",
+  "question": "What is the silliest thing you would point a camera at?",
+  "sources": [
+    {
+      "title": "The Story of the Trojan Room Coffee Pot: A Timeline",
+      "publisher": "University of Cambridge Computer Laboratory",
+      "url": "https://www.cl.cam.ac.uk/coffee/qsf/timeline.html"
+    },
+    {
+      "title": "Coffee Cam",
+      "publisher": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2001/06/01/235785/coffee-cam/amp/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1991 Cambridge Computer Lab Trojan Room coffee pot, Jardetzky and Stafford-Fraser, first webcam (both). Cambridge: late 1991, Web connection Nov 1993, switched off 22 Aug 2001, computer lab move. MIT: remote researchers found pot empty, Trojan Room hackers drank first, about a day to set up, \"millions of visitors\". Hedged \"are said to have\". Left out: eBay auction price (Cambridge only), resolution, Dan Gordon/Martyn Johnson."
+},
+{
+  "id": "dyk-0041",
+  "topic": "post-it-note-invention",
+  "title": "The Glue Nobody Knew What to Do With",
+  "cats": [
+    "inventions",
+    "business",
+    "everyday",
+    "butterfly"
+  ],
+  "len": "short",
+  "location": "3M, Minnesota, USA",
+  "date": "1968 to 1980",
+  "hook": "The Post-it Note started life as a glue that nobody knew what to do with.",
+  "text": "The Post-it Note started life as a glue that nobody knew what to do with.\n\nIn 1968, a 3M chemist named Spencer Silver developed an adhesive made of tiny acrylic spheres. It was sticky enough to hold paper together but weak enough to peel off cleanly and be used again. Nobody at 3M knew what to do with it. History.com calls it \"a solution in search of a problem.\"\n\nThen a colleague, Art Fry, had a problem. When he sang in his church choir, his paper bookmarks kept falling out of his hymnal. He remembered Silver's adhesive and used it to make bookmarks that would stay put but peel off without tearing the page.\n\nThe idea took years to reach the shops. Post-it Notes went on national sale in 1980, and Silver and Fry were inducted into the National Inventors Hall of Fame in 2010.",
+  "question": "What is the most useful thing you have ever found by accident?",
+  "sources": [
+    {
+      "title": "Post-it Notes debut",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/this-day-in-history/april-6/post-it-notes-debut"
+    },
+    {
+      "title": "An Idea That Stuck: How A Hymnal Bookmark Helped Inspire The Post-It Note",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2014/07/26/335402996/an-idea-that-stuck-how-a-hymnal-bookmark-helped-inspire-the-post-it-note"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Silver (3M chemist/scientist) adhesive of tiny spheres, weak and reusable, no use at first, Fry hymnal bookmarks falling out in church choir, used Silver's adhesive. History: 1968, acrylic spheres, \"a solution in search of a problem\", national sales 6 April 1980, Hall of Fame 2010. NPR: took years to reach market. Left out: claim that Silver was trying to make a strong glue (neither opened page says so), yellow paper (NPR caption only), Press n Peel 1977 (History only), Amron dispute."
+},
+{
+  "id": "dyk-0042",
+  "topic": "wow-signal-1977",
+  "title": "The Wow! Signal",
+  "cats": [
+    "space",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Big Ear Radio Telescope, Ohio, USA",
+  "date": "15 August 1977",
+  "hook": "In August 1977, an Ohio radio telescope picked up a 72-second signal from space so strong that an astronomer scribbled \"Wow!\" next to it.",
+  "text": "In August 1977, an Ohio radio telescope picked up a 72-second signal from space so strong that an astronomer scribbled \"Wow!\" next to it.\n\nThe telescope was Big Ear, at Ohio State University, which was searching for signs of intelligent life. On 15 August 1977 it recorded a powerful signal near the constellation Sagittarius, at a frequency close to the one SETI researchers thought aliens might use.\n\nA few days later, an astronomer named Jerry Ehman spotted it in a printout of the data. He circled the code 6EQUJ5 in red ink and wrote \"Wow!\" beside it.\n\nThe signal has never been detected again, and no definitive explanation has been established. A 2024 study suggested a cloud of hydrogen gas energised by a flare from a magnetar, but that is only a proposal. The Big Ear telescope was dismantled in 1998.",
+  "question": "If you were Jerry Ehman, what would you have written?",
+  "sources": [
+    {
+      "title": "The mysterious \"Wow!\" signal is detected",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/this-day-in-history/august-15/wow-signal-detected"
+    },
+    {
+      "title": "This mysterious radio signal has puzzled astronomers for nearly 50 years",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/wow-radio-signal-aliens-mystery"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 15 Aug 1977, Big Ear / Ohio State, 72 seconds, Ehman circled 6EQUJ5 and wrote Wow!, never detected again. NatGeo: near Sagittarius, 1,420 MHz hydrogen line, 2024 Arecibo Wow! Project paper proposes hydrogen cloud + magnetar flare (proposal). History: \"no definitive explanation\", Big Ear dismantled 1998, extraterrestrial origin considered unlikely by experts (left out). Ehman circled \"a few days later\" (History). Left out: 30x noise claim, 4x stronger reanalysis."
+},
+{
+  "id": "dyk-0043",
+  "topic": "jaffa-cakes-vat-tribunal-1991",
+  "title": "The Day a Tribunal Decided What a Cake Is",
+  "cats": [
+    "british",
+    "food",
+    "ridiculous",
+    "business"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1991",
+  "hook": "In 1991, a British tax tribunal had to decide whether a Jaffa Cake is a cake or a biscuit.",
+  "text": "In 1991, a British tax tribunal had to decide whether a Jaffa Cake is a cake or a biscuit.\n\nIt mattered because of money. In the UK, cakes are not charged VAT, but chocolate-covered biscuits are. Customs and Excise decided that Jaffa Cakes were biscuits, so McVitie's appealed.\n\nCustoms argued that Jaffa Cakes were small, packaged like biscuits and eaten like biscuits. The tribunal accepted that on size and packaging they were closer to biscuits. But it also found that they had the texture of a sponge cake rather than a crisp biscuit, and that when stale they go hard, like a cake, not soft, like a biscuit.\n\nThat was enough. The tribunal ruled that the Jaffa Cake had enough cake characteristics to count as a cake, so no VAT was payable.",
+  "question": "Cake or biscuit? Does the ruling change your mind?",
+  "sources": [
+    {
+      "title": "VAT Food Manual: Jaffa Cakes (VFOOD6260)",
+      "publisher": "HM Revenue & Customs (GOV.UK)",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/vat-food/vfood6260"
+    },
+    {
+      "title": "VAT treatment of Jaffa Cakes explained",
+      "publisher": "Association of Tax Technicians",
+      "url": "https://www.att.org.uk/technical/news/vat-treatment-jaffa-cakes-explained"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: United Biscuits/McVitie's v Customs and Excise, 1991 (ATT; HMRC case ref LON/91/0160), Customs said biscuits (size, packaging, how eaten: ATT; HMRC size and packaging), sponge texture, stale goes hard like a cake (HMRC), decision cake, zero-rated (both). HMRC: reclassified as chocolate-covered biscuits, standard-rated. Left out: giant Jaffa Cake in court (ATT only; Grocer page did not confirm), later cases (Pringles, Snowballs)."
+},
+{
+  "id": "dyk-0044",
+  "topic": "antikythera-mechanism",
+  "title": "The Ancient Greek Machine Found by Sponge Divers",
+  "cats": [
+    "ancient",
+    "inventions",
+    "mysteries",
+    "science"
+  ],
+  "len": "short",
+  "location": "Antikythera, Greece",
+  "date": "1900 to 1901",
+  "hook": "In 1900, sponge divers sheltering from a storm found a shipwreck, and with it a lump of corroded bronze that turned out to be a machine more than 2,000 years old.",
+  "text": "In 1900, sponge divers sheltering from a storm found a shipwreck, and with it a lump of corroded bronze that turned out to be a machine more than 2,000 years old.\n\nThe wreck, off the Greek island of Antikythera, dates from around the first century BC. Among the statues and other cargo was the Antikythera Mechanism, a hand-cranked device made of bronze gears. It could show the positions of the sun, the moon and the planets, predict eclipses, and even keep track of the dates of the Olympic Games and other athletic festivals.\n\nIt is often called the world's first analogue computer. Only part of it was recovered, and it is kept in the National Archaeological Museum in Athens. Experts still disagree about its exact design, and nobody knows who built it.",
+  "question": "What do you think the people who built it would make of a smartphone?",
+  "sources": [
+    {
+      "title": "Ancient Greek computing: the Antikythera Mechanism",
+      "publisher": "Science Museum Group",
+      "url": "https://blog.sciencemuseum.org.uk/ancient-greek-computing/"
+    },
+    {
+      "title": "How the Secrets of an Ancient Greek ‘Computer’ Were Revealed",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/articles/antikythera-mechanism-ancient-computer-secrets"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: sponge divers, storm, 1900 discovery, wreck 1st century BC / around 60 BC, bronze gears, hand-cranked (History), predicts positions of sun/moon/planets and eclipses (both), tracks dates of Olympic/athletic games (both), only part recovered (both), National Archaeological Museum Athens (both), History: often called first analog computer, experts disagree on design, builder unknown. SciMuseum: 1901 retrieval. Left out: Syracuse/Archimedes link (SciMuseum speculation, History says disputed), gear counts (SciMuseum ~30 vs History fragments), Price, Rehm, Freeth."
+},
+{
+  "id": "dyk-0045",
+  "topic": "pickles-world-cup-trophy-1966",
+  "title": "The Dog That Found the Stolen World Cup",
+  "cats": [
+    "sport",
+    "british",
+    "crime",
+    "animals"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "March 1966",
+  "hook": "In March 1966, four months before England hosted the World Cup, the trophy was stolen, and it was found by a dog.",
+  "text": "In March 1966, four months before England hosted the World Cup, the trophy was stolen, and it was found by a dog.\n\nThe Jules Rimet Trophy had been lent by the Football Association for a stamp exhibition at Westminster Central Hall, in London. Someone took it from its display case. Then a ransom demand arrived, asking for £15,000.\n\nAbout a week later, a collie named Pickles and his owner, David Corbett, were out for a walk in south London when they found a parcel wrapped in newspaper. Inside was the trophy.\n\nPickles received a medal and was invited to the players' banquet when England won the tournament. The thief was never found. And in 1983, after Brazil had won the trophy for keeps, it was stolen again and has never been recovered.",
+  "question": "Would you have opened that parcel, or called the police?",
+  "sources": [
+    {
+      "title": "Pickles the dog and the stolen World Cup (ITN archive)",
+      "publisher": "Channel 4 News",
+      "url": "https://channel4.com/news/world-cup-england-1966-pickles-the-dog-archive-itn"
+    },
+    {
+      "title": "Pickles and the stolen World Cup",
+      "publisher": "FIFA",
+      "url": "https://inside.fifa.com/news/pickles-and-the-stolen-world-cup-2771152"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: March 1966, Stampex exhibition at Westminster Central Hall (both), trophy on loan from FA (Channel 4), taken from display (both), ransom demand of GBP 15,000 (both), about a week missing (both), Pickles + David Corbett found it wrapped in newspaper in south London (both), thief never found (FIFA: burglar never found, a middleman convicted; Channel 4: no one caught), Pickles medal + banquet invitation (Channel 4), Brazil kept trophy after 1970 and it was stolen in 1983 never recovered (Channel 4). Left out: hoax label (Channel 4 only), find spot (Channel 4 tree vs FIFA car wheel), Battersea sting, rewards, film."
+},
+{
+  "id": "dyk-0046",
+  "topic": "octopus-three-hearts",
+  "title": "The Animal With Three Hearts and Blue Blood",
+  "cats": [
+    "animals",
+    "science"
+  ],
+  "len": "short",
+  "location": "The ocean",
+  "date": "Present day",
+  "hook": "An octopus has three hearts and blue blood.",
+  "text": "An octopus has three hearts and blue blood.\n\nTwo of the hearts pump blood through the gills, where it picks up oxygen. The third, the biggest, then sends that oxygen-rich blood around the rest of the body.\n\nThe blue colour comes from the way octopuses carry oxygen. We use an iron-based protein called haemoglobin, which turns our blood red. Octopuses use a copper-based protein called haemocyanin, and the copper makes the blood look blue. It works well in cold water with little oxygen.\n\nThere is one odd side effect. The main heart stops beating when an octopus swims, which is why they prefer to crawl and tire quickly when they swim. Scientists are not completely sure why it pauses, and one expert's best guess is that jet propulsion creates so much pressure that stopping is easier than pumping against it.",
+  "question": "Would you swap your one heart for three?",
+  "sources": [
+    {
+      "title": "How many hearts does an octopus have?",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/how-many-hearts-does-an-octopus-have"
+    },
+    {
+      "title": "Ten Wild Facts About Octopuses",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: three hearts (two gill/branchial, one systemic), systemic heart stops when swimming, blue blood from copper haemocyanin instead of iron haemoglobin, works in cold low-oxygen water (both). Smithsonian: prefer crawling, tire quickly when swimming. Live Science: expert Kirt Onthank's best explanation re pressure; no one certain. Left out: neurons in arms, ink, lifespan, ocean acidification."
+},
+{
+  "id": "dyk-0047",
+  "topic": "honey-never-spoils",
+  "title": "Does Honey Really Last Forever?",
+  "cats": [
+    "food",
+    "science",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Worldwide",
+  "date": "Present day",
+  "hook": "Honey is one of the few foods that can stay good for an astonishingly long time.",
+  "text": "Honey is one of the few foods that can stay good for an astonishingly long time.\n\nThere are three reasons. First, it has very little water, so microbes struggle to survive in it. Second, it is acidic, with a pH of about 3 to 4.5. Third, an enzyme from the bees produces a small amount of hydrogen peroxide in the honey.\n\nYou may have heard that honey from Egyptian tombs was still eaten after 3,000 years. The Smithsonian says archaeologists have reported finding pots of honey thousands of years old, but Futura says there is no documented tasting, and the tale may be a retelling of retellings.\n\nThere is a catch. Honey can spoil if water gets in. As Futura puts it, honey changes, it just does not rot. So keep the lid on.",
+  "question": "What is the oldest thing you have ever found at the back of a cupboard?",
+  "sources": [
+    {
+      "title": "The Science Behind Honey’s Eternal Shelf Life",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/"
+    },
+    {
+      "title": "Everyone says honey from Egyptian tombs was still edible after 3,000 years",
+      "publisher": "Futura Sciences",
+      "url": "https://www.futura-sciences.com/en/everyone-says-honey-from-egyptian-tombs-was-still-edible-after-3-000-years-theres-no-record-anyone-ever-tasted-it-but-the-jar-in-your-pantry-really-is-almost-impossible-to-spoil-g1_901326/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Myth-correcting. Agreed: low moisture, acidic (Smithsonian pH 3-4.5; Futura 3.4-4.5), glucose oxidase makes hydrogen peroxide, can spoil if water enters (both). Smithsonian: Egyptian pots reported, not verified; Futura: no documented tasting, traced to retellings (Miksha 2017). Futura quote \"It changes; it just does not rot.\" Left out: oldest honey in Georgia, infants/botulism, bees fanning."
+},
+{
+  "id": "dyk-0048",
+  "topic": "quarantine-word-origin",
+  "title": "Why \"Quarantine\" Means Forty",
+  "cats": [
+    "words",
+    "history",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Ragusa (now Dubrovnik, Croatia)",
+  "date": "1377",
+  "hook": "The word \"quarantine\" comes from the Italian for forty, but the first rule of its kind was for thirty days.",
+  "text": "The word \"quarantine\" comes from the Italian for forty, but the first rule of its kind was for thirty days.\n\nIn the 1300s, the Black Death was sweeping across Europe. In 1377, the port of Ragusa, which is now Dubrovnik in Croatia, passed a law that people arriving from plague-hit areas had to wait for thirty days before entering. In Italian, that period was called a trentino.\n\nLater, cities extended the wait to forty days, and the word changed to quarantino, from the Italian \"quaranta\", meaning forty. That is where our word comes from.\n\nWhy forty? Nobody knows for certain. One suggestion is that it had a religious meaning, because forty appears in several famous Bible stories.",
+  "question": "If you were in charge of a port in 1377, would you have trusted the rule?",
+  "sources": [
+    {
+      "title": "The Origin Of The Word ‘Quarantine’",
+      "publisher": "Science Friday",
+      "url": "https://www.sciencefriday.com/articles/the-origin-of-the-word-quarantine/"
+    },
+    {
+      "title": "How Quarantine Began in the Black Death",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/articles/quarantine-black-death-medieval"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Ragusa/Dubrovnik trentino 30 days, later 40 days quarantino, from quaranta (SF: Latin quadraginta), reason for 40 not known (SF: hunches incl. biblical; History: \"may have\" religious meaning). History: 27 July 1377 law (SF gives no year). Left out: Mrkan/Cavtat, lazaretto, Venice, Marseilles/Pisa."
+},
+{
+  "id": "dyk-0049",
+  "topic": "jim-twins-1979",
+  "title": "The Twins Who Were Both Named Jim",
+  "cats": [
+    "coincidences",
+    "psychology",
+    "body"
+  ],
+  "len": "short",
+  "location": "Ohio and Minnesota, USA",
+  "date": "1979",
+  "hook": "Two identical twins, adopted by different families as babies, were both named Jim, and when they met at 39, they found a string of similarities.",
+  "text": "Two identical twins, adopted by different families as babies, were both named Jim, and when they met at 39, they found a string of similarities.\n\nJim Lewis and Jim Springer were separated at four weeks old and raised in different homes in Ohio. They were reunited in 1979. Both smoked Salem cigarettes, both suffered bad headaches, and both had holidayed at the same Florida beach. National Geographic adds that each had married a woman called Linda, and later one called Betty.\n\nThe University of Minnesota psychologist Thomas Bouchard invited them to his lab, and they became part of a study of twins raised apart, with 137 pairs over about twenty years. Over the years, that research suggested genes shape personality more than expected.\n\nSkeptics, though, say some details may be exaggerated, and some may simply be coincidences.",
+  "question": "Which of these do you think is coincidence, and which is genes?",
+  "sources": [
+    {
+      "title": "Identical twins: separated at birth",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/magazine/article/identical-twins-science-dna-portraits"
+    },
+    {
+      "title": "Twins Separated at Birth Reveal Staggering Influence of Genetics",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/id/wbna55844409"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Jim Lewis and Jim Springer, identical twins, separated as babies (NBC: at 4 weeks), reunited 1979 at 39, severe/tension headaches, Salem cigarettes, same Florida beach, Bouchard at Minnesota, study of 137 twin pairs (NatGeo: over two decades; NBC: 1979 to 1999), NBC: genes shape personality more than expected (1986 study). NatGeo only (attributed in text): both given first name Jim by adoptive parents, wives Linda then Betty, skeptics say details exaggerated or coincidence. Left out: sheriffs, sons names, dogs named Toy, beer, car (NBC only), Segal quote, IQ percentages."
+},
+{
+  "id": "dyk-0050",
+  "topic": "king-alexander-monkey-1920",
+  "title": "The King Who Was Bitten by a Monkey",
+  "cats": [
+    "deaths",
+    "rulers",
+    "history",
+    "butterfly"
+  ],
+  "len": "short",
+  "location": "Tatoi, near Athens, Greece",
+  "date": "October 1920",
+  "hook": "In October 1920, the King of Greece was bitten by a monkey, and some say it changed the course of his country's history.",
+  "text": "In October 1920, the King of Greece was bitten by a monkey, and some say it changed the course of his country's history.\n\nOn 2 October, King Alexander was walking his dog in the grounds of the Tatoi palace, near Athens. A pet Barbary macaque belonging to someone at the palace attacked the dog, and as the king stepped in to separate them, he was bitten. The bites became infected and turned septic. He died on 25 October, aged just 27.\n\nHis death threw Greece into a crisis. Greeks voted to bring back his exiled father, Constantine, and the war in Asia Minor went on. In 1922, it ended in disaster for Greece.\n\nSome writers draw a straight line from the bite to that disaster. But that chain of cause and effect is their interpretation, and historians do not treat it as settled fact.",
+  "question": "Could one small accident really change the fate of a country?",
+  "sources": [
+    {
+      "title": "Greece’s King Alexander dies after being bitten by a monkey",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/this-day-in-history/greece-king-alexander-death-monkey-bite-1920"
+    },
+    {
+      "title": "The King who was killed by a monkey",
+      "publisher": "Royal Central",
+      "url": "https://royalcentral.co.uk/features/the-king-who-was-killed-by-a-monkey-81478/"
+    },
+    {
+      "title": "He was never really Phil the Greek",
+      "publisher": "UnHerd",
+      "url": "https://unherd.com/2021/04/he-was-never-really-phil-the-greek/?=frlh"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: macaque attacked his dog, king stepped in and was bitten (all), bite at Tatoi near Athens on 2 Oct 1920 (Royal Central, UnHerd; History \"early October\"), infection/sepsis (History, UnHerd, Royal Central), died 25 Oct 1920 aged 27 (History, Royal Central; UnHerd \"just over three weeks\"), Constantine restored after plebiscite/referendum (UnHerd, Royal Central, To Vima), Asia Minor campaign continued and ended in 1922 collapse (To Vima Aug 1922; UnHerd). Hedged causation: writers' interpretation (UnHerd, To Vima, Royal Central all note). Left out: Churchill quote (UnHerd only, unsourced), To Vima bite date 17 Sept and death date inconsistencies, dog breed (German Shepherd vs wolfhound), wounds details, poison rumour."
+}
+]);

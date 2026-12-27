@@ -38,6 +38,7 @@
   App.deskArt = function () {
     var v = App.view;
     if (App.TVIEWS && App.TVIEWS[v]) { var ta = (window.TT_ART || {})[App.ttArtKey ? App.ttArtKey() : 'tthome']; return ta && ta.wide ? ta.wide : ''; }
+    if (App.DVIEWS && App.DVIEWS[v]) return 'dyk-story.jpg';
     if (App.MVIEWS && App.MVIEWS[v]) return 'bg-ml-home.jpg';
     if (App.HVIEWS && App.HVIEWS[v]) return 'bg-hhome.jpg';
     if (v !== 'mode' && App.RVIEWS && App.RVIEWS[v]) return 'bg-rhome.jpg';
@@ -201,14 +202,14 @@
     var v = App.view, rv = !!(App.RVIEWS && App.RVIEWS[v]), hv = !!(App.HVIEWS && App.HVIEWS[v]);
     var h = '';
     /* ‹ Back on a game's selection screen = that game's home; 🏠 elsewhere inside a game. (The main menu is reached with Switch game on each home screen.) */
-    var tv = !!(App.TVIEWS && App.TVIEWS[v]);
+    var tv = !!(App.TVIEWS && App.TVIEWS[v]), dv = !!(App.DVIEWS && App.DVIEWS[v]);
     var home = tv ? 'tt-home' : rv ? 'r-home' : (hv && /^h/.test(v)) ? 'h-home' : 'go-home';
-    var isHome = v === 'mode' || v === 'home' || v === 'rhome' || v === 'hhome' || v === 'tthome' || /^ml/.test(v);
+    var isHome = v === 'mode' || v === 'home' || v === 'rhome' || v === 'hhome' || v === 'tthome' || v === 'dykhome' || /^ml/.test(v);
     if (!isHome) h += (v === 'setup' || v === 'rsetup' || v === 'hsetup' || v === 'ttsetup')
       ? '<button class="icon-btn txt" data-act="' + home + '" aria-label="Back to the game home">‹ Back</button>'
       : '<button class="icon-btn" data-act="' + home + '" aria-label="Game home">🏠</button>';
     if (!App.embed) h += '<button class="icon-btn txt" data-act="open-stream-shell" aria-label="Streamer mode: switch on">🎥 Streamer</button>';
-    var stats = tv ? 'tt-stats' : (App.MVIEWS && App.MVIEWS[v]) ? 'ml-stats' : (rv && v !== 'mode') ? 'r-stats' : hv ? 'h-stats' : 'open-stats';
+    var stats = dv ? 'dyk-stats' : tv ? 'tt-stats' : (App.MVIEWS && App.MVIEWS[v]) ? 'ml-stats' : (rv && v !== 'mode') ? 'r-stats' : hv ? 'h-stats' : 'open-stats';
     return '<div class="hud">' + (extra || '') + h +
       '<button class="icon-btn" data-act="' + stats + '" aria-label="Statistics">📊</button>' +
       '<button class="icon-btn" data-act="open-settings" aria-label="Settings">⚙️</button></div>';
@@ -241,12 +242,15 @@
     document.body.classList.toggle('riddle', isR && !isH && v !== 'mode');
     var isM = !!(App.MVIEWS && App.MVIEWS[v]);
     var isT = !!(App.TVIEWS && App.TVIEWS[v]);
+    var isD = !!(App.DVIEWS && App.DVIEWS[v] && App.renderDyk);
     document.body.classList.toggle('topten', isT);
-    document.body.classList.toggle('ttstage', isT || v === 'mode');
+    document.body.classList.toggle('dyk', isD);
+    document.body.classList.toggle('ttstage', isT || isD || v === 'mode');
     document.body.classList.toggle('hangman', isH && !isM && !isT);
     document.body.classList.toggle('madlibs', isM && !isT);
     if ((v === 'play' || v === 'results') && !App.game) v = App.view = 'home';
-    if (isR) App.renderRiddle(v, app);
+    if (isD) App.renderDyk(app);
+    else if (isR) App.renderRiddle(v, app);
     else if (v === 'play') App.renderPlay(app);
     else if (v === 'results') App.renderResults(app);
     else if (v === 'tiebreak') App.renderTiebreak(app);
