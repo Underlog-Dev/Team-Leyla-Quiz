@@ -262,5 +262,242 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "Both: Brooklyn native, NE Canada 1912-1917, Inuit freezing fish, crystal size, company 1923. Left out: trout scene and temperature (single-source), sale price, industry size (sources disagree), Labrador (one source)."
+},
+{
+  "id": "dyk-0515",
+  "topic": "peach-melba-escoffier",
+  "title": "The Dessert Named After an Opera Star",
+  "cats": [
+    "food",
+    "music"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "Around the turn of the 20th century",
+  "hook": "Peach Melba, the dessert of peaches, ice cream and raspberry sauce, is named after a celebrated Australian opera singer.",
+  "text": "Peach Melba, the dessert of peaches, ice cream and raspberry sauce, is named after a celebrated Australian opera singer.\n\nThe singer was Nellie Melba, and the dish is credited to the great chef Auguste Escoffier, who worked at the Savoy Hotel in London. The Savoy origin rests on Escoffier's own claim and on Melba's recollection, rather than any independent record.\n\nEven the date is shaky. Melba's memoir seems to place it around 1904, yet Escoffier had left the Savoy by 1898, so her memory may have slipped. Whatever the exact year, the dessert, and Melba toast too, made her name a fixture on menus.",
+  "question": "Would you swap a dessert for an opera ticket?",
+  "sources": [
+    {
+      "title": "Opera, Escoffier, and Peaches: The Story Behind the Peach Melba",
+      "publisher": "PBS Food (The History Kitchen)",
+      "url": "https://dipsy.pbs.org/food/stories/opera-escoffier-and-peaches-the-story-behind-the-peach-melba"
+    },
+    {
+      "title": "Why Europe's First Celebrity Chef Named His Dishes After the Rich and Famous",
+      "publisher": "Atlas Obscura",
+      "url": "https://atlasobscura.com/articles/why-escoffier-named-dishes-celebrities"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: named for Nellie Melba, Escoffier, Savoy origin per his and her accounts. Date conflict flagged and left vague; original ice-swan version single-source so omitted."
+},
+{
+  "id": "dyk-0516",
+  "topic": "rite-of-spring-premiere-1913",
+  "title": "The Ballet That Shocked Paris",
+  "cats": [
+    "music"
+  ],
+  "len": "short",
+  "location": "Theatre des Champs-Elysees, Paris",
+  "date": "29 May 1913",
+  "hook": "On 29 May 1913 in Paris, a new ballet by Igor Stravinsky met with whistles, jeers and pandemonium from the audience.",
+  "text": "On 29 May 1913 in Paris, a new ballet by Igor Stravinsky met with whistles, jeers and pandemonium from the audience.\n\nThe Rite of Spring was staged by Serge Diaghilev's Ballets Russes at the Theatre des Champs-Elysees, with choreography by Vaslav Nijinsky. The music was harsh and dissonant, and the dancing was nothing like conventional ballet, with stamping, heavy jumps and turned-in toes.\n\nPeople often call it a riot, but neither of our sources confirms that word, and details such as the number of people thrown out come from a single later account. What is clear is that the noise was dramatic, and that the piece was soon hailed as a masterpiece of the 20th century.",
+  "question": "Would you have cheered or booed?",
+  "sources": [
+    {
+      "title": "Controversial ballet The Rite of Spring shocks audience in its Paris premiere",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/May-29/controversial-ballet-le-sacre-du-printemps-performed-in-paris"
+    },
+    {
+      "title": "Then The Curtain Opened: The Bracing Impact Of Stravinsky's Rite",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/sections/deceptivecadence/2013/05/25/186497792/then-the-curtain-opened-the-bracing-impact-of-stravinskys-rite"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: date, venue, Stravinsky, Nijinsky, Ballets Russes, noisy reaction, later acclaim. Left out: \"riot\" as fact, forty protesters, lights, fistfights, Stravinsky 1965 claims (single-source)."
+},
+{
+  "id": "dyk-0517",
+  "topic": "wizard-of-oz-hamilton-ebsen-1938",
+  "title": "The Wizard of Oz Set Was Hazardous",
+  "cats": [
+    "screen"
+  ],
+  "len": "short",
+  "location": "Hollywood, USA",
+  "date": "1938",
+  "hook": "Making The Wizard of Oz was a lot rougher on the cast than the finished film suggests.",
+  "text": "Making The Wizard of Oz was a lot rougher on the cast than the finished film suggests.\n\nMargaret Hamilton, who played the Wicked Witch of the West, was burned while filming. Her green makeup was copper-based and toxic, so the crew had to remove it quickly because it was dangerous alongside the burn.\n\nBuddy Ebsen was first cast as the Tin Man, but his aluminium-powder makeup affected his breathing and he was hospitalised. Jack Haley took over, with a paste instead of powder.\n\nThe sources disagree on how severe Hamilton's burns were, so that detail is left out.",
+  "question": "Which classic film do you think had the toughest shoot?",
+  "sources": [
+    {
+      "title": "18 Facts About The Wizard of Oz",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/entertainment/movies/17-wonderful-and-not-so-wonderful-facts-about-wizard-oz"
+    },
+    {
+      "title": "Was The Wizard of Oz Cursed? Here's Which Stories Are True",
+      "publisher": "TIME",
+      "url": "https://time.com/5647491/wizard-of-oz-curse/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: Hamilton burned, copper-based toxic makeup removed fast, Ebsen aluminium makeup hospitalised, Haley replaced, paste. Left out: burn degree (conflict), scene (one source), dates."
+},
+{
+  "id": "dyk-0518",
+  "topic": "citizen-kane-hearst-campaign-1941",
+  "title": "The Tycoon Who Tried to Bury a Film",
+  "cats": [
+    "screen"
+  ],
+  "len": "short",
+  "location": "USA",
+  "date": "1941",
+  "hook": "When Citizen Kane arrived in 1941, one powerful newspaper owner did everything he could to stop people seeing it.",
+  "text": "When Citizen Kane arrived in 1941, one powerful newspaper owner did everything he could to stop people seeing it.\n\nOrson Welles directed, co-wrote and starred in the film, which was widely seen as based on William Randolph Hearst. The portrayal of Kane's wife, thought to echo Hearst's companion Marion Davies, was said to rile him most.\n\nHearst fought back through his own newspapers, with attacks on Welles and an FBI investigation of him, and several major theatre chains refused to show the film. It won only one of its nine Oscar nominations, Best Screenplay, and did poorly at the box office. Today it is often called a masterpiece.",
+  "question": "Can a film ever really be suppressed?",
+  "sources": [
+    {
+      "title": "How Hearst Tried to Stop Citizen Kane",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/how-hearst-tried-stop-citizen-kane-180958602/"
+    },
+    {
+      "title": "William Randolph Hearst's Campaign to Suppress Citizen Kane",
+      "publisher": "PBS American Experience",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/kane-william-randolph-hearst-campaign-suppress-citizen-kane"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: Welles, Hearst, Marion Davies portrayal, suppression campaign, FBI, theatre chains, Oscar snub, later acclaim. Left out: who tipped Hearst off (contested) and single-source numbers. One Oscar win comes from PBS and HISTORY pages opened by researcher."
+},
+{
+  "id": "dyk-0519",
+  "topic": "huskisson-liverpool-manchester-railway-1830",
+  "title": "The Man Killed on the Railway's Opening Day",
+  "cats": [
+    "deaths",
+    "history"
+  ],
+  "len": "short",
+  "location": "Parkside, near Newton-le-Willows, England",
+  "date": "15 September 1830",
+  "hook": "A pioneering railway opened with a fatal accident.",
+  "text": "A pioneering railway opened with a fatal accident.\n\nOn 15 September 1830, the opening day of the Liverpool and Manchester Railway, dignitaries left their train at Parkside. One of them, the MP William Huskisson, was on the track when the locomotive Rocket came along the neighbouring line. He was struck on the leg, and the injury proved fatal.\n\nThe sources differ on smaller details, such as who was driving the Rocket and where he died, so they are left out. What is certain is that a day of celebration turned into one of the first great railway tragedies.",
+  "question": "Would you have stepped off the train that day?",
+  "sources": [
+    {
+      "title": "Huskisson Memorial",
+      "publisher": "Science Museum Group",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co537372/huskisson-memorial"
+    },
+    {
+      "title": "On the Opening of the Liverpool and Manchester Railway, 1830",
+      "publisher": "BRANCH: Britain, Representation and Nineteenth-Century History",
+      "url": "https://branchcollective.org/?ps_articles=paul-fyfe-on-the-opening-of-the-liverpool-and-manchester-railway-1830"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: 15 Sept 1830, opening day, Parkside, struck by Rocket, fatal. Left out: driver, place of death, Wellington handshake, speeds (conflict/single-source). A "first inter-city railway" claim was dropped because neither page states it."
+},
+{
+  "id": "dyk-0520",
+  "topic": "reichelt-eiffel-parachute-1912",
+  "title": "The Flying Tailor of the Eiffel Tower",
+  "cats": [
+    "deaths",
+    "inventions"
+  ],
+  "len": "quick",
+  "location": "Eiffel Tower, Paris",
+  "date": "1912",
+  "hook": "In 1912, an Austrian-born tailor jumped from the Eiffel Tower wearing a parachute suit he had made himself.",
+  "text": "In 1912, an Austrian-born tailor jumped from the Eiffel Tower wearing a parachute suit he had made himself. After hesitating on the edge for a long time, he leapt. The suit failed to open and he died. The jump was filmed and the footage survives.",
+  "question": "What would it take to make you jump?",
+  "sources": [
+    {
+      "title": "The Sad Tale of the Flying Tailor",
+      "publisher": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/articles/flying-tailor-eiffel-paris-france-parachute"
+    },
+    {
+      "title": "Archives online: British Pathe's Death Jump - Eiffel Tower (1912)",
+      "publisher": "BFI (Sight and Sound)",
+      "url": "https://www.bfi.org.uk/sight-and-sound/archives-online-british-pathes-death-jump-eiffel-tower-1912"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: Franz Reichelt not named in text but Austrian-born tailor, 1912, first platform, own suit, failed, filmed. Left out exact date, mannequin permission, quotes (single-source)."
+},
+{
+  "id": "dyk-0521",
+  "topic": "kokura-nagasaki-clouds-1945",
+  "title": "The City Saved by Smoke and Haze",
+  "cats": [
+    "butterfly",
+    "war"
+  ],
+  "len": "short",
+  "location": "Kokura and Nagasaki, Japan",
+  "date": "9 August 1945",
+  "hook": "On 9 August 1945, the city that was meant to be bombed was spared because its target could not be seen.",
+  "text": "On 9 August 1945, the city that was meant to be bombed was spared because its target could not be seen.\n\nThe B-29 Bockscar, commanded by Major Charles Sweeney, was carrying the plutonium bomb known as Fat Man. Kokura, with its arsenal, was the primary target. When the aircraft arrived, smoke and haze hid it. After several passes, with fuel running short and anti-aircraft fire and fighters to worry about, the crew flew on to the secondary target, Nagasaki.\n\nWhat caused the smoke is uncertain, with competing explanations, so it is left as unresolved. For Kokura the cover meant a reprieve, and Nagasaki was the city hit instead.",
+  "question": "How much of history hangs on the weather?",
+  "sources": [
+    {
+      "title": "How the Japanese City of Kokura Narrowly Avoided Nagasaki's A-Bomb",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/world-war-ii/lucky-city-escaped-nagasakis-bomb"
+    },
+    {
+      "title": "Nagasaki (Manhattan Project: An Interactive History)",
+      "publisher": "US Department of Energy, Office of History and Heritage Resources",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/nagasaki.htm"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: Bockscar, Sweeney, Kokura primary, smoke/haze, three passes, fuel, Nagasaki secondary, Fat Man. Left out: cause of smoke, casualty figures (differ)."
+},
+{
+  "id": "dyk-0522",
+  "topic": "lamarr-antheil-frequency-hopping-patent",
+  "title": "The Film Star Who Patented a Secret Radio System",
+  "cats": [
+    "inventions",
+    "screen"
+  ],
+  "len": "short",
+  "location": "United States",
+  "date": "Early 1940s",
+  "hook": "Hollywood actress Hedy Lamarr co-invented a secret communication system and patented it.",
+  "text": "Hollywood actress Hedy Lamarr co-invented a secret communication system and patented it.\n\nWith composer George Antheil, she was granted US Patent No. 2,292,387 for a system in which radio signals changed frequency, making them hard to decode or jam. It was aimed at guiding torpedoes, and the Navy did not take it up at first.\n\nThe idea of frequency hopping was used later, and Lamarr received an Electronic Frontier Foundation Pioneer Award for her contribution. Claims that she \"invented Wi-Fi\" are shaky, and the sources give different years for the patent, so no year is stated here.",
+  "question": "Did you know she was an inventor too?",
+  "sources": [
+    {
+      "title": "Hedy Lamarr",
+      "publisher": "Lemelson-MIT",
+      "url": "https://lemelson.mit.edu/resources/hedy-lamarr"
+    },
+    {
+      "title": "The World War II-Era Actress Who Invented Wi-Fi: Hedy Lamarr",
+      "publisher": "U.S. National Archives (Pieces of History)",
+      "url": "https://prologue.blogs.archives.gov/2020/05/26/the-world-war-ii-era-actress-that-invented-wi-fi-hedy-lamarr"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: Lamarr and Antheil, patent no. 2,292,387, frequency changing, Navy initially declined, later use, EFF award. Left out patent year (conflict), Wi-Fi claim (shaky), player-piano rolls."
 }
 ]);
