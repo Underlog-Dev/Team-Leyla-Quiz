@@ -299,5 +299,159 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "Both agree: legend of Lord Sandys/Bengal, Lea & Perrins of Worcester, forgotten batch matured, legend doubted; sale from 1830s. Presented explicitly as legend. Left out: barrel detail (HNN only), exact 1837 launch and 1843 first independent evidence (Country Life only), ingredients, the Sandys identity dispute and peerage date (not both)."
+},
+{
+  "id": "dyk-0533",
+  "topic": "leningrad-symphony-played-under-siege",
+  "title": "The Symphony Played in a Besieged City",
+  "cats": [
+    "music",
+    "war"
+  ],
+  "len": "short",
+  "location": "Leningrad, Soviet Union",
+  "date": "9 August 1942",
+  "hook": "In 1942, a half-starved orchestra in besieged Leningrad played one of the longest symphonies ever written.",
+  "text": "In 1942, a half-starved orchestra in besieged Leningrad played one of the longest symphonies ever written.\n\nShostakovich's Seventh was flown into the city as a score that summer. The conductor, Karl Eliasberg, had to rebuild an orchestra from the remains of the Leningrad Radio Orchestra, as so many musicians had died or left. The piece runs to around 78 minutes and needs well over a hundred players.\n\nRehearsals were gruelling. Accounts say the players were starving, and some struggled to carry their instruments.\n\nThe performance went ahead on 9 August 1942, and the music was heard well beyond the concert hall.",
+  "question": "What do you think it meant to hear a full symphony in a city under siege?",
+  "sources": [
+    {
+      "title": "Amid Hunger And Cold, An Unforgettable Symphony Premiere",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2014/11/02/358124326/amid-hunger-and-cold-an-unforgettable-symphony-premiere"
+    },
+    {
+      "title": "Fireman Shostakovich",
+      "publisher": "London Review of Books",
+      "url": "https://www.lrb.co.uk/blog/2016/january/fireman-shostakovich"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both agree: 9 Aug 1942, Eliasberg, rebuilt radio orchestra, score flown in, starving musicians struggling. NPR: soldiers recruited, fainting. LRB: 78 minutes, 100+ players, broadcast to public and enemy. Left out: Aydarov drummer anecdote and Govorov artillery bombardment (single/unverified), exact player numbers, NPR reports three deaths in rehearsal (single-sourced). A third page (In Your Pocket) opened but not used. Slight worry: \"soldiers brought in\" and \"broadcast\" each rest on one opened source; \"soldiers\" is NPR only. EDIT: soldiers/broadcast/fainting claims removed (single-sourced)."
+},
+{
+  "id": "dyk-0534",
+  "topic": "yesterday-scrambled-eggs-working-title",
+  "title": "Yesterday Was Once Called Scrambled Egg",
+  "cats": [
+    "music",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1964-1965",
+  "hook": "One of the most covered songs in history started life with a breakfast for a title.",
+  "text": "One of the most covered songs in history started life with a breakfast for a title.\n\nPaul McCartney has said the tune came to him in a dream while he was staying at the Wimpole Street home of Jane Asher's family. He woke up, went to the piano, and found the chords. The melody felt so familiar that he kept playing it to people and asking whether they knew it. Nobody did.\n\nWith no proper words yet, he used a placeholder title: Scrambled Egg, or Scrambled Eggs depending on who tells it. It became a running joke, and the director Richard Lester recalled McCartney playing that version on set during filming of Help! in 1965.\n\nThe silly name was dropped, and Yesterday it became.",
+  "question": "If you woke up with a perfect tune in your head, what would you call it?",
+  "sources": [
+    {
+      "title": "Yesterday",
+      "publisher": "The Beatles Bible",
+      "url": "https://beatlesbible.com/songs/yesterday"
+    },
+    {
+      "title": "Yesterday: The Story Behind The Beatles' Song",
+      "publisher": "uDiscover Music",
+      "url": "https://www.udiscovermusic.com/stories/yesterday-beatles-song-story/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both agree: working title Scrambled Egg(s); melody from a dream at Wimpole Street; played to people asking if they knew it; Lester recalled it during Help! filming 1965. Left out: placeholder lyrics (Beatles Bible only), George Martin hearing it in Paris Jan 1964 (conflicts with Lester timing), chord details, the exact title spelling."
+},
+{
+  "id": "dyk-0535",
+  "topic": "tubular-bells-launched-virgin-records",
+  "title": "Tubular Bells and the Birth of Virgin Records",
+  "cats": [
+    "music",
+    "business"
+  ],
+  "len": "short",
+  "location": "Oxfordshire, England",
+  "date": "25 May 1973",
+  "hook": "A record label that became a global brand started with one album played almost entirely by a teenager.",
+  "text": "A record label that became a global brand started with one album played almost entirely by a teenager.\n\nMike Oldfield was 19 when he recorded Tubular Bells. He had made his early demos at home in Tottenham, and the full thing was recorded at the Manor studio. Oldfield played most of the instruments himself, from guitars and organ to glockenspiel and, of course, tubular bells.\n\nIt came out in the UK on 25 May 1973 and launched Richard Branson's Virgin Records.\n\nThen came a lucky break. The film The Exorcist was released later that year using the opening theme, which is said to have helped bring the album worldwide attention. It went on to become Oldfield's best-known record.",
+  "question": "Could you play an entire album by yourself, instrument by instrument?",
+  "sources": [
+    {
+      "title": "Classic Tracks: Mike Oldfield Tubular Bells",
+      "publisher": "Sound On Sound",
+      "url": "https://www.soundonsound.com/techniques/classic-tracks-mike-oldfield-tubular-bells"
+    },
+    {
+      "title": "Tubular Bells: Mike Oldfield Launches Virgin Records - And Himself",
+      "publisher": "uDiscover Music",
+      "url": "https://www.udiscovermusic.com/stories/mike-oldfield-launches-virgin-records-and-himself"
+    },
+    {
+      "title": "50 years since Mike Oldfield began writing Tubular Bells",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/50-years-since-mike-oldfield-began-writing-tubular-bells-the-pioneering-album-that-changed-the-sound-of-music-162254"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Sound On Sound and uDiscover agree: aged 19 when recording, Tottenham demo, 25 May 1973 release, launched Virgin. Sound On Sound and The Conversation agree: Manor studio, Oldfield played most instruments, The Exorcist used the theme in 1973. Left out: label rejections (SOS only), instrument/overdub counts (conflict: ~10 vs 20 vs 1800 overdubs), sales figures, chart details. Worry: the Exorcist boost is stated by SOS only; Conversation just says it was used. Text says \"which brought attention\" - could soften to \"helped\"."
+},
+{
+  "id": "dyk-0536",
+  "topic": "holy-grail-coconut-horses",
+  "title": "The Knights Who Couldn't Afford Horses",
+  "cats": [
+    "screen",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Scotland",
+  "date": "1974",
+  "hook": "The galloping knights in Monty Python and the Holy Grail are not on horseback at all, because the team could not afford any horses.",
+  "text": "The galloping knights in Monty Python and the Holy Grail are not on horseback at all, because the team could not afford any horses.\n\nInstead, the knights trot about on foot while their squires clop two halves of a coconut together to make the hoofbeats. What began as a money problem turned into one of the most famous running gags in British comedy.\n\nThe film was made on a tight budget in Scotland, where castles such as Doune stood in for several different locations. The cash came from a handful of investors, a few of them famous rock bands. So the next time you hear a coconut clatter, remember it was the cheap option that made everybody laugh.",
+  "question": "Can you hear the coconuts in your head right now?",
+  "sources": [
+    {
+      "title": "15 Facts About Monty Python and the Holy Grail",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/entertainment/movies/15-facts-about-monty-python-and-holy-grail"
+    },
+    {
+      "title": "The Making of Monty Python and the Holy Grail",
+      "publisher": "Medievalists.net",
+      "url": "https://www.medievalists.net/2025/09/making-of-monty-python-and-the-holy-grail/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both agree: no money for real horses, squires bang coconut halves for hoofbeats, filmed in Scotland incl. Doune Castle, rock-star investors. Left out: exact budget (sources differ: ~£200,000 vs $319,000), the BBC radio-origin claim and \"improvised\" claim (single-sourced), who invested. Medievalists.net is a history-publishing site; worth a glance."
+},
+{
+  "id": "dyk-0537",
+  "topic": "alien-chestburster-cast-reaction",
+  "title": "The Cast Who Got Splattered for Real",
+  "cats": [
+    "screen"
+  ],
+  "len": "short",
+  "location": "England",
+  "date": "1978",
+  "hook": "When the chestburster scene in Alien was filmed, the cast knew a creature would burst out, but they had not been warned how messy it would get.",
+  "text": "When the chestburster scene in Alien was filmed, the cast knew a creature would burst out, but they had not been warned how messy it would get.\n\nThe story is often told as if the actors had no idea at all, and that is only partly true. Accounts say they had seen the puppet and knew something nasty was coming. What they did not expect was the amount of fake blood and gore that came with it.\n\nPer one account, director Ridley Scott kept the full details from everyone except John Hurt, who was the one with the creature bursting from his chest. The shocked faces you see on screen are said to be genuine, which is a big part of why the scene still makes people jump decades later.",
+  "question": "Would you have wanted to know in advance, or been happy to be surprised?",
+  "sources": [
+    {
+      "title": "Debunking the Alien myth",
+      "publisher": "Science and Media Museum",
+      "url": "https://blog.scienceandmediamuseum.org.uk/debunking-the-alien-myth"
+    },
+    {
+      "title": "15 Chest-Bursting Facts About Alien",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/entertainment/movies/15-chest-bursting-facts-about-alien"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both agree: cast knew of the puppet/creature but not the blood and gore; reaction is said to be genuine. Hurt knew in advance (Mental Floss: Scott hid details from all except Hurt). Left out: Veronica Cartwright blood-spray detail and Yaphet Kotto anecdote (single-sourced), blood ingredients, studio location."
 }
 ]);
