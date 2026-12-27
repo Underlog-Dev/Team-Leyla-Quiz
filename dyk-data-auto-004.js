@@ -521,5 +521,96 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "Both: John Gray died 1858 and buried at Greyfriars, Bobby watched the grave 14 years, Lord Provost paid the licence, Bobby died 1872, accuracy debated. Left out: Gray's job (the pages differ), breed (History Hit only), statue details (History Hit only), the Auld Jock alternative and the replacement-dog speculation (one page each)."
+},
+{
+  "id": "dyk-0561",
+  "topic": "eddington-eclipse-1919-einstein",
+  "title": "The Eclipse That Made Einstein Famous",
+  "cats": [
+    "science",
+    "space",
+    "history"
+  ],
+  "len": "short",
+  "location": "Principe and Brazil",
+  "date": "29 May 1919",
+  "hook": "On 29 May 1919, astronomers chased a total solar eclipse to test one of Einstein's boldest ideas.",
+  "text": "On 29 May 1919, astronomers chased a total solar eclipse to test one of Einstein's boldest ideas.\n\nEinstein's theory said that gravity bends light, so stars close to the Sun should appear slightly out of place. Normally the Sun's glare hides them, but an eclipse blocks it out for a few minutes.\n\nTwo expeditions went, one to the African island of Principe, where Arthur Eddington was based, and one to Brazil. They photographed the stars near the Sun and compared the pictures with the same stars at other times.\n\nThe results were announced in London in November 1919. Einstein became the most famous scientist in the world almost overnight.",
+  "question": "Would you have travelled to another continent for three minutes of darkness?",
+  "sources": [
+    {
+      "title": "Relativity and the 1919 eclipse",
+      "publisher": "European Space Agency",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Relativity_and_the_1919_eclipse"
+    },
+    {
+      "title": "Cosmic Times 1919: Eclipse Observations",
+      "publisher": "NASA",
+      "url": "https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/online_edition/1919/gravity.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: eclipse of 29 May 1919, expeditions to Principe and Brazil, star positions measured near the Sun and compared, results announced in London in November 1919, Einstein became famous (ESA wording). Left out: the exact announcement date (ESA says 8 November, NASA says 6 November), numerical predictions and results, the Principe plate problems (NASA only), Dyson and Crommelin (NASA only), later confirmation (ESA only)."
+},
+{
+  "id": "dyk-0562",
+  "topic": "ada-blackjack-wrangel-island-1923",
+  "title": "The Seamstress Who Outlasted the Arctic",
+  "cats": [
+    "survival",
+    "history"
+  ],
+  "len": "short",
+  "location": "Wrangel Island, Arctic Ocean",
+  "date": "1921-1923",
+  "hook": "In 1921, a young seamstress called Ada Blackjack joined an Arctic expedition, and she was the only member who came home.",
+  "text": "In 1921, a young seamstress called Ada Blackjack joined an Arctic expedition, and she was the only member who came home.\n\nThe party left on 9 September 1921 for Wrangel Island, north of Siberia, with four men and Ada, plus a cat named Vic. In January 1923, three of the men set off across the sea ice for help and were never seen again.\n\nThe fourth, Lorne Knight, died on 23 June 1923, leaving Ada truly alone on the island.\n\nA rescue ship reached her on 20 August 1923. She died in 1983, aged 85, and her memorial calls her a heroine.",
+  "question": "How would you have coped?",
+  "sources": [
+    {
+      "title": "Ada Blackjack: Stranded on Wrangel Island",
+      "publisher": "US National Park Service",
+      "url": "https://www.nps.gov/articles/000/ada-blackjack-stranded-on-Wrangel-island.htm"
+    },
+    {
+      "title": "Ada Blackjack, the Inuit woman who survived on Wrangel Island",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/ada-blackjack-inuit-wrangel-island"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: born 1898, seamstress, left 9 September 1921, three men left in January 1923 and were never seen again, Knight died 23 June 1923, rescued 20 August 1923, died 1983 aged 85, a headstone/plaque calling her a heroine. Left out: her ages and background details (the pages differ), the ship name (NPS only), what happened to her marriage, who gave her the cat (the pages differ), and any figure for how long she was alone."
+},
+{
+  "id": "dyk-0563",
+  "topic": "fosbury-flop-1968-olympics",
+  "title": "The Jump Everyone Laughed At",
+  "cats": [
+    "sport",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Mexico City",
+  "date": "1968",
+  "hook": "Dick Fosbury won Olympic gold in 1968 by jumping over the bar backwards.",
+  "text": "Dick Fosbury won Olympic gold in 1968 by jumping over the bar backwards.\n\nHe had been working on his unusual style since 1963, when he was still at school. At the time, high jumpers used a style called the straddle, going over face first.\n\nIn Mexico City, Fosbury cleared 2.24 metres to win, setting an Olympic record. By the 1972 Games, 28 of the 40 high jumpers in the competition were using it.\n\nThe last straddle jumper at an Olympics was in 1988.",
+  "question": "Have you ever done something your way and been proved right?",
+  "sources": [
+    {
+      "title": "When high jumper Dick Fosbury changed the game forever",
+      "publisher": "Olympics.com",
+      "url": "https://olympics.com/en/news/when-high-jumper-dick-fosbury-changed-the-game-forever"
+    },
+    {
+      "title": "Dick Fosbury and the Flop",
+      "publisher": "World Athletics",
+      "url": "https://www.worldathletics.org/news/feature/dick-fosbury-flop"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: working on the technique from 1963 as a schoolboy, gold in 1968 at 2.24 m and an Olympic record, 28 of 40 jumpers used it by 1972, last straddle jumper at the Olympics in Seoul 1988. Left out: the foam-pit story, the nickname, Brumel's reaction and Dwight Stones (World Athletics only), the Hall of Fame (Olympics.com only), how he came to the style (the pages differ)."
 }
 ]);
