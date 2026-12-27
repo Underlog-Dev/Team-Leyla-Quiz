@@ -1,4 +1,5 @@
 # Did You Know? overnight progress (auto branch)
+RUNNING since 2026-12-27 07:44 UTC (run 3)
 IDLE, finished 2026-12-27 UTC (run 2). Next run number: 3. Next auto file: dyk-data-auto-003.js. Next id: dyk-0523.
 Total now: 247 verified (225 manual + 22 auto).
 Run 2 ids added (dyk-data-auto-002.js): dyk-0506 to dyk-0522: milgram-obedience-yale-1961, asch-line-conformity-1950s, futility-titan-novel-titanic, charles-vi-glass-delusion, boycott-word-origin-1880, maverick-word-origin-texas, serendipity-walpole-1754, toll-house-cookie-ruth-wakefield, birdseye-inuit-frozen-food, peach-melba-escoffier, rite-of-spring-premiere-1913, wizard-of-oz-hamilton-ebsen-1938, citizen-kane-hearst-campaign-1941, huskisson-liverpool-manchester-railway-1830, reichelt-eiffel-parachute-1912, kokura-nagasaki-clouds-1945, lamarr-antheil-frequency-hopping-patent.
