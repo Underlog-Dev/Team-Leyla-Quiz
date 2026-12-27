@@ -149,5 +149,155 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "Both agree: begun 1869, Ludwig died 1886 in Lake Starnberg, opened to public weeks after (Bavarian: 1 Aug 1886; NatGeo: about seven weeks). Bavarian: declared insane, Berg Palace, keep/chapel never built. NatGeo: suicide and assassination both suggested. Left out: 14-of-200 rooms (NatGeo only), how long he lived there (sources differ in emphasis), Disney claims (rumoured)."
+},
+{
+  "id": "dyk-0528",
+  "topic": "thomas-midgley-leaded-petrol-cfcs",
+  "title": "The Inventor Killed by His Own Bed Gadget",
+  "cats": [
+    "deaths",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "United States",
+  "date": "1920s-1940s",
+  "hook": "Thomas Midgley Jr. invented two things that did lasting harm to the planet, then died in a device he built himself.",
+  "text": "Thomas Midgley Jr. invented two things that did lasting harm to the planet, then died in a device he built himself.\n\nWorking for General Motors, he found that adding tetraethyl lead to petrol stopped engine knocking. It gave him lead poisoning, and leaded fuel went on to be phased out. Then, in 1930, he helped develop a CFC sold as Freon, as a safer refrigerant. CFCs were later found to damage the ozone layer and were restricted under the Montreal Protocol.\n\nLater in life, Midgley caught polio and lost the use of his legs. He rigged up a system of ropes and pulleys to lift himself out of bed. He became tangled in it and was strangled.",
+  "question": "Can you think of another invention that solved one problem and caused a bigger one?",
+  "sources": [
+    {
+      "title": "How Two Inventions by Thomas Midgley Jr. Changed the World (HISTORY)",
+      "publisher": "History.com",
+      "url": "https://www.history.com/news/cfcs-leaded-gasoline-inventions-thomas-midgley"
+    },
+    {
+      "title": "One Man, Two Deadly Substances of the 20th Century",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/one-man-two-deadly-substances-20th-century-180963269/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both agree: TEL cured knocking and poisoned him, CFC/Freon developed as safer refrigerant (1930 in History), ozone damage, polio, homemade lifting device (ropes/hoist) strangled him. Left out: patent count (117 vs ~170 conflict), death year, five deaths at 1924 plant (History only), candle demo (Smithsonian only). Hedged wording on phase-out/restriction."
+},
+{
+  "id": "dyk-0529",
+  "topic": "houdini-death-appendicitis-punch",
+  "title": "What Really Killed Houdini?",
+  "cats": [
+    "deaths",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Montreal and Detroit",
+  "date": "October 1926",
+  "hook": "Houdini is often said to have died because a student punched him in the stomach, but the truth is a little more complicated.",
+  "text": "Houdini is often said to have died because a student punched him in the stomach, but the truth is a little more complicated.\n\nIn Montreal, in October 1926, a McGill student named Gordon Whitehead did hit the escapologist in the stomach, after asking about Houdini's reputed ability to withstand blows. But Houdini died on 31 October, aged 52, of peritonitis from a ruptured appendix.\n\nHe had reportedly been unwell for some time. In Detroit he had a fever of about 104 degrees Fahrenheit and was told to see a doctor, yet he still performed his final show. Surgery found the appendix had burst.\n\nThe punch is often blamed, but the likelier view is that he ignored appendicitis until it was too late.",
+  "question": "Would you have carried on with the show, or gone straight to hospital?",
+  "sources": [
+    {
+      "title": "What Killed Harry Houdini?",
+      "publisher": "History.com",
+      "url": "https://www.history.com/news/what-killed-harry-houdini"
+    },
+    {
+      "title": "October 31, 1926: Death Proves Inescapable for Even Houdini",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/october-31-1926-death-proves-inescapable-for-even-houdini-122032841/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both agree: student Whitehead struck him in Montreal after he claimed to withstand blows, died 31 Oct 1926 aged 52 of peritonitis from ruptured appendix, performed in Detroit with ~104F fever. Left out: Montreal date (22 vs 20 Oct conflict), number of punches, insurance payout, murder theories details, claim that appendix would have burst anyway (Smithsonian only). \"Most scholars reject murder theories / likelier view\" from History. EDIT: \"boasted\" and \"scholars reject\" softened (History only)."
+},
+{
+  "id": "dyk-0530",
+  "topic": "cadaver-synod-formosus-897",
+  "title": "The Pope Who Put a Corpse on Trial",
+  "cats": [
+    "deaths",
+    "history"
+  ],
+  "len": "short",
+  "location": "Rome",
+  "date": "January 897",
+  "hook": "In 897, a pope put his dead predecessor on trial, with the corpse sitting in the courtroom.",
+  "text": "In 897, a pope put his dead predecessor on trial, with the corpse sitting in the courtroom.\n\nPope Stephen VI had the body of Pope Formosus dug up and brought to the Lateran basilica in Rome. It was dressed in papal robes and propped up, while a deacon was appointed to speak for it. Formosus was accused of breaking church law over his earlier bishopric.\n\nHe was found guilty, stripped of his vestments, and three blessing fingers were cut off. The body was thrown into the Tiber.\n\nThe punishment backfired. Stephen was imprisoned and strangled a few months later, and Formosus was later reinstated. Another pope reportedly banned trials of the dead.",
+  "question": "What would you have said if you had been the deacon defending him?",
+  "sources": [
+    {
+      "title": "The Cadaver Synod: When a Pope's Corpse Was Put on Trial",
+      "publisher": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/articles/2856"
+    },
+    {
+      "title": "Vatican: dead pope on trial",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/magazine/2016/01-02/vatican-dead-pope-on-trial/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both agree: 897 synod at Lateran, Stephen VI tried corpse of Formosus, deacon spoke for him, guilty, vestments stripped, three fingers cut, body thrown in Tiber, Stephen imprisoned and strangled, Formosus rehabilitated. Left out: exact charges differ in detail (both say bishopric/canon law), earthquake (Atlas only), who reinstated him and burial details (differ between sources), ban on trying dead popes (NatGeo only, hedged)."
+},
+{
+  "id": "dyk-0531",
+  "topic": "nutella-rationed-chocolate-hazelnuts",
+  "title": "Nutella: Stretching the Chocolate with Hazelnuts",
+  "cats": [
+    "food",
+    "history"
+  ],
+  "len": "short",
+  "location": "Piedmont, Italy",
+  "date": "1946",
+  "hook": "Nutella exists because chocolate ran short, and Italians already knew a trick for that.",
+  "text": "Nutella exists because chocolate ran short, and Italians already knew a trick for that.\n\nBack in 1806, Napoleon's blockade made chocolate scarce and pricey in Piedmont. Local chocolate-makers got around it by bulking out their supplies with chopped local hazelnuts, and the result became known as gianduja.\n\nFast forward to 1946. Chocolate was rationed again, this time in the aftermath of war, and pastry maker Pietro Ferrero copied the idea, mixing hazelnuts with cocoa into a thick paste he called Pasta Gianduja.\n\nOver the following years the recipe was made smoother and more spreadable. In 1964 the family renamed it Nutella, and a spread born of shortage went on to sit on breakfast tables across the world.",
+  "question": "Would you rather have your toast with Nutella or something savoury?",
+  "sources": [
+    {
+      "title": "25 Delicious Facts About Nutella",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/594528/25-delicious-facts-about-nutella"
+    },
+    {
+      "title": "Nutella (Research Starters)",
+      "publisher": "EBSCO",
+      "url": "https://ebsco.com/research-starters/history/nutella"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both agree: 1806 Napoleonic blockade and hazelnut-stretched gianduja in Piedmont; Pietro Ferrero made Pasta Gianduja in 1946 during rationing; renamed Nutella in 1964. Left out: Mental Floss says spreadable tweak in 1949, EBSCO says 1951 (Supercrema) - conflict, so just \"over the following years\"; Alba and Michele Ferrero details omitted (only partly supported)."
+},
+{
+  "id": "dyk-0532",
+  "topic": "worcestershire-sauce-forgotten-batch-legend",
+  "title": "Worcestershire Sauce and the Forgotten Batch",
+  "cats": [
+    "food",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Worcester, England",
+  "date": "1830s",
+  "hook": "The famous story of Worcestershire sauce is a lovely tale, and it may well be too good to be true.",
+  "text": "The famous story of Worcestershire sauce is a lovely tale, and it may well be too good to be true.\n\nAccording to the legend, a nobleman called Lord Sandys, said to be a former governor of Bengal, asked two Worcester chemists, Lea and Perrins, to copy a sauce he had enjoyed in India. Their first attempt was so pungent that they shoved it away in the cellar and forgot about it. When they found it again, it had matured into something delicious.\n\nHistorians are wary. One account calls it company lore, probably embellished for marketing, and notes that an 1840 advert mentioned only an unnamed nobleman; Sandys was named decades later. Another points out that there is no record of him in Bengal.\n\nThe sauce itself, though, is very real, and was on sale in the 1830s.",
+  "question": "Do you think a good story is more important than a true one when it comes to selling sauce?",
+  "sources": [
+    {
+      "title": "Worcestershire Sauce and the Geographies of Empire",
+      "publisher": "History News Network (University of Richmond)",
+      "url": "https://www.historynewsnetwork.org/article/worcestershire-sauce-and-the-geographies-of-empire"
+    },
+    {
+      "title": "Curious Questions: What is Worcestershire sauce's secret ingredient?",
+      "publisher": "Country Life",
+      "url": "https://www.countrylife.co.uk/food-drink/curious-questions-what-is-worcestershire-sauces-secret-ingredient-258398"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both agree: legend of Lord Sandys/Bengal, Lea & Perrins of Worcester, forgotten batch matured, legend doubted; sale from 1830s. Presented explicitly as legend. Left out: barrel detail (HNN only), exact 1837 launch and 1843 first independent evidence (Country Life only), ingredients, the Sandys identity dispute and peerage date (not both)."
 }
 ]);
