@@ -51,3 +51,54 @@ Held: violet-jessop (3rd source needed).
 - Packaged TeamLeyla-v61 (sw.js tlqh-v61) and sent on request. User has NOT uploaded v59, v60 or v61.
 - Held / replaced: violet-jessop (needs a 3rd source), cleopatra-timeline (no reputable source opened yet).
 - Validator fix: .org.uk/.co.uk domains now count as distinct organisations.
+
+## Update 27 Dec ~01:40
+- User reports v61 uploaded to main (not independently verified). Record: v61 = uploaded.
+- 54 verified stories (dyk-0051 rosetta-stone, 0052 olympic-marathon-1904, 0053 tulip-mania-myth, 0054 aeschylus-tortoise-legend). Next id dyk-0055.
+
+## Update 27 Dec ~02:30 (milestone 75)
+- 75 verified stories in dyk-data-001.js (dyk-0001 to dyk-0075). Next id dyk-0076. Validator clean.
+- Added 0051-0075: rosetta-stone, olympic-marathon-1904, tulip-mania-myth, aeschylus-tortoise-legend, great-wall-myth, lutine-bell, chernobyl-wildlife, roman-concrete, nintendo-cards, wombat-cubes, terracotta-army, flannan-isles, mary-anning, charles-osborne-hiccups, mona-lisa-theft, wojtek-bear, robot-word, juliane-koepcke, cher-ami, semmelweis, marathon-legend, hachiko, fortune-cookie, michael-collins-alone, st-kilda-evacuation.
+- Milestones sent: 25, 50, 75. Next at 100.
+- Last package sent: v61 (50 stories; user says uploaded to main). Stories 51-75 are NOT yet in any package.
+- Notes for the final check: some `notes` fields flag items to re-verify (Cher Ami, wombat, Koepcke height wording).
+
+## Update 27 Dec (milestone 100)
+- 100 verified stories in dyk-data-001.js (dyk-0001 to dyk-0100). Next id dyk-0101. Validator clean.
+- Added 0076-0100: lascaux, voynich, great-storm-1987, beethoven-ninth, paddington, totenberg-strad, taj-mahal-dates, kitty-genovese-myth, clever-hans, loch-ness-photo, apollo-13-mailbox, potato-chip-myth, adams-jefferson, twain-halley, ok-word, pompeii-graffiti, lizzie-magie, sandwich, eddie-the-eagle, marie-tharp, tardigrades, bayeux, nobel-obituary, kwolek-kevlar, lego.
+- Milestones sent: 25, 50, 75, 100. Next at 125.
+- Last package sent: v61 (50 stories; user says uploaded to main). Stories 51-100 are NOT yet in any package.
+- Final-check list (notes marked REVIEW): sandwich second source (wordorigins.org), Beethoven Unger wording, Clever Hans crowds, Bayeux comet claim single-sourced, Apollo 13 month not on opened pages, Eddie the Eagle "finished last" vs Olympedia table, OK "took off" wording, potato chip cookbook date.
+
+## Update 27 Dec (milestone 125)
+- 125 verified stories (dyk-0001 to dyk-0125), validator clean. Next id dyk-0126.
+- Milestones sent: 25, 50, 75, 100, 125. Next at 150.
+- Last package sent: v61 (stories 1-50). Stories 51-125 not yet in any package.
+- New REVIEW flags (125 batch): Slate War of the Worlds piece is opinion (attribute); Green Eggs bet only via CBC; spaghetti "millions" viewers estimate; pyramids Harvard piece is 2003; Beatles Decca "local London group" paraphrase; Photo 51 Gosling role; Kellogg accident year conflict (1894 vs 1898, text says 1890s); Jolabokaflod "classic present"; beard tax token date (1705 per BM); Gretna "Scottish historians"; Lovelace "steam-powered" single source; Felicette later fate omitted deliberately; Happy Birthday ruling year not on opened pages; Owens/Long advice story hedged as folklore; Gijon date from general knowledge; Jaws minute-81 uncited; Hubble "sharp images for decades".
+
+## Update 27 Dec (milestone 150)
+- 150 verified stories (dyk-0001 to dyk-0150), validator clean. Next id dyk-0151.
+- Milestones sent: 25, 50, 75, 100, 125, 150. Next at 175.
+- Added 0126-0150: arkhipov-b59, great-train-robbery, dan-cooper, elizabeth-i-smallpox, gimli-glider, otzi, zimmermann-telegram, wilhelm-scream, lustig-eiffel, john-cage-4-33, friendly-floatees, roanoke, bell-gray, cardiff-giant, great-moon-hoax, dambusters-upkeep, tutankhamun-dagger, vasa, venetia-burney-pluto, rubiks-cube, oregon-exploding-whale, teddy-bear, ashes-urn, first-crossword, velcro.
+- UI fixes done (pending delivery in v62, sw.js tlqh-v62): readable text on blurred home screen, per-story Save (favourite) button, smoother page turns/read-aloud/resizing.
+- Last package sent: v61 (stories 1-50). Stories 51-150 and UI fixes NOT yet in any package.
+- New REVIEW flags: Cardiff Giant (admission/sale-price conflicts omitted); Moon Hoax (Sun admission conflict omitted; "probably satire"); Dambusters (Sorpe damage wording, death tolls omitted); Tutankhamun dagger (hedged "strongly suggests"); Vasa (cannon count, cause hedged); Pluto (prize money/PL link omitted); Rubik (sales figure single-sourced, "more than a month"); Oregon whale (sizes approximate); Teddy bear (Michtom claims, rumour of quote); Ashes (obituary date omitted); Crossword (Liverpool birth + name typo omitted); Velcro (years omitted due to 1941/1955 conflict).
+- Duplicate-topic lesson: always grep topics (regex `['"]?topic['"]?: *['"]...`) before choosing; emu-war, dancing-plague, beer-flood, molasses already existed.
+
+## Update 27 Dec (milestone 175)
+- 175 verified stories (dyk-0001 to dyk-0175), validator clean. Next id dyk-0176.
+- Milestones sent: 25 ... 175. Next at 200.
+- Added 0151-0175: hope-diamond, mary-rose, stonehenge-bluestones, royal-oak, browning-barrett, lully-staff, nix-v-hedden, isner-mahut, gros-michel-banana, bannister, trafalgar-norwegian-tree, lorenz-butterfly, real-dick-whittington, poon-lim, cnut-waves, eleanor-crosses, mignonette-richard-parker, handel-messiah-dublin, elizabeth-ats-mechanic, invisible-gorilla, koala-fingerprints, snow-white-folly, great-wave-hokusai, victoria-cross-metal, mozart-requiem.
+- Last package sent: v61 (stories 1-50). Stories 51-175 and UI fixes NOT yet in any package (next package v62).
+- New REVIEW flags: Hope Diamond (bad-luck vague); Mary Rose (crew numbers, capsize hedge); Stonehenge distance; Royal Oak; Browning "best-known"; Lully rehearsal; Nix v Hedden quote paraphrased; Isner-Mahut 8h11 vs 8h10; banana US-centric; Bannister Hagg time omitted; Trafalgar tree height 20 vs 25 m; Lorenz "few months" vs "two months"; Whittington 3 vs 4 terms (text avoids count), cat origin century; Poon Lim tactics single-sourced (1943 press), Mignonette age conflict and sensitive details omitted; Cnut "gets feet wet" paraphrase; Handel hoops/swords and "extra hundred" Gramophone only; Elizabeth rank omitted; gorilla follow-up 17% vs 29% not significant; koala purpose omitted; Snow White cost "well over a million", folly nickname "reportedly"; Great Wave boat count omitted; VC metal Chinese-war date omitted, Royal Collection Trust disagrees; Mozart Walsegg intent hedged.
+
+## Update 27 Dec (milestone 200)
+Stories dyk-0176..dyk-0200 added (200 verified total). Recent additions include Dorando Pietri, Barry Marshall, Haydn Farewell, Chaplin Oscar, Pepys parmesan, Bletchley letter, Marmite, pitch drop, Shakespeare's bed, Hundred Years' War, Great Tea Race, Röntgen X-ray, Penny Black, Guinness Book origin, oldest message in a bottle, Foinavon, railway time, Eiffel Tower protest, Bobby Moore Bogotá.
+New REVIEW flags (see `notes`): message-in-a-bottle title/age (131 vs 132 years, hedged to "over 130"); Penny Black "nobody else had stamps" is inference; Eiffel signatory count omitted (sources differ); railway-time 98% figure is a museum estimate; Moore single-source details omitted.
+
+## Update 27 Dec (milestone 225)
+Stories 201-225 added (dyk-0201..dyk-0225), all validated. REVIEW flags are recorded per story in `notes`. Extra flags:
+- Marconi (0217): framed as "said he had heard"; reception is disputed.
+- Tutankhamun trumpets (0225): second source only partly read; only intro of CTV/CNN opened; keep claims minimal or add a second source later.
+- Bournville (0224): 1893 vs 1895 conflict handled as "1890s"; Cadbury World page is promotional.
+- Simon the cat (0220): "only cat to win" claim deliberately omitted.

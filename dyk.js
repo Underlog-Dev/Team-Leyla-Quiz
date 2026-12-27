@@ -94,14 +94,17 @@
 
   /* ---------- page + story controls ---------- */
   function turn(d) {
-    if (!V.pages || !once('pg', 260)) return;
+    if (!V.pages || !once('pg', 120)) return;
     var np = V.page + d; if (np < 0 || np >= V.pages.length) return;
     V.page = np; V.pos = V.pages[np][0]; posMap[V.cur] = V.pos; store.set('dykpos', posMap);
     var was = T.on; renderKeep();
     if (was) speakFrom(V.pos);
   }
   /* redraw without losing the computed pages */
-  function renderKeep() { App.render(); }
+  function renderKeep() {
+    if (!App.embed && App.view === 'dykread' && V.pages && document.querySelector('#app .dk-body .dk-text')) { drawPage(); syncCtl(); }
+    else App.render();
+  }
   App.actions['dyk-pprev'] = function () { turn(-1); };
   App.actions['dyk-pnext'] = function () { turn(1); };
   App.actions['dyk-sprev'] = function () {
@@ -121,7 +124,20 @@
   App.actions['go-dyk'] = App.actions['pick-dyk'];
   App.actions['dyk-home'] = function () { go('dykhome'); };
   App.actions['dyk-home-close'] = function () { App.closeModal(); go('dykhome'); };
-  App.actions['dyk-fav'] = function () { var i = favs.indexOf(V.cur); if (i === -1) favs.push(V.cur); else favs.splice(i, 1); saveAll(); App.toast(i === -1 ? '⭐ Saved to favourites' : 'Removed from favourites'); App.render(); };
+  function paintFav() {
+    var on = favs.indexOf(V.cur) !== -1;
+    [].forEach.call(document.querySelectorAll('#app [data-act="dyk-fav"]'), function (b) {
+      var mini = b.classList.contains('dk-favbtn');
+      b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.textContent = on ? '⭐ Saved' : (mini ? '☆ Save' : '☆ Save favourite');
+    });
+  }
+  App.actions['dyk-fav'] = function () {
+    if (!V.cur || !once('fav', 250)) return;
+    var i = favs.indexOf(V.cur); if (i === -1) favs.push(V.cur); else favs.splice(i, 1); saveAll();
+    App.toast(i === -1 ? '⭐ Saved to favourites' : 'Removed from favourites');
+    if (App.embed) App.render(); else paintFav();
+  };
   App.actions['dyk-q'] = function () { V.q = !V.q; App.render(); };
   App.actions['dyk-src'] = function () { V.src = !V.src; App.render(); };
   App.actions['dyk-voicebox'] = function () { V.voiceBox = !V.voiceBox; App.render(); };
@@ -180,7 +196,7 @@
     T.sess++; try { speechSynthesis.cancel(); } catch (e) {}
     var my = T.sess, wasOn = T.on; T.on = true; claim();
     var si = V.toks[i].s, start = i;
-    setTimeout(function () { speakSent(my, si, start); }, 70);
+    setTimeout(function () { if (my !== T.sess) return; try { speechSynthesis.resume(); } catch (e) {} speakSent(my, si, start); }, 140);
     if (!wasOn && DV[App.view]) App.render();
   }
   function clean(w) { return w.replace(/[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}\uFE0F]/gu, '').replace(/\s+/g, ' '); }
@@ -206,6 +222,14 @@
     };
     u.onerror = function (e) { if (my !== T.sess) return; if (e && (e.error === 'interrupted' || e.error === 'canceled')) return; finishSpeech(my); };
     T.u = u;
+    /* watchdog: if the browser never starts speaking (a known stall), reset it once instead of freezing */
+    var started = false, ps = u.onstart; u.onstart = function () { started = true; if (ps) ps.apply(this, arguments); };
+    setTimeout(function () {
+      if (my !== T.sess || !T.on || started) return;
+      try { speechSynthesis.cancel(); speechSynthesis.resume(); } catch (e) {}
+      setTimeout(function () { if (my !== T.sess || !T.on || started) return; try { speechSynthesis.speak(u); } catch (e) { finishSpeech(my); } }, 120);
+      setTimeout(function () { if (my === T.sess && T.on && !started) { App.toast('Read-aloud stalled, so it was stopped. Tap Read Aloud to try again.'); stopSpeech(); } }, 3500);
+    }, 2500);
     try { speechSynthesis.speak(u); } catch (e) { finishSpeech(my); }
   }
   function finishSpeech(my) { if (my !== T.sess) return; T.on = false; T.si = T.wi = -1; clearHighlight(); try { localStorage.removeItem('tl-dyk-audio'); } catch (e) {} if (DV[App.view]) App.render(); }
@@ -235,7 +259,12 @@
     if (App.view !== 'dykread' || /INPUT|SELECT|TEXTAREA/.test((ev.target || {}).tagName || '')) return;
     if (ev.key === 'ArrowRight') turn(1); else if (ev.key === 'ArrowLeft') turn(-1);
   });
-  var rz; window.addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(function () { if (App.view === 'dykread') { V.pages = null; layout(); syncCtl(); } }, 160); });
+  var rz, lastWH = ''; window.addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(function () {
+    if (App.view !== 'dykread') return;
+    var b = document.querySelector('#app .dk-body'); if (!b) return;
+    var k = b.clientWidth + 'x' + b.clientHeight; if (k === lastWH) return; lastWH = k;
+    V.pages = null; layout(); syncCtl();
+  }, 220); });
 
   /* ---------- html pieces ---------- */
   function btn(act, label, extra, cls) { return '<button class="btn ' + (cls || '') + '" data-act="' + act + '"' + (extra || '') + '>' + label + '</button>'; }
@@ -273,12 +302,17 @@
   function storyBtns() {
     return '<div class="dk-grp dk-stories" aria-label="Story controls"><div class="dk-gl">Stories</div>' + btn('dyk-sprev', '⏮️ Previous Story', V.hi <= 0 ? ' disabled' : '', 'dk-sb') + btn('dyk-snext', '⏭️ Next Story', '', 'dk-sb') + '</div>';
   }
+  function favBtn(s) {
+    var on = favs.indexOf(s.id) !== -1;
+    return '<button class="dk-favbtn' + (on ? ' on' : '') + '" data-act="dyk-fav" aria-pressed="' + (on ? 'true' : 'false') + '" aria-label="Save this story to favourites">' + (on ? '⭐ Saved' : '☆ Save') + '</button>';
+  }
   function toolBtns(s) {
     var tts = ttsOK() && voicesReady;
     return '<div class="dk-grp dk-tools">' +
+      btn('dyk-fav', favs.indexOf(s.id) === -1 ? '☆ Save favourite' : '⭐ Saved', favs.indexOf(s.id) === -1 ? '' : ' aria-pressed="true"', favs.indexOf(s.id) === -1 ? '' : 'on') +
       (T.on ? btn('dyk-stop', '⏹️ Stop Reading', '', 'danger') : btn('dyk-speak', '🔊 Read Aloud', tts ? '' : ' disabled title="Read-aloud isn\'t available on this device"', 'primary')) +
       btn('dyk-q', V.q ? '💬 Hide discussion question' : '💬 Reveal discussion question') + btn('dyk-surprise', '🎲 Surprise Me') +
-      btn('dyk-fav', favs.indexOf(s.id) === -1 ? '☆ Save favourite' : '⭐ Saved') + btn('dyk-src', V.src ? '📚 Hide sources' : '📚 Sources') +
+      btn('dyk-src', V.src ? '📚 Hide sources' : '📚 Sources') +
       btn('dyk-copy-story', '📋 Copy full story') + btn('dyk-copy-hook', '📋 Copy opening fact') + btn('dyk-copy-q', '📋 Copy discussion question') +
       btn('dyk-size', 'A−', ' data-d="-1" aria-label="Smaller text"', 'dk-mini') + btn('dyk-size', 'A+', ' data-d="1" aria-label="Bigger text"', 'dk-mini') + btn('dyk-voicebox', '🎙️ Voice & speed') + '</div>' +
       (V.voiceBox ? '<div class="dk-voice">' + voiceHtml() + '<p class="help">Tap any word in the story to start reading aloud from that word. Turning a page while reading carries on from the top of the new page.</p></div>' : '') +
@@ -306,7 +340,7 @@
       '<div class="dk-top"><button class="btn small" data-act="dyk-home">‹ Stories</button><span class="dk-cat">' + esc(catLine(s)) + '</span><button class="btn small" data-act="go-mode" aria-label="Back to games">🎮</button></div>' +
       '<div class="dk-card"><img class="dk-mascot" src="' + ART.chick + '" alt=""><div class="dk-in"><h2 class="dk-title">' + esc(s.title) + '</h2><div class="dk-meta">' + meta(s) + '</div>' +
       '<div class="dk-body"><div class="dk-text" aria-live="off"></div></div>' +
-      '<div class="dk-pgrow"><span class="dk-pg">Page 1 of 1</span>' + (ttsOK() && voicesReady ? '<span class="dk-tip">tap a word to read aloud from it</span>' : '') + '</div>' +
+      '<div class="dk-pgrow"><span class="dk-pg">Page 1 of 1</span>' + (ttsOK() && voicesReady ? '<span class="dk-tip">tap a word to read aloud from it</span>' : '') + favBtn(s) + '</div>' +
       (V.q ? '<div class="dk-q"><b>💬 Discussion starter</b><div>' + esc(s.question) + '</div></div>' : '') + '</div></div>' +
       '<div class="dk-controls">' + pageBtns() + storyBtns() + toolBtns(s) + '</div></div>';
     layout(); syncCtl();
