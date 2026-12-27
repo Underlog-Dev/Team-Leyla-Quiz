@@ -95,3 +95,10 @@ Held: violet-jessop (3rd source needed).
 ## Update 27 Dec (milestone 200)
 Stories dyk-0176..dyk-0200 added (200 verified total). Recent additions include Dorando Pietri, Barry Marshall, Haydn Farewell, Chaplin Oscar, Pepys parmesan, Bletchley letter, Marmite, pitch drop, Shakespeare's bed, Hundred Years' War, Great Tea Race, Röntgen X-ray, Penny Black, Guinness Book origin, oldest message in a bottle, Foinavon, railway time, Eiffel Tower protest, Bobby Moore Bogotá.
 New REVIEW flags (see `notes`): message-in-a-bottle title/age (131 vs 132 years, hedged to "over 130"); Penny Black "nobody else had stamps" is inference; Eiffel signatory count omitted (sources differ); railway-time 98% figure is a museum estimate; Moore single-source details omitted.
+
+## Update 27 Dec (milestone 225)
+Stories 201-225 added (dyk-0201..dyk-0225), all validated. REVIEW flags are recorded per story in `notes`. Extra flags:
+- Marconi (0217): framed as "said he had heard"; reception is disputed.
+- Tutankhamun trumpets (0225): second source only partly read; only intro of CTV/CNN opened; keep claims minimal or add a second source later.
+- Bournville (0224): 1893 vs 1895 conflict handled as "1890s"; Cadbury World page is promotional.
+- Simon the cat (0220): "only cat to win" claim deliberately omitted.

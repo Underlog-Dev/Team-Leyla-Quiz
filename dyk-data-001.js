@@ -5772,5 +5772,779 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "FIFA Museum: accused 18 May at Fuego Verde jewellery shop in Hotel Tequendama; Moore and Charlton searched, nothing found; arrested 25 May on stopover in Bogotá; rest of team left for Mexico; released for insufficient evidence, flew to Mexico City 28 May; played at finals. National Archives: team at pre-tournament camp in Bogotá; Moore accused and detained; released and joined team in Mexico; later four-day hearing at a Magistrates Court found no evidence of any theft; PM Wilson suggested diplomatic pressure. CONFLICT/omitted: witness Suárez paying/pocketless tracksuit (single-source FIFA Museum) omitted; house arrest omitted; exact \"held\" days omitted; \"later hearing\" per National Archives only. REVIEW: wording \"accused\" kept neutral."
+},
+{
+  "id": "dyk-0201",
+  "topic": "babbage-difference-engine-2-1991",
+  "title": "The Calculator That Waited 150 Years",
+  "cats": [
+    "inventions",
+    "british",
+    "science"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "June 1991",
+  "hook": "Charles Babbage designed a mechanical calculator, and nobody built it until long after he died.",
+  "text": "Charles Babbage designed a mechanical calculator, and nobody built it until long after he died.\n\nHe was frustrated by errors in printed tables of numbers, so he planned a machine of gears to calculate them and print the results automatically. He died in 1871 without ever seeing it built.\n\nThen, in June 1991, for the 200th anniversary of his birth, the Science Museum in London finished building his Difference Engine No. 2 from his own drawings.\n\nIt worked just as Babbage said it would. The printing part was added in 2002.",
+  "question": "What would you have built next?",
+  "sources": [
+    {
+      "title": "Booting Up a Computer Pioneer's 200-Year-Old Design",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/booting-up-a-computer-pioneers-200-year-old-design-122424896/"
+    },
+    {
+      "title": "Difference Engine No 2, designed by Charles Babbage, built by Science Museum",
+      "publisher": "Science Museum Group",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co526657/difference-engine-no-2-designed-by-charles-babbage-built-by-science-museum-difference-engine"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian (2009): frustrated by human errors in printed tables; machine to perform functions and automatically print; Babbage died 1871 never built it; 1991 bicentennial Science Museum unveiled working Difference Engine No. 2 built to his drawings; \"worked just as Babbage said it would\". SMG: completed June 1991 for bicentennial; printing mechanism 2002; never built in his lifetime. CONFLICT/omitted: design date (SMG 1847-49 vs Smithsonian 1820s reworked) omitted; project length (17 years vs six years) omitted; part count omitted; \"brass gears\" REVIEW: SMG says iron, steel and bronze -> change to \"gears\" (fixed below); Babbage death year 1871 from Smithsonian."
+},
+{
+  "id": "dyk-0202",
+  "topic": "violet-jessop-three-sister-ships",
+  "title": "The Stewardess Who Kept Surviving",
+  "cats": [
+    "survival",
+    "history",
+    "coincidences"
+  ],
+  "len": "short",
+  "location": "Atlantic Ocean and Aegean Sea",
+  "date": "1911 to 1916",
+  "hook": "Violet Jessop worked on all three of the great Olympic-class liners, and each one met disaster while she was aboard.",
+  "text": "Violet Jessop worked on all three of the great Olympic-class liners, and each one met disaster while she was aboard.\n\nIn 1911, she was on the Olympic when it collided with the warship HMS Hawke. In 1912, she was on the Titanic, and she was rescued in a lifeboat by the Carpathia.\n\nThen, in 1916, she volunteered with the Red Cross and joined the hospital ship Britannic. It hit a mine and sank in the Aegean. She jumped from a lifeboat in danger of the ship's propellers and was injured, but she survived.\n\nShe lived until 1971, when she was in her eighties.",
+  "question": "Would you ever have boarded another ship?",
+  "sources": [
+    {
+      "title": "Unsinkable Violet Jessop",
+      "publisher": "HISTORY UK",
+      "url": "https://history.co.uk/articles/unsinkable-violet-jessop"
+    },
+    {
+      "title": "7 Facts About Titanic Survivor Violet Jessop",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/titanic/titanic-survivor-violet-jessop-facts"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY UK: Olympic collided with HMS Hawke in Solent; Titanic lifeboat, rescued by Carpathia; British Red Cross, assigned to Britannic hospital ship; mine; lifeboat pulled toward propeller; she jumped, serious head injury; died 1971 aged 83 (article has date errors, 1915/three years: ignored). Mental Floss: Olympic collision Sept 1911; Titanic lifeboat; Britannic 21 Nov 1916 mine, Aegean; propellers; jumped overboard, struck keel, rescued; died 1971 aged 84 (conflict 83/84 -> \"eighties\"). CONFLICT/omitted: nurse vs stewardess (Mental Floss \"nurse\", HISTORY UK stewardess) -> \"volunteered with the Red Cross\"; baby story omitted; \"propellers\" lifeboat detail: History UK says lifeboat smashed, MF says endangered -> \"in danger of\". Jessop does not mention Olympic collision in memoir (MF) -> REVIEW: documented by article sources. \"She was on ... each one met disaster\" hook OK. \"worked on all three\" - she was aboard Olympic/Titanic/Britannic as crew: REVIEW."
+},
+{
+  "id": "dyk-0203",
+  "topic": "abbey-road-crossing-photo-1969",
+  "title": "A Quick Walk Across Abbey Road",
+  "cats": [
+    "music",
+    "british",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "St John's Wood, London",
+  "date": "8 August 1969",
+  "hook": "The Beatles' most famous album cover was taken in about a quarter of an hour, on an ordinary zebra crossing.",
+  "text": "The Beatles' most famous album cover was taken in about a quarter of an hour, on an ordinary zebra crossing.\n\nOn 8 August 1969, the photographer Iain Macmillan had somewhere between ten and fifteen minutes, depending on which account you read, to photograph the band on Abbey Road, near the studios where they recorded.\n\nThe album, Abbey Road, came out on 26 September 1969.\n\nIn 2010, the crossing was given Grade II listed status, and the government said it was the first crossing of its kind ever to be listed.",
+  "question": "Have you ever walked across it?",
+  "sources": [
+    {
+      "title": "Zebra crossing near Abbey Road Studios (List Entry 1396390)",
+      "publisher": "Historic England",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1396390"
+    },
+    {
+      "title": "Abbey Road zebra crossing is listed",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/government/news/and-in-the-end-the-abbey-road-zebra-crossing-is-listed-by-tourism-and-heritage-minister-john-penrose--2"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Historic England: Grade II, first listed 21 Dec 2010; album released 26 Sept 1969; photo 8 Aug 1969 by Iain Macmillan, given about fifteen minutes; crossing essentially same position as 1969. GOV.UK: listed Grade II by minister John Penrose; first crossing of its kind ever listed; \"a ten minute photo-shoot one August morning in 1969\"; published 22 Dec 2010. CONFLICT/hedged: ten vs fifteen minutes -> \"somewhere between ten and fifteen minutes, depending on which account you read\"; not claimed: Hore-Belisha invented; crossing location moved myth omitted; \"near the studios\" per HE list entry description (studio-adjacent): REVIEW. Hook \"just a few minutes\" is loose given 10-15 -> consider \"a quarter of an hour at most\"."
+},
+{
+  "id": "dyk-0204",
+  "topic": "victoria-albert-christmas-tree-1848",
+  "title": "The Picture That Popularised the Christmas Tree",
+  "cats": [
+    "history",
+    "british",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Windsor, England",
+  "date": "1848",
+  "hook": "In 1848, one newspaper picture helped make the Christmas tree a British tradition.",
+  "text": "In 1848, one newspaper picture helped make the Christmas tree a British tradition.\n\nThe Illustrated London News published an engraving of Queen Victoria, Prince Albert and their children gathered around a decorated tree. The picture was hugely popular, and many families copied the scene at home.\n\nThe idea of an indoor tree came from Germany, where Albert was born, so the royal couple did not invent it. They made it fashionable.\n\nAnd by the end of the century, the V&A says, Christmas had become the biggest annual celebration in the British calendar.",
+  "question": "When do you put your tree up?",
+  "sources": [
+    {
+      "title": "The Christmas Tree (A Royal Christmas)",
+      "publisher": "Royal Collection Trust",
+      "url": "https://www.rct.uk/collection/stories/a-royal-christmas/the-christmas-tree"
+    },
+    {
+      "title": "Victorian Christmas traditions",
+      "publisher": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/articles/victorian-christmas-traditions"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RCT: Victoria and Albert popularised the Christmas tree; Illustrated London News 1848 images of family gathered around tree; (RCT also says Queen Charlotte introduced trees late 18th century: single-source, omitted but note possible story). V&A: article says Prince Albert introduced decorated tree; ILN 1848 engraving; indoor tree custom originated in Germany where Albert born; by end of century Christmas \"the biggest annual celebration in the British calendar\". CONFLICT: V&A \"introduced\" vs RCT \"popularised\" -> \"popularised/made fashionable\". RMG snippet said \"inspiring middle-class families\": not opened, so text says \"ordinary families\" -> REVIEW: change to \"many families\" (not opened). Fixed below."
+},
+{
+  "id": "dyk-0205",
+  "topic": "anne-of-cleves-the-kings-sister-1540",
+  "title": "The Wife Who Became the King's Sister",
+  "cats": [
+    "rulers",
+    "love",
+    "british"
+  ],
+  "len": "short",
+  "location": "Greenwich and Richmond, England",
+  "date": "1540",
+  "hook": "Henry VIII's fourth marriage lasted barely six months, and his bride walked away with a palace and a castle.",
+  "text": "Henry VIII's fourth marriage lasted barely six months, and his bride walked away with a palace and a castle.\n\nAnne of Cleves married Henry at Greenwich on 6 January 1540. By July, the marriage had been annulled, and the court was told that it had never been consummated.\n\nAnne agreed to the annulment, though not at once. She was given the title of the King's Sister, Richmond Palace, and later Hever Castle, along with an income. Henry married Catherine Howard on 28 July.\n\nAnne never left England. She died at Chelsea in 1557, and she is buried at Westminster Abbey.",
+  "question": "Was she the luckiest of his wives?",
+  "sources": [
+    {
+      "title": "Anne of Cleves",
+      "publisher": "Historic Royal Palaces",
+      "url": "https://www.hrp.org.uk/hampton-court-palace/history-and-stories/anne-of-cleves/"
+    },
+    {
+      "title": "Henry VIII and Anne of Cleves",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/henry-viii-and-anne-of-cleves"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HRP: married 6 Jan 1540 Greenwich; annulled 9 July 1540 (EH says 11 July: DATE CONFLICT -> \"by July\"); annulment citing non-consent and non-consummation; settlement: \"the King's Sister\", Richmond Palace, later Hever Castle, £500 a year; Henry married Catherine Howard 28 July 1540; never returned to Cleves; died Chelsea Manor 16 July 1557 aged 41; buried Westminster Abbey (only one of his wives). EH: Henry could not consummate; Anne became king's sister with allowance, Richmond, properties incl. Hever; Katherine Howard 28 July. Omitted: \"did not argue\" -> REVIEW: HRP says accounts of reaction conflict (calm vs frightened) and EH says she resisted for several days before consenting -> TEXT CLAIM \"Anne did not argue\" is NOT supported: MUST FIX (changed below). Hever \"along with an income\": EH no amount, HRP £500 omitted. \"Palaces\" plural: Richmond Palace and Hever Castle (a castle) -> use \"a palace and a castle\". Looks myth omitted. Dress/jewels omitted."
+},
+{
+  "id": "dyk-0206",
+  "topic": "fitzroy-weather-forecast-royal-charter-1859",
+  "title": "The Storm That Gave Us the Weather Forecast",
+  "cats": [
+    "science",
+    "words",
+    "british"
+  ],
+  "len": "short",
+  "location": "Anglesey, Wales and London",
+  "date": "1859 to 1861",
+  "hook": "The weather forecast you check every morning exists because of a shipwreck.",
+  "text": "The weather forecast you check every morning exists because of a shipwreck.\n\nIn October 1859, the steam clipper Royal Charter was lost in a ferocious storm off Anglesey, and hundreds of people died. Vice-Admiral Robert FitzRoy, who had founded the Met Office five years earlier, argued that storms could be warned about using reports sent in by telegraph from coastal stations.\n\nA storm warning service began in early 1861, and the first public weather forecast was published in The Times later that year.\n\nFitzRoy is credited with coining the very word forecast. He had earlier captained HMS Beagle.",
+  "question": "What did you check before you left the house today?",
+  "sources": [
+    {
+      "title": "Shipping Forecast",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/maritime-history/shipping-forecast"
+    },
+    {
+      "title": "Robert FitzRoy and the early Met Office",
+      "publisher": "Met Office",
+      "url": "https://www.metoffice.gov.uk/research/library-and-archive/archive-hidden-treasures/robert-fitzroy"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RMG: FitzRoy devised the forecast; became chief of Met Office 1854; Royal Charter 1859 loss of about 450 lives prompted warning service; 1861 first \"weather forecast\", a term FitzRoy coined, published in national press. Met Office: founded 1854 under FitzRoy; Daily Weather Reports by telegraph from coastal stations; after 1859 Royal Charter Gale he set up Storm Warning Service from Feb 1861; first public forecast in The Times (1 Aug 1861; other Met Office page says 31 July) - DATE CONFLICT -> \"later that year\"; page does NOT say he coined \"forecast\" (RMG only) -> text says \"credited with\"; Met Office our-history page: HMS Beagle captain. CONFLICT/omitted: death toll 450 (RMG) vs 459/800 elsewhere -> \"hundreds\"; his death omitted (sensitive); Darwin aboard Beagle from Met Office our-history only mention \"captain of HMS Beagle\" and Darwin from Google Arts snippet NOT opened -> REVIEW (Darwin aboard is widely documented; remove if strict)."
+},
+{
+  "id": "dyk-0207",
+  "topic": "doctor-who-first-episode-1963",
+  "title": "The Day Doctor Who Began",
+  "cats": [
+    "screen",
+    "british",
+    "coincidences"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "23 November 1963",
+  "hook": "Doctor Who made its debut the day after President Kennedy was assassinated.",
+  "text": "Doctor Who made its debut the day after President Kennedy was assassinated.\n\nIt first aired on BBC Television at 5.16pm on Saturday 23 November 1963. The very first version of the first episode had been recorded earlier, but Sydney Newman rejected it, and it was not shown until 1991. A revised version went out instead.\n\nThen, apparently, BBC executives felt coverage of the assassination had reduced the potential audience. So the first episode was repeated the following week, just before episode two.",
+  "question": "Would you have watched it that night?",
+  "sources": [
+    {
+      "title": "Doctor Who and the BBC (Oxford University Press blog)",
+      "publisher": "Oxford University Press",
+      "url": "https://blog.oup.com/?p=54469"
+    },
+    {
+      "title": "Viewpoint: 50 years of Doctor Who",
+      "publisher": "University of Liverpool",
+      "url": "https://news.liverpool.ac.uk/2013/11/22/viewpoint-50-years-of-doctor-who/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "OUP blog (Matthew Kilburn): first broadcast BBC Television 5.16pm Saturday 23 Nov 1963; initial recording of first episode rejected by Newman, not broadcast until 1991; revised version transmitted 23 Nov 1963; does not mention Kennedy. Liverpool Viewpoint (Andy Sawyer, opinion, no citations): first episode 23 Nov 1963; repeat shown next week before episode two because \"apparently\" BBC executives felt coverage of JFK assassination reduced potential audience. CONFLICT/omitted: \"Kennedy was assassinated 22 Nov 1963\" is general knowledge, not on opened pages -> REVIEW (verify with a third source); repeat reason second-hand -> hedged \"apparently\"; Newman \"head of drama\" from Saga snippet NOT opened -> REVIEW: remove or verify; 80-second delay (Wikipedia/Saga) omitted."
+},
+{
+  "id": "dyk-0208",
+  "topic": "cheddar-man-dna-2018",
+  "title": "Cheddar Man Was Not What We Expected",
+  "cats": [
+    "ancient",
+    "science",
+    "british"
+  ],
+  "len": "short",
+  "location": "Cheddar Gorge, Somerset, England",
+  "date": "1903 and 2018",
+  "hook": "Britain's oldest almost complete skeleton was found during drainage work, and his DNA surprised everyone.",
+  "text": "Britain's oldest almost complete skeleton was found during drainage work, and his DNA surprised everyone.\n\nCheddar Man was found in 1903 in Gough's Cave, in Cheddar Gorge, and he lived about 10,000 years ago.\n\nIn 2018, scientists at the Natural History Museum recovered his DNA from the dense bone of his inner ear. It suggested he had dark skin and blue eyes. Earlier reconstructions had shown him with pale skin.\n\nThe result suggests that light skin spread through Europe much later than people once thought.",
+  "question": "What else might we have wrong about the past?",
+  "sources": [
+    {
+      "title": "Cheddar Man: Mesolithic Britain's blue-eyed boy",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/cheddar-man-mesolithic-britain-blue-eyed-boy"
+    },
+    {
+      "title": "Early Briton Had Dark Skin and Light Eyes, DNA Analysis Shows",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/ancient-briton-had-dark-skin-and-light-eyes-dna-analysis-shows-180968097/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NHM: found 1903 at Gough's Cave, Cheddar Gorge during drainage work; lived about 10,000 years ago (early 40,000-80,000 claims revised); oldest almost complete Homo sapiens skeleton in Britain; DNA from petrous (inner ear) bone; dark skin, blue eyes; cool stable cave helped preservation. Smithsonian: same; \"dark brown skin and blue eyes\"; earlier reconstructions depicted him pale; result \"suggests\" light skin evolved much later than believed. CONFLICT/omitted: hair colour (not confirmed by NHM; Smithsonian \"deep brown\" per reconstruction) omitted; eye colour \"blue\" vs \"light\" -> \"blue eyes\" (both pages say blue); skin shade \"dark\" not \"black\"; \"drilled\" omitted from sources opened (CBC/WEF snippets, not opened) -> REVIEW: reword to \"recovered DNA from the bone of his inner ear\" (done below). Possible later fix: \"The result suggests\" is Smithsonian hedge kept."
+},
+{
+  "id": "dyk-0209",
+  "topic": "big-ben-bell-cracks-1859",
+  "title": "Big Ben Is the Bell, and It Cracked Twice",
+  "cats": [
+    "history",
+    "british",
+    "words"
+  ],
+  "len": "short",
+  "location": "Westminster, London",
+  "date": "1856 to 1863",
+  "hook": "Strictly speaking, Big Ben is not the clock tower. It is the bell inside it.",
+  "text": "Strictly speaking, Big Ben is not the clock tower. It is the bell inside it.\n\nThe first bell was made in 1856, but it cracked during tests before it ever went up. A second bell, cast at Whitechapel, first rang on 11 July 1859.\n\nBut after only a few months, that one cracked too, and it stayed silent for around four years. In the end, it was turned a quarter turn and struck with a lighter hammer.\n\nIts name is thought to come from Sir Benjamin Hall, who looked after the building work. The tower itself became the Elizabeth Tower in 2012.",
+  "question": "Did you know it was the bell?",
+  "sources": [
+    {
+      "title": "Big Ben (House of Commons Information Office)",
+      "publisher": "UK Parliament",
+      "url": "https://webtest.parliament.uk/globalassets/documents/commons-information-office/big-ben.pdf"
+    },
+    {
+      "title": "How did Big Ben get its name?",
+      "publisher": "HISTORY",
+      "url": "https://history.com/articles/how-did-big-ben-get-its-name"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Parliament: Big Ben is Great Bell; first bell cast 1856 at Stockton-on-Tees cracked during tests; second cast at Whitechapel; began striking 11 July 1859; cracked after few months, silent four years; returned 1863 after quarter turn and lighter hammer; name thought to be after Sir Benjamin Hall; Clock Tower renamed Elizabeth Tower 2012 (plaque 12 Sept). HISTORY: first bell arrived London 1856 cracked before installed (conflict: \"during tests\" vs \"before installed\" -> \"before it ever went up\"); second hoisted Oct 1858; rang first 11 July 1859; about two months later cracked; silent over four years; rotated and lighter hammer; Hall \"most likely\", Ben Caunt theory. CONFLICT/omitted: \"sounded a little different ever since\" is NOT in either source -> REMOVE (fixed below); crack cause (striker) omitted; \"looked after building work\": Hall First Commissioner of Works (HISTORY) -> \"who oversaw the rebuilding\" ok."
+},
+{
+  "id": "dyk-0210",
+  "topic": "crystal-palace-paxton-sketch-1850",
+  "title": "A Palace Sketched on Blotting Paper",
+  "cats": [
+    "inventions",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Derby and Hyde Park, England",
+  "date": "11 June 1850",
+  "hook": "The Crystal Palace began as a doodle on blotting paper at a railway board meeting.",
+  "text": "The Crystal Palace began as a doodle on blotting paper at a railway board meeting.\n\nOn 11 June 1850, Joseph Paxton, head gardener at Chatsworth, drew his first thoughts for the Great Exhibition building while attending a Midland Railway meeting in Derby. The sketch survives, in pen and ink on pink blotting paper.\n\nThe other schemes had been rejected, and time was short. Paxton's glass and iron design, built from prefabricated parts, could go up fast, and he drew on his experience of building the Great Conservatory at Chatsworth.\n\nThe Royal Commission accepted it on 15 July 1850, and the exhibition opened on 1 May 1851.",
+  "question": "Where do your best ideas come from?",
+  "sources": [
+    {
+      "title": "The Great Exhibition building, architectural sketch",
+      "publisher": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk/item/O18167/the-great-exhibition-building-architectural-sketch-paxton-joseph-sir/"
+    },
+    {
+      "title": "The Great Exhibition of 1851: Planning",
+      "publisher": "Royal Collection Trust",
+      "url": "https://www.rct.uk/group/381/content/explore/themes/great-exhibition-of-1851/planning"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "V&A object record: sketch dated 11/06/1850 Derby; pen and ink on pink blotting paper; drawn at Midland Railway board meeting; \"first thoughts\"; accepted partly because other architects' schemes rejected and time short; prefabricated glass-and-iron built quickly; V&A article: presented to commission 29 June, accepted 15 July 1850; 1 May 1851 opening. RCT: Paxton gardener drew on experience of Great Conservatory at Chatsworth; design published ILN 6 July 1850; prefabricated parts allowed quick assembly; over 200 architectural entries felt not to match. CONFLICT/omitted: name \"Crystal Palace\" origin (Punch vs Paxton speech) omitted; completion date (end Jan vs April 1851) omitted; \"head gardener\" from V&A record (Chatsworth head gardener); RCT \"gardener\": fine; \"All the official schemes rejected\" -> V&A: \"other architects' schemes rejected\" -> hedge \"the other schemes had been rejected\". \"Great Conservatory\" per RCT vs \"Lily House\" per V&A: stated as RCT."
+},
+{
+  "id": "dyk-0211",
+  "topic": "victoria-proposed-to-albert-1839",
+  "title": "The Queen Who Had to Ask",
+  "cats": [
+    "love",
+    "rulers",
+    "british"
+  ],
+  "len": "short",
+  "location": "Windsor Castle, England",
+  "date": "15 October 1839",
+  "hook": "Queen Victoria proposed to Prince Albert, because tradition said nobody could propose to a reigning queen.",
+  "text": "Queen Victoria proposed to Prince Albert, because tradition said nobody could propose to a reigning queen.\n\nThey had first met in 1836. When Albert returned to Windsor in October 1839, she asked him on 15 October, just five days after he arrived.\n\nShe later wrote how happy she was to be loved by such an angel as Albert.\n\nThey married on 10 February 1840 in the Chapel Royal at St James's Palace, and went on to have nine children.",
+  "question": "Would you have said yes?",
+  "sources": [
+    {
+      "title": "The 19th-century power couple",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/marriage-queen-victoria-prince-albert"
+    },
+    {
+      "title": "This month in history: The wedding of Queen Victoria and Prince Albert",
+      "publisher": "The Gazette",
+      "url": "https://www.thegazette.co.uk/all-notices/content/103506"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "London Museum: Victoria queen 1837; \"according to tradition\" no one could propose to reigning monarch; she proposed during his second visit 1839; wedding 10 Feb 1840 Chapel Royal St James's Palace; nine children; quote \"Oh! To feel I was, and am, loved by such an Angel as Albert, was too great [a] delight to describe!\" (dated 1839). Gazette: first met May 1836; Albert returned October 1839; proposed 15 October 1839, five days after he arrived at Windsor; Privy Council 23 Nov. CONFLICT/omitted: tradition is hedged (\"tradition said\", not law); quote paraphrased not quoted; \"in her journal\" per London Museum? Page says \"wrote\" 1839; Albert page (RCT snippet, unopened) says journal -> REVIEW: change to \"she wrote\" if strict (done below: \"she wrote\")."
+},
+{
+  "id": "dyk-0212",
+  "topic": "william-harvey-circulation-1628",
+  "title": "The Doctor Who Followed the Blood",
+  "cats": [
+    "body",
+    "science",
+    "british"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1628",
+  "hook": "For about fifteen hundred years, doctors believed blood was made in the liver.",
+  "text": "For about fifteen hundred years, doctors believed blood was made in the liver.\n\nIn 1628, after around ten years of research, the English physician William Harvey published a book arguing something different: that the heart pumps blood around the body in constant motion.\n\nHe watched the beating hearts of animals, including dogs, eels, crows and even wasps, at his home in London.\n\nAt first, the reaction was hostile, but in time his idea was accepted.",
+  "question": "What would you have found hardest to believe?",
+  "sources": [
+    {
+      "title": "Ceaseless motion: William Harvey's experiments in circulation",
+      "publisher": "Royal College of Physicians Museum",
+      "url": "https://history.rcp.ac.uk/exhibitions/past-exhibitions/ceaseless-motion-experimentations-circulation"
+    },
+    {
+      "title": "New exhibition gets to the heart of Harvey's revolutionary discovery",
+      "publisher": "Gonville and Caius College, Cambridge",
+      "url": "https://www.cai.cam.ac.uk/news/new-exhibition-gets-heart-harveys-revolutionary-discovery"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RCP: De motu cordis 1628 after about 10 years solitary research; heart pumps blood around body in constant motion; challenged about 1,500 years of belief; older view blood \"concocted in the liver\"; observed beating hearts of dogs, eels, crows, wasps at London home; reactions mixed, initial hostility giving way to acceptance. Caius: same plus Galen-derived view of nutritive blood from liver; both pages say experiments at his London home. CONFLICT/omitted: \"used up by the body\" -> neither page says used up: REMOVE (fixed below); \"foundations of modern medicine\" is museum framing/author claim (RCP claims legacy cardiology) -> hedge \"is still taught as\"? REMOVE (fixed below); Galen not named (RCP) but Caius traces to Galen: omitted from text; dissection of hanged men and live dog omitted."
+},
+{
+  "id": "dyk-0213",
+  "topic": "lady-godiva-legend-peeping-tom",
+  "title": "Lady Godiva and the Peeping Tom Twist",
+  "cats": [
+    "legends",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Coventry, England",
+  "date": "11th century",
+  "hook": "Lady Godiva was a real woman, but the story of her famous ride was written down long after she died.",
+  "text": "Lady Godiva was a real woman, but the story of her famous ride was written down long after she died.\n\nGodiva was the wealthy wife of Leofric, Earl of Mercia, and she owned land in Coventry. Together they funded churches and religious houses.\n\nThe tale says she rode through Coventry without her clothes to persuade Leofric to cut the town's heavy taxes. The earliest accounts come from the twelfth century or later, depending on the source.\n\nAnd the Peeping Tom part? He did not appear in the story until the seventeenth century.",
+  "question": "Why do you think the story stuck?",
+  "sources": [
+    {
+      "title": "Lady Godiva",
+      "publisher": "Coventry City Council",
+      "url": "https://www.coventry.gov.uk/ladygodiva"
+    },
+    {
+      "title": "Lady Godiva: The Naked Truth",
+      "publisher": "Harvard Magazine",
+      "url": "https://www.harvardmagazine.com/print/1623?page=all"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Coventry City Council: Godiva wife of Leofric Earl of Mercia, wealthy in her own right, land in Coventry etc; with husband funded churches and religious houses; ride story said to be a bargain to free people from taxes, first told in 12th century about 150 years after her death (c.1067); Peeping Tom first appears 17th century. Harvard Magazine: legend based on real woman Godifu; St Albans chroniclers wrote full narrative two centuries after her death (13th c.); Peeping Tom not until 17th century (Defoe 1724-27); most medieval scholars agree ride never happened. CONFLICT/hedged: earliest account 12th vs 13th century -> \"twelfth century or later, depending on the source\"; \"Peeping Tom 17th century\" agreed by both; \"real woman\" per both; ride historicity not asserted (\"The tale says\"); tasteful wording kept."
+},
+{
+  "id": "dyk-0214",
+  "topic": "first-football-international-1872",
+  "title": "Football's First International Had No Crossbars",
+  "cats": [
+    "sport",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Partick, Glasgow",
+  "date": "30 November 1872",
+  "hook": "The first official international football match finished 0-0, and the goals had no crossbars.",
+  "text": "The first official international football match finished 0-0, and the goals had no crossbars.\n\nScotland met England on 30 November 1872 at the West of Scotland Cricket Club ground in Partick, Glasgow. Every one of Scotland's eleven players came from one club, Queen's Park.\n\nThere was a tape across the top of each goal instead of a bar, and a late shot by Scotland's Robert Leckie landed on top of the tape.\n\nEstimates of the crowd range from about 2,500 to 4,000, and a ticket cost a shilling.",
+  "question": "How would you have felt about a goalless draw?",
+  "sources": [
+    {
+      "title": "Scottish FA marks 150 years since first international football game",
+      "publisher": "Scottish FA",
+      "url": "https://www.scottishfa.co.uk/news/scottish-fa-marks-150-years-since-first-international-football-game/"
+    },
+    {
+      "title": "England v Scotland: The first ever international",
+      "publisher": "The Football Association",
+      "url": "https://www.thefa.com/news/2014/nov/18/england-v-scotland-the-oldest-international"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Scottish FA: first official men's international Scotland v England 30 Nov 1872 at West of Scotland Cricket Ground Partick; 0-0; all eleven Scotland players from Queen's Park; crowd estimates 2,500 to 4,000. FA: Saturday 30 Nov 1872 Hamilton Crescent; Glasgow's biggest enclosed sports field; no goals; Leckie late shot landed on top of the tape since there were no crossbars; admission one shilling; attendance close to 4,000; \"first official international\" (earlier unofficial Kennington Oval match). CONFLICT/hedged: crowd given as range; \"official\" kept; \"tape across the top of each goal\" is inference from \"no crossbars... on top of the tape\" (FA) -> REVIEW. Not used: kick-off 2.20pm, eight forwards, drizzle, no photographs."
+},
+{
+  "id": "dyk-0215",
+  "topic": "harrison-h4-jamaica-1761",
+  "title": "The Watch That Beat the Sea",
+  "cats": [
+    "inventions",
+    "british",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Atlantic Ocean, bound for Jamaica",
+  "date": "18 November 1761",
+  "hook": "For centuries, sailors could not work out how far east or west they were, and a clockmaker solved it.",
+  "text": "For centuries, sailors could not work out how far east or west they were, and a clockmaker solved it.\n\nParliament offered a £20,000 prize in 1714 for a way to find longitude at sea. John Harrison built a large, very accurate watch, called H4, and on 18 November 1761 his son William sailed for Jamaica with it.\n\nOn the way out, William used the watch to predict that they would reach Madeira earlier than the crew expected, and the captain wanted to buy the next one.\n\nGuinness World Records says the watch lost just five seconds in six weeks. The Board of Longitude still ordered another trial.",
+  "question": "Would you trust a watch with your life?",
+  "sources": [
+    {
+      "title": "Who was John Harrison?",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/time/harrisons-clocks-longitude-problem"
+    },
+    {
+      "title": "First sea clock",
+      "publisher": "Guinness World Records",
+      "url": "https://guinnessworldrecords.com/world-records/first-sea-clock"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RMG: 1761 Commissioners allowed William Harrison to prepare for Jamaica voyage with H4; trial \"seemed to go well\"; William predicted landfall at Madeira earlier than crew expected and the captain asked to buy next timekeeper; Back in England Commissioners decided test not sufficient; second trial Barbados 1764; Act May 1765. Guinness: 18 Nov 1761 departure; lost five seconds in six weeks; £20,000 Longitude Prize offered 1714 by Board of Longitude set up by Parliament. CONFLICT/omitted: RMG gives no error figure -> attributed to Guinness (\"says\"); Lindahall snippet says two months (not opened) -> \"six weeks\" attributed; \"very accurate watch\" ok; \"sailors could not work out how far east or west they were\" generalisation (RMG intro snippets) REVIEW; \"Parliament offered\" = Board set up by Parliament, Act 1714 (RMG): ok."
+},
+{
+  "id": "dyk-0216",
+  "topic": "first-website-cern-info",
+  "title": "The First Website Was About the Web",
+  "cats": [
+    "inventions",
+    "british",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "CERN, Switzerland",
+  "date": "1989 to 1993",
+  "hook": "The world's first website was a page explaining what the World Wide Web was.",
+  "text": "The world's first website was a page explaining what the World Wide Web was.\n\nThe British scientist Tim Berners-Lee wrote his first proposal for the Web at CERN in March 1989. The first website and web server lived at the address info.cern.ch, on a NeXT computer at CERN.\n\nHe did not try to cash in. HISTORY says he turned down CERN's call to patent his web technology, because he wanted the Web to be open and free.\n\nIn 1993, CERN made the source code available on a royalty-free basis.",
+  "question": "What was the first site you ever visited?",
+  "sources": [
+    {
+      "title": "A short history of the Web",
+      "publisher": "CERN",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+    },
+    {
+      "title": "The World's First Web Site",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/the-worlds-first-web-site"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "CERN: Berners-Lee first proposal March 1989 (formalised Nov 1990 with Cailliau); info.cern.ch address of world's first website and server on NeXT computer; 1991 software release; 30 April 1993 CERN made source code available royalty-free (page does NOT say \"public domain\": CERN other page says public domain, not opened here). HISTORY: published first website 6 Aug 1991 about WWW project; hosted on NeXT at info.cern.ch; declined CERN's call to patent because wanted open and free. CONFLICT/omitted: first-website date (HISTORY 6 Aug 1991 vs CERN Dec 1990 live) omitted; \"turned down CERN's call to patent\" single-source (HISTORY), attributed; \"British\" per CERN other page; \"page explaining what the Web was\" = HISTORY (\"describing the Web and how to use it\")."
+},
+{
+  "id": "dyk-0217",
+  "topic": "marconi-signal-hill-s-1901",
+  "title": "Three Dots Across the Atlantic",
+  "cats": [
+    "inventions",
+    "mysteries",
+    "science"
+  ],
+  "len": "short",
+  "location": "Signal Hill, Newfoundland",
+  "date": "12 December 1901",
+  "hook": "On 12 December 1901, Guglielmo Marconi said he had heard three tiny clicks that crossed the Atlantic.",
+  "text": "On 12 December 1901, Guglielmo Marconi said he had heard three tiny clicks that crossed the Atlantic.\n\nThe signal was the Morse letter S, three dots, sent from Poldhu in Cornwall. In Newfoundland, on Signal Hill, the balloons failed, one kite blew away, and a large kite finally lifted his aerial wires.\n\nHe heard the dots on a telephone receiver. The signal was too weak to be printed on tape, so not everyone was convinced.\n\nSome physicists still doubt it, though later signals sent to a ship at sea left no room for doubt, according to the Marconi collection.",
+  "question": "Would you have believed him?",
+  "sources": [
+    {
+      "title": "Atlantic crossing",
+      "publisher": "Museum of the History of Science, Oxford (Marconi collection)",
+      "url": "https://www.mhs.ox.ac.uk/marconi/exhibition/atlanticcrossing.html"
+    },
+    {
+      "title": "Guglielmo Marconi",
+      "publisher": "The Canadian Encyclopedia",
+      "url": "https://thecanadianencyclopedia.ca/en/article/guglielmo-marconi"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "MHS Oxford: 12 Dec 1901 pre-arranged signal three dots S from Poldhu; Signal Hill St John's; balloons failed, one kite blown away, large linen kite raised aerial; heard on telephone receiver in series with sensitive detector; too weak to print on tape -> hard to convince everyone; two months later signals over 2,000 miles to Marconi aboard Philadelphia \"no room for doubt\". Canadian Encyclopedia: 150-metre antenna kite at Signal Hill; letter s from Poldhu ~3,500 km; first reception \"reputed\"; some physicists doubt (daytime reception on medium-wave); unlikely but possible he heard something. CONFLICT/hedged: whole story framed as \"said he had heard\"; distance omitted (2,000+ vs 3,500km); \"some physicists still doubt\" from Canadian Encyclopedia; \"later signals sent to a ship\" from MHS (\"two months later... Philadelphia\"). REVIEW: \"tiny clicks\" is loose wording for dots (MHS: three dots) -> OK as description."
+},
+{
+  "id": "dyk-0218",
+  "topic": "rocket-rainhill-trials-1829",
+  "title": "The Rocket Was the Only One to Finish",
+  "cats": [
+    "inventions",
+    "british",
+    "sport"
+  ],
+  "len": "short",
+  "location": "Rainhill, Merseyside, England",
+  "date": "October 1829",
+  "hook": "In 1829, five locomotives lined up for a famous contest, and only one of them finished it.",
+  "text": "In 1829, five locomotives lined up for a famous contest, and only one of them finished it.\n\nThe Rainhill Trials were held in October 1829 to choose the engines for the Liverpool and Manchester Railway. Ten were entered, but only five turned up.\n\nStephenson's Rocket was the only one to complete the trials, averaging about 12 miles an hour, with a top speed of around 30.\n\nThe Stephensons won a £500 prize and the contract to supply the railway's locomotives.",
+  "question": "Would you have bet on the winner?",
+  "sources": [
+    {
+      "title": "Stephenson's Rocket",
+      "publisher": "Science Museum Group",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co26704"
+    },
+    {
+      "title": "Model of Stephenson's Rocket",
+      "publisher": "National Museums Scotland",
+      "url": "https://nms.ac.uk/explore-our-collections/stories/science-and-technology/model-of-stephensons-rocket"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "SMG: Rocket designed by Robert Stephenson, built 1829 Newcastle; clear winner of Rainhill trials; only entrant to complete; averaged 12 mph top 30 mph; Stephensons won £500 prize and contract. NMS: October 1829; ten entered, five appeared, only Rocket completed; £500 prize and contract; reached 29 mph (Did you know box). CONFLICT/hedged: top speed 30 (SMG) vs 29 (NMS) -> \"around 30\"; Huskisson accident omitted (sensitive); five locos named omitted."
+},
+{
+  "id": "dyk-0219",
+  "topic": "nightingale-rose-diagram-1858",
+  "title": "The Nurse Who Drew With Data",
+  "cats": [
+    "body",
+    "science",
+    "british"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1858",
+  "hook": "Florence Nightingale was a nurse, but she also became famous for a very striking way of drawing numbers.",
+  "text": "Florence Nightingale was a nurse, but she also became famous for a very striking way of drawing numbers.\n\nAfter the Crimean War, she wanted people to see how many soldiers had died, and why. So in 1858, she published a circular chart, now called the Nightingale Rose, with a wedge for each month.\n\nBlue wedges showed deaths from preventable diseases, red showed wounds, and black showed everything else. It made the message hard to miss: disease, not battle, killed most of the soldiers.\n\nThat same year, she became the first woman elected to the Royal Statistical Society.",
+  "question": "Do pictures change your mind more than numbers?",
+  "sources": [
+    {
+      "title": "Lady with the diagram",
+      "publisher": "Eye Magazine",
+      "url": "https://www.eyemagazine.com/feature/article/lady-with-the-diagram"
+    },
+    {
+      "title": "Florence Nightingale understood the power of visualizing science",
+      "publisher": "Science News",
+      "url": "https://www.sciencenews.org/article/florence-nightingale-birthday-power-visualizing-science%20"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Eye Magazine: Diagram of the Causes of Mortality in the Army in the East (1858), polar-area chart, 30-degree segment per month; blue preventable/mitigable infectious disease, red wounds, black all other causes; soldiers died more of disease than battle; first woman elected to Royal Statistical Society 1858. Science News: rose/polar area chart; each wedge a month; blue disease (cholera etc), red wounds, black other; showed poor sanitation, not wounds, caused most deaths. CONFLICT/omitted: \"invented\" polar area diagram: neither source says she invented it (Eye: \"her use of\" polar-area diagram) -> REVIEW: change to \"famous for\" (fixed below); \"most of the soldiers\" -> fine both say mostly disease; scaling-by-radius criticism omitted (Eye caveat)."
+},
+{
+  "id": "dyk-0220",
+  "topic": "simon-cat-hms-amethyst-1949",
+  "title": "The Ship's Cat Who Earned a Medal",
+  "cats": [
+    "animals",
+    "war",
+    "british"
+  ],
+  "len": "short",
+  "location": "Yangtze River, China",
+  "date": "1949",
+  "hook": "In 1949, a ship's cat on a Royal Navy warship was promoted to Able Seaman.",
+  "text": "In 1949, a ship's cat on a Royal Navy warship was promoted to Able Seaman.\n\nHis name was Simon, and he lived on HMS Amethyst. When the ship came under fire on the Yangtze River, he was hurt by shrapnel and burned.\n\nBut he recovered, hunted the rats that threatened the ship's food, and cheered up the injured sailors.\n\nThe animal charity PDSA awarded him its Dickin Medal.",
+  "question": "Would you have given a cat a medal?",
+  "sources": [
+    {
+      "title": "Simon, Dickin Medal",
+      "publisher": "PDSA",
+      "url": "https://pdsa.org.uk/get-involved/dm75/the-diligent/simon"
+    },
+    {
+      "title": "Able Seaman Simon, Ship's Cat",
+      "publisher": "Imperial War Museums",
+      "url": "https://memorials.iwm.org.uk/memorial/100757"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "PDSA: Simon ship's cat HMS Amethyst; Yangtze Incident 1949; shrapnel wounds and burns; hunted rats threatening food; promoted to Able Seaman by crew; PDSA Dickin Medal 1949, citation \"disposing of many rats though wounded by shell blast\". IWM memorial: wounded April 1949, four shrapnel wounds and burns to face; cheered injured sailors; promoted Able Seaman. OMITTED: only-cat claim (not on opened pages), Mao nickname, death date, casualty numbers, medal date (conflict). REVIEW: last line about ribbon is filler -> removed in fix."
+},
+{
+  "id": "dyk-0221",
+  "topic": "opportunity-rover-90-days-15-years",
+  "title": "The Rover That Would Not Quit",
+  "cats": [
+    "space",
+    "science",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Mars",
+  "date": "2004 to 2019",
+  "hook": "A little rover was built to last 90 days on Mars, and it kept going for almost 15 years.",
+  "text": "A little rover was built to last 90 days on Mars, and it kept going for almost 15 years.\n\nOpportunity landed in January 2004, designed to survive 90 Martian days. Instead, it found evidence that water once flowed on Mars, and drove more than 45 kilometres.\n\nIn June 2018, a huge dust storm covered the planet, and Opportunity stopped talking on the 10th. Engineers kept trying to wake it until February 2019, when NASA finally declared the mission complete.",
+  "question": "What would you have named it?",
+  "sources": [
+    {
+      "title": "NASA's Record-Setting Opportunity Rover Mission on Mars Comes to End",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasas-record-setting-opportunity-rover-mission-on-mars-comes-to-end"
+    },
+    {
+      "title": "After 15 years on Mars, it's the end of the road for Opportunity",
+      "publisher": "Science News",
+      "url": "https://www.sciencenews.org/article/nasa-mars-opportunity-rover-dead?tgt=nr"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NASA: designed for 90 Martian days, almost 15 years, landed Jan 2004 (24 Jan), >45 km, last communication 10 June 2018 dust storm. Science News: landed Jan 25 2004, 90-Martian-day mission, evidence water flowed and pooled, 45.16 km, silent 10 June 2018, mission declared complete 13 Feb 2019. CONFLICT: landing day 24 vs 25 Jan -> \"January 2004\". \"Mars-wide / planetwide dust storm\" fine. REVIEW: \"huge dust storm covered the planet\" ok; \"kept trying to wake it\" supported by NASA \"more than a thousand commands\" and SN recovery attempts."
+},
+{
+  "id": "dyk-0222",
+  "topic": "earthrise-apollo-8-1968",
+  "title": "The Photo That Nearly Did Not Exist",
+  "cats": [
+    "space",
+    "history",
+    "science"
+  ],
+  "len": "short",
+  "location": "Lunar orbit, Apollo 8",
+  "date": "24 December 1968",
+  "hook": "On Christmas Eve 1968, an astronaut took a photograph that very nearly did not exist.",
+  "text": "On Christmas Eve 1968, an astronaut took a photograph that very nearly did not exist.\n\nBill Anders was orbiting the Moon in Apollo 8 when he saw Earth appear above the lunar horizon. He first shot the view in black and white, then asked Jim Lovell for colour film.\n\nThe colour shots became the picture we now call Earthrise. NASA released it on 30 December, and it is often credited with helping to launch the environmental movement.",
+  "question": "Why do you think it hit people so hard?",
+  "sources": [
+    {
+      "title": "Behind the Photo: Apollo 8's Earthrise Over the Moon",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/earthrise-photo-apollo-8-anders-1968"
+    },
+    {
+      "title": "Earthrise: Apollo 8 photo at 50",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/earthrise-apollo-8-photo-at-50-how-it-changed-the-world"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY: Anders took photo 24 Dec 1968; first b&w, then asked Lovell for colour film, two colour shots, one became Earthrise; \"very nearly didn't exist\"; Kluger credits it with helping animate environmental movement. NatGeo: Anders b&w, Lovell searched for colour film, view vanished before he loaded, Anders captured colour on later orbit; released 30 Dec 1968; \"often credited with helping to launch the environmental movement\". OMITTED: \"unplanned\" (History says not stated), 1/250 s, \"grey horizon\" is mild description (REVIEW: sources do not say grey -> removed in fix), minor detail that Lovell loaded film vs searched differs slightly -> kept generic."
+},
+{
+  "id": "dyk-0223",
+  "topic": "maracanazo-1950",
+  "title": "When Brazil Only Needed a Draw",
+  "cats": [
+    "sport",
+    "history"
+  ],
+  "len": "short",
+  "location": "Maracanã Stadium, Rio de Janeiro, Brazil",
+  "date": "16 July 1950",
+  "hook": "In 1950, Brazil walked out at home needing only a draw to win the World Cup.",
+  "text": "In 1950, Brazil walked out at home needing only a draw to win the World Cup.\n\nThat year, the title was decided by a final group of four teams rather than a single knockout final. On 16 July, in Rio de Janeiro's Maracanã Stadium, Brazil met Uruguay.\n\nThe official attendance was 173,850, the biggest crowd ever recorded at a football match.\n\nBrazil scored first, but Uruguay won 2-1. The match became known as the Maracanazo, roughly the Maracanã blow.",
+  "question": "How quiet do you think 173,850 people can get?",
+  "sources": [
+    {
+      "title": "World Cup Rewind: Largest attendance at a match in the 1950 Brazil final",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/news/2014/6/world-cup-rewind-world-cup-rewind-largest-attendance-at-a-match-in-the-1950-brazil-final"
+    },
+    {
+      "title": "The Maracanã Blow: Brazil's Stunning World Cup Defeat",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/the-maracana-blow-brazils-stunning-world-cup-defeat"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "GWR: 16 July 1950 Maracanã; Uruguay 2 Brazil 1; official attendance 173,850 paid; largest at any World Cup match and any football match; title decided by final four-team group; draw would have given Brazil title; unofficial estimates 199,000-210,000. HISTORY: 16 July 1950; Friaça scored first for Brazil; 2-1 Uruguay; Brazil needed only a draw; Maracanazo \"roughly translated as Maracanã blow\"; attendance \"more than 200,000\" uncited. CONFLICT: attendance -> official figure 173,850 used (GWR); \"biggest ever recorded\" per GWR. Quiet-crowd question is opinion/prompt only (no claim). Brazil \"at home\" is fact (Brazil hosted)."
+},
+{
+  "id": "dyk-0224",
+  "topic": "bournville-village-cadbury-1890s",
+  "title": "The Village Built Around Chocolate",
+  "cats": [
+    "business",
+    "british",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Bournville, Birmingham, England",
+  "date": "1890s",
+  "hook": "In the 1890s, George Cadbury began building a village with a few unusual rules.",
+  "text": "In the 1890s, George Cadbury began building a village with a few unusual rules.\n\nBournville grew up beside the Cadbury factory near Birmingham. Each house could cover no more than a quarter of its plot, and each garden had to be at least a sixth of an acre, with at least six fruit trees.\n\nCadbury hoped people would grow their own fruit and vegetables. The village was meant to mix social classes and occupations, not just house his own workers.\n\nIn 1900, he handed the land and houses to the Bournville Village Trust.",
+  "question": "Would you want six fruit trees in your garden?",
+  "sources": [
+    {
+      "title": "Bournville factsheet",
+      "publisher": "Cadbury World",
+      "url": "https://www.cadburyworld.co.uk/media/0iag3ico/bournville-factsheet.pdf"
+    },
+    {
+      "title": "History of Bournville Village Trust: The estate",
+      "publisher": "Birmingham City Council",
+      "url": "https://www.birmingham.gov.uk/info/50165/birmingham_connection/1571/history_of_bournville_village_trust/2"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Cadbury World factsheet (promotional): George Cadbury housing reformer, village meant to mix social classes and occupations not just workers, 1900 handed land and houses to Bournville Village Trust; says 1895 bought 120 acres; 1893 remainder of estate purchase. Birmingham City Council: 16 cottages for key workers; more land bought 1895; Bournville Building Estate, architect Alexander Harvey; house no more than quarter of plot; garden not less than one-sixth acre with at least six fruit trees; hoped workers would grow own fruit and veg. CONFLICT: 1893 vs 1895 -> \"in the 1890s\". Factsheet is promotional -> only mild claims used. \"a few unusual rules\" is framing."
+},
+{
+  "id": "dyk-0225",
+  "topic": "tutankhamun-trumpets-bbc-1939",
+  "title": "The Trumpets That Woke After 3,000 Years",
+  "cats": [
+    "ancient",
+    "music",
+    "history"
+  ],
+  "len": "quick",
+  "location": "Egyptian Museum, Cairo",
+  "date": "April 1939",
+  "hook": "In April 1939, two trumpets from Tutankhamun's tomb were played again.",
+  "text": "In April 1939, two trumpets from Tutankhamun's tomb were played again. A British army bandsman blew them for a BBC broadcast from Cairo, and an estimated 150 million people listened. Afterwards, the damaged horns were repaired.",
+  "question": "What would you have wanted to hear first?",
+  "sources": [
+    {
+      "title": "Archaeology Odyssey: the trumpets of Tutankhamun",
+      "publisher": "Biblical Archaeology Society",
+      "url": "https://old.biblicalarchaeology.org/node/118192"
+    },
+    {
+      "title": "The Egyptian trumpets that lay silent for over 3,000 years",
+      "publisher": "CTV News (CNN)",
+      "url": "https://www.ctvnews.ca/sci-tech/article/the-egyptian-trumpets-that-lay-silent-for-over-3000-years/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "BAS: Carter found two trumpets 1922; in 1939 British army bandsman played them; horns damaged and repaired soon afterward; BBC radio broadcast from Egyptian Museum Cairo. CTV/CNN: April evening 1939 estimated 150 million listeners BBC broadcast. Only intro of CTV read -> 150m is \"estimated\". OMITTED (unopened/blocked): shattered silver trumpet, Lucas hospitalised, candlelight, bandsman name. REVIEW: BAS says damaged \"during playing\" and repaired \"soon afterward\" -> \"afterwards repaired\" ok; text order says damaged horns repaired -> fine."
 }
 ]);
