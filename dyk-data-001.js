@@ -1100,5 +1100,793 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "Agreed: macaque attacked his dog, king stepped in and was bitten (all), bite at Tatoi near Athens on 2 Oct 1920 (Royal Central, UnHerd; History \"early October\"), infection/sepsis (History, UnHerd, Royal Central), died 25 Oct 1920 aged 27 (History, Royal Central; UnHerd \"just over three weeks\"), Constantine restored after plebiscite/referendum (UnHerd, Royal Central, To Vima), Asia Minor campaign continued and ended in 1922 collapse (To Vima Aug 1922; UnHerd). Hedged causation: writers' interpretation (UnHerd, To Vima, Royal Central all note). Left out: Churchill quote (UnHerd only, unsourced), To Vima bite date 17 Sept and death date inconsistencies, dog breed (German Shepherd vs wolfhound), wounds details, poison rumour."
+},
+{
+  "id": "dyk-0051",
+  "topic": "rosetta-stone-1799",
+  "title": "The Stone That Spoke Two Languages in Three Scripts",
+  "cats": [
+    "ancient",
+    "mysteries",
+    "history",
+    "words"
+  ],
+  "len": "short",
+  "location": "Rashid (Rosetta), Egypt",
+  "date": "July 1799",
+  "hook": "In July 1799, French soldiers rebuilding a fort in Egypt found a slab of dark stone, and it ended up unlocking a language nobody had been able to read for centuries.",
+  "text": "In July 1799, French soldiers rebuilding a fort in Egypt found a slab of dark stone, and it ended up unlocking a language nobody had been able to read for centuries.\n\nThe Rosetta Stone carries a decree from 196 BC, issued by Egyptian priests in honour of the young king Ptolemy V. The same message is written three ways: in hieroglyphs, in a cursive Egyptian script called Demotic, and in ancient Greek. Scholars could read Greek, so it gave them a way in.\n\nThe British took the stone after the French surrendered in 1801, and it went on show at the British Museum in 1802. Two scholars led the race to decode it: the English polymath Thomas Young, and the Frenchman Jean-François Champollion. In 1822, Champollion showed that hieroglyphs could stand for sounds.\n\nEgypt has asked for the stone to be returned, and it is still in London.",
+  "question": "Should famous objects like this live where they were found, or where millions can see them?",
+  "sources": [
+    {
+      "title": "How the Rosetta Stone Was Deciphered",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/rosetta-stone-hieroglyphs-champollion-decipherment-egypt-180980834/"
+    },
+    {
+      "title": "Rosetta Stone: Key to Ancient Egyptian Writing",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/60154-rosetta-stone.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: found July 1799 at Rashid/Rosetta by French soldiers building/rebuilding a fort (both), decree of 196 BC for Ptolemy V (both), three scripts (both), Greek readable (both), British took it after French surrender 1801 (both; Smithsonian: reached England Feb 1802, on display later that year at British Museum), Young + Champollion central (both), Egypt has asked for return (both). Smithsonian: Champollion 1822 showed phonetic via Abu Simbel cartouche. Left out: who found it (Bouchard vs unknown labourer), exact discovery date, announcement date (Smithsonian 14 Sept vs Live Science 27 Sept), fainting story, treaty, line counts, Sais origin."
+},
+{
+  "id": "dyk-0052",
+  "topic": "olympic-marathon-1904",
+  "title": "The Strangest Marathon in Olympic History",
+  "cats": [
+    "sport",
+    "ridiculous",
+    "history",
+    "survival"
+  ],
+  "len": "short",
+  "location": "St. Louis, USA",
+  "date": "30 August 1904",
+  "hook": "The 1904 Olympic marathon had a winner who was given poison, a runner who hitched a lift in a car, and another chased off course by wild dogs.",
+  "text": "The 1904 Olympic marathon had a winner who was given poison, a runner who hitched a lift in a car, and another chased off course by wild dogs.\n\nThe race was run in St. Louis in sweltering heat, on dusty roads, with traffic on the course. There was only one water station, and the Games director reportedly thought going without water would help the runners. Of 32 starters, only 14 finished.\n\nThe American Fred Lorz was first across the line, but he had ridden in a car for roughly eleven miles. He was disqualified. The real winner, Thomas Hicks, had been given egg whites, brandy and strychnine by his trainers, and he hallucinated and had to be helped over the line. At the time, strychnine in small doses was a legal stimulant.\n\nElsewhere on the course, a Cuban runner called Félix Carvajal stopped to eat apples, and got stomach cramps. He still finished fourth.",
+  "question": "Would you have run it?",
+  "sources": [
+    {
+      "title": "The strange case of the St Louis 1904 marathon",
+      "publisher": "International Olympic Committee",
+      "url": "https://www.olympics.com/ioc/news/the-strange-case-of-the-st-louis-1904-marathon"
+    },
+    {
+      "title": "The 1904 Olympic Marathon May Have Been the Strangest Ever",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/the-1904-olympic-marathon-may-have-been-the-strangest-ever-14910747/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1904 St. Louis, 32 starters, heat, dust, single water station (IOC reasoned director; Smithsonian: Sullivan wanted to study dehydration; both \"reportedly\"), Lorz car ride (IOC: unspecified distance; Smithsonian ~11 miles) and disqualification, Hicks given strychnine + egg whites + brandy (both), had to be helped, Carvajal apples/cramps. IOC says 18 of 32 dropped out -> 14 finished. Smithsonian: strychnine legal then/first recorded drug use. Left out: Lorz finish details (conflict: IOC car broke down vs Smithsonian official ordered him off), Hicks time, Tswana runners wording, anti-doping rule, course length (IOC \"most probably fell short\" vs Smithsonian 24.85 miles), dog (IOC Taunyane vs Smithsonian Tau)."
+},
+{
+  "id": "dyk-0053",
+  "topic": "tulip-mania-myth",
+  "title": "Tulip Mania: Not Quite the Story You Were Told",
+  "cats": [
+    "business",
+    "history",
+    "psychology"
+  ],
+  "len": "short",
+  "location": "The Netherlands",
+  "date": "1636 to 1637",
+  "hook": "You may have heard that in the 1630s, the Dutch went so mad for tulips that people lost their houses, and the whole economy crashed.",
+  "text": "You may have heard that in the 1630s, the Dutch went so mad for tulips that people lost their houses, and the whole economy crashed. The historian Anne Goldgar spent years in the archives, and found that much of that story does not hold up.\n\nThere was a real tulip market, and prices did spike between late 1636 and early 1637. But the people involved were mostly merchants and craftsmen. In the records she found hundreds of buyers and sellers, not an entire nation. One famous painter said to have been ruined seems to have been hit by land speculation instead.\n\nShe found no evidence of a wave of bankruptcies, and no sign of a lasting depression. The tales of ruined tulip buyers drowning themselves in canals are treated as fiction.\n\nThe popular version comes largely from an 1841 book by Charles Mackay, who drew on satirical pamphlets and poems of the time, and not just facts.",
+  "question": "Why do we love stories where people look foolish?",
+  "sources": [
+    {
+      "title": "The Real Story Behind the 17th-Century ‘Tulip Mania’ Financial Crash",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/articles/tulip-mania-financial-crash-holland"
+    },
+    {
+      "title": "Tulipmania: An Overblown Crisis?",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/miscellanies/tulipmania-overblown-crisis"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Mackay 1841 popular account reliant on satirical pamphlets/songs (both), Goldgar archival research (both), market mostly merchants and craftsmen (both), hundreds of participants in her counts (History ~350; History Today Haarlem ~285 etc., both note undercounts), little/no evidence of bankruptcies (both), no lasting depression (both), prices spiked winter 1636-37. History: Van Goyen likely ruined by land speculation; drowning stories fiction. Left out: exact counts, house price comparison (History: 5,000 guilders outlier), Feb 1637 dates details, cultural-credit shock (Goldgar interpretation), Galbraith. Note: one scholar underpins both sources (Goldgar); no independent dissent opened."
+},
+{
+  "id": "dyk-0054",
+  "topic": "aeschylus-tortoise-legend",
+  "title": "The Playwright and the Falling Tortoise",
+  "cats": [
+    "deaths",
+    "ancient",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Gela, Sicily",
+  "date": "About 456 BC",
+  "hook": "The ancient Greek playwright Aeschylus is said to have been killed when an eagle dropped a tortoise on his bald head, but historians think the tale is a legend.",
+  "text": "The ancient Greek playwright Aeschylus is said to have been killed when an eagle dropped a tortoise on his bald head, but historians think the tale is a legend.\n\nAeschylus, often called the father of Greek tragedy, died in Gela, in Sicily, around 456 or 455 BC. The story goes that a bird of prey, trying to crack open a tortoise shell, mistook his bald head for a rock and dropped its meal from above.\n\nIt is a wonderfully odd way to go. But scholars describe the tale as apocryphal, meaning it is probably not true. One study traces the story back to at least the time of the poet Sotades. There is no sign that anything suspicious happened in his death.\n\nWhat is certain is how loved he was. His plays kept winning contests after he died, and his own epitaph boasts about fighting at the Battle of Marathon, not about his writing.",
+  "question": "Why do the strangest stories about famous people tend to stick?",
+  "sources": [
+    {
+      "title": "Greek Tragedian Aeschylus Dies",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/drama-and-theater-arts/greek-tragedian-aeschylus-dies"
+    },
+    {
+      "title": "Birds in Aeschylus",
+      "publisher": "Cambridge University Press (Greece & Rome)",
+      "url": "https://www.cambridge.org/core/journals/greece-and-rome/article/birds-in-aeschylus/A9609BC938801DA17DF4E475C341776A"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: legend of a bird dropping a tortoise on his bald head (both), called apocryphal (both), bird of prey possibly lammergeyer (Cambridge); EBSCO: died in Gela, Sicily c. 456/455 BC, nothing suspicious in death, plays kept winning, epitaph (said to be by him) emphasises Marathon, not plays. Cambridge: legend at least as old as Sotades (lower bound only; extract only, paywalled). Left out: Valerius Maximus/Pliny details, oracle, why he went to Sicily, exact bird species. Marked as legend, not fact; epitaph authorship uncertain (EBSCO \"said to be\")."
+},
+{
+  "id": "dyk-0055",
+  "topic": "great-wall-visible-from-space-myth",
+  "title": "Can You Really See the Great Wall from Space?",
+  "cats": [
+    "space",
+    "science",
+    "legends",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "China and low Earth orbit",
+  "date": "1932 onwards",
+  "hook": "You have probably heard that the Great Wall of China is the only human-made thing you can see from space, but it is not true.",
+  "text": "You have probably heard that the Great Wall of China is the only human-made thing you can see from space, but it is not true.\n\nA version of the claim appeared in a 1932 Ripley's Believe It or Not! cartoon, which said you could see it from the Moon. Astronauts who went there saw continents, oceans and clouds, but no sign of any human structures.\n\nFrom low orbit, it is a different story, but only a little. The wall is built of stone and earth that blend into the landscape, so it has very little contrast. Some astronauts say they have spotted it in the right light, while others, including a veteran of five shuttle missions, say they never saw it. China's first astronaut, Yang Liwei, said in 2003 that he could not see it.\n\nMeanwhile, things like cities, highways and airport runways are much easier to pick out.",
+  "question": "What else do you think you could spot from up there?",
+  "sources": [
+    {
+      "title": "Is China’s Great Wall Visible from Space?",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/"
+    },
+    {
+      "title": "What can you really see from space?",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/news/amp/wbna3131136"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: myth that Wall is only/most visible human structure is false; visible from low orbit only with difficulty, astronaut Ed Lu says you can see it but less visible than others and you have to know where to look (both); cities, highways, airports easier (both). SciAm only: 1932 Ripley cartoon (Moon claim), Armstrong/no structures from Moon, Hoffman never saw it (five shuttle missions), Yang Liwei 2003. NBC: Apollo astronauts could not make out human features from Moon. Wording: \"some astronauts say they have spotted it\" = Lu/Cernan (SciAm), Lu (NBC). Left out: Chiao photo (SciAm: he was not sure), NASA page (empty fetch), radar, buried stretches."
+},
+{
+  "id": "dyk-0056",
+  "topic": "lutine-bell-lloyds",
+  "title": "The Shipwreck Bell That Still Rings in London",
+  "cats": [
+    "business",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Lloyd's of London, England",
+  "date": "1799",
+  "hook": "In the middle of one of London's busiest insurance markets hangs a bell from a ship that sank in 1799.",
+  "text": "In the middle of one of London's busiest insurance markets hangs a bell from a ship that sank in 1799.\n\nThe ship was HMS Lutine, a former French frigate carrying gold and silver from City of London merchants to Hamburg, to calm a financial crisis. In October 1799, a gale drove her onto sandbanks off the Dutch coast. All but one of the roughly 240 people on board died.\n\nLloyd's had insured the cargo, and paid the claim in full about two weeks later. That helped build its reputation for paying valid claims.\n\nThe ship's bell was salvaged about sixty years later, in the 1850s. For many years, one toll announced a lost ship, and two tolls announced good news, like a ship returning safely. Now it is rung for big occasions, like the death of Queen Elizabeth II.",
+  "question": "Would you trust a company more if it had a story like that?",
+  "sources": [
+    {
+      "title": "HMS Lutine",
+      "publisher": "Lloyd’s of London",
+      "url": "https://www.lloyds.com/about-lloyds/history/catastrophes-and-claims/hms-lutine"
+    },
+    {
+      "title": "Lutine Bell",
+      "publisher": "Guild of Carillonneurs in North America (bells.org)",
+      "url": "https://bells.org/node/456"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: former French frigate (both), carrying gold and silver London to Hamburg to ease financial crisis (both), wrecked in a gale off Dutch coast October 1799 (both: 9 Oct), all but one of about 240 died (both), Lloyd paid claim in full about two weeks later (both), bell salvaged (Lloyd 1857/1858 conflict; bells.org 17 July 1858 -> wrote \"in the 1850s\"), one toll loss two tolls good news (both), now rung on special occasions (both; bells.org: Elizabeth II). Left out: Dutch crown jewels (rumour), bell inscription St Jean, treasure still missing, cargo value, exact years of last traditional rings."
+},
+{
+  "id": "dyk-0057",
+  "topic": "chernobyl-wildlife",
+  "title": "The Wildlife of Chernobyl",
+  "cats": [
+    "animals",
+    "science",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Chernobyl Exclusion Zone, Ukraine and Belarus",
+  "date": "1986 to today",
+  "hook": "After the Chernobyl disaster in 1986, people were moved out of the area around the plant, and the wildlife moved in.",
+  "text": "After the Chernobyl disaster in 1986, people were moved out of the area around the plant, and the wildlife moved in.\n\nToday, the exclusion zone, which covers parts of Ukraine and Belarus, is home to wolves, wild boar, deer, moose, beavers and brown bears. Przewalski's horses, an endangered species from Mongolia, were introduced in 1998 as an experiment, and many of them have adapted.\n\nScientists disagree about what radiation is doing to the animals. One University of Georgia study found no sign that mammals were avoiding the most contaminated areas. Other researchers have reported effects such as cataracts in some birds and rodents. Nobody argues radiation is harmless.\n\nBut many scientists think the biggest factor is simple: no people, so no hunting, farming or building. In the words of one researcher, nature recovers relatively quickly.",
+  "question": "What does that tell us about our own effect on nature?",
+  "sources": [
+    {
+      "title": "Animals Rule Chernobyl Three Decades After Nuclear Disaster",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/news/2016/04/060418-chernobyl-wildlife-thirty-year-anniversary-science/"
+    },
+    {
+      "title": "Chernobyl full of life as wildlife reoccupies a radioactive landscape",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/science/chernobyl-full-of-life-as-wildlife-reoccupies-a-radioactive-landscape"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: exclusion zone, wolves, brown bears (PBS; NatGeo), Przewalski horses introduced 1998 (both), cataracts in birds (PBS) / voles (NatGeo) -> wrote \"some birds and rodents\", no widespread die-offs (PBS), Beasley study no evidence of suppressed distributions (NatGeo), absence of humans main factor (both), Vyshnevskyi quote \"Nature recovers relatively quickly and effectively\" (PBS). Left out: sizes (1,600 sq mi vs larger than Luxembourg), numbers of species, wolf density vs Yellowstone, 2022 war/fires, mutations, poaching, new-species claims."
+},
+{
+  "id": "dyk-0058",
+  "topic": "roman-concrete-self-healing",
+  "title": "The Roman Concrete That May Heal Its Own Cracks",
+  "cats": [
+    "ancient",
+    "science",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Rome and Privernum, Italy",
+  "date": "2023 study",
+  "hook": "Roman concrete has lasted around two thousand years, and in 2023, researchers suggested it may be able to heal its own cracks.",
+  "text": "Roman concrete has lasted around two thousand years, and in 2023, researchers suggested it may be able to heal its own cracks.\n\nThe Pantheon in Rome, dedicated in 128 AD, still has the largest unreinforced concrete dome in the world. Some Roman aqueducts still carry water. Modern concrete often crumbles within decades.\n\nA team from MIT and Harvard studied small white chunks, called lime clasts, found in the concrete. They had long been dismissed as a sign of sloppy mixing. The researchers think the Romans mixed in quicklime, a very reactive form of lime, which makes the clasts able to react with water and fill new cracks.\n\nIn the lab, a cracked sample made the Roman way healed fully within two weeks. A sample without quicklime never did. The team stresses the quicklime idea is inferred rather than proven, and tests were on lab samples, not whole buildings.",
+  "question": "What else from the past do you think we have forgotten how to do?",
+  "sources": [
+    {
+      "title": "Riddle solved: Why was Roman concrete so durable?",
+      "publisher": "MIT News",
+      "url": "https://news.mit.edu/2023/roman-concrete-durability-lime-casts-0106"
+    },
+    {
+      "title": "Ancient Roman Concrete Has ‘Self-Healing’ Capabilities",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/ancient-roman-concrete-has-self-healing-capabilities/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 2023 Science Advances study, MIT/Harvard, Masic; lime clasts millimetre-scale, once seen as poor mixing (MIT; SciAm: modern standards treat them as impurities); quicklime believed/proposed, not confirmed (both); lab test: cracked Roman-method sample healed within two weeks, control never healed (both); Pantheon largest unreinforced concrete dome (both; dedication 128 CE MIT). MIT: aqueducts still carry water, lab samples not structures, quicklime inferred from spectroscopic clues. Left out: emissions claim (hope), commercialisation, Pozzuoli ash, Privernum details, the claim of structures lasting 2,000 years (soft: MIT \"about two millennia\" for remains; Pantheon 128 CE)."
+},
+{
+  "id": "dyk-0059",
+  "topic": "nintendo-playing-cards-origin",
+  "title": "The Playing Card Company That Became Nintendo",
+  "cats": [
+    "business",
+    "history",
+    "screen"
+  ],
+  "len": "short",
+  "location": "Kyoto, Japan",
+  "date": "1889",
+  "hook": "Nintendo, the company behind Mario and the Switch, started out making playing cards.",
+  "text": "Nintendo, the company behind Mario and the Switch, started out making playing cards.\n\nAccording to the company itself, Fusajiro Yamauchi began making and selling hanafuda cards in Kyoto in 1889. Hanafuda are Japanese cards decorated with flowers and birds, and Nintendo still makes them today.\n\nIn 1902 the firm started selling the first Western-style playing cards made in Japan. In 1953 it was the first in Japan to mass-produce plastic ones, and from 1959 it sold cards with Disney characters on them. It took the name Nintendo Co., Ltd. in 1963, and released its first home video game machines in 1977.\n\nA card researcher has questioned the 1889 date, finding old business directories that list 1892. He says even that is not definitive, and Nintendo still gives 1889.",
+  "question": "Did you ever guess a games giant began with a deck of cards?",
+  "sources": [
+    {
+      "title": "Company History",
+      "publisher": "Nintendo",
+      "url": "https://www.nintendo.co.jp/corporate/en/history/index.html"
+    },
+    {
+      "title": "Nintendo might be younger than it claims to be - or much older",
+      "publisher": "TechRadar",
+      "url": "https://techradar.com/news/nintendo-might-be-younger-than-it-claims-to-be-or-much-older"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Fusajiro Yamauchi, hanafuda, Kyoto, 1889 (Nintendo; TechRadar says Nintendo/modern books give 23 Sept 1889). Nintendo only: 1902 western cards, 1953 plastic cards, 1959 Disney, 1963 name, 1977 first home video game machines. TechRadar: hanafuda illustrated with birds and flowers, 1892 in business directories, not definitive, author has commercial tie to a hanafuda project (hedged; one-source dispute presented as one researcher). Left out: name meaning, yakuza link, Edo-era origin theory, founder age, trademark 1900."
+},
+{
+  "id": "dyk-0060",
+  "topic": "wombat-cube-poo",
+  "title": "The Animal That Poos Cubes",
+  "cats": [
+    "animals",
+    "body",
+    "science",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Australia",
+  "date": "2018 to 2021",
+  "hook": "Wombats are the only animals known to produce cube-shaped poo.",
+  "text": "Wombats are the only animals known to produce cube-shaped poo.\n\nFor years, people had guesses. Maybe the pelvis squashed it, or maybe the wombat had a square-shaped bottom. Then researchers at Georgia Tech and the University of Tasmania dissected wombat intestines and built computer models.\n\nThey found the cubes form inside the last stretch of the intestine, long before the exit. The intestine wall has two stiffer parts and two stretchier parts, and as the poo dries and the muscles squeeze, the corners form. Wombats also digest slowly, and their droppings are about a third drier than ours.\n\nWhy do they do it? Wombats leave their poo on rocks and logs to communicate with other wombats, and the theory is that cubes do not roll away. Scientists say there is no full agreement on that yet.",
+  "question": "If you could change one thing about the way you leave your mark, what would it be?",
+  "sources": [
+    {
+      "title": "Wombat research that’s not to be sniffed at",
+      "publisher": "Royal Society of Chemistry",
+      "url": "https://www.rsc.org/news-events/articles/2021/jan/wombat-poo/"
+    },
+    {
+      "title": "Wombats poop in cubes. Scientists are figuring out how",
+      "publisher": "PBS NOVA",
+      "url": "https://www.pbs.org/wgbh/nova/article/wombats-poop-cubes"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: only known animals to make cube poo (both), formed in intestine not at exit (both), two stiffer and two more flexible regions (both), drying plus contractions (RSC), wombat poo about a third drier / digest slowly (RSC; up to four times as long as humans), earlier hypotheses pelvis, square anus (NOVA), roadkill specimens (NOVA: two common wombats; Georgia Tech/Tasmania, RSC), communication/stacking idea, not full consensus (NOVA; RSC: reason for evolution unknown). Left out: intestine length/percentages, sizes, cubes per night, health-diagnostics link, NOVA chicken-and-egg point. Wording \"wombats that had been killed on the roads\" from NOVA/other (RSC doesn't say) - NOVA says dissected intestines of two common wombats; roadkill from search snippets (Physics World/CBC) not opened -> REMOVE \"killed on the roads\" if strict."
+},
+{
+  "id": "dyk-0061",
+  "topic": "terracotta-army-1974",
+  "title": "The Well That Found an Army",
+  "cats": [
+    "ancient",
+    "history",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Xi'an, Shaanxi, China",
+  "date": "March 1974",
+  "hook": "In March 1974, farmers digging a well during a drought in northern China hit something hard, and it turned out to be part of an army buried more than 2,000 years ago.",
+  "text": "In March 1974, farmers digging a well during a drought in northern China hit something hard, and it turned out to be part of an army buried more than 2,000 years ago.\n\nThe farmers had found fragments of a life-size clay soldier. The figures belong to the tomb of Qin Shi Huang, who declared himself the first emperor of China in 221 BC. Estimates say there are around 8,000 soldiers, along with horses, chariots and bronze weapons.\n\nEvery soldier looks different, but not entirely. Only eight moulds were used for the heads, and the features were added by hand afterwards. Most of the hands are identical.\n\nThe emperor's own tomb has never been opened. An ancient account describes rivers of mercury inside, and soil tests have found high levels of mercury there, but no one knows what is really inside.",
+  "question": "Would you open the tomb, or leave it sealed?",
+  "sources": [
+    {
+      "title": "5 Things You May Not Know About the Terracotta Army",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/articles/5-things-you-may-not-know-about-the-terra-cotta-army"
+    },
+    {
+      "title": "What You Need to Know About China’s Terra-Cotta Warriors and the First Qin Emperor",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/what-you-need-know-about-chinas-terra-cotta-warriors-first-qin-emperor-30942673/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: March 1974, farmers digging a well, drought (Smithsonian: drought-parched), around 8,000 soldiers estimated (both), emperor declared first emperor 221 BC (Smithsonian), tomb not excavated (both), account of mercury rivers (both), high mercury in soil (both), interior unverified (Smithsonian). History: eight moulds, features added by hand, hands mostly identical. Smithsonian: figures mass-produced with customised heads, probably not portraits. Left out: 6,000 vs 8,000 pit count conflict (used estimate), workers 700,000, chrome plating, pit counts, emperor immortality quest."
+},
+{
+  "id": "dyk-0062",
+  "topic": "flannan-isles-keepers-1900",
+  "title": "Three Lighthouse Keepers Who Vanished",
+  "cats": [
+    "mysteries",
+    "british",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Flannan Isles, Outer Hebrides, Scotland",
+  "date": "December 1900",
+  "hook": "In December 1900, three lighthouse keepers vanished from a remote Scottish island, and no one has ever known for certain what happened to them.",
+  "text": "In December 1900, three lighthouse keepers vanished from a remote Scottish island, and no one has ever known for certain what happened to them.\n\nThe lighthouse on Eilean Mòr, in the Flannan Isles, had been working for just over a year. The keepers were James Ducat, Thomas Marshall and Donald McArthur. When the supply ship Hesperus arrived on 26 December, there was no answer to its horn or rocket. Relief keeper Joseph Moore went ashore and found the station empty.\n\nThe lamps were trimmed and ready, and two sets of outdoor clothing were missing. The official report suggested that the men had gone to secure equipment and were swept away by a huge wave.\n\nA famous poem pictures an open door and an untouched meal, and that image has stuck. But those details come from the poem, not the investigation.",
+  "question": "Why do we prefer a mystery to an explanation?",
+  "sources": [
+    {
+      "title": "Flannan Isles Lighthouse Keepers: the disappearance",
+      "publisher": "National Records of Scotland",
+      "url": "https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/"
+    },
+    {
+      "title": "What caused the disappearance of the Flannan Isle lighthouse keepers?",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/blog/what-caused-disappearance-flannan-isle-lighthouse-keepers"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Flannan Isles, Outer Hebrides, three keepers Ducat, Marshall, MacArthur, Hesperus relief, Joseph Moore found station deserted (both), December 1900, never explained (NRS: fate unknown, official record points to drowning; RMG: no one knows). NRS only: just over a year operational, Hesperus on 26 Dec, horn and rocket, lamps trimmed, two sets of outdoor clothing missing, Muirhead report 8 Jan 1901 suggests wave; door ajar/meal/chair come from Gibson poem not investigation. RMG: main door and gate closed, clock stopped (conflicts with poem image) - not used. Left out: steamer name, weather, theories, disappearance date (NRS \"on or about 15 Dec\"), log details, 2019 film."
+},
+{
+  "id": "dyk-0063",
+  "topic": "mary-anning-fossils",
+  "title": "Mary Anning and the Sea Dragons",
+  "cats": [
+    "british",
+    "science",
+    "animals",
+    "history"
+  ],
+  "len": "short",
+  "location": "Lyme Regis, Dorset, England",
+  "date": "1811 to 1847",
+  "hook": "When she was around twelve, a poor girl from Dorset helped dig up a sea monster, and it changed the way people thought about the past.",
+  "text": "When she was around twelve, a poor girl from Dorset helped dig up a sea monster, and it changed the way people thought about the past.\n\nMary Anning was born in 1799 in Lyme Regis, to a very poor family. Her father died when she was a child, and she sold fossils to help pay off the family's debts. In 1811, her brother Joseph found a skull, and Mary later dug out the rest of the skeleton. It was a marine reptile, an ichthyosaur, and at first scientists thought it was a crocodile.\n\nIn 1823 she found the first complete plesiosaur skeleton. Later, she found one of the first pterosaurs found outside Germany.\n\nThe men who bought her fossils often did not credit her in their papers. Her finds are on show at the Natural History Museum in London, and in 2022 a statue of her was unveiled in Lyme Regis.",
+  "question": "Who else do you think history forgot to thank?",
+  "sources": [
+    {
+      "title": "Mary Anning: the unsung hero of fossil discovery",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html"
+    },
+    {
+      "title": "Unearthing History: Mary Anning’s Hunt for Prehistoric Ocean Giants",
+      "publisher": "Smithsonian Ocean",
+      "url": "https://ocean.si.edu/node/107804"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: born Lyme Regis 1799 (NHM; Smithsonian: 1799-1847), poor family (both), found first ichthyosaur with brother Joseph aged around 10-12 (NHM: skull autumn 1811, Mary 12, skeleton Nov 1812; Smithsonian: 10-12 -> wrote \"around twelve\"), plesiosaurs (both), sold fossils (both; NHM: to pay debts). NHM only: father died 1810, scientists first thought crocodile, plesiosaur Dec 1823, first pterosaur outside Germany (Dimorphodon 1828), male scientists often did not credit her, 2022 statue. Smithsonian: ichthyosaur recognised by Geological Society, reputation as anatomist. Wrote \"one of the first pterosaurs found outside Germany\" but NHM says first - hedged wording. Left out: Cuvier doubts, Royal Society 2010 (not on opened pages), \"she sells seashells\" (unsourced), lightning lore, Geological Society women fellows 1908."
+},
+{
+  "id": "dyk-0064",
+  "topic": "charles-osborne-hiccups",
+  "title": "The Man Who Hiccuped for 68 Years",
+  "cats": [
+    "body",
+    "ridiculous",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Nebraska and Iowa, USA",
+  "date": "1922 to 1990",
+  "hook": "One man in America hiccuped almost non-stop for 68 years.",
+  "text": "One man in America hiccuped almost non-stop for 68 years.\n\nCharles Osborne's hiccups began in 1922, while he was trying to hang or weigh a hog before it was slaughtered. He was a farmer in Nebraska at the time. He is listed by Guinness World Records for the longest attack of hiccups.\n\nHe visited doctors and tried all sorts of cures, but never found one. One doctor suggested the fall had damaged a small part of the brain stem which normally switches hiccups off. Even so, Osborne carried on, married twice, and had eight children.\n\nThen one morning in 1990, the hiccups simply stopped. He died about a year later. Nobody has ever confirmed what caused them to start, or why they stopped.",
+  "question": "What is the longest you have ever had the hiccups?",
+  "sources": [
+    {
+      "title": "Longest attack of hiccups",
+      "publisher": "Guinness World Records",
+      "url": "https://guinnessworldrecords.com/world-records/67619-longest-attack-of-hiccups"
+    },
+    {
+      "title": "The Curious Case of Charles Osborne, Who Hiccuped for 68 Years Straight",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/the-curious-case-of-charles-osborne-who-hiccuped-for-68-years-straight-180980232/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: started 1922 with a hog on a farm (Guinness: weigh; Smithsonian: hanging for butchering -> \"hang or weigh\"), never found a cure, two wives, eight children, stopped 1990 (Guinness February 1990), died 1991 (Smithsonian May 1991, about a year after). Smithsonian: Nebraska farm, doctors' theories (Anthoney brain stem), no confirmed medical explanation. Left out: birth year (1893 vs 1894), hiccups per minute, 430 million, Mayo Clinic treatment, blended meals, TV appearances. Attributed brain-stem idea to \"one doctor\"."
+},
+{
+  "id": "dyk-0065",
+  "topic": "mona-lisa-theft-1911",
+  "title": "The Day the Mona Lisa Vanished",
+  "cats": [
+    "crime",
+    "history",
+    "mysteries",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "The Louvre, Paris, France",
+  "date": "August 1911",
+  "hook": "In August 1911, the Mona Lisa was stolen from the Louvre, and it took the museum more than a day to notice.",
+  "text": "In August 1911, the Mona Lisa was stolen from the Louvre, and it took the museum more than a day to notice.\n\nThe thief was Vincenzo Peruggia, a former Louvre handyman. He hid inside the museum overnight and walked out the next morning, in a white work smock, with the painting under his clothes. A visiting artist, who had come to paint, asked where it had gone, and that is when the search began.\n\nFor more than two years, the painting was missing. Even the artist Pablo Picasso was questioned by police, and was later cleared. Then, in December 1913, Peruggia offered it to an art dealer in Florence. The dealer and the director of the Uffizi had it checked, and then called the police.\n\nPeruggia said he was a patriot, returning it to Italy. And the theft made the painting world famous.",
+  "question": "Would the Mona Lisa be as famous today if nobody had ever stolen it?",
+  "sources": [
+    {
+      "title": "The Heist that Made the Mona Lisa Famous",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/articles/the-heist-that-made-the-mona-lisa-famous"
+    },
+    {
+      "title": "The Theft That Made The Mona Lisa A Masterpiece",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2011/07/30/138800110/the-theft-that-made-the-mona-lisa-a-masterpiece"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: August 1911 theft by Vincenzo Peruggia/Perugia, ex-Louvre handyman, hid overnight in a closet (both), unnoticed for more than a day (History; NPR 28 hours), an artist working in the gallery noticed (both), Picasso questioned (both; History: also Apollinaire; cleared), offered to a Florence dealer in Dec 1913 (History: Geri, Poggi/Uffizi; NPR: Florence dealer, expert confirmed), police arrested him (both), patriot motive is his own account (both; unverified), theft made it famous (both). History: white apron/smock, left next morning. Left out: exact day of theft (20 vs 21 Aug), accomplices (NPR: Lancelotti brothers), sentence (1 yr 15 days vs 8 months), return date (Jan 1914), crowd numbers, Kafka, J.P. Morgan rumour, painter detail wording: \"visiting artist who came to paint\" (NPR: still-life painter; History: visiting artist)."
+},
+{
+  "id": "dyk-0066",
+  "topic": "wojtek-soldier-bear",
+  "title": "Wojtek, the Bear Who Went to War",
+  "cats": [
+    "war",
+    "animals",
+    "british",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Persia, Italy and Scotland",
+  "date": "1942 to 1963",
+  "hook": "During the Second World War, a group of Polish soldiers adopted a bear, and he went with them from Iran to Italy and then to a zoo in Scotland.",
+  "text": "During the Second World War, a group of Polish soldiers adopted a bear, and he went with them from Iran to Italy and then to a zoo in Scotland.\n\nIn 1942, in the mountains of Persia, now Iran, Polish soldiers bought an orphaned bear cub, reportedly for a few tins of corned beef. They named him Wojtek. He became the mascot of the 22nd Artillery Supply Company of the Second Polish Corps.\n\nAt the Battle of Monte Cassino in 1944, Wojtek is reported to have helped carry boxes of ammunition. The company liked the story so much that its badge showed a bear carrying a shell.\n\nYou may hear that he was officially enlisted with a rank. The British Library says that is a legend, and he was a mascot. After the war, he moved to Edinburgh Zoo, where he lived until he died in 1963.",
+  "question": "What mascot would your team pick?",
+  "sources": [
+    {
+      "title": "Wojtek, the soldier bear from the Polish Army",
+      "publisher": "British Library",
+      "url": "https://www.bl.uk/stories/blogs/posts/wojtek-the-soldier-bear-from-the-polish-army"
+    },
+    {
+      "title": "Wojtek The Bear - Imperial War Museum Plaque",
+      "publisher": "Imperial War Museums (War Memorials Register)",
+      "url": "https://memorials.iwm.org.uk/memorial/78065"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1942 found in Persian mountains (both), 22nd Artillery Supply Company, 2nd Polish Corps mascot (both), reported to have helped move ammunition at Monte Cassino (IWM: reported; BL: carried boxes, May 1944), badge shows bear with shell (BL; IWM plaque depicts), Edinburgh Zoo, died 1963 (both; BL: transferred 1947, died Nov 1963). BL: bought for corned beef; rank/enlistment is a legend. Left out: Piotr Prendysz, name meaning, cigarettes/beer, Glasgow passenger list, Syrian brown bear, anecdote-heavy details noted by BL as uncited."
+},
+{
+  "id": "dyk-0067",
+  "topic": "robot-word-origin-rur",
+  "title": "Who Invented the Word \"Robot\"?",
+  "cats": [
+    "words",
+    "inventions",
+    "screen",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Prague, Czechoslovakia",
+  "date": "1920 to 1921",
+  "hook": "The word \"robot\" was first used in a Czech play a century ago, and its inventor was not the author.",
+  "text": "The word \"robot\" was first used in a Czech play a century ago, and its inventor was not the author.\n\nThe play was R.U.R., short for Rossum's Universal Robots, by the writer Karel Čapek. It was written in 1920 and first performed in Prague in January 1921. Čapek wanted a name for his artificial workers, and first thought of \"labori\". But he felt it sounded too bookish, so he asked his brother Josef, a painter, who suggested \"roboti\".\n\nThe word comes from the Czech \"robota\", meaning forced labour, like the work serfs once had to do.\n\nAnd the robots in the play were not metal machines. They were mass-produced artificial workers, made with chemistry and biology, who eventually rebel.",
+  "question": "If you had to name a new kind of machine, what would you call it?",
+  "sources": [
+    {
+      "title": "The Origin Of The Word ‘Robot’",
+      "publisher": "Science Friday",
+      "url": "https://www.sciencefriday.com/segments/the-origin-of-the-word-robot/%20"
+    },
+    {
+      "title": "Where does the word ‘robot’ come from?",
+      "publisher": "BBC Science Focus",
+      "url": "https://www.sciencefocus.com/future-technology/where-does-the-word-robot-come-from"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: R.U.R. 1920 by Karel Capek, first performed Prague January 1921 (Science Focus; SciFri: 1920 play), Karel considered \"labori\"/\"labors\" then Josef suggested robota/roboti (both), robota = forced labour/serfdom (both), artificial workers not metal (SciFri: made with biology and chemistry, no metal machines). Science Focus: Karel credited Josef consistently; page says Josef's suggestion not independently corroborated. Left out: Broadway 1922, 30 translations, deaths of the Capeks, Hitler/Gestapo claim (unsourced), Golem. Fix: sentence \"It is the same root that gave us...\" is tautological -> check wording."
+},
+{
+  "id": "dyk-0068",
+  "topic": "juliane-koepcke-1971",
+  "title": "The Girl Who Fell from the Sky",
+  "cats": [
+    "survival",
+    "animals",
+    "science"
+  ],
+  "len": "short",
+  "location": "Peruvian Amazon",
+  "date": "24 December 1971",
+  "hook": "On Christmas Eve 1971, a seventeen-year-old girl fell about three kilometres out of the sky, still strapped to her seat, and lived.",
+  "text": "On Christmas Eve 1971, a seventeen-year-old girl fell about three kilometres out of the sky, still strapped to her seat, and lived.\n\nJuliane Koepcke was flying with her mother on LANSA Flight 508, from Lima to Pucallpa, in Peru. About twenty-five minutes after take-off, the plane flew into a thunderstorm and was struck by lightning. It broke apart in the air. Juliane was the only survivor.\n\nShe had a broken collarbone, deep cuts and a badly injured eye. But she also had an advantage. Her parents were zoologists who ran a research station in the Amazon, and had taught her that if you are lost in the rainforest, you should find water and follow it downstream, because people are likely to live along a river.\n\nShe followed a stream for around ten days. Finally, she reached a hut, and was found by people, who helped her to safety.",
+  "question": "What would you have done first?",
+  "sources": [
+    {
+      "title": "She fell 3km out of the sky and walked away",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/life-and-style/people/she-fell-3km-out-of-the-sky-and-walked-away-1.4600329"
+    },
+    {
+      "title": "Was Teenager Juliane Koepcke the Lone Survivor of a 1971 Plane Crash?",
+      "publisher": "Snopes",
+      "url": "https://www.snopes.com/fact-check/juliane-koepcke-plane-crash/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Christmas Eve 1971, LANSA Flight 508 Lima to Pucallpa, lightning, broke apart, sole survivor (Irish Times; Snopes: lone survivor claim assessed), strapped to seat, broken collarbone and cuts (both), parents zoologists/research station (both), followed stream to river (both), maggot-infested wound treated with gasoline (both, omitted). Conflicts: days (Irish Times 11, Snopes 10 -> wrote \"around ten days\"), height (3,050 m vs ~9,000 ft -> \"about three kilometres\" is Irish Times; Snopes ~2.7 km; wrote \"about three kilometres\" - rough), rescuers (loggers vs villagers -> \"people\"). Irish Times: 25 minutes after take-off, eye injuries. Snopes: heard voices, hut with palm roof. Left out: the meme photo, Guinness record, mother, Herzog film."
+},
+{
+  "id": "dyk-0069",
+  "topic": "cher-ami-pigeon",
+  "title": "Cher Ami, the Pigeon Who Became a War Hero",
+  "cats": [
+    "war",
+    "animals",
+    "history",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Argonne Forest, France",
+  "date": "October 1918",
+  "hook": "The story goes that in October 1918, a carrier pigeon called Cher Ami saved a trapped American battalion, but the full story is a little less certain.",
+  "text": "The story goes that in October 1918, a carrier pigeon called Cher Ami saved a trapped American battalion, but the full story is a little less certain.\n\nCher Ami was one of 600 pigeons given to the US Army by British pigeon fanciers in 1918. According to the legend, he was the last pigeon left to a battalion trapped in the Argonne Forest, in France. Their own side was shelling them by mistake, and a message asking the guns to stop was sent with him.\n\nHe is said to have flown home despite being wounded in the chest and leg. His leg was amputated, and the French awarded him the Croix de Guerre.\n\nThe Smithsonian says the evidence is inconclusive about some parts of the tale. But Cher Ami is on display in Washington, and in 2021, DNA tests showed he really was a he.",
+  "question": "Does a story have to be perfectly proven to be worth telling?",
+  "sources": [
+    {
+      "title": "Cher Ami",
+      "publisher": "Smithsonian Institution",
+      "url": "https://si.edu/es/object/cher-ami:nmah_425415"
+    },
+    {
+      "title": "Unsung Heroes of World War I: The Carrier Pigeons",
+      "publisher": "US National Archives (Prologue blog)",
+      "url": "https://prologue.blogs.archives.gov/2023/04/05/unsung-heroes-of-world-war-i-the-carrier-pigeons-2/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Cher Ami homing pigeon, Lost Battalion Oct 1918, Argonne/Meuse-Argonne, friendly fire, message asked shelling to stop, wounded, Croix de Guerre with palm, now at National Museum of American History, DNA 2021 male (both: Archives \"modern DNA analysis\"). Smithsonian only: one of 600 English-bred birds donated, evidence inconclusive that Omer Richards carried him, right leg amputated, 2021 DNA date. Archives: breast and leg shot (reader comment on Frank Blazich 2021: nothing conclusive linking pigeon to Lost Battalion - comment, not used as fact). Left out: \"nearly 200 soldiers\" number (soldier counts differ across unopened sources; wrote \"nearly 200\" hmm - REMOVE if strict), Racing Pigeon Hall of Fame, DSC claim (unverified)."
+},
+{
+  "id": "dyk-0070",
+  "topic": "semmelweis-handwashing-1847",
+  "title": "The Doctor Who Told Doctors to Wash Their Hands",
+  "cats": [
+    "body",
+    "science",
+    "history",
+    "deaths"
+  ],
+  "len": "short",
+  "location": "Vienna General Hospital, Austria",
+  "date": "1847",
+  "hook": "In 1847, a Hungarian doctor in Vienna worked out that doctors themselves were killing new mothers, and that washing hands could stop it.",
+  "text": "In 1847, a Hungarian doctor in Vienna worked out that doctors themselves were killing new mothers, and that washing hands could stop it.\n\nIgnaz Semmelweis worked in a maternity hospital with two clinics. In the first, women were delivered by doctors and medical students. In the second, they were delivered by midwives. Deaths from childbed fever in the doctors' clinic were about three times higher.\n\nThen a colleague died after cutting himself during a post-mortem, and showed the same symptoms as the mothers. Semmelweis concluded that something from dead bodies was being carried to the patients. In May 1847, he ordered everyone to wash their hands in chlorinated lime. In 1848 the death rate in his clinic fell close to the midwives' clinic.\n\nBut most doctors rejected his idea, and he lost his job. He died in 1865, and the practice only spread after his death.",
+  "question": "Why do you think it took so long for people to listen?",
+  "sources": [
+    {
+      "title": "Ignaz Semmelweis",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/education/scientific-biographies/ignaz-semmelweis/"
+    },
+    {
+      "title": "Ignaz Phillip Semmelweis’ studies of death in childbirth",
+      "publisher": "Journal of the Royal Society of Medicine (via PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Vienna General Hospital, two clinics (doctors/students vs midwives), 1847 handwashing with chlorinated lime/chloride of lime (both), 1848 doctor clinic rate close to midwives (JRSM 12.7 vs 13.3 per 1000; SHI 18.27% to 1.27%), few supporters/most doctors critical (both), died 1865 (both). SHI: Kolletschka scalpel death, about three times mortality, Klein dismissed him 20 March 1849, findings accepted only after his death. JRSM: antisepsis routine in 1880s via Lister, reputation revived 1887; author warns later claims are exaggerated. Risk: \"practice only spread after his death\" is SHI; JRSM nuance. Left out: asylum, mental health, numbers, Pasteur."
+},
+{
+  "id": "dyk-0071",
+  "topic": "marathon-legend-pheidippides",
+  "title": "The Marathon Run That May Never Have Happened",
+  "cats": [
+    "sport",
+    "ancient",
+    "legends",
+    "words"
+  ],
+  "len": "short",
+  "location": "Greece",
+  "date": "490 BC",
+  "hook": "The famous story of a Greek runner who raced from Marathon to Athens to announce victory, and then died, is probably not true.",
+  "text": "The famous story of a Greek runner who raced from Marathon to Athens to announce victory, and then died, is probably not true.\n\nThe ancient historian Herodotus wrote about the real Pheidippides. In 490 BC, he was sent from Athens to Sparta, about 150 miles away, to ask for help against the Persians. But Herodotus does not mention a run from Marathon, and no death.\n\nLater writers told different versions, with different messengers. The romantic story we know was made popular in 1879, by Robert Browning, whose poem blended the two tales together.\n\nThe modern marathon was created for the first modern Olympics in 1896. Its length of 26.2 miles was only fixed in 1908, at the London Games.",
+  "question": "Does it matter if a great story is not true?",
+  "sources": [
+    {
+      "title": "The marathon’s ancient history and modern origins",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/marathon-ancient-history-modern-origins"
+    },
+    {
+      "title": "The Invention of the Marathon",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/invention-of-the-marathon"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Herodotus: Pheidippides ran Athens to Sparta and back before Marathon, about 150 miles (NatGeo: 153 miles in 36 hours; JSTOR: ~150 miles over two days) -> wrote \"about 150 miles away\"; no Marathon-to-Athens run in Herodotus (both); later writers differ on messenger (Plutarch Eukles/Thersippus; Lucian Philippides - JSTOR); Browning's 1879 poem merged tales (JSTOR; NatGeo: 19th century poem); first modern Olympic marathon 1896 (both); 26.2 miles from 1908 London (both). Spartathlon connection from search snippets only (not opened) -> REMOVE if strict. Left out: Pan, Louis, Coubertin, Pietri, royal box detail, Melpomene."
+},
+{
+  "id": "dyk-0072",
+  "topic": "hachiko-akita-dog",
+  "title": "Hachiko, the Dog Who Kept Waiting",
+  "cats": [
+    "animals",
+    "love",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Shibuya Station, Tokyo, Japan",
+  "date": "1925 to 1935",
+  "hook": "Every day for nearly ten years, an Akita dog called Hachiko went to Shibuya Station in Tokyo to wait for an owner who never came back.",
+  "text": "Every day for nearly ten years, an Akita dog called Hachiko went to Shibuya Station in Tokyo to wait for an owner who never came back.\n\nHachiko was born in 1923 and was sent to Tokyo as a puppy, to live with Professor Hidesaburō Ueno. Each day the dog walked with him to the station, and went back to meet him in the evening. In May 1925, the professor died suddenly at work. Hachiko kept returning.\n\nHis story became widely known, after a newspaper article in 1932. Volunteers raised money for a bronze statue of him, which was unveiled at the station in 1934, with Hachiko himself there.\n\nHe died in March 1935. The statue was melted down for metal during the war, and a new one was put up after it. Today it is a popular meeting spot.",
+  "question": "Who would wait for you?",
+  "sources": [
+    {
+      "title": "Hachikō, the Faithful Dog",
+      "publisher": "Nippon.com",
+      "url": "https://www.nippon.com/en/japan-glances/jg00137/hachiko-the-faithful-dog.html"
+    },
+    {
+      "title": "Japan’s ever-faithful dog turns 100",
+      "publisher": "AFP (AFPBB News)",
+      "url": "https://www.afpbb.com/articles/-/3490761"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Hachiko Akita, owner Professor Ueno, Shibuya station, Ueno died 1925, waited nearly ten years, statue funded 1934, melted in war, new statue after the war (Nippon: rebuilt about three years after WWII; AFP: 1948), died March 1935. Nippon only: born Nov 1923, sent to Tokyo Jan 1924, Ueno died 21 May 1925, 1932 article by Saito, statue unveiled 21 April 1934 with Hachi present. AFP: birth centenary 2023; Odate. Left out: Ueno age/cause, baptised details, years conflict (7 vs 10), 90 human years, cause of death, movies. \"died suddenly at work\" - Nippon: after a faculty meeting; AFP: unexpectedly; wrote \"died suddenly\"."
+},
+{
+  "id": "dyk-0073",
+  "topic": "fortune-cookie-origin",
+  "title": "Where Do Fortune Cookies Really Come From?",
+  "cats": [
+    "food",
+    "cultures",
+    "history",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "California and Japan",
+  "date": "1870s to 1940s",
+  "hook": "Fortune cookies are not Chinese: they are most likely a Japanese idea that took off in America.",
+  "text": "Fortune cookies are not Chinese: they are most likely a Japanese idea that took off in America.\n\nAccording to the author Jennifer 8. Lee, confectioners near Kyoto were making a folded cracker called tsujiura senbei, with a fortune inside, as far back as the 1870s. It was bigger and darker than the cookies we know, flavoured with sesame and miso.\n\nSan Francisco's Japanese Tea Garden in Golden Gate Park is often named as the first place in the United States to serve them, and its supplier was a Japanese bakery, called Benkyodo. A grandson of its founder says the tea garden began serving them around 1915.\n\nOther bakeries in Los Angeles claim the invention too, so nobody really knows. After Japanese Americans were incarcerated in 1942, Chinese American bakers took over.",
+  "question": "What would you put on the fortune?",
+  "sources": [
+    {
+      "title": "Who invented the fortune cookie?",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/news/fortune-cookies-invented-chinese-japanese"
+    },
+    {
+      "title": "Collections: Fortune cookie mold",
+      "publisher": "Smithsonian Asian Pacific American Center",
+      "url": "https://apa.si.edu/now/collections-fortune-cookie-mold"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Japanese Tea Garden in Golden Gate Park / Hagiwara, supplier Benkyodo (both), Japanese Tea Garden often cited as first known US restaurant to serve them (History), Chinese American manufacturers took over after Japanese Americans incarcerated 1942 (both). History: tsujiura senbei 1870s near Kyoto, bigger/darker, sesame and miso, competing LA claimants. Smithsonian APA: Benkyodo founded 1906, Ono says Tea Garden introduced around 1915 (his claim only; wrote \"a grandson of its founder says\"). Left out: 1983 mock trial (not in page), machine around 1911, Hagiwara firing story, Wonton Food scale."
+},
+{
+  "id": "dyk-0074",
+  "topic": "michael-collins-apollo-11-alone",
+  "title": "The Astronaut Who Orbited the Moon Alone",
+  "cats": [
+    "space",
+    "history",
+    "psychology"
+  ],
+  "len": "short",
+  "location": "Lunar orbit",
+  "date": "July 1969",
+  "hook": "When the first two people walked on the Moon in 1969, a third astronaut was circling above them, completely alone.",
+  "text": "When the first two people walked on the Moon in 1969, a third astronaut was circling above them, completely alone.\n\nMichael Collins flew the Apollo 11 command module, Columbia, while Neil Armstrong and Buzz Aldrin took the lunar module down to the surface. Each time he went around the far side of the Moon, he lost all radio contact with Earth. He missed hearing Armstrong's first words on the surface.\n\nYou might expect him to have felt lonely, but he said that was not so. He said he felt very much a part of what was happening on the surface. And on his checklist, he scribbled down a list of notes, including \"Limeade Ice Tea\" and \"Fingernail Clippers\".\n\nAs the lunar module returned, he photographed it with the Earth behind. He is often described as the only person who is not in that picture.",
+  "question": "Could you have stayed calm up there?",
+  "sources": [
+    {
+      "title": "Michael Collins’s solitary orbit",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/amp-stories/dark-side-of-the-moon"
+    },
+    {
+      "title": "Michael Collins",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/discover/explore/michael-collins"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: command module Columbia, alone while Armstrong and Aldrin on surface, out of radio contact on far side (both), missed Armstrong first words (RMG), photo of Eagle with Earth behind, \"only person not in this image\" (RMG; claim not clarified). NASM: Limeade Ice Tea/Fingernail Clippers notes, said he felt very much a part of events on surface. Left out: time alone (27 vs 21 hours), 47 minutes, orbits count, \"Not since Adam\" line, injury/Apollo 9."
+},
+{
+  "id": "dyk-0075",
+  "topic": "st-kilda-evacuation-1930",
+  "title": "The Day St Kilda Was Emptied",
+  "cats": [
+    "british",
+    "survival",
+    "cultures",
+    "history"
+  ],
+  "len": "short",
+  "location": "St Kilda, Scotland",
+  "date": "29 August 1930",
+  "hook": "On 29 August 1930, the last 36 people living on the remote Scottish island of St Kilda left their homes for good.",
+  "text": "On 29 August 1930, the last 36 people living on the remote Scottish island of St Kilda left their homes for good.\n\nSt Kilda lies more than 40 miles west of the Outer Hebrides, and people had lived there for thousands of years. By 1930, the community was fragile. The population had been shrinking for decades, many of the islanders who remained were older, and life was hard so far from help.\n\nThe islanders themselves decided to leave. In April they agreed, and on 10 May they petitioned the government to help them. Then on the morning of 29 August, the ship HMS Harebell took them away.\n\nAccounts say that they left an open Bible on a table, and a fire banked with peat.",
+  "question": "What would you take with you if you could never come back?",
+  "sources": [
+    {
+      "title": "St Kilda – the evacuation of a community",
+      "publisher": "National Trust for Scotland",
+      "url": "https://nts.org.uk/stories/st-kilda-the-evacuation-of-a-community"
+    },
+    {
+      "title": "The Last St Kildans: Valuation Rolls for 1930 Go Online",
+      "publisher": "National Records of Scotland",
+      "url": "https://www.nrscotland.gov.uk/news/2016/the-last-st-kildans-valuation-rolls-for-1930-go-online"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: evacuated 29 August 1930, 36 islanders (both), more than 40 miles west of Outer Hebrides (NRS; NTS), HMS Harebell (NTS), community decided April, petitioned 10 May (NTS), shrinking population, older residents (NTS), inhabited thousands of years (NTS). Left-behind Bible/peat fire (NTS only; hedged \"accounts say\"). Care by NTS (NTS identity; ownership from unopened snippets -> wrote \"cared for by\", which NTS page implies by author; REVIEW). Left out: destination, Mary Gillies death, population 70 in 1852, 13 men/10 women breakdown, 10 of 16 cottages."
 }
 ]);

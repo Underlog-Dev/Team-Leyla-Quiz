@@ -51,3 +51,14 @@ Held: violet-jessop (3rd source needed).
 - Packaged TeamLeyla-v61 (sw.js tlqh-v61) and sent on request. User has NOT uploaded v59, v60 or v61.
 - Held / replaced: violet-jessop (needs a 3rd source), cleopatra-timeline (no reputable source opened yet).
 - Validator fix: .org.uk/.co.uk domains now count as distinct organisations.
+
+## Update 27 Dec ~01:40
+- User reports v61 uploaded to main (not independently verified). Record: v61 = uploaded.
+- 54 verified stories (dyk-0051 rosetta-stone, 0052 olympic-marathon-1904, 0053 tulip-mania-myth, 0054 aeschylus-tortoise-legend). Next id dyk-0055.
+
+## Update 27 Dec ~02:30 (milestone 75)
+- 75 verified stories in dyk-data-001.js (dyk-0001 to dyk-0075). Next id dyk-0076. Validator clean.
+- Added 0051-0075: rosetta-stone, olympic-marathon-1904, tulip-mania-myth, aeschylus-tortoise-legend, great-wall-myth, lutine-bell, chernobyl-wildlife, roman-concrete, nintendo-cards, wombat-cubes, terracotta-army, flannan-isles, mary-anning, charles-osborne-hiccups, mona-lisa-theft, wojtek-bear, robot-word, juliane-koepcke, cher-ami, semmelweis, marathon-legend, hachiko, fortune-cookie, michael-collins-alone, st-kilda-evacuation.
+- Milestones sent: 25, 50, 75. Next at 100.
+- Last package sent: v61 (50 stories; user says uploaded to main). Stories 51-75 are NOT yet in any package.
+- Notes for the final check: some `notes` fields flag items to re-verify (Cher Ami, wombat, Koepcke height wording).
