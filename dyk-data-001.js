@@ -2672,5 +2672,782 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "Agreed: Ole Kirk, Billund Denmark, leg godt = play well (both), wooden toys started 1932 in Depression (both), wooden duck bestseller (History). Lego.com: contest as company lore, winning idea his own, bottle of homemade wine prize (not used). History: 1924 fire destroyed shop (sons, wood chips), 1929 crash, wife died 1932, laid off staff, 1942 fire during occupation, plastic after WWII, plastic bricks 1949. Hedge: \"Company lore\" for the contest. \"Two workshop fires\" - there were three fires per History (1924, 1942, later ~1960); opening line says survived two fires -> REVISE hook to \"a series of workshop fires\". Left out: Kiddicraft, 1955 interlocking."
+},
+{
+  "id": "dyk-0101",
+  "topic": "togo-balto-serum-run-1925",
+  "title": "The Dog Who Ran the Hardest Leg Never Got the Statue",
+  "cats": [
+    "animals",
+    "survival",
+    "history"
+  ],
+  "len": "short",
+  "location": "Alaska, USA",
+  "date": "January and February 1925",
+  "hook": "In 1925, a relay of sled dogs raced medicine across Alaska to a town struck by diphtheria, and the most famous dog was not the one who did the most.",
+  "text": "In 1925, a relay of sled dogs raced medicine across Alaska to a town struck by diphtheria, and the most famous dog was not the one who did the most.\n\nDiphtheria broke out in Nome in January, and the town's medicine was out of date. About 20 drivers passed the serum along 674 miles of frozen trail in just over five days. Normal mail took far longer.\n\nThe musher Leonhard Seppala and his lead dog, Togo, took the longest leg, crossing the dangerous ice of Norton Sound. But it was another driver, Gunnar Kaasen, with a dog called Balto, who took the last stretch into Nome. Balto got the headlines, and a statue in New York's Central Park.\n\nSeppala later complained that the public was honouring the wrong dog.",
+  "question": "Why do the last runners often get the glory?",
+  "sources": [
+    {
+      "title": "Togo, not Balto, was the driving force behind the 1925 Serum Run",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/this-heroic-dog-raced-across-the-frozen-alaskan-wilderness-to-deliver-life-saving-medicine-but-his-contributions-were-long-overlooked-180985905/"
+    },
+    {
+      "title": "Dog vs. Airplane",
+      "publisher": "National Endowment for the Humanities",
+      "url": "https://www.neh.gov/humanities/2013/novemberdecember/feature/dog-vs-airplane"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Nome 1925 diphtheria, relay 674 miles Nenana to Nome (both), Togo/Seppala longest leg, Norton Sound (both), Kaasen/Balto final leg (both), Balto got attention and credit (both). NEH: about twenty mushers, just over five days, mail slower (25-30 days). Smithsonian: Central Park statue unveiled 15 December 1925, Seppala complained 1930 memoir. \"Medicine had run out\": NEH says Welch's supply past expiration date; text \"had run out\" -> REVISE to \"was out of date\". Left out: miles per leg, Native drivers, Balto unselected, deaths."
+},
+{
+  "id": "dyk-0102",
+  "topic": "katherine-johnson-glenn-check",
+  "title": "The Astronaut Who Trusted a Human Over a Computer",
+  "cats": [
+    "space",
+    "history",
+    "science"
+  ],
+  "len": "short",
+  "location": "NASA Langley, Virginia, USA",
+  "date": "1962",
+  "hook": "Before John Glenn became the first American to orbit the Earth, he asked for a mathematician to check the computer's sums by hand.",
+  "text": "Before John Glenn became the first American to orbit the Earth, he asked for a mathematician to check the computer's sums by hand.\n\nThe mathematician was Katherine Johnson, who worked at NASA's Langley centre as what was then called a human computer. She had already worked out the path for Alan Shepard's 1961 flight, America's first spaceflight.\n\nIn 1962, electronic computers had been programmed with the orbit for Glenn's Friendship 7 mission, but he was reportedly nervous about trusting a machine. So he asked her to run the same numbers on her desktop calculator. She did, and they were correct.\n\nGlenn reportedly said: \"If she says they're good, then I'm ready to go.\"",
+  "question": "Would you trust a machine with your life?",
+  "sources": [
+    {
+      "title": "Katherine Johnson",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/people/katherine-johnson"
+    },
+    {
+      "title": "Katherine Johnson, the Hidden Figures mathematician who got John Glenn into space",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/amp/katherine-johnson-the-hidden-figures-mathematician-who-got-astronaut-john-glenn-into-space-2650278664"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Freedom 7 1961 trajectory (both), Glenn 1962 Friendship 7 first American to orbit (NASA), Glenn asked her to recheck computer calculations (both), by hand on desktop calculator (IEEE), correct (NASA), quote attributed \"reportedly\" (NASA no primary source; IEEE from her CNN recollection; wording differs \"I am\"/\"I'm\" - use IEEE wording; REVIEW). Left out: Apollo 11, awards, \"get the girl\"."
+},
+{
+  "id": "dyk-0103",
+  "topic": "great-smog-london-1952",
+  "title": "The Fog So Thick You Could Not See Your Feet",
+  "cats": [
+    "british",
+    "history",
+    "science",
+    "deaths"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "5 to 9 December 1952",
+  "hook": "In December 1952, a fog so thick that people could not see their own feet settled over London and stayed for five days.",
+  "text": "In December 1952, a fog so thick that people could not see their own feet settled over London and stayed for five days.\n\nIt was not just fog, it was smog. Cold weather had Londoners burning lots of coal, and a weather system called an anticyclone trapped the smoke close to the ground. At night, visibility fell to a few metres.\n\nAbout 4,000 deaths were known at the time, and later estimates put the total much higher, at around 12,000. The government was at first not convinced that the pollution was the cause.\n\nBut in the end, it led to the Clean Air Act of 1956, which created smoke-free areas and limited coal burning in homes and factories.",
+  "question": "What would it be like to walk home in that?",
+  "sources": [
+    {
+      "title": "The Great Smog of 1952",
+      "publisher": "Met Office",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/case-studies/great-smog"
+    },
+    {
+      "title": "The Great Smog of 1952",
+      "publisher": "Museum of London",
+      "url": "https://londonmuseum.org.uk/collections/london-stories/the-great-smog-of-1952"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 5-9 December 1952 (both), coal burning, anticyclone trapping smoke (both), could not see feet (both), about 4,000 deaths known at the time (both), Clean Air Act 1956 (both; Met Office also 1968). London Museum: later estimates 12,000 (Met Office: true toll could be higher), government at first unconvinced, 1956 Act created smoke-free areas and regulated coal burning. Left out: cattle claim (press only), emissions numbers, 1962 fog, easterly wind."
+},
+{
+  "id": "dyk-0104",
+  "topic": "war-of-the-worlds-panic-1938",
+  "title": "The Panic That Mostly Happened in the Newspapers",
+  "cats": [
+    "history",
+    "screen",
+    "psychology"
+  ],
+  "len": "short",
+  "location": "New York, USA",
+  "date": "30 October 1938",
+  "hook": "On Halloween eve in 1938, a radio play about Martians landing in New Jersey supposedly sent America into a panic, but the panic may have been mostly a headline.",
+  "text": "On Halloween eve in 1938, a radio play about Martians landing in New Jersey supposedly sent America into a panic, but the panic may have been mostly a headline.\n\nOrson Welles and his Mercury Theatre troupe performed it as a string of fake news bulletins, and the next morning the newspapers reported nationwide hysteria.\n\nBut when historians looked again, the picture shrank. One ratings survey phoned about 5,000 households during the broadcast, and only 2 per cent named Welles's programme or anything like it. It was up against a hugely popular comedy show. A CBS survey the next day found that most people had not heard it at all.\n\nSome listeners were certainly frightened, but mass panic is hard to find.",
+  "question": "Why would newspapers want that story to be true?",
+  "sources": [
+    {
+      "title": "The Infamous \"War of the Worlds\" Radio Broadcast Was a Magnificent Fluke",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/infamous-war-worlds-radio-broadcast-was-magnificent-fluke-180955180/"
+    },
+    {
+      "title": "Orson Welles' War of the Worlds panic myth",
+      "publisher": "Slate",
+      "url": "https://www.slate.com/articles/arts/history/2013/10/orson_welles_war_of_the_worlds_panic_myth_the_infamous_radio_broadcast_did.single.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 30 Oct 1938, Welles, fake news bulletins, Martians in New Jersey, press reported nationwide hysteria (both), panic overstated (both). Slate only: Hooper 5,000 households, 2% named Welles programme or similar, aired against Bergen, CBS survey next day \"most people didn't hear it\". Slate is an opinion piece by two scholars (REVIEW: attribute?). Left out: Cantril 1 million, newspapers' motive, hospital reports, audience size."
+},
+{
+  "id": "dyk-0105",
+  "topic": "green-eggs-and-ham-fifty-words",
+  "title": "The Bet Behind Green Eggs and Ham",
+  "cats": [
+    "words",
+    "business",
+    "screen"
+  ],
+  "len": "quick",
+  "location": "USA",
+  "date": "1960",
+  "hook": "Green Eggs and Ham is made of just 50 different words, and it began as a bet.",
+  "text": "Green Eggs and Ham is made of just 50 different words, and it began as a bet.\n\nDr Seuss's publisher, Bennett Cerf, reportedly bet him 50 dollars he could not manage it. Seuss had used 236 different words in The Cat in the Hat.\n\nIn 1960, he did it.",
+  "question": "Could you write a story with only 50 words?",
+  "sources": [
+    {
+      "title": "Green Eggs and Ham is 60 years old. It started as a $50 bet",
+      "publisher": "CBC Radio",
+      "url": "https://www.cbc.ca/radio/thecurrent/the-current-for-aug-14-2020-1.5685180/green-eggs-and-ham-is-60-years-old-it-started-as-a-50-bet-between-dr-seuss-and-his-publisher-1.5686697"
+    },
+    {
+      "title": "Dr. Seuss and the Green Eggs and Ham bet",
+      "publisher": "Biography.com",
+      "url": "https://www.biography.com/authors-writers/dr-seuss-green-eggs-and-ham-bet"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Cerf challenged Seuss to 50 words; published 1960; Cat in the Hat 1957 used 236 words (both). $50 only in CBC (bet origin from Seuss account via biographer, so \"reportedly\"); Biography page does not mention $50 or whether Cerf paid. Left out: whether Cerf paid, sales, 348-word list, 225 limit. REVIEW: \"proved Cerf wrong\" - Biography says 50 words used precisely."
+},
+{
+  "id": "dyk-0106",
+  "topic": "spaghetti-harvest-hoax-1957",
+  "title": "The Day the BBC Grew Spaghetti on Trees",
+  "cats": [
+    "british",
+    "screen",
+    "food",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1 April 1957",
+  "hook": "On 1 April 1957, the BBC told millions of viewers that spaghetti grows on trees.",
+  "text": "On 1 April 1957, the BBC told millions of viewers that spaghetti grows on trees.\n\nIt was a three-minute report on the news programme Panorama, showing a Swiss family in Ticino pulling long strands of pasta from branches. The calm, trusted voice of Richard Dimbleby explained that a mild winter and the disappearance of the \"spaghetti weevil\" had helped the crop.\n\nPasta was still unusual in Britain, so some people believed it. Hundreds reportedly rang the BBC, asking how to grow their own. The BBC is said to have replied: place a sprig of spaghetti in a tin of tomato sauce and hope for the best.\n\nThe idea came from the film-maker Charles de Jaeger, over lunch.",
+  "question": "Would you have spotted it was a joke?",
+  "sources": [
+    {
+      "title": "The 1957 Spaghetti Harvest",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/49773/1957-spaghetti-harvest"
+    },
+    {
+      "title": "Swiss spaghetti hoax still tops the ratings",
+      "publisher": "swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/april-fool-s-day_swiss-spaghetti-hoax-still-tops-the-ratings/43062642"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1 April 1957, Panorama, Ticino, Dimbleby narrated (both); some wanted a bush/hundreds rang (both). swissinfo only: three minutes, weevil/mild winter, de Jaeger and Albert Kunz came up with idea over lunch (Kunz recollection at 93 - text credits de Jaeger only; REVIEW: mention Kunz?), BBC reply \"is said to have\". \"Millions\": swissinfo estimate about 8 million - text says \"millions\"; REVIEW. Left out: first TV April Fool claim, viewer number, who else."
+},
+{
+  "id": "dyk-0107",
+  "topic": "pyramid-builders-workers-town",
+  "title": "The Pyramid Builders Ate Better Than Most",
+  "cats": [
+    "ancient",
+    "history",
+    "food"
+  ],
+  "len": "short",
+  "location": "Giza, Egypt",
+  "date": "About 2500 BC",
+  "hook": "The people who built the Giza pyramids were probably not slaves, and the evidence is in their dinner.",
+  "text": "The people who built the Giza pyramids were probably not slaves, and the evidence is in their dinner.\n\nNear the Sphinx, archaeologists found a workers' town with bakeries and piles of animal bones. Estimates suggest that more than 4,000 pounds of beef, mutton and goat were eaten there every single day.\n\nWork gangs even had names, scratched in graffiti, such as \"Friends of Khufu\" and \"Drunkards of Menkaure\".\n\nThe Egyptologist Mark Lehner argues that many were rotating labourers, not slaves, though he says his views are provisional. Some skeletons even show healed bones, which suggests medical care.",
+  "question": "Would you have joined the work gang?",
+  "sources": [
+    {
+      "title": "Who Built the Pyramids?",
+      "publisher": "Harvard Magazine",
+      "url": "https://www.harvardmagazine.com/2003/07/who-built-the-pyramids-html"
+    },
+    {
+      "title": "Giza Secret Revealed: How 10,000 Pyramid Builders Got Fed",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/28961-ancient-giza-pyramid-builders-camp-unearthed.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: workers' town near Sphinx; lots of cattle/sheep/goat bone (both). Harvard: bakeries, graffiti gang names Friends of Khufu/Drunkards of Menkaure, Lehner not slaves (provisional, 2003 article). Live Science: >4,000 lb meat/day (Redding estimate), healed bones suggest medical care, article does not address slavery. REVIEW: Harvard (2003) is old; Live Science does not mention slavery; \"about 2500 BC\" Khufu c.2530 BC (Harvard). Two sources are not both on the slavery point - consider a third (e.g. AP/Hawass 2010 CBC/CBS pages seen in search only)."
+},
+{
+  "id": "dyk-0108",
+  "topic": "beatles-decca-rejection-1962",
+  "title": "The Quote Nobody Will Own Up To",
+  "cats": [
+    "music",
+    "business",
+    "british"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1 January 1962",
+  "hook": "On New Year's Day 1962, a record company turned down the Beatles, and its most famous line about it may never have been said.",
+  "text": "On New Year's Day 1962, a record company turned down the Beatles, and its most famous line about it may never have been said.\n\nThe band travelled down from Liverpool to audition for Decca. Another group, Brian Poole and the Tremeloes, auditioned the same day. The Decca boss, Dick Rowe, later said he told his colleague to choose between them, and they went for the local London group.\n\nThe famous quote is that \"guitar groups are on the way out\". Beatles manager Brian Epstein wrote that Rowe said it. But Rowe denied it until his death in 1986.\n\nSo the rejection is well documented, but the exact words are not.",
+  "question": "Which famous no do you think aged worst?",
+  "sources": [
+    {
+      "title": "Quote Origin: Groups of Guitars Are On Their Way Out",
+      "publisher": "Quote Investigator",
+      "url": "https://quoteinvestigator.com/2013/04/27/guitars-out/"
+    },
+    {
+      "title": "The Beatles turned down after London audition in 1962",
+      "publisher": "RTE",
+      "url": "https://www.rte.ie/entertainment/2021/0107/1188242-the-beatles-turned-down-after-london-audition-in-1962"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Decca audition, Mike Smith involved, Rowe denied the guitar-groups quote (both); QI: New Year's Day 1962, Epstein 1964 memoir is earliest source, Rowe denied to 1986 (via Independent 2012), wording uncertain; RTE: travelled from Liverpool, Brian Poole and Tremeloes same day, Rowe said \"better to take the local group\" (RTE does not give 1 January). REVIEW: \"went for the local London group\" paraphrase; \"Brian Epstein wrote\" - QI says memoir attributes to Rowe; Rowe's 1986 death date from QI quoting Independent. Left out: George Martin, other labels, song counts."
+},
+{
+  "id": "dyk-0109",
+  "topic": "photo-51-dna-franklin",
+  "title": "The Photo That Took 62 Hours",
+  "cats": [
+    "science",
+    "body",
+    "history"
+  ],
+  "len": "short",
+  "location": "King's College London, England",
+  "date": "May 1952",
+  "hook": "The most famous photograph in the story of DNA took 62 hours to take, and it was only number 51.",
+  "text": "The most famous photograph in the story of DNA took 62 hours to take, and it was only number 51.\n\nIn May 1952, the chemist Rosalind Franklin and her PhD student Raymond Gosling exposed a sample of DNA to X-rays at King's College London. The result became known as Photo 51, because it was the 51st in her series.\n\nIt gave some of the clearest evidence that DNA is a double helix. In early 1953, her colleague Maurice Wilkins shared it with James Watson.\n\nIn 1962, Watson, Crick and Wilkins won the Nobel Prize. Franklin had died in 1958, and the prize is not awarded after death.",
+  "question": "Who deserves credit when many people contribute?",
+  "sources": [
+    {
+      "title": "How Rosalind Franklin's Photo 51 Revealed DNA's Structure",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/rosalind-franklin-photo-51-dna"
+    },
+    {
+      "title": "History of Molecular Biology Collection",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/hmbc"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1952, Franklin and Gosling, clearest evidence of double helix (both). History.com only: 62-hour exposure, labelled 51 as 51st photo, Wilkins shared with Watson early 1953, Nobel 1962 Wilkins/Watson/Crick, Franklin died 1958, Nobel not posthumous. Gosling \"assisted\"; text says Franklin and Gosling exposed - REVIEW. SHI says \"some of the clearest\"/\"the clearest evidence\" - text hedged. Left out: what Franklin knew about sharing, credit debate."
+},
+{
+  "id": "dyk-0110",
+  "topic": "kellogg-corn-flakes-accident",
+  "title": "The Cereal Born From a Kitchen Mistake",
+  "cats": [
+    "food",
+    "inventions",
+    "business"
+  ],
+  "len": "short",
+  "location": "Battle Creek, Michigan, USA",
+  "date": "1890s",
+  "hook": "Corn flakes began, according to the company's own story, with a batch of dough that somebody forgot about.",
+  "text": "Corn flakes began, according to the company's own story, with a batch of dough that somebody forgot about.\n\nThe brothers John Harvey and Will Kellogg ran a sanitarium in Battle Creek, Michigan, and were trying to make an easily digested bread. A batch of cooked wheat was left out, and when it was rolled out anyway, it baked into crisp flakes.\n\nWill kept experimenting, and found that corn made even crunchier flakes. He founded his cereal company in 1906.\n\nThe brothers later fell out, and ended up fighting over the family name.",
+  "question": "What is the best mistake you have ever made?",
+  "sources": [
+    {
+      "title": "The History of Kellogg's Breakfast Cereal",
+      "publisher": "History.com",
+      "url": "https://www.history.com/news/cereal-breakfast-origins-kellogg"
+    },
+    {
+      "title": "The Battle of the Cornflakes",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/battle-cornflakes"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Kellogg brothers, sanitarium Battle Creek, wheat flakes by accident, Will moved to corn, company 1906, brothers feuded over name (both). CONFLICT: accident year 1898 (History.com, company history) vs 1894 (History Today) - text says only \"1890s\". History.com: left out too long/fermented/moldy; History Today: trying to make digestible bread (both in text loosely: \"cooked wheat left out\"). History.com notes competing versions and Ella etc. REVIEW: \"company's own story\" attribution; History Today uncited; hedged. Left out: dates, Post, lawsuit years, first flaked cereal claim."
+},
+{
+  "id": "dyk-0111",
+  "topic": "petrov-false-alarm-1983",
+  "title": "The Officer Who Did Not Believe the Computer",
+  "cats": [
+    "war",
+    "butterfly",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Serpukhov-15, near Moscow, USSR",
+  "date": "26 September 1983",
+  "hook": "In 1983, a Soviet officer decided not to believe a computer that said the United States had launched missiles.",
+  "text": "In 1983, a Soviet officer decided not to believe a computer that said the United States had launched missiles.\n\nShortly after midnight on 26 September, Lieutenant Colonel Stanislav Petrov was on duty at the early-warning centre when the alarm sounded. The system reported a handful of missiles heading for the Soviet Union.\n\nTensions were high, but Petrov thought a real attack would involve far more missiles, and ground radar did not confirm anything. He judged it a false alarm.\n\nIt was. Investigators found that a satellite had mistaken sunlight reflecting off clouds for missile launches.\n\nSome historians say he was too far down the chain of command to have started a war alone.",
+  "question": "When would you trust your gut over a machine?",
+  "sources": [
+    {
+      "title": "The Man Who Helped Avert Nuclear Armageddon",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/nuclear-attack-warning-cold-war-petrov"
+    },
+    {
+      "title": "Soviet Colonel Who Averted Nuclear War",
+      "publisher": "Radio Free Europe/Radio Liberty",
+      "url": "https://www.rferl.org/a/soviet-colonel-averted-nuclear-war/25118749.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 26 Sept 1983 (both; Al Jazeera page says 28th - ignored), Petrov on duty, alarm, thought attack with few missiles implausible, radar did not confirm (both). RFE/RL: shortly after midnight, five missiles, sunlight off cloud tops cause. History.com: Podvig caveat that Petrov was several layers down and could not have stopped/approved a launch (text says \"some historians\" - REVIEW attribution: Podvig is an analyst). Left out: reprimand, awards, number five (text says handful), KAL 007."
+},
+{
+  "id": "dyk-0112",
+  "topic": "peter-great-beard-tax",
+  "title": "The Tsar Who Taxed Beards",
+  "cats": [
+    "rulers",
+    "history",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Russia",
+  "date": "1698",
+  "hook": "In 1698, the Russian tsar Peter the Great put a tax on beards, and men who paid had to carry proof.",
+  "text": "In 1698, the Russian tsar Peter the Great put a tax on beards, and men who paid had to carry proof.\n\nPeter had toured Europe in disguise, and wanted Russia to look more modern. He ordered men to shave, but that was unpopular, so he let them keep their beards for a price.\n\nThose who paid received a token, which acted as a receipt. Patrols could fine or arrest any man who did not have one.\n\nNobles and merchants paid up to 100 rubles a year, while ordinary people could pay as little as one kopek.",
+  "question": "What would you pay to keep your beard?",
+  "sources": [
+    {
+      "title": "Why Peter the Great Established a Beard Tax",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/why-tsar-peter-great-established-beard-tax-180964693/"
+    },
+    {
+      "title": "Copper \"Beard Tax\" token",
+      "publisher": "British Museum",
+      "url": "https://www.britishmuseum.org/collection/object/C_C-3703"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1698, shave order unpopular, token as proof of payment (both). Smithsonian: Europe tour in disguise 1697-98, amounts (nobles/merchants up to 100 rubles, commoners 1 kopek via State Dept source). BM: patrols fined or arrested men without token; priests/deacons told to shave too. REVIEW: tokens first appear 1705 per BM (\"seems\"), Smithsonian implies earlier - text says \"received a token\" without date. Left out: Henry VII, razor anecdote, 1724 exemptions, Atlas Obscura 1699 coin."
+},
+{
+  "id": "dyk-0113",
+  "topic": "gretna-green-runaway-weddings",
+  "title": "Why Gretna Green Became the Wedding Capital",
+  "cats": [
+    "british",
+    "love",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Gretna Green, Scotland",
+  "date": "From 1754",
+  "hook": "Gretna Green became famous for weddings because of an English law that did not apply in Scotland.",
+  "text": "Gretna Green became famous for weddings because of an English law that did not apply in Scotland.\n\nIn the 1750s, Lord Hardwicke's Marriage Act made English couples under 21 get their parents' permission. Scotland had no such rule, and a marriage could be valid with just a declaration in front of two witnesses.\n\nGretna was a few miles over the border on the stagecoach route, so eloping couples headed there. Any responsible person could perform the ceremony, and the local blacksmith often did, over his anvil.\n\nScottish historians point out that the English were more fascinated by it than the Scots.",
+  "question": "Would you run away to marry?",
+  "sources": [
+    {
+      "title": "Report on Marriages at Gretna, Part 1",
+      "publisher": "National Records of Scotland",
+      "url": "https://www.nrscotland.gov.uk/statistics-and-data/statistics/statistics-by-theme/vital-events/marriages-and-civil-partnerships/marriages-at-gretna-1975-2000/report-on-marriages-at-gretna-part-1"
+    },
+    {
+      "title": "Marriage - Scottish Way of Birth and Death",
+      "publisher": "University of Glasgow",
+      "url": "https://www.gla.ac.uk/schools/socialpolitical/research/research-projects/scottishwayofbirthanddeath/marriage"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Hardwicke Act (NRS 1754; Glasgow 1753 - text says 1750s), did not apply in Scotland (both), anvil at Gretna (both). NRS: under 21 consent, two witnesses, any responsible person, blacksmith over the anvil, stagecoach route a few miles over border. Glasgow: English more obsessed than Scots (page says \"seem to have been more obsessed\"). REVIEW: \"Scottish historians\" = Glasgow project page; NRS says anvil ceremonies today are a modern tradition. Left out: numbers, 1856 residence rule, 1939 end."
+},
+{
+  "id": "dyk-0114",
+  "topic": "jolabokaflod-christmas-book-flood",
+  "title": "The Country That Gives Books on Christmas Eve",
+  "cats": [
+    "cultures",
+    "words",
+    "history"
+  ],
+  "len": "short",
+  "location": "Iceland",
+  "date": "1940s onwards",
+  "hook": "In Iceland, a book is the classic Christmas present, and the tradition began with a wartime shortage.",
+  "text": "In Iceland, a book is the classic Christmas present, and the tradition began with a wartime shortage.\n\nDuring the Second World War, strict import limits meant few gifts could be brought in. But paper was one of the few things that was not rationed, so books were printed at home and became the present of choice.\n\nThe tradition is called Jólabókaflóð, the Christmas book flood. A catalogue of the year's new titles goes to every home, and on Christmas Eve families swap books and spend the night reading.",
+  "question": "Which book would you want under your tree?",
+  "sources": [
+    {
+      "title": "Literary Iceland Revels In Its Annual Christmas Book Flood",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2012/12/25/167537939/literary-iceland-revels-in-its-annual-christmas-book-flood"
+    },
+    {
+      "title": "For the holidays, here's an Icelandic tradition of book-giving",
+      "publisher": "World Economic Forum",
+      "url": "https://www.weforum.org/stories/2022/12/icelandic-gift-tradition-book-giving/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: wartime 1940s origin from import limits, books as gifts on Christmas Eve, catalogue Bokatidindi to every home (both). WEF: paper was one of the few commodities not rationed (Svansson quote). NPR: families spend night reading, currency rules. REVIEW: \"most popular Christmas present\" - NPR says books as gifts, not strictly most popular; soften? WEF is promotional-style; claim \"all began\" - NPR/WEF say dates to WWII."
+},
+{
+  "id": "dyk-0115",
+  "topic": "victoria-white-wedding-dress-1840",
+  "title": "The Wedding Dress That Started a Trend",
+  "cats": [
+    "british",
+    "love",
+    "rulers"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "10 February 1840",
+  "hook": "When Queen Victoria married Prince Albert in 1840, she wore white, and brides have been copying her ever since.",
+  "text": "When Queen Victoria married Prince Albert in 1840, she wore white, and brides have been copying her ever since.\n\nBefore that, brides generally wore a dress that matched the fashions of the day. Victoria wore a white satin train bordered with orange blossom, rather than the crimson velvet robe of state. Some thought she was far too restrained, with no crown or jewels.\n\nThe V&A says that, to its knowledge, she was the first British royal bride to wear white entirely.\n\nThe wedding was widely covered in newspapers and prints, and the white dress caught on, though for most people it only really became standard around the 1950s.",
+  "question": "What would you wear to your wedding?",
+  "sources": [
+    {
+      "title": "Queen Victoria and the White Wedding Dress",
+      "publisher": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/blog/here-come-brides/queen-victoria-and-the-white-wedding-dress"
+    },
+    {
+      "title": "Queen Victoria Dreamed Up the White Wedding Dress in 1840",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/queen-victoria-sparked-white-wedding-dress-trend-1840-180953550/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: white dress 1840 (both), trend followed (both). V&A: white satin court train bordered with orange blossom instead of crimson velvet robe of state, first British royal bride to wear white entirely \"to our knowledge\", wide coverage. Smithsonian: criticised as far too restrained - no jewels, crown, ermine robes (quoting Washington Post); 1950s for most people (subtitle, not sourced in detail). REVIEW: \"white satin\" dress: V&A only says white court train of satin; text says \"wore white satin\" - REVISE; \"no crown or jewels\" from Smithsonian via WaPo; V&A notes coloured dresses still common."
+},
+{
+  "id": "dyk-0116",
+  "topic": "ada-lovelace-notes-first-program",
+  "title": "The Notes Longer Than the Paper They Explained",
+  "cats": [
+    "inventions",
+    "science",
+    "british"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1843",
+  "hook": "Ada Lovelace's famous 1843 notes are often called the first computer program, written for a machine that was never built.",
+  "text": "Ada Lovelace's famous 1843 notes are often called the first computer program, written for a machine that was never built.\n\nShe translated an article about Charles Babbage's Analytical Engine, a design for a steam-powered, programmable machine. Then she added her own notes, which ended up much longer than the article itself. The last one set out how the engine could calculate a series of Bernoulli numbers.\n\nHistorians still argue about the label \"first computer program\", and Lovelace described it more modestly. But she also suggested the engine might one day compose music.",
+  "question": "What do you think machines will compose next?",
+  "sources": [
+    {
+      "title": "Ada Lovelace and the Analytical Engine",
+      "publisher": "Bodleian Libraries",
+      "url": "https://blogs.bodleian.ox.ac.uk/adalovelace/2018/07/26/ada-lovelace-and-the-analytical-engine/"
+    },
+    {
+      "title": "Ada Lovelace's Endnotes Foretold the Future of Computation",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/ada-lovelaces-180-year-old-notes-previewed-the-future-of-computers/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1843 notes, Analytical Engine never built (Bodleian; NatGeo also seen), Note G Bernoulli numbers (both), \"first computer program\" label disputed (both; SciAm: some historians argue earlier unpublished programs, Note G closer to execution trace), music idea (both). Bodleian: steam-powered programmable, she described it modestly, published Aug 1843. CONFLICT: notes length - Bodleian 41 of 66 pages vs SciAm about three times the original vs NatGeo well over twice - text says only much longer. REVIEW: \"steam-powered\" Bodleian only."
+},
+{
+  "id": "dyk-0117",
+  "topic": "henrietta-lacks-hela-cells",
+  "title": "The Cells That Would Not Stop Growing",
+  "cats": [
+    "body",
+    "science",
+    "history"
+  ],
+  "len": "short",
+  "location": "Baltimore, Maryland, USA",
+  "date": "1951",
+  "hook": "In 1951, doctors took a sample of cells from a young mother's tumour, and the cells grew when no others would.",
+  "text": "In 1951, doctors took a sample of cells from a young mother's tumour, and the cells grew when no others would.\n\nHenrietta Lacks, a mother of five, went to Johns Hopkins Hospital in Baltimore, and died of cervical cancer aged 31. A sample from her tumour went to Dr George Gey's lab. Other patients' cells quickly died there, but hers doubled every 20 to 24 hours.\n\nThey were named HeLa, after the first two letters of her names, and have been used in research ever since, including work on vaccines for polio and Covid. The NIH counted over 110,000 publications citing them.\n\nJohns Hopkins says it never profited from the cells, but that it should have done more to work with her family.",
+  "question": "Who should be remembered behind a discovery?",
+  "sources": [
+    {
+      "title": "Honoring Henrietta",
+      "publisher": "Johns Hopkins Medicine",
+      "url": "https://hopkinsmedicine.org/henrietta-lacks"
+    },
+    {
+      "title": "HeLa Cells: A Lasting Contribution to Biomedical Research",
+      "publisher": "National Institutes of Health",
+      "url": "https://osp.od.nih.gov/hela-cells"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1951, Hopkins, age 31, cervical cancer, named HeLa from first two letters (both). Hopkins: mother of five, Gey lab, doubled every 20-24 hours, others died, polio and COVID vaccines, no profit, should have done more for family. NIH: 110,000+ publications 1953-2018. CONFLICT: death date 4 Oct 1951 (Hopkins) vs 1952 (NIH) - text gives no year for death. REVIEW: \"died aged 31\" ok; sensitive subject - tone respectful; consent history not on NIH page."
+},
+{
+  "id": "dyk-0118",
+  "topic": "vindolanda-birthday-invitation",
+  "title": "The Oldest Birthday Invitation in Britain",
+  "cats": [
+    "ancient",
+    "british",
+    "love"
+  ],
+  "len": "short",
+  "location": "Vindolanda, Northumberland, England",
+  "date": "About AD 100",
+  "hook": "Nearly 2,000 years ago, a woman at a Roman fort in northern England wrote a birthday party invitation, and it survives.",
+  "text": "Nearly 2,000 years ago, a woman at a Roman fort in northern England wrote a birthday party invitation, and it survives.\n\nClaudia Severa, the wife of an officer, invited her friend Sulpicia Lepidina to her birthday on 11 September. It is a thin wooden tablet written in ink, found at Vindolanda, a Roman fort in northern England.\n\nMost of it was written by a scribe, but Claudia added a closing line in her own hand: \"I shall expect you, sister.\" She calls Lepidina sister, though it is unclear whether they were truly related.\n\nIt is described as the earliest known example of a woman's handwriting in Latin.",
+  "question": "Who would you invite to your birthday?",
+  "sources": [
+    {
+      "title": "Birthday letters",
+      "publisher": "Trinity College Dublin",
+      "url": "https://www.tcd.ie/classics/livinglatin/birthday-letters.php"
+    },
+    {
+      "title": "2,000-year-old RSVP: A birthday invitation from the Roman frontier",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/archaeology/2-000-year-old-rsvp-a-birthday-invitation-from-the-roman-frontier-that-has-the-earliest-known-latin-written-by-a-woman"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Claudia Severa to Sulpicia Lepidina, 11 September birthday, scribe wrote main text and Claudia added closing line (both), earliest known woman's Latin writing (both, TCD \"earliest known example of a woman's handwriting in Latin\"). TCD: first decade of 2nd century, ink on thin sheets of birch and alder, \"sister\" may be affectionate not literal. Live Science: AD 97-103, wooden tablet, quote \"I shall expect you, sister\". \"Wife of an officer\": both. REVIEW: Hadrian's Wall mention not on opened pages (TCD: between Newcastle and Carlisle) - REVISE to \"northern England\". Left out: 1,700 tablets, oxygen-free soil, British Museum."
+},
+{
+  "id": "dyk-0119",
+  "topic": "disgrace-of-gijon-1982",
+  "title": "The Football Match Where Nobody Wanted to Score",
+  "cats": [
+    "sport",
+    "history",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Gijón, Spain",
+  "date": "June 1982",
+  "hook": "At the 1982 World Cup, West Germany and Austria played a match in which, after the first goal, both teams seemed happy to stop.",
+  "text": "At the 1982 World Cup, West Germany and Austria played a match in which, after the first goal, both teams seemed happy to stop.\n\nAlgeria had already finished their games. So the Germans and Austrians knew that a 1-0 win for West Germany would send both of them through, and Algeria home.\n\nHorst Hrubesch scored early on. After that the game slowed to a crawl, and fans and viewers assumed it was a fix.\n\nAlgeria complained, but no collusion was ever proven, and neither team was punished. Instead FIFA changed the rules, so that the final group matches are played at the same time.",
+  "question": "Would you have kept attacking?",
+  "sources": [
+    {
+      "title": "World Cup moments: 1982's Disgrace of Gijón",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-1982-s-disgrace-of-gijon-1.3479123"
+    },
+    {
+      "title": "World Cup's 101 Most Memorable Moments: The Disgrace of Gijón",
+      "publisher": "FOX Sports",
+      "url": "https://foxsports.com/stories/soccer/world-cups-101-most-memorable-moments-the-disgrace-of-gijon"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: West Germany 1-0 Austria, Gijon, 1-0 sent both through ahead of Algeria, Hrubesch early goal (Irish Times 11th min vs Fox about 10 - text says \"early\"), play slowed, fans protested/assumed fix, Algeria complained, FIFA made final group games simultaneous (Fox since 1986). Fox: no pre-match collusion proven, neither team punished. Irish Times (Guardian syndicated, opinion-style): \"no formal agreement\" likely, appeal rejected. REVIEW: Irish Times does not give the date - June 1982 from general knowledge only; \"Algeria had already finished their games\" (Fox: final first-round match)."
+},
+{
+  "id": "dyk-0120",
+  "topic": "first-barcode-scan-1974",
+  "title": "The First Thing Ever Scanned at a Checkout",
+  "cats": [
+    "inventions",
+    "business",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Troy, Ohio, USA",
+  "date": "26 June 1974",
+  "hook": "On the morning of 26 June 1974, a pack of chewing gum became the first item ever scanned at a supermarket checkout.",
+  "text": "On the morning of 26 June 1974, a pack of chewing gum became the first item ever scanned at a supermarket checkout.\n\nThe store was a Marsh Supermarket in Troy, Ohio. The cashier, Sharon Buchanan, scanned a pack of Wrigley's Juicy Fruit chewing gum for Clyde Dawson, the store's head of research and development.\n\nHe is said to have picked gum because nobody was sure a barcode would fit on something so small, and Wrigley had found a way.\n\nThe Smithsonian has since corrected its own story: it does not have the original pack, though a copy was once on display.",
+  "question": "What would you have scanned first?",
+  "sources": [
+    {
+      "title": "The History of the Bar Code",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/history-barcode-180956704/"
+    },
+    {
+      "title": "Marsh holds place of honor in history of GS1 barcode",
+      "publisher": "GS1",
+      "url": "https://www.gs1.org/articles/marsh-holds-place-honor-history-gs1-barcode"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 26 June 1974, Marsh Supermarket Troy Ohio, Sharon Buchanan cashier, Clyde Dawson shopper, Wrigley's Juicy Fruit (both). Smithsonian calls the gum choice \"legend\" (traditional not documented), reason for gum from Dawson, editor note 2017: Smithsonian did not collect the gum, facsimile once on display. GS1 promotional: 10-pack, 67 cents. REVIEW: \"first item ever scanned\" - Smithsonian: first item marked with UPC scanned; \"He is said to have picked\" hedged."
+},
+{
+  "id": "dyk-0121",
+  "topic": "jaws-mechanical-shark-bruce",
+  "title": "The Broken Shark That Made Jaws Terrifying",
+  "cats": [
+    "screen",
+    "business",
+    "butterfly"
+  ],
+  "len": "short",
+  "location": "Martha's Vineyard, Massachusetts, USA",
+  "date": "1974",
+  "hook": "The mechanical shark in Jaws was so unreliable that the director had to make a film about a shark we barely see.",
+  "text": "The mechanical shark in Jaws was so unreliable that the director had to make a film about a shark we barely see.\n\nThree sharks were built, all nicknamed Bruce after Steven Spielberg's lawyer. On its first day in the water, one reportedly sank to the bottom. Within a week, the saltwater had eroded its electric motor.\n\nSo Spielberg decided to tell the story without the shark, asking himself what Hitchcock would do. The shark does not fully appear until around 81 minutes into the 124-minute film.\n\nThe shoot ran for nearly 160 days instead of the planned 55, but the film became a huge hit.",
+  "question": "Is what you cannot see scarier?",
+  "sources": [
+    {
+      "title": "How Malfunctioning Sharks Transformed the Movie Business",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/31105/how-steven-spielbergs-malfunctioning-sharks-transformed-movie-business"
+    },
+    {
+      "title": "Jaws 35th Anniversary: How One Shark Changed Summer Movies",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/10694-jaws-35th-anniversary-shark-changed-summer-movies.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Bruce named after lawyer, mechanical shark malfunctioned, Hitchcock suspense approach, schedule ~160 days vs 55 planned (both). Mental Floss: three sharks, sank on first day (text \"reportedly\"), saltwater eroded motor within a week, Spielberg \"tell the story without the shark\". Live Science: minute 81 of 124 (uncited by LS - REVIEW), box office hit. Left out: budget figures, Ebert quote, water box. REVIEW: \"huge hit\" per LS $470m."
+},
+{
+  "id": "dyk-0122",
+  "topic": "hubble-mirror-flaw-1990",
+  "title": "The Telescope That Needed Glasses",
+  "cats": [
+    "space",
+    "science",
+    "butterfly"
+  ],
+  "len": "short",
+  "location": "Earth orbit",
+  "date": "1990 to 1993",
+  "hook": "Two months after the Hubble Space Telescope was launched, NASA announced that it needed glasses.",
+  "text": "Two months after the Hubble Space Telescope was launched, NASA announced that it needed glasses.\n\nIts images were blurry. Investigators found that the main mirror had been polished very slightly too flat at the edges, because of a problem with a measuring device used during the polishing.\n\nThe fix was clever. In December 1993, astronauts installed new corrective optics, including a package called COSTAR, described as acting like a giant pair of spectacles.\n\nIt worked, and Hubble went on to take sharp images for decades.",
+  "question": "What tiny mistake could you fix with a pair of glasses?",
+  "sources": [
+    {
+      "title": "Hubble's Mirror Flaw",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/hubble/overview/hubbles-mirror-flaw"
+    },
+    {
+      "title": "History: The Spherical Aberration Problem",
+      "publisher": "ESA/Hubble",
+      "url": "https://esahubble.org/about/history/aberration_problem/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: spherical aberration, mirror edges too flat, flaw due to measuring device (NASA null corrector set up with lens spacing off by 1.3 mm; ESA: measuring device malfunctioned - text vague), Dec 1993 servicing mission with COSTAR (both). NASA: launched 24 April 1990, announced 27 June 1990 (about two months after launch). ESA: \"a giant pair of spectacles\". REVIEW: \"one of the most productive telescopes ever built\" not on either opened page (NASA science pages elsewhere say most productive) - REVISE to \"kept working for decades\"? ESA says still outperformed ground telescopes in many ways even with defect."
+},
+{
+  "id": "dyk-0123",
+  "topic": "felicette-first-cat-in-space",
+  "title": "The Cat Who Went to Space",
+  "cats": [
+    "animals",
+    "space",
+    "history"
+  ],
+  "len": "short",
+  "location": "Algeria (Sahara)",
+  "date": "18 October 1963",
+  "hook": "In 1963, a cat from the streets of Paris flew into space on a French rocket and came back alive.",
+  "text": "In 1963, a cat from the streets of Paris flew into space on a French rocket and came back alive.\n\nFrance trained 14 female cats for the programme, and numbered them rather than naming them. Number C341, a tuxedo cat, was chosen.\n\nOn 18 October 1963, her Véronique rocket launched from the Sahara in Algeria. She reached more than 150 kilometres, spent around five minutes in space, and her capsule parachuted back down about 13 minutes after take-off.\n\nThe press first called her Felix, but once it was clear she was female, she became Félicette.",
+  "question": "What would you name a space cat?",
+  "sources": [
+    {
+      "title": "First cat in space",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/779823-first-cat-in-space"
+    },
+    {
+      "title": "The story of Félicette, the first cat in space",
+      "publisher": "BBC Sky at Night Magazine",
+      "url": "https://skyatnightmagazine.com/space-missions/felicette-first-cat-space"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Parisian stray/first cat in space, 18 Oct 1963, Véronique rocket, Algerian Sahara, around five minutes in space, press called her Felix then renamed Felicette (both), 9.5 g. CONFLICT: altitude 154 km (Guinness) vs 157 km (Sky at Night) - text says more than 150 km. Sky at Night: 14 numbered female cats, six passed training, C341 tuxedo, landed about 13 minutes after liftoff. Left out: she was euthanised about two months later for study (both pages) - deliberately omitted for tone; REVIEW whether to mention. \"Tuxedo cat\" Sky at Night only. \"Parisian stray\" Guinness only."
+},
+{
+  "id": "dyk-0124",
+  "topic": "happy-birthday-song-copyright",
+  "title": "Who Owned Happy Birthday?",
+  "cats": [
+    "music",
+    "business",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Los Angeles, USA",
+  "date": "1893 to the 2010s",
+  "hook": "For decades, a company claimed to own the copyright to Happy Birthday to You, one of the most sung songs in the world.",
+  "text": "For decades, a company claimed to own the copyright to Happy Birthday to You, one of the most sung songs in the world.\n\nThe tune began as a children's song called Good Morning to All, published in a kindergarten songbook in 1893 by the sisters Mildred and Patty Hill. Warner/Chappell bought the rights in 1988 and was estimated to collect around two million dollars a year, mainly from films and other commercial uses.\n\nThen, in a case begun in 2013, a US judge ruled that the old copyright only covered particular piano arrangements, not the lyrics, because the sisters had never given the publisher the lyrics rights.\n\nSinging it at home was never at risk.",
+  "question": "When did you last sing it?",
+  "sources": [
+    {
+      "title": "'Happy Birthday' Song Ruled To Be In Public Domain",
+      "publisher": "CBS News (AP)",
+      "url": "https://www.cbsnews.com/amp/boston/news/happy-birthday-song-public-domain"
+    },
+    {
+      "title": "U.S. judge rules copyright on Happy Birthday to You invalid",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/business/business-news/u-s-judge-rules-copyright-happy-birthday-you-invalid-n514766"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Judge George H. King, copyright covered piano arrangements not lyrics, Summy never got lyrics rights, Good Morning to All 1893 songbook, Hill sisters, Warner bought in 1988 (CBS: Warner/Chappell bought it 1988 for $15m; NBC: Warner acquired Birch Tree/Summy 1988). NBC: $2m/year estimate, mainly commercial, private singing not at risk, suit filed 2013 (class action). CBS: Warner considering options, damages left for later, sisters wrote before 1893. REVIEW: ruling year (2015) not on opened pages; text avoids it. \"A company claimed\" ok. Appeal/settlement not covered (Wikipedia/Fortune snippets say settlement) - ruling \"not final\"? REVIEW."
+},
+{
+  "id": "dyk-0125",
+  "topic": "jesse-owens-luz-long-friendship",
+  "title": "The Rival Who Became a Friend",
+  "cats": [
+    "sport",
+    "history",
+    "love"
+  ],
+  "len": "short",
+  "location": "Berlin, Germany",
+  "date": "1936",
+  "hook": "At the 1936 Berlin Olympics, a German long jumper hugged Jesse Owens in front of the crowd, and they stayed friends until the war ended it.",
+  "text": "At the 1936 Berlin Olympics, a German long jumper hugged Jesse Owens in front of the crowd, and they stayed friends until the war ended it.\n\nThe German was Luz Long. Owens won the long jump gold, and Long took silver. Cameras caught Long walking over to embrace his rival.\n\nA famous story says Long advised Owens to move his take-off mark back, so that he qualified. But that comes from secondhand reports, and some historians call it folklore.\n\nThe friendship itself is well documented. They wrote letters until the war. Long was killed in 1943, and asked Owens to tell his son about him.",
+  "question": "Would you help your biggest rival?",
+  "sources": [
+    {
+      "title": "Jesse Owens jumps for gold",
+      "publisher": "Olympics.com",
+      "url": "https://olympics.com/en/news/jesse-owens-jumps-for-gold"
+    },
+    {
+      "title": "Jesse Owens and Luz Long",
+      "publisher": "HistoryNet",
+      "url": "https://historynet.com/?p=13753377"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Owens gold, Long silver, friendship/letters (both), Long died 1943, Long advice story: Olympics.com relays reports from Long's son (secondhand) that he told Owens to move take-off mark back; HistoryNet calls it shrouded in myth/unverified folklore. HistoryNet: embrace on camera, Long killed 14 July 1943 Sicily, last letter asked Owens to tell son Kai. CONFLICT: Aug 3 (HistoryNet) vs 4 Aug 1936 (Olympics.com) - text says only 1936. REVIEW: \"some historians call it folklore\" - HistoryNet is one article; Olympics.com: letters until 1939 invasion of Poland vs HistoryNet kept in contact - text \"until the war\". \"hugged in front of the crowd\": HistoryNet says cameras captured."
 }
 ]);

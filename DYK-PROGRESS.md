@@ -69,3 +69,9 @@ Held: violet-jessop (3rd source needed).
 - Milestones sent: 25, 50, 75, 100. Next at 125.
 - Last package sent: v61 (50 stories; user says uploaded to main). Stories 51-100 are NOT yet in any package.
 - Final-check list (notes marked REVIEW): sandwich second source (wordorigins.org), Beethoven Unger wording, Clever Hans crowds, Bayeux comet claim single-sourced, Apollo 13 month not on opened pages, Eddie the Eagle "finished last" vs Olympedia table, OK "took off" wording, potato chip cookbook date.
+
+## Update 27 Dec (milestone 125)
+- 125 verified stories (dyk-0001 to dyk-0125), validator clean. Next id dyk-0126.
+- Milestones sent: 25, 50, 75, 100, 125. Next at 150.
+- Last package sent: v61 (stories 1-50). Stories 51-125 not yet in any package.
+- New REVIEW flags (125 batch): Slate War of the Worlds piece is opinion (attribute); Green Eggs bet only via CBC; spaghetti "millions" viewers estimate; pyramids Harvard piece is 2003; Beatles Decca "local London group" paraphrase; Photo 51 Gosling role; Kellogg accident year conflict (1894 vs 1898, text says 1890s); Jolabokaflod "classic present"; beard tax token date (1705 per BM); Gretna "Scottish historians"; Lovelace "steam-powered" single source; Felicette later fate omitted deliberately; Happy Birthday ruling year not on opened pages; Owens/Long advice story hedged as folklore; Gijon date from general knowledge; Jaws minute-81 uncited; Hubble "sharp images for decades".
