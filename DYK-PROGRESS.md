@@ -75,3 +75,12 @@ Held: violet-jessop (3rd source needed).
 - Milestones sent: 25, 50, 75, 100, 125. Next at 150.
 - Last package sent: v61 (stories 1-50). Stories 51-125 not yet in any package.
 - New REVIEW flags (125 batch): Slate War of the Worlds piece is opinion (attribute); Green Eggs bet only via CBC; spaghetti "millions" viewers estimate; pyramids Harvard piece is 2003; Beatles Decca "local London group" paraphrase; Photo 51 Gosling role; Kellogg accident year conflict (1894 vs 1898, text says 1890s); Jolabokaflod "classic present"; beard tax token date (1705 per BM); Gretna "Scottish historians"; Lovelace "steam-powered" single source; Felicette later fate omitted deliberately; Happy Birthday ruling year not on opened pages; Owens/Long advice story hedged as folklore; Gijon date from general knowledge; Jaws minute-81 uncited; Hubble "sharp images for decades".
+
+## Update 27 Dec (milestone 150)
+- 150 verified stories (dyk-0001 to dyk-0150), validator clean. Next id dyk-0151.
+- Milestones sent: 25, 50, 75, 100, 125, 150. Next at 175.
+- Added 0126-0150: arkhipov-b59, great-train-robbery, dan-cooper, elizabeth-i-smallpox, gimli-glider, otzi, zimmermann-telegram, wilhelm-scream, lustig-eiffel, john-cage-4-33, friendly-floatees, roanoke, bell-gray, cardiff-giant, great-moon-hoax, dambusters-upkeep, tutankhamun-dagger, vasa, venetia-burney-pluto, rubiks-cube, oregon-exploding-whale, teddy-bear, ashes-urn, first-crossword, velcro.
+- UI fixes done (pending delivery in v62, sw.js tlqh-v62): readable text on blurred home screen, per-story Save (favourite) button, smoother page turns/read-aloud/resizing.
+- Last package sent: v61 (stories 1-50). Stories 51-150 and UI fixes NOT yet in any package.
+- New REVIEW flags: Cardiff Giant (admission/sale-price conflicts omitted); Moon Hoax (Sun admission conflict omitted; "probably satire"); Dambusters (Sorpe damage wording, death tolls omitted); Tutankhamun dagger (hedged "strongly suggests"); Vasa (cannon count, cause hedged); Pluto (prize money/PL link omitted); Rubik (sales figure single-sourced, "more than a month"); Oregon whale (sizes approximate); Teddy bear (Michtom claims, rumour of quote); Ashes (obituary date omitted); Crossword (Liverpool birth + name typo omitted); Velcro (years omitted due to 1941/1955 conflict).
+- Duplicate-topic lesson: always grep topics (regex `['"]?topic['"]?: *['"]...`) before choosing; emu-war, dancing-plague, beer-flood, molasses already existed.

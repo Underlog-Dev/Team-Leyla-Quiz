@@ -3449,5 +3449,778 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "Agreed: Owens gold, Long silver, friendship/letters (both), Long died 1943, Long advice story: Olympics.com relays reports from Long's son (secondhand) that he told Owens to move take-off mark back; HistoryNet calls it shrouded in myth/unverified folklore. HistoryNet: embrace on camera, Long killed 14 July 1943 Sicily, last letter asked Owens to tell son Kai. CONFLICT: Aug 3 (HistoryNet) vs 4 Aug 1936 (Olympics.com) - text says only 1936. REVIEW: \"some historians call it folklore\" - HistoryNet is one article; Olympics.com: letters until 1939 invasion of Poland vs HistoryNet kept in contact - text \"until the war\". \"hugged in front of the crowd\": HistoryNet says cameras captured."
+},
+{
+  "id": "dyk-0126",
+  "topic": "arkhipov-b59-submarine-1962",
+  "title": "The Submarine Officer Who Stayed Calm",
+  "cats": [
+    "war",
+    "history",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Caribbean Sea, near Cuba",
+  "date": "27 October 1962",
+  "hook": "In October 1962, a Soviet submarine hiding near Cuba came close to firing a nuclear torpedo.",
+  "text": "In October 1962, a Soviet submarine hiding near Cuba came close to firing a nuclear torpedo.\n\nThe submarine, B-59, was being chased by American warships that were dropping depth charges to force it to the surface. The crew did not know whether war had already begun. The captain, Valentin Savitsky, called for the nuclear torpedo to be made ready.\n\nAlso on board was Vasili Arkhipov, chief of staff of the submarine brigade. According to accounts, he calmed the situation, and the torpedo was never launched.\n\nHistorians still argue about exactly what was said, because the Soviet records are not fully open. But Thomas Blanton, of the National Security Archive, later said that a man called Vasili Arkhipov saved the world.",
+  "question": "How would you stay calm with the whole world at stake?",
+  "sources": [
+    {
+      "title": "You and almost everyone you know owe your life to this man",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/you-and-almost-everyone-you-know-owe-your-life-to-this-man"
+    },
+    {
+      "title": "The Underwater Cuban Missile Crisis: Arkhipov and B-59",
+      "publisher": "National Security Archive",
+      "url": "https://nsarchive.gwu.edu/node/4005"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: B-59, 27 Oct 1962, depth charges, one nuclear torpedo, Savitsky came close, Arkhipov brigade chief of staff intervened, torpedo not fired. NatGeo: Blanton quote; exact details controversial, Soviet debriefs secret; official Russian accounts say Moscow order needed. NSA: \"Arkhipov calmed him down\", Savitsky shocked; details of intent uncertain; Operation Kama docs not declassified. OMITTED (conflicting/unverified): \"vote of three officers\" (NatGeo says one supporting vote, NSA no mention), how many ships, radiation/K-19. \"crew did not know whether war had begun\" - Ketov (NSA) said Savitsky thought war had started; REVIEW wording."
+},
+{
+  "id": "dyk-0127",
+  "topic": "great-train-robbery-monopoly-1963",
+  "title": "The Robbers Who Played Monopoly",
+  "cats": [
+    "crime",
+    "british",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Buckinghamshire, England",
+  "date": "August 1963",
+  "hook": "The Great Train Robbers of 1963 were caught partly because they played Monopoly.",
+  "text": "The Great Train Robbers of 1963 were caught partly because they played Monopoly.\n\nIn the early hours of 8 August 1963, a gang stopped a Royal Mail train in Buckinghamshire by tampering with a signal. They escaped with sacks containing well over two million pounds, a staggering amount at the time.\n\nThey hid at a rented farmhouse nearby, Leatherslade Farm, where they reportedly played Monopoly using real money.\n\nA neighbour became suspicious and told the police, who found the farm on 13 August. Inside were fingerprints on the Monopoly board and even a ketchup bottle.\n\nThose prints helped lead police to the gang, one by one.",
+  "question": "Would you have played Monopoly with real money?",
+  "sources": [
+    {
+      "title": "The Great Train Robbery",
+      "publisher": "The National Archives",
+      "url": "https://blog.nationalarchives.gov.uk/the-great-train-robbery"
+    },
+    {
+      "title": "The Great Train Robbery",
+      "publisher": "British Transport Police",
+      "url": "https://www.btp.police.uk/police-forces/british-transport-police/areas/campaigns/our-history/crime-history/great-train-robbery/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 8 Aug 1963, Buckinghamshire, Monopoly played with real money at the farm, fingerprints (Monopoly board). TNA: signal tampered (battery red light, glove over green), farm found 13 Aug by Bucks Police, Monopoly set trial exhibit 1964, £2.6m. BTP: ketchup bottle prints, nearby resident tipped police, £2.3m (CONFLICT: 2.6m vs 2.3m - text says well over two million), farm \"rented\". REVIEW: \"reportedly played\" ok. \"prints helped lead police to gang, one by one\" BTP. Stopped by \"tampering with a signal\" TNA."
+},
+{
+  "id": "dyk-0128",
+  "topic": "dan-cooper-not-db-cooper",
+  "title": "The Hijacker With the Wrong Name",
+  "cats": [
+    "crime",
+    "mysteries",
+    "coincidences"
+  ],
+  "len": "short",
+  "location": "Portland to Seattle, USA",
+  "date": "24 November 1971",
+  "hook": "The most famous hijacker in American history was never actually called D.B. Cooper.",
+  "text": "The most famous hijacker in American history was never actually called D.B. Cooper.\n\nOn the eve of Thanksgiving in 1971, a man bought a cash ticket in Portland for a flight to Seattle, under the name Dan Cooper. He ordered a bourbon and soda, then passed over a note saying he had a bomb. He demanded 200,000 dollars and four parachutes.\n\nAfter the passengers were released in Seattle, he jumped out of the back of the plane with the money, and was never found.\n\nThe press mixed up the name, and the FBI later said D.B. Cooper was apparently a myth created by the press. In 1980, a boy on a family outing found several thousand dollars of the ransom near Portland. In 2016 the FBI ended its active investigation.",
+  "question": "What do you think really happened to him?",
+  "sources": [
+    {
+      "title": "Update on Investigation of 1971 Hijacking by D.B. Cooper",
+      "publisher": "FBI",
+      "url": "https://www.fbi.gov/seattle/press-releases/2016/update-on-investigation-of-1971-hijacking-by-d.b.-cooper"
+    },
+    {
+      "title": "FBI Is Giving Up On Solving The Mystery Of D.B. Cooper",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/sections/thetwo-way/2016/07/13/485839902/fbi-is-giving-up-on-solving-the-mystery-of-d-b-cooper"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NPR: alias Dan Cooper, cash ticket Portland-Seattle, bourbon and soda, note bomb, $200,000 + four parachutes, released passengers Seattle, jumped, 1980 find by 8-year-old Brian Ingram (several thousand dollars), FBI: \"D.B. Cooper\" apparently a myth created by press. FBI page: 8 July 2016 reassigned resources, Nov 1971, hijacker unidentified, evidence preserved. Date 24 Nov 1971 NOT on opened pages (NPR: Thanksgiving eve) - date field REVIEW; text avoids day. \"never found\" = FBI unidentified. REVIEW: \"mixed up the name\" - NPR attributes myth to press; fine."
+},
+{
+  "id": "dyk-0129",
+  "topic": "elizabeth-i-smallpox-1562",
+  "title": "The Queen Who Nearly Died at 29",
+  "cats": [
+    "rulers",
+    "british",
+    "body"
+  ],
+  "len": "short",
+  "location": "Hampton Court Palace, England",
+  "date": "October 1562",
+  "hook": "In October 1562, Elizabeth I nearly died of smallpox, and England had no clear heir.",
+  "text": "In October 1562, Elizabeth I nearly died of smallpox, and England had no clear heir.\n\nShe was 29 and fell suddenly ill at Hampton Court Palace. A few days later, the diagnosis was announced: smallpox, one of the most feared diseases of the age. Her council argued over who should succeed her, with some favouring Catholic claimants and others Protestant ones.\n\nElizabeth survived. But her close attendant Sybil Penn, who nursed her, caught the disease and died.\n\nWhether the queen was scarred is unclear. Accounts from the time disagree, and none of her portraits show marks.",
+  "question": "What do you think would have happened to England if she had died?",
+  "sources": [
+    {
+      "title": "Elizabeth I's Brush with Death at Hampton Court, 1562",
+      "publisher": "Historic Royal Palaces",
+      "url": "https://www.hrp.org.uk/blog/elizabeth-i-and-smallpox-at-hampton-court-palace-1562/"
+    },
+    {
+      "title": "Queen Elizabeth I: facts and myths",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/discover/explore/queen-elizabeth-i-facts-and-myths"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HRP (Tracy Borman, 2024): ill 10 Oct 1562 aged 29, Hampton Court, smallpox announced 16 Oct (text: \"a few days later\"), Sybil Penn nursed her, caught it, died 6 Nov; council split Catholic/Protestant; scarring accounts conflict. RMG: survived smallpox, probably scars, no portraits show them. Omitted: makeup-covering-scars claim (only \"suggested\"), ghost story. REVIEW: \"no clear heir\" - HRP \"no direct heirs\"."
+},
+{
+  "id": "dyk-0130",
+  "topic": "gimli-glider-1983",
+  "title": "The Jumbo Jet That Ran Out of Fuel",
+  "cats": [
+    "everyday",
+    "survival",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Manitoba, Canada",
+  "date": "23 July 1983",
+  "hook": "In 1983, an Air Canada plane ran out of fuel at 41,000 feet because of a maths mistake, and landed on a racetrack.",
+  "text": "In 1983, an Air Canada plane ran out of fuel at 41,000 feet because of a maths mistake, and landed on a racetrack.\n\nCanada was switching to metric, and the Boeing 767 was the first plane in the fleet to measure fuel in kilograms. Its fuel gauges were also faulty, so the fuel was calculated by hand. Someone used pounds instead of kilograms, and the plane took off with about half the fuel it needed.\n\nBoth engines stopped over Manitoba. Luckily, the captain, Robert Pearson, was an experienced glider pilot, and he steered the silent jet towards Gimli, a former air force base.\n\nPart of the old runway was being used for racing. Even so, nobody on board died.\n\nThe plane was repaired, and flew for years.",
+  "question": "Would you check the maths twice after hearing this?",
+  "sources": [
+    {
+      "title": "When a metric mix-up led to the Gimli Glider emergency",
+      "publisher": "CBC Archives",
+      "url": "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039"
+    },
+    {
+      "title": "The Gimli Glider",
+      "publisher": "AOPA Pilot",
+      "url": "https://www.aopa.org/news-and-media/all-news/2000/july/pilot/the-gimli-glider"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 23 July 1983, Flight 143, Boeing 767, pounds/kilograms error, faulty fuel gauges/fuel processor, Pearson glider experience, Gimli former RCAF base, racing on part of runway, no deaths, aircraft repaired and returned to service. AOPA: 41,000 ft, 61 pax + 8 crew. CBC: 1.77 lb/L vs 0.8 kg/L, about half the fuel, first all-metric 767. CONFLICT/omit: go-cart (CBC) vs sports-car dragstrip (AOPA) - text says \"racing\"; nose fire put out by go-carters (CBC only); Quintal stationed at Gimli (CBC only); AOPA altitude internal inconsistency 41,000 vs 35,000 - text uses 41,000 as run-out altitude (also CBC silent). \"first plane in the fleet to measure fuel in kg\" CBC says \"first all-metric\"; fine. \"racetrack\" in hook - REVIEW (sports car racing on runway). \"flew for years\" CBC retired 2008."
+},
+{
+  "id": "dyk-0131",
+  "topic": "otzi-iceman-arrowhead-2001",
+  "title": "The Iceman and the Arrow Nobody Saw",
+  "cats": [
+    "ancient",
+    "mysteries",
+    "crime"
+  ],
+  "len": "short",
+  "location": "Ötztal Alps, Austria and Italy",
+  "date": "1991 to 2001",
+  "hook": "When hikers found a frozen body in the Alps in 1991, nobody realised for ten years that he had been shot with an arrow.",
+  "text": "When hikers found a frozen body in the Alps in 1991, nobody realised for ten years that he had been shot with an arrow.\n\nTwo German hikers spotted the body near the border between Austria and Italy. Scientists later worked out he was about 5,300 years old, and nicknamed him Ötzi.\n\nHe carried a copper-bladed axe, a bow and a quiver of arrows. His last meal included ibex and red deer meat, einkorn wheat, and a poisonous fern.\n\nThen, in 2001, an X-ray found a flint arrowhead buried in his left shoulder. It had damaged a major artery.\n\nResearchers think he was ambushed, but who attacked him, and why, remains unknown.",
+  "question": "Who do you think wanted him dead?",
+  "sources": [
+    {
+      "title": "Who was Ötzi the Iceman?",
+      "publisher": "NOVA (PBS)",
+      "url": "https://www.pbs.org/wgbh/nova/article/who-was-otzi-the-iceman/"
+    },
+    {
+      "title": "Ötzi the Iceman: The famous frozen mummy",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/otzi-the-iceman"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: found 1991 by hikers (LS: two German hikers, Tisenjoch), copper axe, bow, 14 arrows, last meal deer + ibex + einkorn + poisonous fern, arrowhead in left shoulder severed a major artery (LS: subclavian). LS: X-ray 2001 found arrowhead; ~5,300 years; likely ambushed; attacker unknown. NOVA: dated 3350-3120 BCE; age ~45; arrowhead likely caused death. REVIEW: \"nobody realised for ten years\" inference from 1991 vs 2001 (LS) - say \"until 2001\"; \"nicknamed Ötzi\" by journalist (LS not opened) - text says \"nicknamed\" only (Ötztal from LS summary). OMITTED: 61 tattoos single source, head wound uncertain."
+},
+{
+  "id": "dyk-0132",
+  "topic": "zimmermann-telegram-1917",
+  "title": "The Telegram That Britain Could Not Admit It Read",
+  "cats": [
+    "war",
+    "history",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "London, Mexico City and Washington",
+  "date": "January to April 1917",
+  "hook": "In 1917, Britain read a secret German telegram offering Mexico Texas, New Mexico and Arizona, and then had to hide how it knew.",
+  "text": "In 1917, Britain read a secret German telegram offering Mexico Texas, New Mexico and Arizona, and then had to hide how it knew.\n\nThe German foreign minister, Arthur Zimmermann, proposed that if the United States joined the war, Mexico should ally with Germany and win its old territory back.\n\nThe British codebreakers of Room 40 read the message within a day. But if they showed it to America, they would reveal that they had been reading American cables, and that German codes were broken.\n\nSo British intelligence obtained a second copy in Mexico City, which gave them a cover story.\n\nThe telegram hit American front pages on 1 March 1917. Some doubted it was real, until Zimmermann admitted it. The United States declared war in April.",
+  "question": "Would you have shown the telegram, or kept the secret?",
+  "sources": [
+    {
+      "title": "The Zimmermann Telegram",
+      "publisher": "US National Archives (Prologue)",
+      "url": "https://www.archives.gov/publications/prologue/2016/winter/zimmermann-telegram"
+    },
+    {
+      "title": "How GCHQ's predecessors contributed to the US entering World War I",
+      "publisher": "GCHQ",
+      "url": "https://www.gchq.gov.uk/features/century-how-work-gchqs-predecessors-contributed-us-entering-world-war-i"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 16 Jan 1917 telegram, Room 40, Mexico offer of Texas/New Mexico/Arizona, Mexico City copy obtained to hide source, publication 1 March 1917, Zimmermann confirmed authenticity, US declared war April 1917 (6 April per Archives). GCHQ: read on 17 Jan (text: \"within a day\"), warns telegram did not bring US into war by itself - text avoids causal claim. Archives: many thought hoax, Zimmermann admitted 3 March. REVIEW: \"Germany... codes were broken\" GCHQ says needed not to reveal that; \"reading American cables\" ok. NB Archives says sent via Bernstorff, US channel (both)."
+},
+{
+  "id": "dyk-0133",
+  "topic": "wilhelm-scream-sound-effect",
+  "title": "The Scream You Have Heard a Hundred Times",
+  "cats": [
+    "screen",
+    "music",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Hollywood, USA",
+  "date": "1951 to today",
+  "hook": "There is one movie scream that has been used in hundreds of films, and it began with a man being dragged underwater by an alligator.",
+  "text": "There is one movie scream that has been used in hundreds of films, and it began with a man being dragged underwater by an alligator.\n\nIt was recorded for a 1951 Warner Bros. western called Distant Drums, then kept in the studio's sound library and reused for decades.\n\nFilm students at USC, including Ben Burtt, noticed the same scream turning up again and again, and called it the Wilhelm scream. Burtt later became a sound designer, and slipped it into Star Wars, Indiana Jones, and many more.\n\nWho screamed? The most likely answer is the actor and singer Sheb Wooley, but nobody has confirmed it for certain.",
+  "question": "Can you spot it next time you watch a film?",
+  "sources": [
+    {
+      "title": "Where Did the Wilhelm Scream Come From?",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/entertainment/movies/where-did-wilhelm-scream-come-and-why-do-so-many-filmmakers-use-it"
+    },
+    {
+      "title": "The Wilhelm Scream: The History of Film's Most Popular Sound Effect",
+      "publisher": "Backstage",
+      "url": "https://www.backstage.com/magazine/article/wilhelm-scream-explained-75982/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1951 Distant Drums (alligator), Warner Bros. library, USC students incl. Ben Burtt, Star Wars/Indiana Jones, Sheb Wooley likely but not confirmed (Burtt believes; memo + widow). CONFLICTS omitted: Charge at Feather River year (1953 Backstage vs 1963 MF), early 1970s (MF) vs late 1970s (Backstage) discovery, 350+ vs 400+ films (text: hundreds), name origin (MF: Private Wilhelm; Backstage: no other way to identify). REVIEW: \"slipped it into Star Wars, Indiana Jones\" both."
+},
+{
+  "id": "dyk-0134",
+  "topic": "victor-lustig-eiffel-tower-1925",
+  "title": "The Man Who Sold the Eiffel Tower",
+  "cats": [
+    "crime",
+    "history",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "1925",
+  "hook": "In 1925, a con man in Paris tried to sell the Eiffel Tower for scrap.",
+  "text": "In 1925, a con man in Paris tried to sell the Eiffel Tower for scrap.\n\nHis name was Victor Lustig, though he called himself a count, and he used dozens of other names too. He got hold of stationery carrying the French government seal, and invited leading scrap metal dealers to a hotel. He told them that the tower was too costly to repair and would be sold to the highest bidder.\n\nBids came in. Accounts say he repeated the trick, with a later group of dealers, one of whom went to the police.\n\nIn 1935, he was arrested for something else: counterfeiting. He was sentenced to 20 years in Alcatraz.",
+  "question": "What would have made you suspicious?",
+  "sources": [
+    {
+      "title": "The Man Who Sold the Eiffel Tower. Twice.",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/man-who-sold-eiffel-tower-twice-180958370/"
+    },
+    {
+      "title": "Smooth Operator: How Con Man \"Count\" Victor Lustig Sold the Eiffel Tower",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/crime/smooth-operator-how-victor-lustig-sold-eiffel-tower"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: May 1925 (per Secret Service agent memoir), official stationery, Hotel de Crillon, scrap dealers invited, tower to be torn down, bids came in, scam more than once per unnamed sources, \"Count\" fake, 47 aliases, arrested May 1935 counterfeiting, 20 years Alcatraz. MF: five dealers, second attempt six months later, one reported to police; popular piece, no cited sources. REVIEW: text \"dozens of other names\" = 47 aliases (Smithsonian); \"one of whom went to the police\" MF only - hedged by \"accounts say\"; sentenced to Alcatraz both?(Smithsonian). Omitted: Poisson, bribe, victim embarrassment."
+},
+{
+  "id": "dyk-0135",
+  "topic": "john-cage-4-33-premiere-1952",
+  "title": "The Most Famous Piece With No Notes",
+  "cats": [
+    "music",
+    "ridiculous",
+    "psychology"
+  ],
+  "len": "short",
+  "location": "Woodstock, New York, USA",
+  "date": "August 1952",
+  "hook": "In 1952, a pianist walked on stage, sat down, and played nothing for four minutes and thirty-three seconds.",
+  "text": "In 1952, a pianist walked on stage, sat down, and played nothing for four minutes and thirty-three seconds.\n\nThe pianist was David Tudor, and the piece was 4'33\", by the composer John Cage. It premiered at the Maverick Concert Hall near Woodstock, in New York State. Tudor sat at a closed piano with a stopwatch, and timed three silent movements without striking a note.\n\nMany people thought it was a joke, and afterwards one local artist reportedly called out, \"Good people of Woodstock, let's drive these people out of town.\"\n\nBut Cage wanted listeners to notice the sounds already in the room.",
+  "question": "What can you hear right now?",
+  "sources": [
+    {
+      "title": "There Will Never Be Silence: Scoring John Cage's 4'33\"",
+      "publisher": "MoMA",
+      "url": "https://www.moma.org/calendar/exhibitions/1386"
+    },
+    {
+      "title": "The Story of 4'33\"",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2000/05/08/1073885/4-33"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "MoMA: Aug 1952, Maverick Concert Hall Woodstock, Tudor stopwatch, three movements, no intentional sounds 4'33\", Cage aimed to make listeners attentive; no exact date on page. NPR: warm rainy evening, closed piano, uproar, many thought joke, quote of local artist, anechoic chamber influence. REVIEW: \"marked the three movements\" - Tudor lid opening/closing is from MoMA slideshow snippet (search result), NOT opened; text avoids lid detail but \"marked the three movements\" is inference - change to \"timed three silent movements with a stopwatch\". Quote \"reportedly\" NPR cites Revill via biography."
+},
+{
+  "id": "dyk-0136",
+  "topic": "friendly-floatees-1992",
+  "title": "The Bath Toys That Mapped the Oceans",
+  "cats": [
+    "science",
+    "coincidences",
+    "butterfly"
+  ],
+  "len": "short",
+  "location": "North Pacific Ocean",
+  "date": "January 1992",
+  "hook": "In 1992, thousands of plastic bath toys fell into the Pacific, and ended up teaching scientists how the ocean moves.",
+  "text": "In 1992, thousands of plastic bath toys fell into the Pacific, and ended up teaching scientists how the ocean moves.\n\nA storm toppled shipping containers from a cargo ship crossing the North Pacific. One held nearly 29,000 bath toys: yellow ducks, red beavers, blue turtles and green frogs.\n\nThe oceanographer Curtis Ebbesmeyer asked beachcombers to report any they found. They turned up in Alaska, Hawaii and Australia. Some got stuck in Arctic ice, and a few reached Scotland and Newfoundland.\n\nAll that told scientists how long the great North Pacific current takes to complete a loop: about three years.",
+  "question": "What would you put in a bottle to send across the sea?",
+  "sources": [
+    {
+      "title": "Ahoy, Friendly Floatees",
+      "publisher": "Johns Hopkins Magazine",
+      "url": "https://hub.jhu.edu/magazine/2021/summer/rubber-duckies-ocean/"
+    },
+    {
+      "title": "Drifting rubber duckies chart oceans of plastic",
+      "publisher": "The Christian Science Monitor",
+      "url": "https://www.csmonitor.com/2003/0731/p01s04-woeu.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "JHU: 10 Jan 1992, Ever Laurel, 28,800 toys in one container, ducks red beavers etc., landed Hawaii Alaska Pacific NW S. America Australia, some in Arctic ice, a few via Northwest Passage to Scotland & Newfoundland, Ebbesmeyer website, gyre ~3 years. CSM: ~29,000 toys, North Pacific, heavy seas, First Years brand, Alaskan beaches, Arctic ice ~4 years, Ingraham models predicted 1995 arrival off Washington. CONFLICT: 28,800 vs ~29,000 (text: nearly 29,000); \"storm toppled containers\" JHU; JHU says plastic not rubber. REVIEW: \"Scotland and Newfoundland\" JHU only; \"a few reached\" fine."
+},
+{
+  "id": "dyk-0137",
+  "topic": "roanoke-croatoan-1590",
+  "title": "One Word on a Post",
+  "cats": [
+    "mysteries",
+    "history",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Roanoke Island, North Carolina, USA",
+  "date": "1587 to 1590",
+  "hook": "In 1590, an English governor sailed back to his colony and found nobody there, only a single word carved on a post.",
+  "text": "In 1590, an English governor sailed back to his colony and found nobody there, only a single word carved on a post.\n\nJohn White had left the settlement on Roanoke Island in 1587 to fetch supplies. But war with Spain delayed his return for three years. When he finally landed, on 18 August 1590, the settlers had gone.\n\nOn a tree were the letters CRO, and on a post, the word CROATOAN, the name of a nearby island and of the people who lived there. White had told the colonists to carve a cross if they were in danger. There was no cross.\n\nBad weather stopped him sailing to Croatoan, and what became of the colonists is still unsolved.",
+  "question": "Where do you think the colonists went?",
+  "sources": [
+    {
+      "title": "The Lost Colony of Roanoke",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/magazine/article/lost-colony-roanoke-history-theories-croatoan?beta=true"
+    },
+    {
+      "title": "The John White Colony",
+      "publisher": "US National Park Service",
+      "url": "https://www.nps.gov/fora/learn/education/the-john-white-colony.htm"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo: White left colonists 1587, return delayed by war with Spain, reached 18 Aug 1590, tree with CRO (prearranged code), post CROATOAN, no cross (cross = emergency), Croatoan = island and people, fate unsolved. NPS: White left Aug 1587, delays (Armada etc.), 18 Aug 1590, CROATOAN on palisade, no crosses/signs of distress, weather/ship problems prevented trip to Croatoan, none of the theories can be proved. CONFLICT/omit: number of colonists (115 vs 118), \"post\" vs \"palisade\" (text says post), departure date 25/27 Aug. REVIEW: \"war with Spain delayed three years\" (NPS: 1587-1590)."
+},
+{
+  "id": "dyk-0138",
+  "topic": "bell-gray-telephone-same-day-1876",
+  "title": "Two Telephones on One Day",
+  "cats": [
+    "inventions",
+    "coincidences",
+    "history"
+  ],
+  "len": "short",
+  "location": "Washington DC, USA",
+  "date": "14 February 1876",
+  "hook": "On 14 February 1876, two different inventors went to the same US patent office with the same idea: the telephone.",
+  "text": "On 14 February 1876, two different inventors went to the same US patent office with the same idea: the telephone.\n\nAlexander Graham Bell filed a patent application. Elisha Gray filed a caveat, a confidential notice that he intended to patent an invention he had not yet perfected. By most accounts, Bell's papers arrived a few hours earlier.\n\nThe patent was granted to Bell on 7 March 1876. Gray challenged it, and later legal disputes were won by Bell every time.\n\nSome historians suggest Bell may have added ideas from Gray into his application, but that is a suggestion rather than a proven fact.",
+  "question": "Why do you think great ideas often arrive at the same time?",
+  "sources": [
+    {
+      "title": "The Inventors: Bell and Gray",
+      "publisher": "PBS American Experience",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/inventors"
+    },
+    {
+      "title": "Bell's Heart on the Line",
+      "publisher": "Science Museum",
+      "url": "https://blog.sciencemuseum.org.uk/alexandergrahambell/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "PBS: 14 Feb 1876 Bell application, Gray caveat same day, caveat = confidential declaration, Bell earlier by a mere few hours, Bell won each later legal proceeding. Science Museum: both filed 14 Feb, patent granted/published 7 March 1876, some historians suggest Bell added Gray ideas (hedged). REVIEW: \"By most accounts ... a few hours earlier\" (other sources conflict: one says Gray first - not opened). \"Gray challenged it\" - PBS: claims came into conflict; fine."
+},
+{
+  "id": "dyk-0139",
+  "topic": "cardiff-giant-hoax-1869",
+  "title": "The Ten-Foot \"Petrified Man\"",
+  "cats": [
+    "ridiculous",
+    "history",
+    "crime"
+  ],
+  "len": "short",
+  "location": "Cardiff, New York, USA",
+  "date": "1868 to 1870",
+  "hook": "In 1869, farm workers digging a well in New York State found what looked like a ten-foot petrified giant.",
+  "text": "In 1869, farm workers digging a well in New York State found what looked like a ten-foot petrified giant.\n\nIt was a fake. A cigar maker named George Hull, who had argued with a preacher about giants in the Bible, had a block of gypsum carved into a statue by two sculptors in Chicago. It was aged with acid, and buried on a relative's farm in Cardiff, New York, in 1868.\n\nOn 16 October 1869, it was dug up, and crowds paid to see it. Some experts called it a fraud, and a Yale professor dismissed it as a humbug.\n\nWhen the famous showman P. T. Barnum could not buy it, he made a copy and showed that as the real giant instead.\n\nThe original now sits in a museum in Cooperstown.",
+  "question": "Would you have paid to see it?",
+  "sources": [
+    {
+      "title": "The Cardiff Giant Fools the Nation",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/the-cardiff-giant-fools-the-nation-145-years-ago"
+    },
+    {
+      "title": "A Remarkable Deception: The Cardiff Giant Hoax",
+      "publisher": "Massachusetts Historical Society",
+      "url": "https://www.masshist.org/beehiveblog/2017/02/a-remarkable-deception-the-cardiff-giant-hoax/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "History: Hull cigar maker, Iowa argument, gypsum block, two Chicago sculptors, acid-aged, buried Nov 1868 on Newell farm, discovered 16 Oct 1869 by well diggers, Marsh \"humbug\", Barnum replica, Farmers Museum. MassHist: discovery 16 Oct 1869, cousin Hull, Marsh judgement, Barnum offered $50,000 then made copy, now at Farmers Museum. CONFLICTS omitted: admission 25c vs 50c, sale price 30,000 vs 23,000, height 10 vs 10ft5, confession detail. REVIEW: \"crowds paid to see it\" both; \"Yale professor\" = Othniel Marsh (History: Yale paleontologist)."
+},
+{
+  "id": "dyk-0140",
+  "topic": "great-moon-hoax-1835",
+  "title": "The Bat-Men on the Moon",
+  "cats": [
+    "ridiculous",
+    "space",
+    "history"
+  ],
+  "len": "short",
+  "location": "New York, USA",
+  "date": "August 1835",
+  "hook": "In 1835, a New York newspaper told its readers that a famous astronomer had discovered winged bat-men living on the Moon.",
+  "text": "In 1835, a New York newspaper told its readers that a famous astronomer had discovered winged bat-men living on the Moon.\n\nThe Sun ran six articles, from 25 August, claiming that Sir John Herschel had spotted unicorns, two-legged beavers and bat-winged humanoids through a giant telescope. Herschel really was at the Cape of Good Hope with a powerful telescope, which made it sound believable. But the writer, Dr Andrew Grant, was made up.\n\nThe likeliest author was a Sun reporter named Richard Adams Locke. Many readers believed it, and sales rose. Even a group of Yale scientists travelled to New York to look for the original papers.\n\nIt was probably meant as satire.",
+  "question": "What would have made you doubt it?",
+  "sources": [
+    {
+      "title": "Belief, Legend, and the Great Moon Hoax",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/folklife/2014/08/the-great-moon-hoax/"
+    },
+    {
+      "title": "The Great Moon Hoax",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/the-great-moon-hoax"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "LoC: week of 25 Aug 1835, fictitious Andrew Grant, Edinburgh Journal of Science, bat-winged beings 28 Aug, Locke widely suspected (denied), most likely author, opinion divided. History: 25 Aug first of six articles, unicorns, two-legged beavers, bat-like humanoids, Herschel real Cape Town 1834, Locke most likely, satire of Thomas Dick, Yale committee, sales rose. CONFLICT omitted: whether Sun admitted hoax (History: 16 Sept; LoC: never retracted/named). REVIEW: \"probably meant as satire\" History only; \"many readers believed it\" both (LoC: opinion divided) - consider \"many readers\"."
+},
+{
+  "id": "dyk-0141",
+  "topic": "dambusters-upkeep-1943",
+  "title": "The Bomb Invented With Marbles",
+  "cats": [
+    "war",
+    "inventions",
+    "british"
+  ],
+  "len": "short",
+  "location": "Ruhr Valley, Germany",
+  "date": "May 1943",
+  "hook": "The bouncing bomb that destroyed German dams in 1943 began with an engineer bouncing marbles across a tub of water.",
+  "text": "The bouncing bomb that destroyed German dams in 1943 began with an engineer bouncing marbles across a tub of water.\n\nBarnes Wallis tested his idea in his back garden. His weapon, codenamed Upkeep, had to be dropped from just 60 feet, while spinning backwards. It would skip over the water, then sink down the dam wall before exploding. It was, in fact, a mine.\n\nOn the night of 16 and 17 May 1943, 19 Lancaster bombers of 617 Squadron took off. The Möhne and Eder dams were breached. The Sorpe was damaged.\n\nThe raid boosted morale in Britain, but 53 aircrew died, and many people were killed in the floods.",
+  "question": "What everyday object might inspire a new invention?",
+  "sources": [
+    {
+      "title": "The incredible story of the Dambusters raid",
+      "publisher": "Imperial War Museums",
+      "url": "https://www.iwm.org.uk/history/the-incredible-story-of-the-dambusters-raid"
+    },
+    {
+      "title": "75th Anniversary of The Dambusters",
+      "publisher": "Royal Air Force Museum",
+      "url": "https://www.rafmuseum.org.uk/blog/75th-anniversary-of-the-dambusters/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "IWM: Wallis marbles in back garden tub, Upkeep, 60 ft at 232 mph, backspin down dam wall, 19 Lancasters 133 aircrew, Möhne breached, Eder collapsed, Sorpe intact/ bombed, 53 aircrew killed 3 POW, ~1,300 killed on ground, limited industrial impact, morale boost. RAF Museum: \"in fact a mine\", sank to a set depth, Möhne ~1,200 deaths incl POWs, Sorpe damaged. CONFLICTS omitted: Sorpe \"intact\" vs \"damaged\" (text: damaged), death toll numbers (text: many people), detonation by depth vs contact. REVIEW: \"dropped while spinning backwards\" - bomb spun; fine."
+},
+{
+  "id": "dyk-0142",
+  "topic": "tutankhamun-meteorite-dagger",
+  "title": "The Pharaoh's Dagger From Space",
+  "cats": [
+    "ancient",
+    "science",
+    "space"
+  ],
+  "len": "short",
+  "location": "Egypt",
+  "date": "1925 and 2016",
+  "hook": "King Tutankhamun was buried with a dagger made from a meteorite.",
+  "text": "King Tutankhamun was buried with a dagger made from a meteorite.\n\nIn 1925, the archaeologist Howard Carter found two daggers in the wrappings of the pharaoh's mummy. One had a gold blade. The other was iron, with a gold handle, and a crystal knob.\n\nIron was rare in Tutankhamun's time, and valued even above gold. The ancient Egyptians called meteoric metal \"iron from the sky\".\n\nIn 2016, researchers used a portable X-ray instrument on the blade. It contained about ten per cent nickel, and matched the makeup of iron meteorites, which strongly suggests that it fell from space.",
+  "question": "What would you make from a piece of a meteorite?",
+  "sources": [
+    {
+      "title": "Pharaoh's Iron Dagger Made from a Meteorite, Study Confirms",
+      "publisher": "Eos (AGU)",
+      "url": "https://eos.org/articles/pharaohs-iron-dagger-made-from-a-meteorite-study-confirms"
+    },
+    {
+      "title": "Researchers Say King Tut's Dagger Was Made From a Meteorite",
+      "publisher": "HISTORY",
+      "url": "https://history.com/news/researchers-say-king-tuts-dagger-was-made-from-a-meteorite"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Eos: two daggers found 1925 in wrappings, one gold one iron, portable XRF on iron dagger at Egyptian Museum, >10% nickel, matches 11 meteorites, study May 2016, Rehren \"beyond doubt\". History: Carter found it 1925 on right thigh, gold handle crystal knob, iron valued above gold, \"iron from the sky\", ~10.8% nickel, matched Kharga meteorite, hedged \"strongly suggests\", \"likely\". REVIEW: text says \"strongly suggests\" (hedged). \"iron from the sky\" History: Egyptians called meteoric metal that."
+},
+{
+  "id": "dyk-0143",
+  "topic": "vasa-warship-1628",
+  "title": "The Warship That Sank in Minutes",
+  "cats": [
+    "history",
+    "war",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Stockholm, Sweden",
+  "date": "10 August 1628",
+  "hook": "In 1628, Sweden launched one of the most impressive warships ever built, and it sank in front of the crowd that came to cheer it off.",
+  "text": "In 1628, Sweden launched one of the most impressive warships ever built, and it sank in front of the crowd that came to cheer it off.\n\nThe Vasa set out from Stockholm on 10 August 1628. It had sailed only about thirteen hundred metres when a gust of wind made it tip over, and it sank. Thirty people died.\n\nHistorians still debate exactly why, but the usual explanation is that it was unstable, with a heavy gun deck and a lot of heavy carving.\n\nIt stayed on the seabed for 333 years. The cold Baltic water protected the wood, so when Sweden raised it in 1961, around ninety-five per cent of it was still there. Today it sits in a museum in Stockholm.",
+  "question": "Would you have set sail on it?",
+  "sources": [
+    {
+      "title": "Vasa: wrecked on 10 August 1628",
+      "publisher": "Vasa Museum",
+      "url": "https://www.vasamuseet.se/en/visit/exhibitions/brickwrecks/brickwrecks-english-text/vasa/first-the-worst"
+    },
+    {
+      "title": "The Bizarre Story of the Vasa, the Ship That Keeps on Giving",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/bizarre-story-vasa-ship-keeps-giving-180964328/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Vasa Museum: 10 Aug 1628, light gust, tipped, ~1,300 m, 30 died, raised 333 years later. Smithsonian: sank within 20 min in full view, engineering problems/gun deck too heavy, heavy carvings, reasons debated, raised 1961, ~95% wood intact, cold low-oxygen Baltic, museum in Stockholm. CONFLICTS omitted: cannon count (64 vs 36 design), exact timing (20 min). REVIEW: \"usual explanation unstable, heavy gun deck, carving\" hedged; \"in front of the crowd\" Smithsonian \"full view of horrified public\"."
+},
+{
+  "id": "dyk-0144",
+  "topic": "venetia-burney-pluto-1930",
+  "title": "The Schoolgirl Who Named Pluto",
+  "cats": [
+    "space",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Oxford, England",
+  "date": "14 March 1930",
+  "hook": "The name of Pluto was suggested by an eleven-year-old girl in Oxford, over breakfast.",
+  "text": "The name of Pluto was suggested by an eleven-year-old girl in Oxford, over breakfast.\n\nOn 14 March 1930, Venetia Burney's grandfather, a retired Oxford librarian called Falconer Madan, read out the news that a new planet had been discovered. Venetia asked why it should not be called Pluto, after the god of the underworld.\n\nHe passed the idea to an astronomer friend, Herbert Hall Turner, who sent it by telegram to the Lowell Observatory in Arizona. In May 1930, the astronomers there chose it.\n\nYears later, Venetia said she did not quite know why she had suggested it. She just thought it was a name that had not been used.",
+  "question": "What would you have called a new planet?",
+  "sources": [
+    {
+      "title": "Venetia Burney Phair, the girl who named Pluto",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/people/venetia-burney-phair/"
+    },
+    {
+      "title": "How Pluto Got Its Name",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/how-pluto-got-its-name-180955912/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NASA: Venetia 11, 14 Mar 1930 breakfast, grandfather Falconer Madan retired Bodleian librarian, note to Turner at RAS meeting, Turner cabled Lowell (confirmed by Phair), \"I don't quite know why I suggested it\", \"name that hadn't been used\". Smithsonian: Madan read newspaper article, \"Why not call it Pluto?\", underworld god, Turner telegram, May 1930 vote at Lowell. CONFLICT/omitted: prize money, telegram wording, PL-for-Percival-Lowell link (not on opened pages), vote counts. REVIEW: \"Venetia asked why it should not be called Pluto\" paraphrases Smithsonian quote."
+},
+{
+  "id": "dyk-0145",
+  "topic": "rubiks-cube-month-to-solve-1974",
+  "title": "The Inventor Who Could Not Solve It",
+  "cats": [
+    "inventions",
+    "psychology",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Budapest, Hungary",
+  "date": "1974",
+  "hook": "When Ernő Rubik built the first Rubik's Cube in 1974, he could not solve it either.",
+  "text": "When Ernő Rubik built the first Rubik's Cube in 1974, he could not solve it either.\n\nHe was a 29-year-old architecture professor in Budapest, and he wanted a way to show his students how things move in three dimensions. His early versions were made from blocks held together with rubber bands and paper clips.\n\nAfter he twisted it, he had no idea whether it could ever be put back the way it was. In the end, it took him more than a month to work out how to solve his own puzzle.\n\nIt was first called the Magic Cube. By 2018, more than 350 million Rubik's Cubes had been sold.",
+  "question": "How long would it take you?",
+  "sources": [
+    {
+      "title": "A Brief History of the Rubik's Cube",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/brief-history-rubiks-cube-180975911/"
+    },
+    {
+      "title": "Rubik's Cube's mystique remains 40 years later",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/rubiks-cubes-mystique-remains-40-years-later"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: spring 1974, teach 3D movement, blocks, Bűvös kocka/Magic Cube, no idea if restorable, full month, 350 million as of 2018. PBS: 29-year-old architecture professor Budapest, 1974, teaching tool, more than a month, rubber-band and paper-clip prototype in exhibit. CONFLICT/omitted: Ideal Toy 1980 year (not on Smithsonian page). REVIEW: \"more than a month\" PBS vs \"a full month\" Smithsonian -> text uses \"more than a month\"; sales figure Smithsonian only (as of 2018)."
+},
+{
+  "id": "dyk-0146",
+  "topic": "oregon-exploding-whale-1970",
+  "title": "The Whale That Rained Down on Oregon",
+  "cats": [
+    "ridiculous",
+    "animals",
+    "crime"
+  ],
+  "len": "short",
+  "location": "Florence, Oregon, USA",
+  "date": "12 November 1970",
+  "hook": "In 1970, Oregon highway engineers blew up a dead whale with half a ton of dynamite, and it did not go to plan.",
+  "text": "In 1970, Oregon highway engineers blew up a dead whale with half a ton of dynamite, and it did not go to plan.\n\nA forty-five-foot sperm whale had washed up near Florence on 9 November, and officials worried about the smell and about the body bursting. After advice from navy explosives experts, the engineer in charge decided to treat it like a boulder.\n\nOn 12 November, spectators watched from a distance as the dynamite went off. The idea was that the whale would be blown into small pieces for seagulls to eat.\n\nInstead, huge lumps of blubber flew through the air, and one crushed a parked car. Nobody was hurt, and the rest of the whale was buried.",
+  "question": "What would you have done instead?",
+  "sources": [
+    {
+      "title": "Florence Whale Explosion",
+      "publisher": "Oregon Encyclopedia",
+      "url": "https://oregonencyclopedia.org/articles/florence_whale_explosion/"
+    },
+    {
+      "title": "The Exploding Whale of Florence, Oregon",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/625499/florence-oregon-exploding-whale-1970"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Oregon Enc: 45 ft 8-ton sperm whale 9 Nov 1970, smell/burst concerns, Navy munitions advice, Thornton treat as boulder, 12 Nov half-ton dynamite, crowd quarter mile away, expected pieces for scavengers, blubber chunk crushed parked sedan, nobody hurt, debris buried. Mental Floss: 12 Nov, ~75 spectators, ~half ton, seagull plan, large blubber crushed Cadillac roof, bulldozer and buried. CONFLICT/omitted: crowd distance/size, car make, \"100-foot column\". REVIEW: sizes approximate per sources."
+},
+{
+  "id": "dyk-0147",
+  "topic": "teddy-bear-origin-1902",
+  "title": "The President Who Spared a Bear",
+  "cats": [
+    "everyday",
+    "history"
+  ],
+  "len": "short",
+  "location": "Mississippi, USA",
+  "date": "November 1902",
+  "hook": "The teddy bear is named after a US president who refused to shoot a bear.",
+  "text": "The teddy bear is named after a US president who refused to shoot a bear.\n\nIn November 1902, Theodore Roosevelt went on a hunting trip in Mississippi, but he had no luck finding a bear. Some of his assistants tied up a black bear and suggested he shoot it. He refused, saying it would be unsportsmanlike.\n\nNewspapers told the story, and a cartoonist named Clifford Berryman drew the scene for the Washington Post.\n\nA Brooklyn sweet shop owner, Morris Michtom, saw it. He and his wife Rose made a stuffed bear, and he asked Roosevelt if he could call it \"Teddy's Bear\". Roosevelt agreed. Morris went on to found the Ideal Toy Company.",
+  "question": "Did you have a teddy bear as a child?",
+  "sources": [
+    {
+      "title": "The Story of the Teddy Bear",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/thrb/learn/historyculture/storyofteddybear.htm"
+    },
+    {
+      "title": "Teddy Bear",
+      "publisher": "Smithsonian National Museum of American History",
+      "url": "https://si.edu/object/nmah_491375"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NPS: hunt near Onward, MS 14 Nov 1902, assistants tied black bear to willow tree, refused as unsportsmanlike, Berryman cartoon Washington Post 16 Nov, Michtom (candy shop, wife Rose) made \"Teddy's Bear\", permission, Ideal Toy Co. Smithsonian NMAH: 235-lb black bear tied to tree, Berryman, Rose and Morris Michtom first stuffed bear, wrote to Roosevelt for permission, he agreed, Ideal Toy founded 1903. CONFLICT/omitted: Berryman paper (Post vs Star), \"refused\" quote is rumour per NMAH, Michtom spelling variants, \"first\" claim hedged by omission. REVIEW: \"Morris went on to found Ideal\" (NPS: he founded; NMAH: founded 1903)."
+},
+{
+  "id": "dyk-0148",
+  "topic": "ashes-urn-obituary-1882",
+  "title": "The Obituary That Named the Ashes",
+  "cats": [
+    "sport",
+    "british",
+    "words"
+  ],
+  "len": "short",
+  "location": "The Oval, London",
+  "date": "August 1882",
+  "hook": "The Ashes cricket series gets its name from a newspaper obituary for English cricket.",
+  "text": "The Ashes cricket series gets its name from a newspaper obituary for English cricket.\n\nOn 29 August 1882, Australia beat England by seven runs at The Oval, their first win on English soil over a full-strength England side. The Sporting Times then printed a mock obituary, which ended with the line \"the body will be cremated and the ashes taken to Australia\".\n\nThe England captain, Ivo Bligh, vowed to bring them back. On Christmas Eve 1882, he was given a small urn near Melbourne.\n\nWhat is actually inside has been disputed. A bail, a ball and a lady's veil have all been suggested. The urn is now displayed at Lord's.",
+  "question": "What do you think is really in the urn?",
+  "sources": [
+    {
+      "title": "The Ashes",
+      "publisher": "Lord's (MCC)",
+      "url": "https://www.lords.org/history/the-ashes/"
+    },
+    {
+      "title": "A short history of the Ashes",
+      "publisher": "ESPN",
+      "url": "https://www.espn.com/cricket/story/_/id/20636121"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Lord's: 29 Aug 1882 first defeat at home, Sporting Times mock obit quote, Bligh vowed, Christmas Eve 1882 Rupertswood urn, bequeathed to MCC. ESPN: seven runs, first win on English soil v full-strength side, Brooks obituary, urn contents disputed (bail long believed; 1998 veil claim; other evidence suggests a ball), urn displayed in cricket museum at Lord's. CONFLICT/omitted: obituary date (Lord's next day; other sources 2 Sept) -> \"then printed\". REVIEW: \"their first win on English soil\" ESPN says first win over full-strength England; Lord's says England's first home defeat."
+},
+{
+  "id": "dyk-0149",
+  "topic": "first-crossword-wynne-1913",
+  "title": "The Puzzle With FUN Already in It",
+  "cats": [
+    "words",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "New York, USA",
+  "date": "21 December 1913",
+  "hook": "The first crossword puzzle was printed in a New York newspaper on 21 December 1913, and it was shaped like a diamond.",
+  "text": "The first crossword puzzle was printed in a New York newspaper on 21 December 1913, and it was shaped like a diamond.\n\nIt is usually credited to Arthur Wynne, a newspaper editor, who made it for the Christmas edition of the New York World. He called it a \"Word-Cross\". There were no black squares, and the word FUN was already filled in to help solvers get started.\n\nReaders liked it, but the puzzles were hard to print and easy to get wrong. For nearly ten years, the New York World was the only paper to publish them.\n\nToday, 21 December is celebrated as Crossword Puzzle Day.",
+  "question": "Do you do crosswords?",
+  "sources": [
+    {
+      "title": "Free Puzzles: Word-Cross, Crosswords and Acrostics",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/headlinesandheroes/2021/11/free-puzzles-word-cross-crosswords-and-acrostics/"
+    },
+    {
+      "title": "Crossword Puzzle Trivia: Surprising Facts and History",
+      "publisher": "PBS Masterpiece",
+      "url": "https://www.pbs.org/wgbh/masterpiece/specialfeatures/crossword-puzzle-trivia-surprising-facts-and-history"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "LoC: earliest attributed to Wynne, New York World 21 Dec 1913, hand-drawn diamond, \"FUN's Word-Cross Puzzle\". PBS: Wynne generally credited with first modern crossword, Christmas edition, Word-Cross, diamond, no black squares, FUN placed, hard to print/typos, World only paper ~10 years, 21 Dec Crossword Puzzle Day. Omitted: Liverpool birth and the typo name-change (not on opened pages). NOTE: \"first modern crossword\" hedged as \"usually credited\"."
+},
+{
+  "id": "dyk-0150",
+  "topic": "velcro-burrs-de-mestral",
+  "title": "The Dog Walk That Invented Velcro",
+  "cats": [
+    "inventions",
+    "animals",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Jura mountains, Switzerland",
+  "date": "1941 to the 1950s",
+  "hook": "Velcro was invented after a Swiss engineer got covered in burrs while out walking with his dog.",
+  "text": "Velcro was invented after a Swiss engineer got covered in burrs while out walking with his dog.\n\nGeorge de Mestral noticed the burrs clinging to his trousers and to his dog's fur. Curious, he looked at one under a microscope, and saw hundreds of tiny hooks that grabbed onto fabric and fur.\n\nHe wanted to copy that with two strips of material, one with hooks and one with soft loops. With a weaver in France, he worked for years to make it, and he found that nylon worked better than cotton.\n\nHe made up the name Velcro from the French words for velvet and hook, \"velours\" and \"crochet\".",
+  "question": "What else in nature could be copied?",
+  "sources": [
+    {
+      "title": "George de Mestral",
+      "publisher": "MIT Lemelson-MIT Program",
+      "url": "https://lemelson.mit.edu/resources/george-de-mestral"
+    },
+    {
+      "title": "From a Mountain Walk to 2,100 Patents: The Velcro IP Story",
+      "publisher": "WIPO",
+      "url": "https://www.wipo.int/fr/web/ip-advantage/w/stories/the-velcro-ip-story"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Lemelson: hiking with dog, burrs on clothing and fur, microscope, tiny hooks, two-sided fastener, weaver in France, nylon better than cotton, name velour+crochet. WIPO: 1941 Jura walk, hundreds of tiny hooks, two strips hooks/loops, nearly eight years R&D with French weaver, cotton then nylon, name velours+crochet. CONFLICT/omitted: year of idea (WIPO 1941; Lemelson gives 1955 for design/patent; WIPO patents 1951/54/55) -> no years in text; walk vs hunting trip -> \"out walking\". REVIEW: \"worked for years\" (WIPO ~8 yrs)."
 }
 ]);
