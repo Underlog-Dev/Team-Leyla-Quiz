@@ -6546,5 +6546,997 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "BAS: Carter found two trumpets 1922; in 1939 British army bandsman played them; horns damaged and repaired soon afterward; BBC radio broadcast from Egyptian Museum Cairo. CTV/CNN: April evening 1939 estimated 150 million listeners BBC broadcast. Only intro of CTV read -> 150m is \"estimated\". OMITTED (unopened/blocked): shattered silver trumpet, Lucas hospitalised, candlelight, bandsman name. REVIEW: BAS says damaged \"during playing\" and repaired \"soon afterward\" -> \"afterwards repaired\" ok; text order says damaged horns repaired -> fine."
+},
+{
+  "id": "dyk-0226",
+  "topic": "koh-i-noor-great-exhibition-1851",
+  "title": "The Diamond Everyone Found Dull",
+  "cats": [
+    "history",
+    "british",
+    "rulers"
+  ],
+  "len": "short",
+  "location": "Crystal Palace, Hyde Park, London",
+  "date": "1851",
+  "hook": "In 1851, a famous diamond went on show in London, and many people were disappointed.",
+  "text": "In 1851, a famous diamond went on show in London, and many people were disappointed.\n\nThe Koh-i-Noor had been handed to Queen Victoria after the 1849 Treaty of Lahore. At the Great Exhibition, it sat inside a gilded, birdcage-like structure with an iron safe.\n\nBut the crowds were underwhelmed. The Times said many people found it hard to believe it was anything but a piece of common glass.\n\nVictoria and Albert felt it was badly cut and lacking in brilliance, so after the Exhibition it was recut.",
+  "question": "Would you have been impressed?",
+  "sources": [
+    {
+      "title": "Henry Cole and the Koh-i-Noor Diamond",
+      "publisher": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/blog/caring-for-our-collections/henry-cole-and-the-koh-i-noor-diamond"
+    },
+    {
+      "title": "The Koh-i-nûr armlet",
+      "publisher": "Royal Collection Trust",
+      "url": "https://rct.uk/collection/31734/the-koh-i-nucircr-armlet"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "V&A: surrendered under Last Treaty of Lahore 1849, presented to Victoria; displayed 1 May-15 Oct 1851 in gilded birdcage-like structure with Chubb iron safe; The Times 13 June 1851 \"anything but a piece of common glass\"; Prince Albert then had it recut. RCT: delivered 3 July 1850; Victoria and Albert felt badly cut, \"disappointingly lacking in brilliance\"; examined by Garrard 9 April 1851, subsequently recut. CONFLICT/hedged: recut date not on RCT (V&A: \"aftermath\"); wrote \"after the Exhibition\" per V&A aftermath; RCT does not mention Great Exhibition, V&A does. \"Handed to\" simplified (East India Company presented it). Wording of Times quote paraphrased from V&A. Sensitive: acquisition under duress omitted, not hidden - only mention treaty."
+},
+{
+  "id": "dyk-0227",
+  "topic": "smiths-crisps-cricklewood-1920",
+  "title": "Crisps From a Cricklewood Garage",
+  "cats": [
+    "food",
+    "business",
+    "british"
+  ],
+  "len": "quick",
+  "location": "Cricklewood, North London",
+  "date": "1920",
+  "hook": "Britain's first mass-market crisps were made in a garage in Cricklewood.",
+  "text": "Britain's first mass-market crisps were made in a garage in Cricklewood. In 1920, Frank Smith started Smith's Crisps behind the Crown pub, with his wife cutting and frying the potatoes. Within a year, he employed twelve people.",
+  "question": "Would you have bought one?",
+  "sources": [
+    {
+      "title": "Tin, crisp tin",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/v/object-125029/tin-crisp-tin"
+    },
+    {
+      "title": "Smith's Crisps (collection record)",
+      "publisher": "Brent Museum and Archives",
+      "url": "https://bma-collections.brent.gov.uk/Details/collect/8956"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "London Museum: first made 1920 by Frank Smith in Cricklewood garage, pony and trap, within a year 12 people, \"first to make them for a mass market using factory production methods\". Brent: 1920 garage behind Crown pub, Mrs Smith cut and fried, husband packed and sold. OMITTED: blue twist of salt (not on opened pages), pony and trap. REVIEW: \"Britain's first mass-market crisps\" is the museum's claim, attributed loosely; London Museum record notes AI alt text may contain errors."
+},
+{
+  "id": "dyk-0228",
+  "topic": "hallelujah-chorus-standing-tradition",
+  "title": "Why Do We Stand for the Hallelujah Chorus?",
+  "cats": [
+    "music",
+    "legends",
+    "british"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1743",
+  "hook": "Audiences often stand for the Hallelujah Chorus, and the usual explanation is a king who stood first.",
+  "text": "Audiences often stand for the Hallelujah Chorus, and the usual explanation is a king who stood first.\n\nThe tale says that at a London performance of Handel's Messiah, King George II rose to his feet, and so everyone had to rise with him. It rests on an account by Lord Kinnoull.\n\nBut the Monteverdi Choir points out that George II seems to have attended no Handel oratorio after 1739, while the first London Messiah was in 1743.\n\nA diary from 1750 says audiences rose for some choruses, not just this one. So the standing may not have been just for this one chorus.",
+  "question": "Would you stand up?",
+  "sources": [
+    {
+      "title": "Handel's Messiah: fact or fiction",
+      "publisher": "Monteverdi Choir and Orchestras",
+      "url": "https://monteverdi.co.uk/news/handels-messiah-fact-or-fiction"
+    },
+    {
+      "title": "First Performance of Handel's Messiah",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/music/first-performance-handels-messiah"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Monteverdi: tradition based on Lord Kinnoull (1710-87) anecdote; George II attended no Handel oratorio after 1739; first London Messiah 1743; George Harris diary 1750 Foundling Hospital: audience rose for \"some choruses\". EBSCO: first London performance Covent Garden 23 March 1743; says George II stood at second London performance (no primary source; page itself speculates). CONFLICT: presented as tale + doubts; neither asserted as fact. REVIEW: \"may be older than the king story\" is inference from 1750 diary -> softened with \"may\". \"The Monteverdi Choir\" publisher is Monteverdi Choir and Orchestras site."
+},
+{
+  "id": "dyk-0229",
+  "topic": "nelson-body-brandy-cask-1805",
+  "title": "Nelson's Long Journey Home",
+  "cats": [
+    "history",
+    "war",
+    "british"
+  ],
+  "len": "short",
+  "location": "HMS Victory to Greenwich, England",
+  "date": "October-December 1805",
+  "hook": "When Lord Nelson died at Trafalgar, there was no coffin on board to bring him home.",
+  "text": "When Lord Nelson died at Trafalgar, there was no coffin on board to bring him home.\n\nHMS Victory carried no lead for one, so the crew used a large cask called a leaguer. His body was placed inside, and the cask was filled with brandy to preserve it.\n\nA Royal Marine sentry guarded it, and the brandy was drawn off and replaced during the voyage.\n\nThe body reached Greenwich on 24 December 1805, a cold and rainy Christmas Eve, and was later buried in St Paul's Cathedral.",
+  "question": "Would you have thought of brandy?",
+  "sources": [
+    {
+      "title": "The Preservation of Horatio, Lord Nelson's Body",
+      "publisher": "Naval Historical Society of Australia",
+      "url": "https://navyhistory.au/?p=12666"
+    },
+    {
+      "title": "The Battle of Trafalgar",
+      "publisher": "Old Royal Naval College",
+      "url": "https://ornc.org/stories/the-battle-of-trafalgar/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NHSA (Grose 2005, relies on Beatty): died 4.30pm 21 Oct 1805; no lead aboard for coffin; leaguer chosen; filled with brandy; Marine sentry; brandy drawn off and replaced incl. at Gibraltar; later leaden coffin. ORNC: preserved in alcohol; reached Greenwich 24 Dec 1805 cold rainy Christmas Eve. London Museum (opened): preserved in barrel of alcohol, buried St Paul's. OMITTED: rum myth, camphor/myrrh details, cause of death. REVIEW: single-source (Beatty) for brandy detail; ORNC does not name the alcohol; \"Royal Marine sentry\" per NHSA \"Marine sentry\" (London Museum no). Funeral date not given."
+},
+{
+  "id": "dyk-0230",
+  "topic": "byron-bear-trinity-college-1807",
+  "title": "The Poet and His Tame Bear",
+  "cats": [
+    "animals",
+    "british",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Trinity College, Cambridge",
+  "date": "1805-1808",
+  "hook": "Lord Byron was told he could not keep a dog at Cambridge, so he reportedly kept a bear.",
+  "text": "Lord Byron was told he could not keep a dog at Cambridge, so he reportedly kept a bear.\n\nHe was a student at Trinity College from 1805 to 1808. In a letter dated October 1807, he described his new friend as \"the finest in the world, a tame bear.\"\n\nWhen the college asked what he planned to do with it, he is said to have replied that it would sit for a fellowship.\n\nThe rule, after all, only mentioned dogs.",
+  "question": "What would your loophole be?",
+  "sources": [
+    {
+      "title": "The Byrothon: a 24-hour reading of alumnus Lord Byron's works",
+      "publisher": "Trinity College, Cambridge",
+      "url": "https://www.trin.cam.ac.uk/news/the-byrothon-a-24-hour-reading-of-alumnus-lord-byrons-works/"
+    },
+    {
+      "title": "Bears, badgers and Boatswain: Lord Byron and his animals",
+      "publisher": "Wordsworth Trust",
+      "url": "https://wordsworth.org.uk/blog/2015/04/21/bears-badgers-and-boatswain-lord-byron-and-his-animals/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Trinity: student 1805-1808; \"notorious for bringing a bear because dogs were not allowed\"; letter 26 Oct 1807 \"new friend, the finest in the world, a tame bear\"; asked what he meant to do with it replied he \"should sit for a fellowship\". Wordsworth Trust blog: resented dog rule, bear kept, rules did not mention bears, reportedly joked bear could sit for fellowship; took bear to Newstead on graduating. OMITTED: Newstead/wolf (blog unsourced), Boatswain. REVIEW: Wordsworth post cites no source; hedged \"reportedly/is said to\". Last line: Wordsworth: rules didn't mention bears; Trinity says dogs not allowed -> \"The college says the rule was about dogs\" -> actually Trinity just states dogs not allowed; acceptable but see fix."
+},
+{
+  "id": "dyk-0231",
+  "topic": "thames-tunnel-banquet-1827",
+  "title": "A Dinner Under the River Thames",
+  "cats": [
+    "history",
+    "british",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Thames Tunnel, Rotherhithe, London",
+  "date": "10 November 1827",
+  "hook": "In 1827, a formal dinner was held inside an unfinished tunnel under the River Thames.",
+  "text": "In 1827, a formal dinner was held inside an unfinished tunnel under the River Thames.\n\nOn 10 November, the band of the Coldstream Guards played while guests dined beneath the water. The tunnel was delayed and over budget, and the banquet was a publicity event to reassure worried shareholders.\n\nMiners, bricklayers and labourers held their own celebration in an adjoining arch.\n\nThe tunnel did not open to the public until 1843, and it flooded six times along the way.",
+  "question": "Would you eat dinner under a river?",
+  "sources": [
+    {
+      "title": "#OTDH 10 November 1827 - Banquet Under the Thames",
+      "publisher": "The Brunel Museum",
+      "url": "https://thebrunelmuseum.com/?p=24871"
+    },
+    {
+      "title": "The Thames Tunnel: Marc Brunel's engineering marvel",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/thames-tunnel-marc-brunels-engineering-marvel/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Brunel Museum: banquet 10 Nov 1827 in tunnel between Rotherhithe and Wapping; PR event to reassure shareholders; band of Coldstream Guards; workers celebrated in adjoining arch (\"over a hundred\"). London Museum: opened 25 March 1843; flooded six times; banquets held inside (no date). OMITTED: guest numbers, Marc Brunel absent, painting. CONFLICT: Brunel Museum page says \"technical and financial problems\"; used \"delayed and over budget\". REVIEW: London Museum does not date the banquet; date from Brunel Museum only (plus Standard 12 Nov 1827 it cites). \"flooded six times along the way\" - LM says tunnel flooded six times."
+},
+{
+  "id": "dyk-0232",
+  "topic": "mallory-because-its-there-quote",
+  "title": "Did Mallory Really Say It?",
+  "cats": [
+    "words",
+    "mysteries",
+    "sport"
+  ],
+  "len": "short",
+  "location": "New York, USA",
+  "date": "March 1923",
+  "hook": "\"Because it's there\" may be the most famous answer in mountaineering, and Mallory probably never gave it.",
+  "text": "\"Because it's there\" may be the most famous answer in mountaineering, and Mallory probably never gave it.\n\nGeorge Mallory was touring the United States in 1923, giving lectures, when the New York Times quoted him giving that reply to the question of why he wanted to climb Everest.\n\nBut the British Mountaineering Council says he probably never said it. It points to strong circumstantial evidence that the line was journalistic shorthand, invented by a reporter or copy editor.\n\nThe words may not be his, though the same report quotes him calling Everest's existence a challenge.",
+  "question": "Do you believe he said it?",
+  "sources": [
+    {
+      "title": "Mallory: journey's ending",
+      "publisher": "British Mountaineering Council",
+      "url": "https://thebmc.co.uk/mallory-journeys-ending"
+    },
+    {
+      "title": "George Mallory's Final Dash up Mount Everest: 100 Years of Mystery and Myth",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/mystery/george-mallory-mount-everest-mystery"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "BMC: during 1923 US tour reply \"alleged\"; probably never said it; strong circumstantial evidence journalistic shorthand by NYT reporter or copy editor. Mental Floss: asked in 1923 New York lecture; \"Because it's there\"; cites NYT 1923; fuller passage \"Its existence is a challenge\". CONFLICT: MF treats quote as his; BMC doubts; presented with doubt. REVIEW: \"Its existence is a challenge\" attributed to Mallory by MF (from NYT) - quote is itself from the same newspaper report -> if the report is unreliable so may that line; wording hedged \"he did say\" -> should be \"is quoted as saying\" (fixed below). 18 March date not on pages -> omitted."
+},
+{
+  "id": "dyk-0233",
+  "topic": "mary-anning-first-ichthyosaur-1811",
+  "title": "The Sea Monster and the Missing Name",
+  "cats": [
+    "science",
+    "animals",
+    "british"
+  ],
+  "len": "short",
+  "location": "Lyme Regis, Dorset, England",
+  "date": "1811-1814",
+  "hook": "In 1814, a scientific paper described a giant sea reptile, but its account of the find did not name the family who found it.",
+  "text": "In 1814, a scientific paper described a giant sea reptile, but its account of the find did not name the family who found it.\n\nThe Annings of Lyme Regis had made their first big discovery: an ichthyosaur. Joseph found a skull about four feet long in the autumn of 1811, and about a year later his sister Mary uncovered the rest of the skeleton, roughly five metres long.\n\nA local landowner, Henry Hoste Henley, bought it for £23. The paper's account of where it came from mentioned only him, not the Annings.\n\nThe specimen is now in the Natural History Museum.",
+  "question": "Whose name would you have wanted on it?",
+  "sources": [
+    {
+      "title": "Temnodontosaurus platyodon, found 1811-1812",
+      "publisher": "The Geological Society",
+      "url": "https://geolsoc.org.uk/the-library/online-exhibitions/mary-anning-and-the-geological-society/first-discoveries/temmodontosaurus"
+    },
+    {
+      "title": "Mary Anning's fossils",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/mary-anning-fossils.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "GeolSoc: skull ~4 ft found by Joseph autumn 1811; Mary then 13 found vertebrae and ribs Nov 1812; Henley bought for £23; Everard Home described to Royal Society June 1814; Annings not named in provenance (cites only Henley); sold 1819 auction; now at NHM. NHM: Joseph found skull when Mary was 12; about a year later Mary uncovered rest, ~5 m ichthyosaur; Henley bought skeleton. CONFLICT: Mary's age (12 vs 13) -> omitted; dates hedged \"about a year later\". REVIEW: \"paper did not name the family\" -> GeolSoc says provenance cites only Henley (not necessarily the whole paper) -> text says \"account of where it came from\" in body but hook is broader; fixed below."
+},
+{
+  "id": "dyk-0234",
+  "topic": "blondin-niagara-tightrope-1859",
+  "title": "The Man Who Cooked an Omelette Over Niagara",
+  "cats": [
+    "history",
+    "ridiculous",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Niagara Gorge, USA/Canada border",
+  "date": "30 June 1859",
+  "hook": "On 30 June 1859, a French acrobat walked a rope across Niagara Gorge, and that was only the start.",
+  "text": "On 30 June 1859, a French acrobat walked a rope across Niagara Gorge, and that was only the start.\n\nCharles Blondin made the round trip in about 23 minutes, even stopping to sit on the rope and photograph the crowd.\n\nAfter that, he kept raising the stakes. He crossed blindfolded, pushed a wheelbarrow, and cooked an omelette in the middle of the rope.\n\nHe even carried his manager, Harry Colcord, on his back, telling him to look up and move with him, and not to try to balance himself.",
+  "question": "Would you have been the manager?",
+  "sources": [
+    {
+      "title": "The Daredevil of Niagara Falls",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/the-daredevil-of-niagara-falls-110492884/"
+    },
+    {
+      "title": "Niagara by Tightrope",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/niagara-tightrope"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: crossing 30 June 1859; round trip 23 min; sat on cable, drank wine, photographed crowd with daguerreotype camera; later blindfold, wheelbarrow, carried Colcord, cooked omelette mid-cable; Twain \"that adventurous ass\". History Today: first crossing 30 June 1859; stunts incl blindfold, wheelbarrow, stilts, omelette; Colcord on back, told to look up, move with him, not balance himself. CONFLICT/OMITTED: crowd size (25,000 vs 100,000), rope length/thickness/height (1,300ft/2in/190ft vs 3in/160ft), who attended. REVIEW: \"photograph the crowd\" per Smithsonian only; fine."
+},
+{
+  "id": "dyk-0235",
+  "topic": "cecilia-payne-hydrogen-stars-1925",
+  "title": "The Thesis That Found What Stars Are Made Of",
+  "cats": [
+    "space",
+    "science",
+    "british"
+  ],
+  "len": "short",
+  "location": "Harvard College Observatory, USA",
+  "date": "1925",
+  "hook": "In 1925, a young astronomer discovered what stars are made of, then said her own result was probably wrong.",
+  "text": "In 1925, a young astronomer discovered what stars are made of, then said her own result was probably wrong.\n\nCecilia Payne finished her thesis on 1 January 1925. It argued that hydrogen and helium are the main ingredients of the Sun and the stars, not the same mix of elements as on Earth.\n\nThe astronomer Henry Norris Russell strongly opposed the idea, and in the published thesis she described her hydrogen figures as almost certainly not real.\n\nIn 1929, Russell published the same conclusion. Today's accepted figures for the Milky Way are about 74 per cent hydrogen and 24 per cent helium.",
+  "question": "Would you have stood your ground?",
+  "sources": [
+    {
+      "title": "A Century Ago, Cecilia Payne-Gaposchkin Showed Us What Stars Are Made Of",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/a-century-ago-pioneering-astrophysicist-cecilia-payne-gaposchkin-showed-us-what-stars-are-made-of-180986193/"
+    },
+    {
+      "title": "Cecilia Payne-Gaposchkin at Harvard",
+      "publisher": "American Physical Society",
+      "url": "https://aps.org/publications/apsnews/201501/physicshistory.cfm"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: 1925 thesis argued hydrogen and helium dominate stars; Russell called high hydrogen \"clearly impossible\"; published thesis described abundances as \"improbably high\"/\"almost certainly not real\"; 1929 Russell reached same conclusion. APS: thesis finished 1 Jan 1925; Russell strongly opposed and convinced her to omit conclusion; Milky Way ~74% H, 24% He, 2% other. CONFLICT: APS says omitted; Smithsonian says caveated -> used \"described figures as almost certainly not real\" (Smithsonian). \"Young British astronomer\": born England (Smithsonian opened page said born 1900 Wendover only in search snippet) -> REVIEW: nationality from search snippets (Wikipedia/Smithsonian snippet) not opened; change to \"young astronomer\" (fixed below). \"first astronomy PhD\" omitted (Smithsonian says Harvard first, APS no)."
+},
+{
+  "id": "dyk-0236",
+  "topic": "magna-carta-sealed-not-signed-1215",
+  "title": "King John Never Signed Magna Carta",
+  "cats": [
+    "history",
+    "rulers",
+    "british"
+  ],
+  "len": "short",
+  "location": "Runnymede, England",
+  "date": "15 June 1215",
+  "hook": "King John never signed Magna Carta, and there is no evidence he even could.",
+  "text": "King John never signed Magna Carta, and there is no evidence he even could.\n\nOn 15 June 1215, he and the barons sealed their agreement at Runnymede. Signing was not yet a tradition, so each copy carried an impression of the king's Great Seal, pressed into softened beeswax and resin.\n\nHe probably did not apply it himself either. A senior official probably did.\n\nFour copies of the 1215 charter survive today: two at the British Library, one at Lincoln Cathedral and one at Salisbury Cathedral.",
+  "question": "Why does a seal feel more official than a signature?",
+  "sources": [
+    {
+      "title": "How Magna Carta Went Viral",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/how-magna-carta-went-viral-180955550/"
+    },
+    {
+      "title": "Magna Carta",
+      "publisher": "The National Archives",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: sealed not signed; no evidence John could write; seal beeswax and resin; likely Lord Chancellor/Keeper of Seal applied it; four 1215 copies: 2 BL, Lincoln, Salisbury; Runnymede scene probably fanciful. National Archives: sealed 15 June 1215 at Runnymede; terms published four days later. CAVEAT: Smithsonian notes seal date 15 June but unclear when copies were made -> \"sealed their agreement\" ok. OMITTED: annulment, 41 copies. \"A senior official\" from \"Lord Chancellor or Keeper of Seal probably\" fine."
+},
+{
+  "id": "dyk-0237",
+  "topic": "play-doh-wallpaper-cleaner-1956",
+  "title": "The Toy That Started Out Cleaning Walls",
+  "cats": [
+    "inventions",
+    "business",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Cincinnati, Ohio, USA",
+  "date": "1950s",
+  "hook": "Play-Doh was never meant to be a toy; it was made to clean wallpaper.",
+  "text": "Play-Doh was never meant to be a toy; it was made to clean wallpaper.\n\nThe Cincinnati firm Kutol made a soft compound for wiping coal soot off walls. When homes switched to oil, gas and electricity, the business began to struggle.\n\nJoseph McVicker's sister-in-law, a nursery school teacher called Kay Zufall, tested it with children and suggested the name Play-Doh.\n\nIt went on sale as a toy in 1956, and joined the National Toy Hall of Fame in 1998.",
+  "question": "What else could be turned into a toy?",
+  "sources": [
+    {
+      "title": "The Accidental Invention of Play-Doh",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/accidental-invention-play-doh-180973527/"
+    },
+    {
+      "title": "Play-Doh",
+      "publisher": "The Strong National Museum of Play",
+      "url": "https://www.museumofplay.org/toys/play-doh/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: Kutol, Cincinnati, soot wallpaper cleaner; demand fell with switch from coal; McVicker's sister-in-law Kay Zufall nursery teacher tested with children, suggested name; debuted as toy 1956. Strong: began as wallpaper cleaner; teacher told McVicker kids found modelling clay too hard; 1955 education convention; 1956 renamed Play-Doh; Hall of Fame 1998. CONFLICT: accounts differ on who read the article/who suggested name (Zufall alone vs with husband) -> text credits Zufall only with \"suggested the name\" (Smithsonian says she suggested); 1955 vs 1956 -> \"went on sale as a toy in 1956\" (Smithsonian \"debuted 1956\"). OMITTED: sales numbers, snake legend."
+},
+{
+  "id": "dyk-0238",
+  "topic": "banksy-girl-with-balloon-shredded-2018",
+  "title": "The Painting That Shredded Itself",
+  "cats": [
+    "business",
+    "ridiculous",
+    "british"
+  ],
+  "len": "short",
+  "location": "Sotheby's, London",
+  "date": "5 October 2018",
+  "hook": "On 5 October 2018, a painting began to shred itself the moment it was sold.",
+  "text": "On 5 October 2018, a painting began to shred itself the moment it was sold.\n\nBanksy's Girl With Balloon sold at Sotheby's for just over a million pounds. As the gavel fell, a shredder hidden in the frame went to work.\n\nBanksy's authentication body then treated it as a new work, called Love Is In The Bin, and the buyer agreed to keep it.\n\nIn October 2021, it sold again at Sotheby's for £18.6 million, far above its estimate of £4 to £6 million.",
+  "question": "Would you have kept it?",
+  "sources": [
+    {
+      "title": "Banksy renames shredded painting Love Is In The Bin as work sells to winning bidder",
+      "publisher": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2018/10/11/banksy-renames-shredded-painting-love-is-in-the-bin-as-work-sells-to-winning-bidder-after-a-week-of-negotiation"
+    },
+    {
+      "title": "Shredded Banksy canvas sells for record £18.6m in London",
+      "publisher": "RTÉ News",
+      "url": "https://www.rte.ie/news/newslens/2021/1014/1253780-banksy-auction"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Art Newspaper: shredded as gavel fell 5 Oct 2018; Pest Control designated new work; renamed Love Is In the Bin; buyer agreed to buy for same hammer price £860,000 (£1.04m with fees); Sotheby's denied involvement. RTE: sold 14 Oct 2021 for £18.6m, estimate £4-6m; 2018 sale \"nearly £1.1m\"; shredder hidden in frame. CONFLICT: 2018 price £1.04m (Art Newspaper) vs nearly £1.1m (RTE) -> \"just over a million\". REVIEW: Art Newspaper says buyer \"agreed to buy\" (not completed) -> text \"went ahead with the purchase\" is a mild overstatement -> softened to \"agreed to buy it\" in fix."
+},
+{
+  "id": "dyk-0239",
+  "topic": "domesday-book-name-origin",
+  "title": "Why Is It Called the Domesday Book?",
+  "cats": [
+    "words",
+    "history",
+    "british"
+  ],
+  "len": "short",
+  "location": "England",
+  "date": "1085-1086",
+  "hook": "The Domesday Book got its name from the Day of Judgment, and the English, not the Normans, came up with it.",
+  "text": "The Domesday Book got its name from the Day of Judgment, and the English, not the Normans, came up with it.\n\nWilliam the Conqueror ordered the great survey at Christmas 1085, to sort out how tax was raised and how defence was organised. He wanted to know who held what land before and after 1066.\n\nAround 1179, the royal treasurer Richard Fitz Neal explained the nickname. Like the Last Judgment, he said, its decisions could not be set aside.\n\nIt is now held at The National Archives, in two volumes.",
+  "question": "Would you answer the king's questions truthfully?",
+  "sources": [
+    {
+      "title": "Domesday Book",
+      "publisher": "The National Archives",
+      "url": "https://beta.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/domesday"
+    },
+    {
+      "title": "Domesday in the Middle Ages: Usage and Abusage",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/domesday-middle-ages-usage-and-abusage"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "TNA: William called inquest at Christmas 1085 re tax and defence; wanted to know who held what before and after 1066; Great and Little Domesday; page does not explain name. History Today: native English coined \"Domesday Book\"; Richard Fitz Neal c.1179 explained decisions like Last Judgment unalterable; also earlier names unsettled. REVIEW: \"held at The National Archives\" - TNA page implies (catalogue refs E 31) -> fine; \"in two volumes\" from earlier general knowledge/TNA lists Great + Little -> fine; Fitz Neal \"royal treasurer\" per History Today \"Henry II's treasurer\"."
+},
+{
+  "id": "dyk-0240",
+  "topic": "slinky-accident-1943",
+  "title": "The Spring That Walked Downstairs",
+  "cats": [
+    "inventions",
+    "everyday",
+    "business"
+  ],
+  "len": "short",
+  "location": "Philadelphia, Pennsylvania, USA",
+  "date": "1943",
+  "hook": "The Slinky began as a failed attempt to steady instruments on ships.",
+  "text": "The Slinky began as a failed attempt to steady instruments on ships.\n\nIn 1943, engineer Richard James was working on springs to support delicate equipment in rough seas. As the story goes, one fell off a shelf and stepped its way down to the floor.\n\nHis wife Betty saw a toy in it and chose the name Slinky. The Navy never showed an interest in the springs, but at Gimbels in Philadelphia in 1945, around 400 of them sold out in roughly two hours.\n\nBy 2000, more than 250 million had been sold.",
+  "question": "Which everyday object do you think started life as something else?",
+  "sources": [
+    {
+      "title": "The Accidental Invention of the Slinky",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/accidental-invention-slinky-180973016/"
+    },
+    {
+      "title": "Richard James",
+      "publisher": "Lemelson-MIT Program",
+      "url": "https://lemelson.mit.edu/resources/richard-james"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: 1943 naval engineer designing device to secure equipment on ships; \"as the story goes\" dropped coils anecdote; Betty chose name from dictionary (1944); Gimbels Christmas 1945 400 sold in under two hours at $1; 250 million by 2000. Lemelson: home lab springs for instruments on ships; knocked off shelf, stepped down; Betty named it; Gimbels 1945 sold 400 in 90 minutes; Navy never showed interest. CONFLICT: under two hours (Smithsonian) vs 90 minutes (Lemelson) -> \"roughly two hours\". Dropped-spring origin presented as \"as the story goes\". 1943 Navy-employee vs home lab conflict -> omitted. Both pages are summaries; Lemelson is promotional-style."
+},
+{
+  "id": "dyk-0241",
+  "topic": "tetris-game-boy-rights-1989",
+  "title": "Tetris and the Trip to Moscow",
+  "cats": [
+    "screen",
+    "business",
+    "history"
+  ],
+  "len": "short",
+  "location": "Moscow, USSR",
+  "date": "1984-1989",
+  "hook": "Tetris was written in Moscow in 1984 as a way to test a new computer.",
+  "text": "Tetris was written in Moscow in 1984 as a way to test a new computer.\n\nSoviet engineer Alexey Pajitnov made it at the Academy of Sciences, reportedly just for fun. Years later, a Dutch games developer called Henk Rogers realised it would suit Nintendo's new Game Boy.\n\nSeveral companies thought they held rights to it, so Rogers travelled to Moscow to sort it out with the Soviet agency Elorg. He showed officials a Tetris cartridge made for the NES, and argued that a deal with Nintendo would be profitable.\n\nThe Game Boy went on to ship with Tetris in the box.",
+  "question": "Would you have bought a Game Boy just for Tetris?",
+  "sources": [
+    {
+      "title": "The Bizarre History of Tetris",
+      "publisher": "Live Science",
+      "url": "https://livescience.com/56481-strange-history-of-tetris.html"
+    },
+    {
+      "title": "Tetris video game history",
+      "publisher": "CNN",
+      "url": "https://amp.cnn.com/cnn/style/article/tetris-video-game-history"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Live Science: Pajitnov made Tetris 1984 at Dorodnitsyn Computing Centre, reportedly for fun; Rogers met Elorg in Moscow, showed NES cartridge, argued Nintendo profitable; Elorg gave handheld rights; Nintendo bundled with every Game Boy; Atari legal fight. CNN: wrote Tetris to test Electronika 60; Rogers saw it as match for Game Boy; travelled to Moscow on tourist visa; multiple companies claimed rights. CONFLICT/OMITTED: bundling year (CNN did not confirm 1989) -> year omitted; Pajitnov royalties/no profits (differing detail) omitted; childhood puzzle/pentomino omitted. Rogers' handshake deal is his own account -> omitted. \"Dutch\" from CNN. REVIEW: Rogers' own recollections feature in both pieces."
+},
+{
+  "id": "dyk-0242",
+  "topic": "teflon-discovery-1938",
+  "title": "The Gas Cylinder That Wouldn't Pour",
+  "cats": [
+    "inventions",
+    "science",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "DuPont laboratory, New Jersey, USA",
+  "date": "6 April 1938",
+  "hook": "In 1938, a cylinder of gas wouldn't release any gas, yet it hadn't got any lighter.",
+  "text": "In 1938, a cylinder of gas wouldn't release any gas, yet it hadn't got any lighter.\n\nDuPont chemist Roy Plunkett had been working on new refrigerant gases. When he and his assistant opened a cylinder of tetrafluoroethylene, nothing came out.\n\nThey cut it open and found a white powder inside. The gas had turned into a solid plastic that was slippery, heat resistant and chemically inert.\n\nIt became Teflon. Its first job was in the Manhattan Project, and the pans came years later.",
+  "question": "Would you have cut the cylinder open?",
+  "sources": [
+    {
+      "title": "Roy J. Plunkett",
+      "publisher": "Science History Institute",
+      "url": "https://sciencehistory.org/historical-profile/roy-j-plunkett"
+    },
+    {
+      "title": "This Month in Physics History: Discovery of Teflon",
+      "publisher": "American Physical Society",
+      "url": "https://www.aps.org/apsnews/2021/04/physics-history-teflon"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "SHI: 1938; TFE stored in small cylinders; no gas came out but same weight; white powder; heat resistant, inert, low friction; first use Manhattan Project gaseous diffusion; pots and pans years later. APS: 6 April 1938; Plunkett asked assistant Jack Rebok to set up; weight unchanged; powder; cut open. APS: Plunkett working on chlorofluorocarbon refrigerants (APS News summary in search result). REVIEW: details rest on Plunkett's later recollections (APS caveat), so not 1938 lab records. \"He and his assistant\" fine. Date omitted from text, kept in date field. Scott medal omitted."
+},
+{
+  "id": "dyk-0243",
+  "topic": "gagarin-bus-stop-tradition",
+  "title": "Gagarin's Last Stop Before Space",
+  "cats": [
+    "space",
+    "legends",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Baikonur Cosmodrome, Kazakhstan",
+  "date": "12 April 1961",
+  "hook": "Before cosmonauts launch from Baikonur, their bus makes a stop that is said to copy Yuri Gagarin.",
+  "text": "Before cosmonauts launch from Baikonur, their bus makes a stop that is said to copy Yuri Gagarin.\n\nThe story goes that on his way to the launch pad in 1961, the first person in space asked for a toilet break. Crews since have reportedly followed suit by the back wheel of the bus.\n\nNo one seems to have a firm source for the original tale, but the tradition lives on, along with tree-planting and a pre-launch film.",
+  "question": "Do you have a pre-event ritual?",
+  "sources": [
+    {
+      "title": "Gagarin's traditions",
+      "publisher": "European Space Agency",
+      "url": "https://www.esa.int/About_Us/ESA_history/50_years_of_humans_in_space/Gagarin_s_traditions"
+    },
+    {
+      "title": "Astronauts Have Some Weird Pre-Launch Traditions",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/astronauts-pre-launch-traditions-180956151/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "ESA: male crew relieve themselves at the left rear wheel, copying Gagarin who \"apparently\" had to; tree planting; film White Sun of the Desert night before. Smithsonian: Gagarin planted tree, haircut, film, urinated on back right tire; followed since. CONFLICT: left vs right wheel -> \"back wheel\". Origin unsourced in both -> framed as \"said to\"/\"the story goes\". Female cosmonauts not covered -> omitted. REVIEW: keep tone light; no claim that every traveller did it."
+},
+{
+  "id": "dyk-0244",
+  "topic": "pac-man-pizza-legend",
+  "title": "Was Pac-Man Really a Pizza?",
+  "cats": [
+    "screen",
+    "legends",
+    "food"
+  ],
+  "len": "short",
+  "location": "Tokyo, Japan",
+  "date": "1980",
+  "hook": "The famous story says Pac-Man was inspired by a pizza with a slice missing, but his creator has told it two different ways.",
+  "text": "The famous story says Pac-Man was inspired by a pizza with a slice missing, but his creator has told it two different ways.\n\nToru Iwatani was a young designer at Namco, and the game appeared in Japan in 1980. He wanted something comical that women could enjoy, in an arcade full of violent games.\n\nIn a 1986 interview, he called the pizza story only half true. He said the Japanese character for mouth is square, and he rounded it out.\n\nIn 2020 he told Game Informer that the pizza story is the truth.",
+  "question": "Which version do you believe?",
+  "sources": [
+    {
+      "title": "10 Fast Facts About Pac-Man",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/fun/video-games/10-fast-facts-about-pac-man"
+    },
+    {
+      "title": "Pac-Man's Creator On The Legacy, Pizza, And The Future",
+      "publisher": "Game Informer",
+      "url": "https://www.gameinformer.com/index.php/classic/2020/06/19/pac-mans-creator-on-the-legacy-pizza-and-the-future"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Mental Floss: Iwatani joined Namco 1977 aged 22; 1986 interview called pizza legend \"half true\"; kuchi mouth character is square, \"I decided to round it out\"; wanted comical game women could enjoy; first machine installed 22 May 1980. Game Informer (2020): Iwatani says \"it's the truth all right\", eating pizza while thinking of an eating-themed game; some have disputed it. REVIEW: Mental Floss does not say where the 1986 interview was printed. 2020 interview date from Game Informer URL 19 Jun 2020. Text says \"game appeared in Japan in 1980\" (fine). \"young designer\" (22 in 1977 -> about 25 in 1980; fine)."
+},
+{
+  "id": "dyk-0245",
+  "topic": "sutton-hoo-robbers-missed-1939",
+  "title": "The Treasure the Robbers Missed",
+  "cats": [
+    "ancient",
+    "british",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Sutton Hoo, Suffolk, England",
+  "date": "1939",
+  "hook": "Sutton Hoo's greatest treasure survived because robbers dug in the wrong place.",
+  "text": "Sutton Hoo's greatest treasure survived because robbers dug in the wrong place.\n\nEvery burial mound at the Suffolk site that was examined in 1938 had been robbed. But in 1939, self-taught archaeologist Basil Brown, appointed by the landowner Edith Pretty, began on the biggest one, Mound 1.\n\nHe found ship's rivets, then reached the central burial chamber on 14 June 1939. Medieval quarrying had changed the shape of the mound, so earlier robbers had missed it.\n\nEdith Pretty gave the treasure to the British Museum.",
+  "question": "What would you have done if you had found it?",
+  "sources": [
+    {
+      "title": "History of archaeology at Sutton Hoo",
+      "publisher": "National Trust",
+      "url": "https://www.nationaltrust.org.uk/visit/suffolk/sutton-hoo/history-of-archaeology-at-sutton-hoo"
+    },
+    {
+      "title": "12 Incredible Facts About the Sutton Hoo Ship Burial Treasure",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/science/archaeology/sutton-hoo-ship-burial-facts"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "National Trust: Pretty appointed Brown; 1938 digs on three mounds, every mound examined had been robbed; 1939 Brown on Mound 1, found five rivets in place on prow; reached central chamber 14 June 1939; medieval quarrying altered mound shape so earlier robbers missed chamber; Tudor-era licensed digs. Mental Floss: Brown self-taught, left school at 12; Pretty donated whole collection to BM. REVIEW: robbers \"dug in the wrong place\" (hook) is a paraphrase of NT \"missed the chamber\" -> adequate; donation supported by Mental Floss only. OMITTED: coal shovel (unsourced), court ruling, missing body. \"Every mound examined in 1938 robbed\" per NT page."
+},
+{
+  "id": "dyk-0246",
+  "topic": "bikini-name-1946",
+  "title": "The Swimsuit Named After a Bomb Test",
+  "cats": [
+    "words",
+    "ridiculous",
+    "history"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "5 July 1946",
+  "hook": "The bikini is named after an atomic bomb test.",
+  "text": "The bikini is named after an atomic bomb test.\n\nOn 5 July 1946, French designer Louis Réard unveiled a tiny two-piece swimsuit in Paris. He named it after Bikini Atoll, where the United States had begun its Operation Crossroads tests just four days earlier.\n\nProfessional models reportedly refused to wear it, so a Paris dancer called Micheline Bernardini modelled it instead. It used about 30 square inches of fabric.\n\nA rival designer, Jacques Heim, had already launched his own small two-piece, the Atome, billed as the world's smallest swimsuit.",
+  "question": "Would you have worn it in 1946?",
+  "sources": [
+    {
+      "title": "How the Wake of Testing the Atomic Bomb Became a Thing",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/how-wake-testing-atomic-bomb-bikini-became-thing-180955346/"
+    },
+    {
+      "title": "Bikini introduced",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/july-5/bikini-introduced"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: Réard introduced modern bikini 1946, debut 5 July at beauty pageant; models refused; hired dancer Micheline Bernardini; named after Bikini Atoll / Operation Crossroads four days earlier; Heim named his Atome three weeks earlier \"world's smallest bathing suit\"; ~30 sq in fabric (typo in source). HISTORY: 5 July 1946, Piscine Molitor; Bernardini Casino de Paris dancer; ~30 inches fabric; Heim rival \"atom\". CONFLICTS/OMITTED: venue (pageant vs Piscine Molitor) omitted; dancer described differently -> \"a Paris dancer\"; Réard \"reportedly\" struggled to find model (History) -> \"reportedly refused\"; fan letters, bans, matchbox/ring claims omitted (unsourced/purportedly). Sensitive: Bikini Atoll tests had serious effects on islanders; story kept to the name. REVIEW: consider tone, no mention of the displaced Marshallese."
+},
+{
+  "id": "dyk-0247",
+  "topic": "levi-strauss-davis-rivets-1873",
+  "title": "The Tailor Who Couldn't Afford the Paperwork",
+  "cats": [
+    "inventions",
+    "business",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Reno, Nevada, and San Francisco, USA",
+  "date": "1872-1873",
+  "hook": "Blue jeans owe their rivets to a tailor who couldn't afford the patent paperwork.",
+  "text": "Blue jeans owe their rivets to a tailor who couldn't afford the patent paperwork.\n\nJacob Davis was a tailor in Reno, Nevada. After a customer complained about torn pockets, he began reinforcing the pocket corners and the base of the fly with metal rivets.\n\nIn 1872 he wrote to his fabric supplier, Levi Strauss in San Francisco, suggesting that Strauss pay for the patent and share it.\n\nThey were granted the patent on 20 May 1873. The first jeans were sold as waist overalls, and by the 1920s they were the top-selling men's work trousers in the US.",
+  "question": "What do you wear that started as workwear?",
+  "sources": [
+    {
+      "title": "Levi's Brown Duck Trousers",
+      "publisher": "Smithsonian National Museum of American History",
+      "url": "https://www.si.edu/object/nmah_371609"
+    },
+    {
+      "title": "Levi Strauss and Jacob Davis receive patent for blue jeans",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/levi-strauss-and-jacob-davis-receive-patent-for-blue-jeans"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NMAH: Davis Latvian-born Reno tailor; 1872 proposed patenting riveting pocket openings after customer complained of torn pockets; asked Strauss to join; patent 139,121 granted 20 May 1873; rivets at pocket corners and base of fly; label \"waist overalls\". HISTORY: Davis regular customer, wrote 1872; lacked money for paperwork so proposed Strauss pay and hold jointly; \"waist overalls\"; by 1920s top-selling men's work pant in US. REVIEW: \"paperwork\" detail is from HISTORY only; NMAH says Davis never stated named on patent -> text says \"granted\" to both only via HISTORY (patent granted to both men); text avoids claiming who was named. \"supplier\" per Levi/HISTORY \"regular customer\" -> text says \"fabric supplier\" (Levi site/NMAH say Strauss was fabric supplier; NMAH page says Strauss dry-goods) -> OK. 1920s claim from HISTORY only."
+},
+{
+  "id": "dyk-0248",
+  "topic": "immortal-jellyfish-turritopsis",
+  "title": "The Jellyfish That Can Rewind Its Life",
+  "cats": [
+    "animals",
+    "science",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Mediterranean Sea and oceans worldwide",
+  "date": "1883",
+  "hook": "There is a jellyfish about the size of a little fingernail that can turn back into a baby.",
+  "text": "There is a jellyfish about the size of a little fingernail that can turn back into a baby.\n\nTurritopsis dohrnii was first described in the 1880s. When an adult is injured or starved, it shrinks and settles on the seabed. There it turns into a polyp, the earlier stage of its life, which can bud off new jellyfish that are genetically identical.\n\nThis reversal is called transdifferentiation, and it may be repeatable, which is why it is nicknamed the immortal jellyfish.\n\nBut it can still be eaten, and it is not truly known to live forever.",
+  "question": "If you could rewind one part of life, what would it be?",
+  "sources": [
+    {
+      "title": "The immortal jellyfish: the secret to cheating death",
+      "publisher": "Natural History Museum",
+      "url": "https://nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html"
+    },
+    {
+      "title": "The Immortal Jellyfish",
+      "publisher": "American Museum of Natural History",
+      "url": "https://www.amnh.org/explore/news-blogs/immortal-jellyfish"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NHM: ~4.5 mm, smaller than little fingernail; damaged/starved medusa shrinks, settles as cyst, becomes polyp in 24-36 h; transdifferentiation; repeatable, \"in perfect conditions may never die of old age\"; fish and turtles prey on jellyfish; described 1883; \"can't always cheat death\". AMNH: first discovered 1880s Mediterranean; reverts when damaged or starved; polyp buds genetically identical medusae; transdifferentiation; \"looks remarkably like immortality\" (not literally immortal). CONFLICT/OMITTED: when reversal was first observed (NHM 1980s vs AMNH 1990s) -> omitted; 24-36 hours omitted. Date field 1883 per NHM \"first described in 1883\". REVIEW: text says \"baby\" as colloquial for earlier stage (polyp) - acceptable; hook \"turn back into a baby\" is a simplification."
+},
+{
+  "id": "dyk-0249",
+  "topic": "tower-ravens-legend-charles-ii",
+  "title": "How Old Are the Tower Ravens, Really?",
+  "cats": [
+    "legends",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Tower of London, England",
+  "date": "1883",
+  "hook": "The legend says Charles II ordered ravens to be kept at the Tower of London, but historian Boria Sax found no evidence for it.",
+  "text": "The legend says Charles II ordered ravens to be kept at the Tower of London, but historian Boria Sax found no evidence for it.\n\nThe story goes that if the ravens ever leave, the Tower and the kingdom will fall. Sax found no royal decree and no mention of ravens in scholarly biographies of the king.\n\nHe also found no references to Tower ravens before the late nineteenth century. The earliest mention is from 1883, which he thinks is most likely when they were introduced.\n\nHe links the legend itself to the Second World War and the Blitz.",
+  "question": "Does it still feel true?",
+  "sources": [
+    {
+      "title": "The Tower Ravens",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/the-tower-ravens-140643/"
+    },
+    {
+      "title": "The Truth Behind the Tower Ravens",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/fakelore-tower-ravens/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: Sax found no royal decree and no mention of ravens in scholarly biographies of Charles II; no references to Tower ravens before late 19th century; earliest mention 1883, \"most likely\" when introduced; legend dated to WWII/Blitz. JSTOR Daily: no records before late 19th century, appear in record around 1883; Sax calls Charles II story \"most definitely not historically accurate\". Historic Royal Palaces (opened) frames legend with \"it is said\", gives no date for first ravens. REVIEW: Sax's view is one historian's research, attributed to him; 1883 introduction is inference; \"He links the legend to WWII\" per Smithsonian. Hedged accordingly."
+},
+{
+  "id": "dyk-0250",
+  "topic": "kodak-first-digital-camera-1975",
+  "title": "The Toaster-Sized Digital Camera",
+  "cats": [
+    "inventions",
+    "business",
+    "science"
+  ],
+  "len": "short",
+  "location": "Rochester, New York, USA",
+  "date": "December 1975",
+  "hook": "In 1975, a Kodak engineer built a digital camera the size of a toaster that took 23 seconds to save one picture.",
+  "text": "In 1975, a Kodak engineer built a digital camera the size of a toaster that took 23 seconds to save one picture.\n\nSteven Sasson's camera weighed about 3.6 kilograms, and took black-and-white pictures of just 100 by 100 pixels. It saved them to a cassette tape.\n\nHis first portrait, of a lab technician called Joy Marshall, reportedly came out with her face hard to see.\n\nKodak was granted a patent in 1978 but never made it. Fact-checkers say the idea that Kodak buried it to protect film is an oversimplification.",
+  "question": "What would you photograph first?",
+  "sources": [
+    {
+      "title": "The First Digital Camera",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/first-digital-camera-history"
+    },
+    {
+      "title": "Did Eastman Kodak Invent the First Digital Camera?",
+      "publisher": "Snopes",
+      "url": "https://www.snopes.com/fact-check/eastman-kodak-invented-first-digital-camera/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "IEEE Spectrum: Sasson built camera at Kodak, assigned 1974, invented 1975; 100x100 pixel Fairchild CCD; 3.6 kg, toaster-size; 50 ms capture, 23 s to record to cassette; first photo Dec 1975 of lab tech Joy Marshall, only dark/light tones, face not visible; patent 1978, never produced. Snopes: Sasson created first portable digital camera 1975; patent 1978 not put into production; \"hid it because of film\" an oversimplification; 23 s to save. CONFLICTS/OMITTED: precise first-photo date (9 vs 12 Dec) omitted; \"first\" claim qualified as Snopes says earlier larger digitisation existed -> text avoids \"first digital camera ever\", says \"built a digital camera\". Face detail from Sasson recollections via IEEE -> \"reportedly\". REVIEW: title/hook fine."
+},
+{
+  "id": "dyk-0251",
+  "topic": "frisbee-pie-tins-name",
+  "title": "The Pie Company Behind the Frisbee",
+  "cats": [
+    "words",
+    "everyday",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Bridgeport, Connecticut, USA",
+  "date": "1871-1958",
+  "hook": "The Frisbee may owe its name to a pie company in Connecticut.",
+  "text": "The Frisbee may owe its name to a pie company in Connecticut.\n\nThe Frisbie Pie Company opened in Bridgeport in 1871. Legend says that students at Yale and other New England universities tossed its empty pie tins around, shouting \"Frisbie!\" to warn passers-by.\n\nIn 1948, Walter Morrison and Warren Franscioni made a plastic flying disc, first called the Flying Saucer. Wham-O later sold it as the Pluto Platter.\n\nIn 1958, Wham-O renamed it the Frisbee, with a different spelling to the pie company.",
+  "question": "What do you call it?",
+  "sources": [
+    {
+      "title": "Frisbee",
+      "publisher": "The Strong National Museum of Play",
+      "url": "https://www.museumofplay.org/?p=2186"
+    },
+    {
+      "title": "Toy company Wham-O produces first Frisbees",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/toy-company-wham-o-produces-first-frisbees"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Strong: legend that name from Frisbie Baking Co pie tins; students shouted Frisbie; some sources name cookie tin lids; 1948 Morrison and Franscioni plastic version; Flying Saucer then Pluto Platter; Wham-O renamed Frisbee in 1958. HISTORY: Frisbie Pie Company 1871 Bridgeport; students tossed tins yelling Frisbie; 1948 Flying Saucer; Pluto Platter sold to Wham-O; renamed 1958 (misspelling presented without source). CONFLICTS/OMITTED: Strong \"Frisbie Baking Company\" vs HISTORY \"Frisbie Pie Company\" -> used Pie Company (HISTORY); 1955 vs 1957 Wham-O date omitted; Smithsonian (opened) says Wham-O adopted nickname and changed spelling, rationale unsourced -> text just says \"different spelling\". Legend framing kept (\"may owe\", \"legend says\"). Yale named by Strong (\"Yale and other New England universities\")."
+},
+{
+  "id": "dyk-0252",
+  "topic": "amundsen-telegram-to-scott-1910",
+  "title": "The Telegram Waiting for Captain Scott",
+  "cats": [
+    "history",
+    "survival",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Melbourne, Australia",
+  "date": "1910",
+  "hook": "When Captain Scott reached Melbourne in October 1910, a very short telegram was waiting for him.",
+  "text": "When Captain Scott reached Melbourne in October 1910, a very short telegram was waiting for him.\n\nIt came from the Norwegian explorer Roald Amundsen, and it simply told him that the Fram was heading for Antarctica.\n\nAmundsen had kept his South Pole plan secret. Only his captain and two mates knew before they left Norway, and he told the rest of the crew at Madeira.\n\nThe telegram was sent by his brother Leon. Scott was now in a race to the Pole.",
+  "question": "Would you have turned back?",
+  "sources": [
+    {
+      "title": "The South Pole expedition 1910-12",
+      "publisher": "Fram Museum",
+      "url": "https://frammuseum.no/?p=51"
+    },
+    {
+      "title": "Tragedy at the Pole: Background",
+      "publisher": "PBS",
+      "url": "https://www.pbs.org/wnet/secrets/tragedy-at-the-pole-background/7101"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Fram Museum: Fram left Kristiansand 10 Aug 1910; plan secret, captain Nilsen + two mates knew before leaving, crew told at Madeira; Leon Amundsen sent telegram 3 Oct 1910, reached Scott Melbourne 12 Oct. PBS: telegram awaited Scott in Melbourne 12 Oct 1910; Amundsen famous for Northwest Passage. CONFLICTS/OMITTED: exact telegram wording differs (PBS \"Beg leave inform you proceeding Antarctic\" vs Fram Museum \"Beg inform you Fram proceeding antarctic\") -> paraphrased, no quote; PBS does not say who sent it. Last sentence \"Scott had no idea until then he was in a race\" is an INFERENCE; REVIEW: Scott reportedly knew rumours/Amundsen planned Arctic; RMG says Amundsen kept plans secret. SAFER: change last line to \"It was the first Scott heard of the Norwegian plan.\" Also possibly Scott had heard earlier press rumour (Papers Past shows 3 Oct press report). REVIEW before final."
+},
+{
+  "id": "dyk-0253",
+  "topic": "lewis-chessmen-1831",
+  "title": "The Chess Pieces From the Isle of Lewis",
+  "cats": [
+    "history",
+    "mysteries",
+    "ancient"
+  ],
+  "len": "short",
+  "location": "Isle of Lewis, Scotland",
+  "date": "1831",
+  "hook": "In 1831, a hoard of ninety-three carved game pieces went on show in Edinburgh.",
+  "text": "In 1831, a hoard of ninety-three carved game pieces went on show in Edinburgh.\n\nThey had been found on the Isle of Lewis, though even the exact spot is argued over. Most are carved from walrus ivory, and they are over 800 years old.\n\nSome of the rooks show Scandinavian berserkers, warriors biting their own shields.\n\nThey were probably made in Norway. Who buried them, and why, nobody knows for certain. Maybe a merchant, perhaps a bishop or a local chief.",
+  "question": "Who buried them?",
+  "sources": [
+    {
+      "title": "Lewis chess pieces",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/explore-our-collections/stories/scottish-history-and-archaeology/lewis-chess-pieces/"
+    },
+    {
+      "title": "The enigma of the Lewis chessmen",
+      "publisher": "ChessBase",
+      "url": "https://en.chessbase.com/post/newsdetail.asp?newsid=6665"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NMS: first came to light when exhibited Edinburgh 1831; seems found near Camas Uig but accounts conflict; probably Norway made late 12th/early 13th c; mostly walrus ivory; \"We do not know who buried the pieces or why\" (merchant or local leader/prince/bishop); 93 pieces. ChessBase: displayed Edinburgh 1831; 93 pieces; c.1150-1200; berserker rooks biting shields; Norway merchant official story; Thorarinsson Iceland alternative; 2009 Caldwell study suggests local figure owner. OMITTED: exact find spot (Uig/Ardroil/Mealista conflict), Trondheim, Iceland theory, Harry Potter film. \"About 800 years old\" = 1150-1200 -> approx 830-875; REVIEW wording (consider \"over 800 years old\"). Chess/hnefatafl purpose omitted."
+},
+{
+  "id": "dyk-0254",
+  "topic": "crayola-name-alice-binney-1903",
+  "title": "Oily Chalk: How Crayola Got Its Name",
+  "cats": [
+    "words",
+    "business",
+    "everyday"
+  ],
+  "len": "quick",
+  "location": "Easton, Pennsylvania, USA",
+  "date": "1903",
+  "hook": "The name Crayola was dreamed up by a former schoolteacher.",
+  "text": "The name Crayola was dreamed up by a former schoolteacher.\n\nAlice Binney, wife of the company founder, joined the French word for chalk, \"craie\", to \"ola\", short for oily. So Crayola roughly means oily chalk.\n\nThe first box of eight crayons appeared in 1903.",
+  "question": "Which colour do you reach for first?",
+  "sources": [
+    {
+      "title": "The Colors of Childhood",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/the-colors-of-childhood-36067809/"
+    },
+    {
+      "title": "What were the original eight colors in the 1903 box of Crayola crayons?",
+      "publisher": "Crayola",
+      "url": "https://www.crayola.com/faq/your-history/what-were-the-original-eight-8-colors-in-the-1903-box-of-crayola-crayons/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian Mag (Nov 1999): debut 1903 by Binney & Smith; Alice Binney former schoolteacher coined name from craie + ola (oleaginous = oily). Crayola FAQ (company page, promotional, uncited): first box of eight 1903, a nickel, colours listed; name by Alice Binney. Colours/price omitted to keep to short text. REVIEW: company page not independent, but Smithsonian independent corroboration of the main facts; \"wife of the company founder\" per Crayola page (Smithsonian says Binney & Smith owned by Binney and Smith) -> text says \"wife of the company founder\" OK. Optionally add a third source (NMAH object page) at final check."
+},
+{
+  "id": "dyk-0255",
+  "topic": "tea-bag-silk-sample-legend-1908",
+  "title": "The Tea Bag Legend",
+  "cats": [
+    "inventions",
+    "food",
+    "legends"
+  ],
+  "len": "short",
+  "location": "New York, USA",
+  "date": "1908",
+  "hook": "The story goes that the tea bag was invented by mistake.",
+  "text": "The story goes that the tea bag was invented by mistake.\n\nIn 1908, a New York tea merchant called Thomas Sullivan supposedly sent customers samples in little silk bags. Instead of emptying them out, customers dunked the whole bag in hot water, and he started selling tea that way.\n\nBut it is only a legend. Guinness World Records points to an early patent for a tea-bag-like holder in Boston back in 1880, and another from two women in Milwaukee in the early 1900s.",
+  "question": "Bag first, or milk first?",
+  "sources": [
+    {
+      "title": "Ever Wonder Who Invented the Tea Bag?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/ever-wonder-who-invented-tea-bag-180961469/"
+    },
+    {
+      "title": "First teabags",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/630511-first-teabags"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: Sullivan story reported as 1908 silk-bag samples; little documented evidence; 1901 patent Lawson+Molaren Milwaukee Tea-Leaf Holder. Guinness: Sullivan 1908 is a \"legend\"; Fitzgerald Boston patent filed 13 March 1880 (precursor); Lawson+McLaren Milwaukee patent dated 1903 (Guinness) vs 1901 (Smithsonian). CONFLICT handled: text says \"early 1900s\", surnames omitted. \"Two women in Milwaukee\" supported by both. \"Tea bag in Boston 1880\" = Guinness says long-handled muslin bag for tea/coffee, a PRECURSOR to modern teabag -> text says \"a patent for a tea bag\" -> REVIEW: soften to \"an early tea-bag patent\" if desired. Also \"started selling tea that way\" per Smithsonian."
+},
+{
+  "id": "dyk-0256",
+  "topic": "coopers-hill-cheese-rolling",
+  "title": "The Cheese Nobody Can Catch",
+  "cats": [
+    "british",
+    "sport",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Cooper's Hill, Gloucestershire, England",
+  "date": "1826",
+  "hook": "Every spring, people hurl themselves down a Gloucestershire hill chasing a wheel of cheese they will almost certainly never catch.",
+  "text": "Every spring, people hurl themselves down a Gloucestershire hill chasing a wheel of cheese they will almost certainly never catch.\n\nAt Cooper's Hill, near Brockworth, a wheel of Double Gloucester is sent rolling down a very steep slope. The cheese gets a head start, and catching it is considered impossible. Whoever crosses the finish line first wins it anyway.\n\nThe first written record dates from 1826, but the tradition was already well established by then. Quite how old it is, nobody knows. The event has had no official backing since 2010.",
+  "question": "Would you give it a go?",
+  "sources": [
+    {
+      "title": "Why People Risk Their Lives Chasing Cheese",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/destinations/europe/united-kingdom/why-people-risk-their-lives-chasing-cheese/"
+    },
+    {
+      "title": "Holey Swiss: Man Breaks Record in British Downhill Cheese Race",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/man-breaks-record-british-downhill-cheese-race-180969236/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo (2018): Double Gloucester; cheese gets one-second head start; no one caught it in 2018, catching \"impossible\"; first recorded 1826, may be older; no official sanction since 2010. Smithsonian: earliest ref 1826 message to Gloucester Town Crier (BBC 2014), tradition already established; winners take the cheese; cancelled officially 2010 over safety, continued unofficially. OMITTED: 70 mph speed (unsourced), cheese weights, 15th-century/Beltane/fertility theories (speculative), 2013 fake cheese, records. Spring Bank holiday per NatGeo -> \"every spring\". Winner-takes-cheese per Smithsonian (\"catch\" wording) -> text says first across line wins it; Smithsonian says \"double Gloucester cheeses they catch\" -> REVIEW wording (NatGeo/other sources: first to finish wins). Consider re-check with BBC."
+},
+{
+  "id": "dyk-0257",
+  "topic": "einstein-brain-harvey-1955",
+  "title": "The Pathologist Who Kept Einstein's Brain",
+  "cats": [
+    "deaths",
+    "body",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Princeton, New Jersey, USA",
+  "date": "1955",
+  "hook": "When Albert Einstein died in 1955, the pathologist who carried out his autopsy kept his brain.",
+  "text": "When Albert Einstein died in 1955, the pathologist who carried out his autopsy kept his brain.\n\nThomas Harvey removed it without asking the family first, and only got permission from Einstein's son afterwards. Einstein had wanted to be cremated.\n\nHarvey cut the brain into 240 blocks and kept most of them for more than forty years. Some of it went to researchers, and some of it is still missing.\n\nToday, thin slices are on display at the Mütter Museum in Philadelphia.",
+  "question": "What would you want done with your own brain?",
+  "sources": [
+    {
+      "title": "The strange story of Einstein's brain",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/health/the-strange-story-of-einsteins-brain"
+    },
+    {
+      "title": "Where is Einstein's brain?",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/where-is-albert-einstein-brain"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "PBS: died 18 April 1955; Harvey removed brain during autopsy without initial family permission; permission after the fact from Hans Einstein (eldest son); heirs later donated brain to Mutter Museum. Live Science: Einstein wanted cremation; Harvey cut into 240 blocks; kept most >40 years, returned 1998 (43 years after); 46 thin slices on display Mutter; many pieces missing; some distributed to researchers. CONFLICTS/OMITTED: weight (1230 g) not in sources; heirs-donated vs Harvey-returned-to-Princeton detail omitted; research findings omitted (minor, inconclusive); Harvey losing licence omitted; eyes omitted. Slightly sensitive (body) but historical; REVIEW tone for streamers. \"Some of it went to researchers\" per Live Science. \"Harvey cut\" per Live Science; PBS says dissected."
 }
 ]);

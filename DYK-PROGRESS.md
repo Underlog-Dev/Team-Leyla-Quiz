@@ -102,3 +102,10 @@ Stories 201-225 added (dyk-0201..dyk-0225), all validated. REVIEW flags are reco
 - Tutankhamun trumpets (0225): second source only partly read; only intro of CTV/CNN opened; keep claims minimal or add a second source later.
 - Bournville (0224): 1893 vs 1895 conflict handled as "1890s"; Cadbury World page is promotional.
 - Simon the cat (0220): "only cat to win" claim deliberately omitted.
+
+## Update 27 Dec (milestone 300)
+- 300 verified stories: 257 in dyk-data-001.js (dyk-0001..dyk-0257) + 43 overnight stories (dyk-0501+, dyk-data-auto-001/002/003.js). Validator clean ("300 stories in 4 file(s)").
+- Stories 226-257 added since milestone 225 include: Play-Doh, Banksy shredder, Domesday, Slinky, Tetris, Teflon, Gagarin bus, Pac-Man, Sutton Hoo, bikini, jeans rivets, immortal jellyfish, Tower ravens, Kodak digital camera, Frisbee pie tins, Amundsen telegram, Lewis chessmen, Crayola name, tea-bag legend, cheese rolling, Einstein's brain.
+- Last package sent: v62 (271 stories). Next package must bump sw.js to tlqh-v63.
+- New REVIEW flags: Frisbee (Strong "Baking Company" vs HISTORY "Pie Company"; legend hedged, 1955/1957 dates omitted); Amundsen telegram (wording differs between sources, paraphrased; last sentence is mild inference); Lewis chessmen (find spot, Trondheim, Iceland theory omitted); Crayola (Crayola page is a company source); tea bag (Lawson/McLaren patent 1901 vs 1903, "early 1900s"); cheese rolling (winner wording, speed omitted); Einstein's brain (sensitive tone, check for streamers).
+- Duplicate lesson again: Eddie the Eagle was already in the database under a different topic slug (removed my duplicate). Always grep keywords, not just slugs.
