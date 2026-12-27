@@ -262,7 +262,7 @@ DYK.add([
   notes: 'Agreed: sailed 1914 as war began, trapped Jan 1915 (18 vs 19 Jan so month only), crushed and lost later in 1915, Elephant Island, James Caird ~800 miles with five others, landed far side of South Georgia, Shackleton/Worsley/Crean 36-hour crossing, rescue 30 Aug 1916 by Chilean ship, all survived. Voyage length 15 vs 16 days so "roughly two weeks". Crew number 27 vs 28 (stowaway) so omitted. "Far side" of South Georgia from History only (RMG describes the crossing of the unmapped island). Left out: exact sinking date, ice quote, Mrs Chippy.'
 },
 {
-  id: 'dyk-0021', topic: 'phineas-gage-1848', title: 'The Man Who Survived an Iron Bar Through His Head', cats: ['body', 'psychology', 'survival'], len: 'short',
+  id: 'dyk-0021', topic: 'phineas-gage-1848', title: 'The Man Who Survived an Iron Bar Through His Head', cats: ['body', 'psychology', 'survival'], len: 'deep',
   location: 'Cavendish, Vermont, USA', date: '1848',
   hook: 'In 1848, a railway worker in Vermont was packing explosive into a rock when a three-foot iron bar shot up through his head, and he survived.',
   text: 'In 1848, a railway worker in Vermont was packing explosive into a rock when a three-foot iron bar shot up through his head, and he survived.\n\nHis name was Phineas Gage. He was working on a new railway line in Cavendish, and the bar he was using to pack the charge was about three feet seven inches long and weighed over thirteen pounds. A spark set off the explosion. The bar went in through his left cheek, behind his eye, and out of the top of his head, destroying much of his left frontal lobe.\n\nHis doctor, John Harlow, later wrote that Gage became fitful, irreverent and grossly profane, which was not like him before. For a long time that was told as the textbook example of brain damage changing personality.\n\nBut the picture is not so simple. One researcher says the changes did not last much longer than two or three years, and a Harvard curator says Gage is now seen as having found a form of independence and social recovery. He died about twelve years after the accident, following epileptic seizures. His skull and the iron bar are kept at the Warren Anatomical Museum in Boston.',
@@ -338,5 +338,767 @@ DYK.add([
   ],
   verified: '2026-12-27', status: 'verified',
   notes: 'Agreed: notebooks still contaminated/active over a century later, strict access, Paris library. CSM: lead-lined boxes, protective clothing, waiver; Curie carried polonium/radium bottles in pocket and desk drawer; radium-226 half-life 1,601 years. BnF: traces of contamination still active; display notebooks add no radioactivity beyond natural; 10 minutes = ~2 nanosieverts, ~5,000 times less than a day\'s natural background. BnF does not mention lead-lined boxes so written as "one report says". BnF is in French; read via fetch summary. Left out: coffin claims, radium named as specific contaminant by BnF (not stated), 2026 review.'
+},
+{
+  "id": "dyk-0027",
+  "topic": "computer-bug-moth-1947",
+  "title": "The Moth That Did Not Invent the Word \"Bug\"",
+  "cats": [
+    "words",
+    "inventions",
+    "history",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Harvard University, USA",
+  "date": "1947",
+  "hook": "The first computer bug really was a bug, but the word was already much older than the computer.",
+  "text": "The first computer bug really was a bug, but the word was already much older than the computer.\n\nIn 1947, engineers working on the Mark II computer at Harvard University found a moth stuck in one of its components. They taped it into the logbook and labelled it \"first actual case of bug being found.\"\n\nThat joke only works because engineers had been calling small faults in machines \"bugs\" for over a century. Thomas Edison was using the word for problems in electrical circuits in the 1870s.\n\nThe moth is often tied to Grace Hopper, the programmer and later Navy rear admiral who worked on the Mark II. But the Smithsonian says the logbook probably was not hers. She and her team simply helped to make \"computer bug\" and \"debug\" famous. The logbook, moth and all, now belongs to the Smithsonian.",
+  "question": "Why do you think the moth story stuck, when the real history of the word is so much older?",
+  "sources": [
+    {
+      "title": "Log Book With Computer Bug",
+      "publisher": "Smithsonian Institution (National Museum of American History)",
+      "url": "https://www.si.edu/object/log-book-computer-bug:nmah_334663"
+    },
+    {
+      "title": "The Bug in the Computer Bug Story",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/the-bug-in-the-computer-bug-story"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1947, Harvard Mark II, moth in component, taped in logbook with \"first actual case of bug being found\", Hopper among Mark II team, logbook probably not Hopper's, \"bug\" for faults predates it (Edison 1870s: Smithsonian; 1878 letter: JSTOR), logbook at Smithsonian NMAH. Left out: exact date 9 Sept, Relay 70 Panel F (JSTOR only), OED 1889, \"debug\" 1945 (JSTOR only)."
+},
+{
+  "id": "dyk-0028",
+  "topic": "laika-sputnik-2-1957",
+  "title": "Laika, the First Animal to Orbit the Earth",
+  "cats": [
+    "space",
+    "animals",
+    "history"
+  ],
+  "len": "short",
+  "location": "Earth orbit",
+  "date": "3 November 1957",
+  "hook": "On 3 November 1957, a dog called Laika became the first animal to orbit the Earth.",
+  "text": "On 3 November 1957, a dog called Laika became the first animal to orbit the Earth.\n\nShe flew aboard Sputnik 2, launched by the Soviet Union less than a month after the very first satellite. It was prepared in a great hurry, and nobody had designed a way to bring her home. It was always going to be a one-way trip.\n\nSupplies had been prepared for about a week. But the Science Museum says she overheated and died only a few hours after launch, and NASA also says she likely survived just a few hours. Sputnik 2 itself burned up on re-entry in April 1958.\n\nLaika was not the first animal in space, because dogs had flown shorter suborbital flights in 1951. But what scientists learned paved the way for Belka and Strelka, who orbited 18 times in 1960 and came back safely.",
+  "question": "Do you think the animals that flew first should be remembered more?",
+  "sources": [
+    {
+      "title": "60 Years Ago: The First Animal in Orbit",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/60-years-ago-the-first-animal-in-orbit/"
+    },
+    {
+      "title": "Dogs in space",
+      "publisher": "Science Museum Group",
+      "url": "https://blog.sciencemuseum.org.uk/dogs-in-space/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 3 Nov 1957, Sputnik 2, under/about a month after Sputnik 1, first animal to orbit, no recovery possible, died within a few hours (NASA \"likely\"; Science Museum \"overheated and died only a few hours after launch\"). NASA: reentry 14 April 1958 (said \"April 1958\"). Science Museum: reserve supplies about a week, Tsygan and Dezik suborbital 1951, Belka and Strelka 18 orbits 1960 returned. Left out: \"stray from Moscow\", weight, other claims (not opened in two sources); NASA does not state cause of death."
+},
+{
+  "id": "dyk-0029",
+  "topic": "wright-brothers-coin-toss-1903",
+  "title": "The Coin Toss at Kitty Hawk",
+  "cats": [
+    "inventions",
+    "history",
+    "butterfly"
+  ],
+  "len": "short",
+  "location": "Kitty Hawk, North Carolina, USA",
+  "date": "14 and 17 December 1903",
+  "hook": "The first powered flight might have been Wilbur Wright's, if only he had won a coin toss and then not crashed.",
+  "text": "The first powered flight might have been Wilbur Wright's, if only he had won a coin toss and then not crashed.\n\nIn December 1903, the Wright brothers were ready to try their Flyer at Kitty Hawk, and they tossed a coin to decide who went first. Wilbur won. On 14 December he took off, but he over-controlled the elevator, the Flyer climbed too steeply, stalled, and dived into the sand.\n\nIt needed repairs, and the next attempt came on 17 December. This time it was Orville's turn. Into a 27 mile an hour wind, he flew about 120 feet, and that counts as the first powered, controlled flight.\n\nThey made four flights that day, taking turns. The longest was Wilbur's, at 852 feet in 59 seconds.",
+  "question": "Would you rather be remembered as the first, or as the best?",
+  "sources": [
+    {
+      "title": "1903 - The First Flight",
+      "publisher": "National Park Service (Wright Brothers National Memorial)",
+      "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm"
+    },
+    {
+      "title": "The Original",
+      "publisher": "Smithsonian Magazine (Air & Space)",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/the-original-3804427/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: coin toss, Wilbur won, 14 Dec attempt failed (oversteered elevator, stalled, dived into sand), 17 Dec Orville first, 27 mph wind, ~120 ft, four flights taking turns, longest Wilbur 852 ft in 59 s. Left out: 12 seconds (Smithsonian only), exact start times (NPS 10:35 vs Smithsonian ~10:30), \"never flew again\" (Smithsonian only), \"first flight ever\" wording kept to \"first powered, controlled flight\" per Smithsonian."
+},
+{
+  "id": "dyk-0030",
+  "topic": "alexander-selkirk-1704",
+  "title": "The Real Robinson Crusoe? Not Quite",
+  "cats": [
+    "survival",
+    "legends",
+    "history"
+  ],
+  "len": "short",
+  "location": "Juan Fernández Islands, Chile",
+  "date": "1704 to 1709",
+  "hook": "Alexander Selkirk is often called the real Robinson Crusoe, but his story was different in some surprising ways.",
+  "text": "Alexander Selkirk is often called the real Robinson Crusoe, but his story was different in some surprising ways.\n\nSelkirk was a Scottish sailor on a privateering voyage. In 1704 he argued with his captain, Thomas Stradling, because he believed their ship, the Cinque Ports, was in poor condition. He refused to sail on, and he was left on an island in the Juan Fernández group, off the coast of Chile.\n\nHe was alone there for more than four years, until the English privateer Woodes Rogers rescued him in February 1709.\n\nDaniel Defoe's novel appeared in 1719, and the island is now called Robinson Crusoe Island. But Crusoe was shipwrecked, while Selkirk chose to stay. Scholars say Selkirk was not the main source for the book, and that Crusoe is a mix of many survival stories.",
+  "question": "Would you have stayed on the ship, or stayed on the island?",
+  "sources": [
+    {
+      "title": "Debunking the Myth of the ‘Real’ Robinson Crusoe",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/news/2016/09/robinson-crusoe-alexander-selkirk-history/"
+    },
+    {
+      "title": "Alexander Selkirk: The Inspiration For Robinson Crusoe",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Alexander_Selkirk/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Scottish, 1704 dispute with captain over ship condition (Cinque Ports; Stradling named by WHE), left on island in Juan Fernandez group off Chile, rescued Feb 1709 (WHE; NatGeo mentions rescue ship with Dampier), more than four years (WHE 4y4m; NatGeo ~4.5y), island renamed Robinson Crusoe Island (WHE \"now called\"; NatGeo 1960s). NatGeo: shipwreck vs chose, scholars say not main source, Crusoe a compound. WHE: Defoe 1719. Hedged \"often called\", \"scholars say\". Left out: survival details (goatskins, cats - WHE only), voluntary vs left reason conflict (WHE), uninhabited (NatGeo only), Alejandro Selkirk island, afterlife."
+},
+{
+  "id": "dyk-0031",
+  "topic": "sealand-micronation-1967",
+  "title": "The Country on a Wartime Sea Fort",
+  "cats": [
+    "british",
+    "ridiculous",
+    "history"
+  ],
+  "len": "short",
+  "location": "North Sea, off Suffolk, England",
+  "date": "1967",
+  "hook": "Off the coast of Suffolk, a family has claimed a rusty wartime fort as an independent country since 1967.",
+  "text": "Off the coast of Suffolk, a family has claimed a rusty wartime fort as an independent country since 1967.\n\nThe fort is called Roughs Tower. Britain built it in the Second World War as an anti-aircraft defence. On 2 September 1967, a former army major named Roy Bates, who had run a pirate radio station, declared it the Principality of Sealand. He became Prince Roy, and his wife Joan became a princess.\n\nIn 1978, a group of businessmen and lawyers from Germany and the Netherlands landed by helicopter and seized the fort, holding Bates's son Michael for several days. The family took it back.\n\nNo government recognises Sealand, and the UK Foreign Office has said it \"cannot constitute a separate independent state.\" Even so, Prince Michael is the current ruler, and it has one permanent resident.",
+  "question": "If you could claim your own tiny country, what would you call it?",
+  "sources": [
+    {
+      "title": "Sealand, world's smallest state, has 1 permanent resident and its own royal family",
+      "publisher": "CBS News (60 Minutes)",
+      "url": "https://www.cbsnews.com/news/sealand-royal-family-history-60-minutes"
+    },
+    {
+      "title": "World's smallest nation Sealand grapples with princess's death",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/news/world/world-s-smallest-nation-sealand-grapples-princess-death-n540621"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: WWII sea fort (HM Fort Roughs / Roughs Tower), 2 Sept 1967 Roy Bates declared it, Joan princess, pirate radio origin (CBS Radio Essex; NBC took fort from rival broadcaster), 1978 helicopter seizure by German/Dutch group, Michael held (CBS 3 days vs NBC 4 days: wrote \"several days\"), family retook it, no recognition, Michael current ruler. NBC: built 1943 (not stated), UK Foreign Office quote. CBS: one permanent resident. Hedged: \"claimed\", most history from family accounts. Left out: courts, passports, 1987 waters, sale listing, \"defence\" detail beyond anti-aircraft."
+},
+{
+  "id": "dyk-0032",
+  "topic": "cottingley-fairies-1917",
+  "title": "The Fairies That Fooled Sherlock Holmes's Creator",
+  "cats": [
+    "british",
+    "mysteries",
+    "legends",
+    "history"
+  ],
+  "len": "short",
+  "location": "Cottingley, West Yorkshire, England",
+  "date": "1917 to 1983",
+  "hook": "In 1917, two cousins in Yorkshire took photographs of fairies, and the creator of Sherlock Holmes believed them.",
+  "text": "In 1917, two cousins in Yorkshire took photographs of fairies, and the creator of Sherlock Holmes believed them.\n\nIn July that year, Elsie Wright borrowed her father's camera and photographed her cousin Frances Griffiths with dancing fairies beside Cottingley Beck. In 1920, the photographs reached Sir Arthur Conan Doyle, who called them \"epoch-making.\" He published two in The Strand Magazine that Christmas, calling the girls \"Alice\" and \"Iris\" to protect their privacy.\n\nThe fairies were cardboard cut-outs, held up with hatpins. Elsie finally confessed in a letter in 1983, more than sixty years later. In an interview two years after that, she said they had been too embarrassed to admit it: \"Two village kids and a brilliant man like Conan Doyle — well, we could only keep quiet.\"\n\nFrances, however, insisted until her death in 1986 that one of the photographs was genuine.",
+  "question": "Would you have kept the secret as long as they did?",
+  "sources": [
+    {
+      "title": "Fooled by fairies",
+      "publisher": "University of Leeds Library",
+      "url": "https://library.leeds.ac.uk/news/article/132/fooled-by-fairies"
+    },
+    {
+      "title": "Cottingley Fairies",
+      "publisher": "Science Museum Group",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co469868/cottingley-fairies"
+    },
+    {
+      "title": "The Cottingley Fairies Hoax",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/articles/cottingley-fairies-altered-photos-hoax"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: July 1917, Elsie photographed Frances with fairies by Cottingley Beck, father's camera (Leeds, SciMuseum), Doyle 1920 \"epoch-making\", Strand Christmas 1920, pseudonyms Alice and Iris (Leeds, History), cut-outs and hatpins (History), 1983 letter of confession (Leeds, History), Elsie 1985 quote (Leeds), Frances insisted one photo genuine until 1986 (History). Science Museum: more than 60 years later. Left out: ages, which photograph, Midg camera, Doyle book 1922."
+},
+{
+  "id": "dyk-0033",
+  "topic": "piltdown-man-hoax-1912",
+  "title": "The Missing Link That Fooled Scientists for 41 Years",
+  "cats": [
+    "british",
+    "science",
+    "crime",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Piltdown, Sussex, England",
+  "date": "1912 to 1953",
+  "hook": "In 1912, an amateur archaeologist in Sussex announced the \"missing link\" between apes and humans, and it turned out to be a fake.",
+  "text": "In 1912, an amateur archaeologist in Sussex announced the \"missing link\" between apes and humans, and it turned out to be a fake.\n\nCharles Dawson told Arthur Smith Woodward of the Natural History Museum about a skull he had found near Piltdown. By December, Woodward was presenting it to the Geological Society as a new early human, which they named Piltdown Man.\n\nIt was a forgery. The skull pieces were human, but the jaw came from an orangutan, and the bones had been stained with iron to look ancient. Fluorine tests in the 1940s helped show the remains were far too young, and in 1953 scientists declared it a hoax. It had fooled people for about 41 years.\n\nThe hunt for the forger goes on. Dawson, who died in 1916, is the prime suspect, but nobody has proved it beyond all doubt.",
+  "question": "Why do you think so many experts wanted to believe it?",
+  "sources": [
+    {
+      "title": "Piltdown Man hoax: How fake fossils fooled the world",
+      "publisher": "Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/piltdown-man-hoax.html"
+    },
+    {
+      "title": "Piltdown Man, Paleoanthropology’s April Fool",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/legacy_blog/piltdown-man-paleoanthropologys-april-fools/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1912 Dawson (amateur archaeologist) contacted Woodward, human skull + orangutan jaw, stained with iron, exposed 1953, Dawson prime suspect but not proven. NHM: announced 18 Dec 1912 to Geological Society, name Eoanthropus dawsoni (not used), 41 years, fluorine tests 1949. Smithsonian: fluorine test 1947 (conflict: wrote \"in the 1940s\"), skull medieval-era; NHM \"possibly medieval\" (omitted), Dawson died 1916 (Smithsonian). Left out: 2016 DNA/CT, suspects list, cricket bat, Doyle, doubts from 1913."
+},
+{
+  "id": "dyk-0034",
+  "topic": "mount-everest-naming-1865",
+  "title": "The Mountain Named After a Man Who Did Not Want It",
+  "cats": [
+    "words",
+    "history",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Himalayas, Nepal and Tibet",
+  "date": "1852 to 1865",
+  "hook": "The world's highest mountain is named after a man who asked for it not to be.",
+  "text": "The world's highest mountain is named after a man who asked for it not to be.\n\nBefore it was Mount Everest, British surveyors in India knew it as Peak XV. Andrew Waugh, who was then the Surveyor General of India, proposed naming it after his predecessor, Sir George Everest.\n\nEverest objected. He preferred local names, and he argued that people in India would struggle to pronounce his own. Waugh said the local names were unknown or unconfirmed, partly because Nepal and Tibet were closed to foreigners. Yet the Tibetan name, Chomolungma, which means \"Goddess Mother of the World\", was already out there.\n\nIn 1865, the Royal Geographical Society went ahead anyway and chose \"Mount Everest.\" George Everest died the following year.",
+  "question": "What would you have called the mountain?",
+  "sources": [
+    {
+      "title": "Who Is Mount Everest Named After?",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/articles/who-is-mount-everest-named-after"
+    },
+    {
+      "title": "Naming Mount Everest",
+      "publisher": "Montana State University (Everest project)",
+      "url": "https://montana.edu/everest/facts/naming.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Peak XV, Waugh proposed naming for predecessor Everest, Everest objected preferring local names, Tibet/Nepal closed to foreigners (History: Nepal barred survey team; Montana: Tibet and Nepal closed), Chomolungma = Goddess Mother of the World, RGS decided 1865. History: Everest died 1 Dec 1866 (wrote \"the following year\"). Montana: Waugh claimed local names unknown. Wording \"was already out there\" - Montana says Hedin later found it on 1733 D'Anville map. Left out: Sikdar, height, Sagarmatha, whether Everest saw it, pronunciation argument source (History only; used \"argued\" per History)."
+},
+{
+  "id": "dyk-0035",
+  "topic": "voyager-golden-record-1977",
+  "title": "The Message in a Bottle Flying Past the Stars",
+  "cats": [
+    "space",
+    "music",
+    "cultures",
+    "history"
+  ],
+  "len": "short",
+  "location": "Interstellar space",
+  "date": "1977",
+  "hook": "Two spacecraft launched in 1977 are carrying a gold-plated record, with greetings in 55 languages, out into interstellar space.",
+  "text": "Two spacecraft launched in 1977 are carrying a gold-plated record, with greetings in 55 languages, out into interstellar space.\n\nThe Voyager Golden Record was put together by a committee led by the astronomer Carl Sagan. They had only about six months to choose what would represent Earth.\n\nThere are more than a hundred pictures, music, and sounds of Earth, including a kiss. The greetings were left to the speakers of each language. The Amoy greeting from eastern China says, \"Friends of space, how are you all? Have you eaten yet?\" The Burmese one simply asks whether you are well. And the English one, spoken by a child, says, \"Hello from the children of planet Earth.\"\n\nNASA's own write-up points out that with so many languages, the record may be meant for people on Earth as much as for any aliens.",
+  "question": "What song or sound would you have put on the record?",
+  "sources": [
+    {
+      "title": "Howdy, Strangers: Voyager’s Golden Record",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/missions/voyager-program/howdy-strangers/"
+    },
+    {
+      "title": "What Is on Voyager’s Golden Record?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/what-is-on-voyagers-golden-record-73063839/?page=1"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1977 launch, two Voyagers, Sagan-led committee (Smithsonian: astronomers Sagan and Drake among curators), 55 languages, Amoy greeting (NASA quote), Burmese asks if well (Smithsonian), English greeting by a child (NASA quote; Smithsonian: six-year-old Nick Sagan), a kiss among sounds (NASA; Smithsonian explains it). NASA: ~six months, gold-plated discs, Amoy spoken in eastern China, caveat that many languages suggest it is for Earthlings as much as aliens. Pictures: NASA 116 vs Smithsonian 115 (wrote more than a hundred). Left out: Sagan quote about spacefaring civilisations (seen only in an unopened search snippet), whale song, Druyan brain waves, music list."
+},
+{
+  "id": "dyk-0036",
+  "topic": "emperor-norton-1859",
+  "title": "The Emperor of the United States Whom Nobody Obeyed",
+  "cats": [
+    "rulers",
+    "ridiculous",
+    "history"
+  ],
+  "len": "short",
+  "location": "San Francisco, USA",
+  "date": "1859 to 1880",
+  "hook": "On 17 September 1859, a bankrupt San Francisco businessman had a notice printed in a newspaper declaring himself Emperor of the United States.",
+  "text": "On 17 September 1859, a bankrupt San Francisco businessman had a notice printed in a newspaper declaring himself Emperor of the United States.\n\nHe was Joshua Norton, born in London and raised in South Africa, who had arrived in San Francisco in 1849 and lost his fortune in a failed gamble on rice. He later added \"Protector of Mexico\" to his title.\n\nNobody had to obey him, and nobody did. Among his decrees was an order to abolish Congress, which Congress ignored. Yet the city took him to its heart. When he was arrested for vagrancy, the public outcry was so great that he was freed, and the police saluted him afterwards.\n\nHe collapsed in the street and died on 8 January 1880. Businessmen paid for his funeral, and about 10,000 people attended.",
+  "question": "Would you have bowed to him?",
+  "sources": [
+    {
+      "title": "America’s Emperor, San Francisco’s Treasure: Who Was Emperor Norton?",
+      "publisher": "KQED",
+      "url": "https://kqed.org/news/11652705/americas-emperor-san-franciscos-treasure-who-was-emperor-norton"
+    },
+    {
+      "title": "Norton, Emperor of the United States",
+      "publisher": "Big Think",
+      "url": "https://bigthink.com/the-present/norton-emperor-of-united-states/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: proclamation 1859 (KQED: 17 Sept 1859 in San Francisco Evening Bulletin), born London raised South Africa, arrived SF 1849, rice gamble ruined him, Protector of Mexico (KQED 1861), collapsed and died 1880 (KQED 8 Jan), ~10,000 at funeral, businessmen/friends paid. Big Think: vagrancy arrest, public outcry, freed, police saluted; decrees including abolishing Congress not respected. Hedged: did not state madness (both note uncertain). Left out: $40,000 inheritance, imperial bonds, dogs, Bay Bridge."
+},
+{
+  "id": "dyk-0037",
+  "topic": "fleming-penicillin-1928",
+  "title": "The Holiday That Gave Us Penicillin",
+  "cats": [
+    "inventions",
+    "science",
+    "body",
+    "british"
+  ],
+  "len": "short",
+  "location": "St Mary's Hospital, London, England",
+  "date": "September 1928",
+  "hook": "In September 1928, a scientist came back from his holiday to find mould growing on a dish of bacteria, and it changed medicine.",
+  "text": "In September 1928, a scientist came back from his holiday to find mould growing on a dish of bacteria, and it changed medicine.\n\nThe scientist was Alexander Fleming, working at St Mary's Hospital in London. A dish of Staphylococcus had been left out while he was away, and a mould had got into it. Around the mould, the bacteria had been killed. It turned out to be a Penicillium mould, and Fleming named the substance it made \"penicillin.\"\n\nAccounts of exactly how the dish was left differ, and historians still argue over the details. What is clear is that Fleming could not extract and purify the substance, so it was not yet usable as a medicine.\n\nThat job fell to a team at Oxford led by Howard Florey, with Ernst Chain, who took up penicillin after reading Fleming's paper. In 1945, the three shared the Nobel Prize in medicine. Florey himself said there was \"a terrible lot of luck in this sort of thing.\"",
+  "question": "Would you have noticed the mould, or just thrown the dish away?",
+  "sources": [
+    {
+      "title": "Penicillin",
+      "publisher": "National Museum of Australia",
+      "url": "https://nma.gov.au/defining-moments/resources/penicillin"
+    },
+    {
+      "title": "Alexander Fleming",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/historical-profile/alexander-fleming"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1928 (NMA: September), St Mary's Hospital London, holiday, contaminated dish of Staphylococcus, Penicillium notatum, named penicillin, could not isolate, Florey/Chain developed, Nobel 1945. Conflict: NMA says dishes soaking in detergent with one uncovered; SHI says left on bench instead of incubator; SHI says accounts differ -> wrote \"left out\" and hedged. NMA: Chain read the article; Florey quote 1967. Left out: 1938 vs 1940 dates, Peoria rockmelon, bedpans, Fleming's journal date."
+},
+{
+  "id": "dyk-0038",
+  "topic": "great-fire-london-1666",
+  "title": "The Great Fire That Left So Few Recorded Deaths",
+  "cats": [
+    "british",
+    "history",
+    "survival"
+  ],
+  "len": "short",
+  "location": "City of London, England",
+  "date": "2 to 6 September 1666",
+  "hook": "The Great Fire of London destroyed more than 13,000 houses, yet only a handful of deaths were ever recorded.",
+  "text": "The Great Fire of London destroyed more than 13,000 houses, yet only a handful of deaths were ever recorded.\n\nIt began in the early hours of Sunday 2 September 1666, at a bakery on Pudding Lane belonging to a baker called Thomas Farriner. The exact cause is not known. Over the next few days it destroyed 87 churches, the old St Paul's Cathedral, and left as many as 100,000 people homeless.\n\nThe number of known deaths is tiny. The London Museum says fewer than ten are recorded, and the Royal Museums Greenwich says only six are known. The two sources explain it differently. The London Museum thinks most people had time to escape, while Royal Museums Greenwich says many deaths were likely never recorded.\n\nSo the real number may never be known.",
+  "question": "Which do you think is more likely, that nearly everyone escaped, or that many deaths went unrecorded?",
+  "sources": [
+    {
+      "title": "The Great Fire of London",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/great-fire-of-london/"
+    },
+    {
+      "title": "The Great Fire of London",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/royal-history/great-fire-london"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: began Sunday 2 Sept 1666 at Pudding Lane bakery (Thomas Farriner / Farynor spelling), 87 churches, old St Paul's destroyed (LM; RMG lists churches), ~100,000 homeless (LM \"around\", RMG \"as many as\"), houses 13,200 (LM) vs \"more than 13,000\" (RMG) -> wrote \"more than 13,000\". Deaths: LM fewer than 10 recorded, RMG six known, many likely unrecorded; LM says most had time to escape. Cause unknown (LM). Conflict: duration 4 vs 5 days on both pages -> left out. Left out: Pepys, rebuilding, Hubert, Monument, king's baker (RMG only). Wording hedged."
+},
+{
+  "id": "dyk-0039",
+  "topic": "venus-day-longer-than-year",
+  "title": "The Planet Where a Day Is Longer Than a Year",
+  "cats": [
+    "space",
+    "science"
+  ],
+  "len": "short",
+  "location": "Venus",
+  "date": "Present day",
+  "hook": "On Venus, one spin on its axis takes longer than a whole trip around the Sun.",
+  "text": "On Venus, one spin on its axis takes longer than a whole trip around the Sun.\n\nVenus turns incredibly slowly. A single rotation takes about 243 Earth days, but the planet circles the Sun in only about 225 Earth days. So by that measure, a Venus day is longer than a Venus year.\n\nIt gets stranger. Venus spins backwards compared with most planets, so the Sun would rise in the west and set in the east. And if you measure a day the way we do, from one noon to the next, it comes to about 117 Earth days.\n\nThe Natural History Museum says the backwards spin is thought to come from a massive impact that flipped the planet, although that explanation is still only a proposal.",
+  "question": "Would you celebrate your birthday every day if you lived on Venus?",
+  "sources": [
+    {
+      "title": "Venus: Facts",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/venus/facts"
+    },
+    {
+      "title": "Planet Venus",
+      "publisher": "Natural History Museum, London",
+      "url": "https://wifi.nhm.ac.uk/discover/planet-venus.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: rotation ~243 Earth days, orbit ~225, day longer than year, retrograde spin, Sun rises in west, 117 days. Definition: NHM defines 243 as sidereal day and 117 as solar day (Sun returns to same place); NASA words 117 as sunrise to sunset - used NHM wording \"noon to noon\". NHM: impact flip is proposed not confirmed (hedged)."
+},
+{
+  "id": "dyk-0040",
+  "topic": "trojan-room-coffee-pot-1991",
+  "title": "The First Webcam Watched a Coffee Pot",
+  "cats": [
+    "inventions",
+    "british",
+    "ridiculous",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "University of Cambridge, England",
+  "date": "1991 to 2001",
+  "hook": "The world's first webcam was pointed at a coffee pot in Cambridge, so that thirsty researchers would not climb the stairs for nothing.",
+  "text": "The world's first webcam was pointed at a coffee pot in Cambridge, so that thirsty researchers would not climb the stairs for nothing.\n\nIn late 1991, researchers in the University of Cambridge Computer Laboratory shared a coffee machine in a spot called the Trojan Room. People working elsewhere in the building kept climbing the stairs to find the pot empty, because the Trojan Room regulars had drunk the fresh coffee first.\n\nSo Paul Jardetzky and Quentin Stafford-Fraser pointed a camera at the pot and wrote software to show the picture on everyone's screens. MIT Technology Review says the set-up took about a day.\n\nIn November 1993 it was connected to the Web, and it became the first webcam. Millions of people are said to have watched it, until it was switched off on 22 August 2001, when the lab moved.",
+  "question": "What is the silliest thing you would point a camera at?",
+  "sources": [
+    {
+      "title": "The Story of the Trojan Room Coffee Pot: A Timeline",
+      "publisher": "University of Cambridge Computer Laboratory",
+      "url": "https://www.cl.cam.ac.uk/coffee/qsf/timeline.html"
+    },
+    {
+      "title": "Coffee Cam",
+      "publisher": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2001/06/01/235785/coffee-cam/amp/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1991 Cambridge Computer Lab Trojan Room coffee pot, Jardetzky and Stafford-Fraser, first webcam (both). Cambridge: late 1991, Web connection Nov 1993, switched off 22 Aug 2001, computer lab move. MIT: remote researchers found pot empty, Trojan Room hackers drank first, about a day to set up, \"millions of visitors\". Hedged \"are said to have\". Left out: eBay auction price (Cambridge only), resolution, Dan Gordon/Martyn Johnson."
+},
+{
+  "id": "dyk-0041",
+  "topic": "post-it-note-invention",
+  "title": "The Glue Nobody Knew What to Do With",
+  "cats": [
+    "inventions",
+    "business",
+    "everyday",
+    "butterfly"
+  ],
+  "len": "short",
+  "location": "3M, Minnesota, USA",
+  "date": "1968 to 1980",
+  "hook": "The Post-it Note started life as a glue that nobody knew what to do with.",
+  "text": "The Post-it Note started life as a glue that nobody knew what to do with.\n\nIn 1968, a 3M chemist named Spencer Silver developed an adhesive made of tiny acrylic spheres. It was sticky enough to hold paper together but weak enough to peel off cleanly and be used again. Nobody at 3M knew what to do with it. History.com calls it \"a solution in search of a problem.\"\n\nThen a colleague, Art Fry, had a problem. When he sang in his church choir, his paper bookmarks kept falling out of his hymnal. He remembered Silver's adhesive and used it to make bookmarks that would stay put but peel off without tearing the page.\n\nThe idea took years to reach the shops. Post-it Notes went on national sale in 1980, and Silver and Fry were inducted into the National Inventors Hall of Fame in 2010.",
+  "question": "What is the most useful thing you have ever found by accident?",
+  "sources": [
+    {
+      "title": "Post-it Notes debut",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/this-day-in-history/april-6/post-it-notes-debut"
+    },
+    {
+      "title": "An Idea That Stuck: How A Hymnal Bookmark Helped Inspire The Post-It Note",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2014/07/26/335402996/an-idea-that-stuck-how-a-hymnal-bookmark-helped-inspire-the-post-it-note"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Silver (3M chemist/scientist) adhesive of tiny spheres, weak and reusable, no use at first, Fry hymnal bookmarks falling out in church choir, used Silver's adhesive. History: 1968, acrylic spheres, \"a solution in search of a problem\", national sales 6 April 1980, Hall of Fame 2010. NPR: took years to reach market. Left out: claim that Silver was trying to make a strong glue (neither opened page says so), yellow paper (NPR caption only), Press n Peel 1977 (History only), Amron dispute."
+},
+{
+  "id": "dyk-0042",
+  "topic": "wow-signal-1977",
+  "title": "The Wow! Signal",
+  "cats": [
+    "space",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Big Ear Radio Telescope, Ohio, USA",
+  "date": "15 August 1977",
+  "hook": "In August 1977, an Ohio radio telescope picked up a 72-second signal from space so strong that an astronomer scribbled \"Wow!\" next to it.",
+  "text": "In August 1977, an Ohio radio telescope picked up a 72-second signal from space so strong that an astronomer scribbled \"Wow!\" next to it.\n\nThe telescope was Big Ear, at Ohio State University, which was searching for signs of intelligent life. On 15 August 1977 it recorded a powerful signal near the constellation Sagittarius, at a frequency close to the one SETI researchers thought aliens might use.\n\nA few days later, an astronomer named Jerry Ehman spotted it in a printout of the data. He circled the code 6EQUJ5 in red ink and wrote \"Wow!\" beside it.\n\nThe signal has never been detected again, and no definitive explanation has been established. A 2024 study suggested a cloud of hydrogen gas energised by a flare from a magnetar, but that is only a proposal. The Big Ear telescope was dismantled in 1998.",
+  "question": "If you were Jerry Ehman, what would you have written?",
+  "sources": [
+    {
+      "title": "The mysterious \"Wow!\" signal is detected",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/this-day-in-history/august-15/wow-signal-detected"
+    },
+    {
+      "title": "This mysterious radio signal has puzzled astronomers for nearly 50 years",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/wow-radio-signal-aliens-mystery"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 15 Aug 1977, Big Ear / Ohio State, 72 seconds, Ehman circled 6EQUJ5 and wrote Wow!, never detected again. NatGeo: near Sagittarius, 1,420 MHz hydrogen line, 2024 Arecibo Wow! Project paper proposes hydrogen cloud + magnetar flare (proposal). History: \"no definitive explanation\", Big Ear dismantled 1998, extraterrestrial origin considered unlikely by experts (left out). Ehman circled \"a few days later\" (History). Left out: 30x noise claim, 4x stronger reanalysis."
+},
+{
+  "id": "dyk-0043",
+  "topic": "jaffa-cakes-vat-tribunal-1991",
+  "title": "The Day a Tribunal Decided What a Cake Is",
+  "cats": [
+    "british",
+    "food",
+    "ridiculous",
+    "business"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1991",
+  "hook": "In 1991, a British tax tribunal had to decide whether a Jaffa Cake is a cake or a biscuit.",
+  "text": "In 1991, a British tax tribunal had to decide whether a Jaffa Cake is a cake or a biscuit.\n\nIt mattered because of money. In the UK, cakes are not charged VAT, but chocolate-covered biscuits are. Customs and Excise decided that Jaffa Cakes were biscuits, so McVitie's appealed.\n\nCustoms argued that Jaffa Cakes were small, packaged like biscuits and eaten like biscuits. The tribunal accepted that on size and packaging they were closer to biscuits. But it also found that they had the texture of a sponge cake rather than a crisp biscuit, and that when stale they go hard, like a cake, not soft, like a biscuit.\n\nThat was enough. The tribunal ruled that the Jaffa Cake had enough cake characteristics to count as a cake, so no VAT was payable.",
+  "question": "Cake or biscuit? Does the ruling change your mind?",
+  "sources": [
+    {
+      "title": "VAT Food Manual: Jaffa Cakes (VFOOD6260)",
+      "publisher": "HM Revenue & Customs (GOV.UK)",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/vat-food/vfood6260"
+    },
+    {
+      "title": "VAT treatment of Jaffa Cakes explained",
+      "publisher": "Association of Tax Technicians",
+      "url": "https://www.att.org.uk/technical/news/vat-treatment-jaffa-cakes-explained"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: United Biscuits/McVitie's v Customs and Excise, 1991 (ATT; HMRC case ref LON/91/0160), Customs said biscuits (size, packaging, how eaten: ATT; HMRC size and packaging), sponge texture, stale goes hard like a cake (HMRC), decision cake, zero-rated (both). HMRC: reclassified as chocolate-covered biscuits, standard-rated. Left out: giant Jaffa Cake in court (ATT only; Grocer page did not confirm), later cases (Pringles, Snowballs)."
+},
+{
+  "id": "dyk-0044",
+  "topic": "antikythera-mechanism",
+  "title": "The Ancient Greek Machine Found by Sponge Divers",
+  "cats": [
+    "ancient",
+    "inventions",
+    "mysteries",
+    "science"
+  ],
+  "len": "short",
+  "location": "Antikythera, Greece",
+  "date": "1900 to 1901",
+  "hook": "In 1900, sponge divers sheltering from a storm found a shipwreck, and with it a lump of corroded bronze that turned out to be a machine more than 2,000 years old.",
+  "text": "In 1900, sponge divers sheltering from a storm found a shipwreck, and with it a lump of corroded bronze that turned out to be a machine more than 2,000 years old.\n\nThe wreck, off the Greek island of Antikythera, dates from around the first century BC. Among the statues and other cargo was the Antikythera Mechanism, a hand-cranked device made of bronze gears. It could show the positions of the sun, the moon and the planets, predict eclipses, and even keep track of the dates of the Olympic Games and other athletic festivals.\n\nIt is often called the world's first analogue computer. Only part of it was recovered, and it is kept in the National Archaeological Museum in Athens. Experts still disagree about its exact design, and nobody knows who built it.",
+  "question": "What do you think the people who built it would make of a smartphone?",
+  "sources": [
+    {
+      "title": "Ancient Greek computing: the Antikythera Mechanism",
+      "publisher": "Science Museum Group",
+      "url": "https://blog.sciencemuseum.org.uk/ancient-greek-computing/"
+    },
+    {
+      "title": "How the Secrets of an Ancient Greek ‘Computer’ Were Revealed",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/articles/antikythera-mechanism-ancient-computer-secrets"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: sponge divers, storm, 1900 discovery, wreck 1st century BC / around 60 BC, bronze gears, hand-cranked (History), predicts positions of sun/moon/planets and eclipses (both), tracks dates of Olympic/athletic games (both), only part recovered (both), National Archaeological Museum Athens (both), History: often called first analog computer, experts disagree on design, builder unknown. SciMuseum: 1901 retrieval. Left out: Syracuse/Archimedes link (SciMuseum speculation, History says disputed), gear counts (SciMuseum ~30 vs History fragments), Price, Rehm, Freeth."
+},
+{
+  "id": "dyk-0045",
+  "topic": "pickles-world-cup-trophy-1966",
+  "title": "The Dog That Found the Stolen World Cup",
+  "cats": [
+    "sport",
+    "british",
+    "crime",
+    "animals"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "March 1966",
+  "hook": "In March 1966, four months before England hosted the World Cup, the trophy was stolen, and it was found by a dog.",
+  "text": "In March 1966, four months before England hosted the World Cup, the trophy was stolen, and it was found by a dog.\n\nThe Jules Rimet Trophy had been lent by the Football Association for a stamp exhibition at Westminster Central Hall, in London. Someone took it from its display case. Then a ransom demand arrived, asking for £15,000.\n\nAbout a week later, a collie named Pickles and his owner, David Corbett, were out for a walk in south London when they found a parcel wrapped in newspaper. Inside was the trophy.\n\nPickles received a medal and was invited to the players' banquet when England won the tournament. The thief was never found. And in 1983, after Brazil had won the trophy for keeps, it was stolen again and has never been recovered.",
+  "question": "Would you have opened that parcel, or called the police?",
+  "sources": [
+    {
+      "title": "Pickles the dog and the stolen World Cup (ITN archive)",
+      "publisher": "Channel 4 News",
+      "url": "https://channel4.com/news/world-cup-england-1966-pickles-the-dog-archive-itn"
+    },
+    {
+      "title": "Pickles and the stolen World Cup",
+      "publisher": "FIFA",
+      "url": "https://inside.fifa.com/news/pickles-and-the-stolen-world-cup-2771152"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: March 1966, Stampex exhibition at Westminster Central Hall (both), trophy on loan from FA (Channel 4), taken from display (both), ransom demand of GBP 15,000 (both), about a week missing (both), Pickles + David Corbett found it wrapped in newspaper in south London (both), thief never found (FIFA: burglar never found, a middleman convicted; Channel 4: no one caught), Pickles medal + banquet invitation (Channel 4), Brazil kept trophy after 1970 and it was stolen in 1983 never recovered (Channel 4). Left out: hoax label (Channel 4 only), find spot (Channel 4 tree vs FIFA car wheel), Battersea sting, rewards, film."
+},
+{
+  "id": "dyk-0046",
+  "topic": "octopus-three-hearts",
+  "title": "The Animal With Three Hearts and Blue Blood",
+  "cats": [
+    "animals",
+    "science"
+  ],
+  "len": "short",
+  "location": "The ocean",
+  "date": "Present day",
+  "hook": "An octopus has three hearts and blue blood.",
+  "text": "An octopus has three hearts and blue blood.\n\nTwo of the hearts pump blood through the gills, where it picks up oxygen. The third, the biggest, then sends that oxygen-rich blood around the rest of the body.\n\nThe blue colour comes from the way octopuses carry oxygen. We use an iron-based protein called haemoglobin, which turns our blood red. Octopuses use a copper-based protein called haemocyanin, and the copper makes the blood look blue. It works well in cold water with little oxygen.\n\nThere is one odd side effect. The main heart stops beating when an octopus swims, which is why they prefer to crawl and tire quickly when they swim. Scientists are not completely sure why it pauses, and one expert's best guess is that jet propulsion creates so much pressure that stopping is easier than pumping against it.",
+  "question": "Would you swap your one heart for three?",
+  "sources": [
+    {
+      "title": "How many hearts does an octopus have?",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/how-many-hearts-does-an-octopus-have"
+    },
+    {
+      "title": "Ten Wild Facts About Octopuses",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: three hearts (two gill/branchial, one systemic), systemic heart stops when swimming, blue blood from copper haemocyanin instead of iron haemoglobin, works in cold low-oxygen water (both). Smithsonian: prefer crawling, tire quickly when swimming. Live Science: expert Kirt Onthank's best explanation re pressure; no one certain. Left out: neurons in arms, ink, lifespan, ocean acidification."
+},
+{
+  "id": "dyk-0047",
+  "topic": "honey-never-spoils",
+  "title": "Does Honey Really Last Forever?",
+  "cats": [
+    "food",
+    "science",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Worldwide",
+  "date": "Present day",
+  "hook": "Honey is one of the few foods that can stay good for an astonishingly long time.",
+  "text": "Honey is one of the few foods that can stay good for an astonishingly long time.\n\nThere are three reasons. First, it has very little water, so microbes struggle to survive in it. Second, it is acidic, with a pH of about 3 to 4.5. Third, an enzyme from the bees produces a small amount of hydrogen peroxide in the honey.\n\nYou may have heard that honey from Egyptian tombs was still eaten after 3,000 years. The Smithsonian says archaeologists have reported finding pots of honey thousands of years old, but Futura says there is no documented tasting, and the tale may be a retelling of retellings.\n\nThere is a catch. Honey can spoil if water gets in. As Futura puts it, honey changes, it just does not rot. So keep the lid on.",
+  "question": "What is the oldest thing you have ever found at the back of a cupboard?",
+  "sources": [
+    {
+      "title": "The Science Behind Honey’s Eternal Shelf Life",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/"
+    },
+    {
+      "title": "Everyone says honey from Egyptian tombs was still edible after 3,000 years",
+      "publisher": "Futura Sciences",
+      "url": "https://www.futura-sciences.com/en/everyone-says-honey-from-egyptian-tombs-was-still-edible-after-3-000-years-theres-no-record-anyone-ever-tasted-it-but-the-jar-in-your-pantry-really-is-almost-impossible-to-spoil-g1_901326/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Myth-correcting. Agreed: low moisture, acidic (Smithsonian pH 3-4.5; Futura 3.4-4.5), glucose oxidase makes hydrogen peroxide, can spoil if water enters (both). Smithsonian: Egyptian pots reported, not verified; Futura: no documented tasting, traced to retellings (Miksha 2017). Futura quote \"It changes; it just does not rot.\" Left out: oldest honey in Georgia, infants/botulism, bees fanning."
+},
+{
+  "id": "dyk-0048",
+  "topic": "quarantine-word-origin",
+  "title": "Why \"Quarantine\" Means Forty",
+  "cats": [
+    "words",
+    "history",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Ragusa (now Dubrovnik, Croatia)",
+  "date": "1377",
+  "hook": "The word \"quarantine\" comes from the Italian for forty, but the first rule of its kind was for thirty days.",
+  "text": "The word \"quarantine\" comes from the Italian for forty, but the first rule of its kind was for thirty days.\n\nIn the 1300s, the Black Death was sweeping across Europe. In 1377, the port of Ragusa, which is now Dubrovnik in Croatia, passed a law that people arriving from plague-hit areas had to wait for thirty days before entering. In Italian, that period was called a trentino.\n\nLater, cities extended the wait to forty days, and the word changed to quarantino, from the Italian \"quaranta\", meaning forty. That is where our word comes from.\n\nWhy forty? Nobody knows for certain. One suggestion is that it had a religious meaning, because forty appears in several famous Bible stories.",
+  "question": "If you were in charge of a port in 1377, would you have trusted the rule?",
+  "sources": [
+    {
+      "title": "The Origin Of The Word ‘Quarantine’",
+      "publisher": "Science Friday",
+      "url": "https://www.sciencefriday.com/articles/the-origin-of-the-word-quarantine/"
+    },
+    {
+      "title": "How Quarantine Began in the Black Death",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/articles/quarantine-black-death-medieval"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Ragusa/Dubrovnik trentino 30 days, later 40 days quarantino, from quaranta (SF: Latin quadraginta), reason for 40 not known (SF: hunches incl. biblical; History: \"may have\" religious meaning). History: 27 July 1377 law (SF gives no year). Left out: Mrkan/Cavtat, lazaretto, Venice, Marseilles/Pisa."
+},
+{
+  "id": "dyk-0049",
+  "topic": "jim-twins-1979",
+  "title": "The Twins Who Were Both Named Jim",
+  "cats": [
+    "coincidences",
+    "psychology",
+    "body"
+  ],
+  "len": "short",
+  "location": "Ohio and Minnesota, USA",
+  "date": "1979",
+  "hook": "Two identical twins, adopted by different families as babies, were both named Jim, and when they met at 39, they found a string of similarities.",
+  "text": "Two identical twins, adopted by different families as babies, were both named Jim, and when they met at 39, they found a string of similarities.\n\nJim Lewis and Jim Springer were separated at four weeks old and raised in different homes in Ohio. They were reunited in 1979. Both smoked Salem cigarettes, both suffered bad headaches, and both had holidayed at the same Florida beach. National Geographic adds that each had married a woman called Linda, and later one called Betty.\n\nThe University of Minnesota psychologist Thomas Bouchard invited them to his lab, and they became part of a study of twins raised apart, with 137 pairs over about twenty years. Over the years, that research suggested genes shape personality more than expected.\n\nSkeptics, though, say some details may be exaggerated, and some may simply be coincidences.",
+  "question": "Which of these do you think is coincidence, and which is genes?",
+  "sources": [
+    {
+      "title": "Identical twins: separated at birth",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/magazine/article/identical-twins-science-dna-portraits"
+    },
+    {
+      "title": "Twins Separated at Birth Reveal Staggering Influence of Genetics",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/id/wbna55844409"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Jim Lewis and Jim Springer, identical twins, separated as babies (NBC: at 4 weeks), reunited 1979 at 39, severe/tension headaches, Salem cigarettes, same Florida beach, Bouchard at Minnesota, study of 137 twin pairs (NatGeo: over two decades; NBC: 1979 to 1999), NBC: genes shape personality more than expected (1986 study). NatGeo only (attributed in text): both given first name Jim by adoptive parents, wives Linda then Betty, skeptics say details exaggerated or coincidence. Left out: sheriffs, sons names, dogs named Toy, beer, car (NBC only), Segal quote, IQ percentages."
+},
+{
+  "id": "dyk-0050",
+  "topic": "king-alexander-monkey-1920",
+  "title": "The King Who Was Bitten by a Monkey",
+  "cats": [
+    "deaths",
+    "rulers",
+    "history",
+    "butterfly"
+  ],
+  "len": "short",
+  "location": "Tatoi, near Athens, Greece",
+  "date": "October 1920",
+  "hook": "In October 1920, the King of Greece was bitten by a monkey, and some say it changed the course of his country's history.",
+  "text": "In October 1920, the King of Greece was bitten by a monkey, and some say it changed the course of his country's history.\n\nOn 2 October, King Alexander was walking his dog in the grounds of the Tatoi palace, near Athens. A pet Barbary macaque belonging to someone at the palace attacked the dog, and as the king stepped in to separate them, he was bitten. The bites became infected and turned septic. He died on 25 October, aged just 27.\n\nHis death threw Greece into a crisis. Greeks voted to bring back his exiled father, Constantine, and the war in Asia Minor went on. In 1922, it ended in disaster for Greece.\n\nSome writers draw a straight line from the bite to that disaster. But that chain of cause and effect is their interpretation, and historians do not treat it as settled fact.",
+  "question": "Could one small accident really change the fate of a country?",
+  "sources": [
+    {
+      "title": "Greece’s King Alexander dies after being bitten by a monkey",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/this-day-in-history/greece-king-alexander-death-monkey-bite-1920"
+    },
+    {
+      "title": "The King who was killed by a monkey",
+      "publisher": "Royal Central",
+      "url": "https://royalcentral.co.uk/features/the-king-who-was-killed-by-a-monkey-81478/"
+    },
+    {
+      "title": "He was never really Phil the Greek",
+      "publisher": "UnHerd",
+      "url": "https://unherd.com/2021/04/he-was-never-really-phil-the-greek/?=frlh"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: macaque attacked his dog, king stepped in and was bitten (all), bite at Tatoi near Athens on 2 Oct 1920 (Royal Central, UnHerd; History \"early October\"), infection/sepsis (History, UnHerd, Royal Central), died 25 Oct 1920 aged 27 (History, Royal Central; UnHerd \"just over three weeks\"), Constantine restored after plebiscite/referendum (UnHerd, Royal Central, To Vima), Asia Minor campaign continued and ended in 1922 collapse (To Vima Aug 1922; UnHerd). Hedged causation: writers' interpretation (UnHerd, To Vima, Royal Central all note). Left out: Churchill quote (UnHerd only, unsourced), To Vima bite date 17 Sept and death date inconsistencies, dog breed (German Shepherd vs wolfhound), wounds details, poison rumour."
 }
 ]);

@@ -43,3 +43,11 @@ Held: violet-jessop (needs 3rd source), mary-celeste, hedy-lamarr (not yet resea
 Verified and saved: 26 of 1,000 (dyk-0001 to dyk-0026). Next id: dyk-0027.
 Milestone 25 reached. Added: phineas-gage-1848, hedy-lamarr-1942, mary-celeste-1872, tunguska-1908, futility-titan-1898, curie-notebooks-radioactive.
 Held: violet-jessop (3rd source needed).
+
+## Update 27 Dec ~03:40 (milestone 50)
+- 50 verified stories in dyk-data-001.js (dyk-0001 to dyk-0050). Next id dyk-0051. Validator clean.
+- Added 0027-0050: computer-bug-moth, laika, wright-coin-toss, selkirk, sealand, cottingley, piltdown, everest-naming, voyager-record, emperor-norton, fleming-penicillin, great-fire-london, venus-day, trojan-room-coffee-pot, post-it, wow-signal, jaffa-cakes, antikythera, pickles-world-cup, octopus-hearts, honey, quarantine-word, jim-twins, king-alexander-monkey.
+- Milestones sent: 25, 50. Next message at 75.
+- Packaged TeamLeyla-v61 (sw.js tlqh-v61) and sent on request. User has NOT uploaded v59, v60 or v61.
+- Held / replaced: violet-jessop (needs a 3rd source), cleopatra-timeline (no reputable source opened yet).
+- Validator fix: .org.uk/.co.uk domains now count as distinct organisations.
