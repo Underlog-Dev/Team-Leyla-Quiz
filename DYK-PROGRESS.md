@@ -62,3 +62,10 @@ Held: violet-jessop (3rd source needed).
 - Milestones sent: 25, 50, 75. Next at 100.
 - Last package sent: v61 (50 stories; user says uploaded to main). Stories 51-75 are NOT yet in any package.
 - Notes for the final check: some `notes` fields flag items to re-verify (Cher Ami, wombat, Koepcke height wording).
+
+## Update 27 Dec (milestone 100)
+- 100 verified stories in dyk-data-001.js (dyk-0001 to dyk-0100). Next id dyk-0101. Validator clean.
+- Added 0076-0100: lascaux, voynich, great-storm-1987, beethoven-ninth, paddington, totenberg-strad, taj-mahal-dates, kitty-genovese-myth, clever-hans, loch-ness-photo, apollo-13-mailbox, potato-chip-myth, adams-jefferson, twain-halley, ok-word, pompeii-graffiti, lizzie-magie, sandwich, eddie-the-eagle, marie-tharp, tardigrades, bayeux, nobel-obituary, kwolek-kevlar, lego.
+- Milestones sent: 25, 50, 75, 100. Next at 125.
+- Last package sent: v61 (50 stories; user says uploaded to main). Stories 51-100 are NOT yet in any package.
+- Final-check list (notes marked REVIEW): sandwich second source (wordorigins.org), Beethoven Unger wording, Clever Hans crowds, Bayeux comet claim single-sourced, Apollo 13 month not on opened pages, Eddie the Eagle "finished last" vs Olympedia table, OK "took off" wording, potato chip cookbook date.

@@ -1888,5 +1888,789 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "Agreed: evacuated 29 August 1930, 36 islanders (both), more than 40 miles west of Outer Hebrides (NRS; NTS), HMS Harebell (NTS), community decided April, petitioned 10 May (NTS), shrinking population, older residents (NTS), inhabited thousands of years (NTS). Left-behind Bible/peat fire (NTS only; hedged \"accounts say\"). Care by NTS (NTS identity; ownership from unopened snippets -> wrote \"cared for by\", which NTS page implies by author; REVIEW). Left out: destination, Mary Gillies death, population 70 in 1852, 13 men/10 women breakdown, 10 of 16 cottages."
+},
+{
+  "id": "dyk-0076",
+  "topic": "lascaux-cave-1940",
+  "title": "Four Teenagers and the Cave of Bulls",
+  "cats": [
+    "ancient",
+    "mysteries",
+    "animals",
+    "history"
+  ],
+  "len": "short",
+  "location": "Montignac, Dordogne, France",
+  "date": "September 1940",
+  "hook": "In September 1940, four French teenagers slid down a hole in a hillside and found some of the most famous paintings in the world.",
+  "text": "In September 1940, four French teenagers slid down a hole in a hillside and found some of the most famous paintings in the world.\n\nThe boys were Marcel Ravidat, Jacques Marsal, Georges Agnel and Simon Coencas, and the hill was near Montignac, in south-west France. Ravidat had tried to explore the opening earlier, but did not have the right tools. He came back on 12 September with the others, and they widened it.\n\nInside they found Lascaux, a cave covered in paintings of animals, which are around 17,000 years old. The boys told their schoolteacher, and then a leading prehistorian, the Abbé Breuil, came to see.\n\nThe popular story says a dog named Robot led them there, but historians are not sure whether there even was a dog. The cave was closed to the public in 1963, because visitors' breath and lighting were harming the paintings.",
+  "question": "Would you have crawled down that hole?",
+  "sources": [
+    {
+      "title": "Lascaux: The discovery",
+      "publisher": "French Ministry of Culture",
+      "url": "https://archeologie.culture.gouv.fr/lascaux/en/discovery"
+    },
+    {
+      "title": "Discovery of the Lascaux Cave Paintings",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/node/53687"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: four teenagers Ravidat, Marsal, Agnel, Coencas, near Montignac, discovery 12 September 1940, Ravidat's earlier attempt postponed for lack of tools (Ministry), hole widened (Ministry). Ministry: boys told teacher Leon Laval, Breuil viewed two days after 18 Sept. History Today: Robot the dog uncertain; paintings about 15,000 BC; closed 1963 because breath and lighting. Left out: first sights, 8-metre shaft, bison scene, 1948 opening, 17,000 vs 15,000 BC (about 17,000 years consistent), fox den/manor legend."
+},
+{
+  "id": "dyk-0077",
+  "topic": "voynich-manuscript",
+  "title": "The Book Nobody Can Read",
+  "cats": [
+    "mysteries",
+    "words",
+    "history"
+  ],
+  "len": "short",
+  "location": "Yale University, USA",
+  "date": "15th century",
+  "hook": "There is a book, hundreds of years old, that nobody in the world has ever been able to read.",
+  "text": "There is a book, hundreds of years old, that nobody in the world has ever been able to read.\n\nIt is called the Voynich Manuscript, after Wilfrid Voynich, the bookseller who bought it in 1912 from a Jesuit college near Rome. It has more than 230 pages, written in an unknown script, and decorated with strange drawings: plants that may not exist, star charts, and naked women in green pools.\n\nIn 2011, radiocarbon testing showed the pages were made in the early 15th century. That ended an old idea that the English friar Roger Bacon wrote it, since he lived about 200 years earlier.\n\nSince 1969 it has belonged to Yale University. Many theories have been offered, but none has been proved, and nobody is even sure whether it is a code, a language, or a hoax.",
+  "question": "If you could ask the author one question, what would it be?",
+  "sources": [
+    {
+      "title": "Voynich Manuscript",
+      "publisher": "Yale University, Beinecke Rare Book & Manuscript Library",
+      "url": "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript"
+    },
+    {
+      "title": "The Voynich Manuscript Mystery",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/articles/voynich-manuscript-mystery"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Beinecke MS 408, bought 1912 by Wilfrid Voynich from Jesuit College at Frascati near Rome (both), at Yale since 1969 (both), unknown script, undeciphered (both), Roger Bacon attribution speculation (Beinecke \"pure speculation\"; History: dating ended Bacon theory), 15th-century materials (Beinecke \"consistent\"; History: 2011 Arizona radiocarbon, ink also 15th century). History: more than 230 pages, plants real and imaginary, naked women in green pools, hoax/cipher/invented-language theories, past translation claims false. Left out: Rudolph II chain of owners, alien theory, scribes count, 34-70 symbols."
+},
+{
+  "id": "dyk-0078",
+  "topic": "great-storm-1987-michael-fish",
+  "title": "The Forecast Everybody Remembers Wrongly",
+  "cats": [
+    "british",
+    "science",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Southern England",
+  "date": "15 to 16 October 1987",
+  "hook": "Many people remember a TV weather forecaster telling Britain not to worry about a hurricane just before one hit, but that is not quite what happened.",
+  "text": "Many people remember a TV weather forecaster telling Britain not to worry about a hurricane just before one hit, but that is not quite what happened.\n\nOn 15 October 1987, the BBC's Michael Fish said that a viewer had phoned in, worried that a hurricane was on the way. He said there was not one, and added that the weather would become very windy. The Met Office says he was talking about a different storm, in the North Atlantic, which never reached Britain.\n\nBut overnight, a rapidly deepening storm from the Bay of Biscay hit the south of England. Gusts reached 115 mph at Shoreham, in Sussex, and 18 people died. Millions of trees were blown down.\n\nTechnically, it was not a hurricane, because those need tropical conditions. But the forecast failure was real, and led to big changes, including a new national weather warning service.",
+  "question": "Do you remember where you were for the biggest storm you have known?",
+  "sources": [
+    {
+      "title": "Lessons and legacy of the Great Storm of 1987",
+      "publisher": "Met Office",
+      "url": "https://metoffice.gov.uk/about-us/who/our-history/lessons-and-legacy-of-the-great-storm-of-1987"
+    },
+    {
+      "title": "An ill wind: a look back at the Great Storm of 1987",
+      "publisher": "Royal Meteorological Society",
+      "url": "https://rmets.org/metmatters/ill-wind-look-back-great-storm-1987"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: night of 15-16 October 1987, 18 died (both), 115 mph gust at Shoreham (both), Fish told viewer no hurricane and said it would become very windy (RMetS), Met Office: talking about a separate storm, not a hurricane technically, forecasters caught off guard (both), changes afterwards incl. National Severe Weather Warning Service (Met Office). Trees: Met Office millions, RMetS 15 million -> \"millions\". Left out: wind at other sites, once in 200 years, sting jets, supercomputer numbers, weather ship cuts, inquiry details. Wording \"a rapidly deepening storm from the Bay of Biscay\" from Met Office (formed over Biscay). Caller existence not claimed. Fish said \"no hurricane\" on lunchtime news (Met Office) vs \"evening before\" in search snippet; avoided."
+},
+{
+  "id": "dyk-0079",
+  "topic": "beethoven-ninth-premiere-1824",
+  "title": "The Composer Who Could Not Hear His Own Standing Ovation",
+  "cats": [
+    "music",
+    "history",
+    "body",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Vienna, Austria",
+  "date": "7 May 1824",
+  "hook": "When Beethoven's Ninth Symphony was first performed in 1824, the composer was almost totally deaf, and he did not notice the applause.",
+  "text": "When Beethoven's Ninth Symphony was first performed in 1824, the composer was almost totally deaf, and he did not notice the applause.\n\nThe premiere was on 7 May, at the Kärntnertor Theatre in Vienna. Beethoven stood on stage next to the real conductor, Michael Umlauf, and helped by setting the tempo at the start of each movement. The orchestra had been told to follow Umlauf, not him.\n\nAt the end, the audience cheered, but Beethoven could not hear them. Accounts say one of the soloists, a young singer called Caroline Unger, gently turned him around so that he could see the crowd waving their hats and handkerchiefs.\n\nThe final movement adds singers and a choir, using words adapted from Schiller's poem, Ode to Joy.",
+  "question": "What do you think went through his mind when he turned around?",
+  "sources": [
+    {
+      "title": "Beethoven’s Symphony No. 9 debuts",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/this-day-in-history/may-7/beethoven-ninth-symphony-debuts-vienna"
+    },
+    {
+      "title": "Beethoven’s Ninth Symphony",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/history/beethovens-ninth-symphony"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 7 May 1824, Vienna (Theater am Kaerntnertor), Beethoven almost deaf (both), Umlauf conducted with Beethoven on stage indicating tempos (both), a soloist signalled/turned him to face the applause (History: Unger, alto; EBSCO: soprano soloist - conflict -> \"one of the soloists\", then \"Accounts say ... Caroline Unger\" named from History only; REVIEW wording), ovations/handkerchiefs (History). Choral finale/Schiller Ode to Joy (History). \"First by Beethoven to use singers\" - History: \"its use of voices was unusual\"; EBSCO: notable for chorus and soloists; claim \"first by Beethoven\" not stated -> REVISE if strict. Left out: five ovations, bars off, finances."
+},
+{
+  "id": "dyk-0080",
+  "topic": "paddington-bear-origin",
+  "title": "The Lonely Teddy Bear on a Shelf",
+  "cats": [
+    "british",
+    "everyday",
+    "words"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "24 December 1956",
+  "hook": "Paddington Bear began as a lonely toy on a shop shelf on Christmas Eve.",
+  "text": "Paddington Bear began as a lonely toy on a shop shelf on Christmas Eve. Michael Bond spotted him while looking for a present for his wife, and he was the only one left. Bond later said the little bear looked very sorry for himself. He took him home, and since they lived near Paddington Station, the name was easy. The bear sat on a shelf for a while, and then the first book came out in 1958. And early on, the bear was meant to come from darkest Africa, until Bond was told that there are no bears there. So Peru it became.",
+  "question": "What would you have named him?",
+  "sources": [
+    {
+      "title": "10 Fun Facts About Paddington Bear",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/24535/quick-10-paddington-bear"
+    },
+    {
+      "title": "Michael Bond, the ‘Giant’ Behind Paddington Bear, Dies at 91",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/sections/thetwo-way/2017/06/28/534702099/michael-bond-the-giant-behind-paddington-bear-dies-at-91"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Christmas Eve purchase, lone bear, named for Paddington station because they lived nearby. Mental Floss: 1956, Selfridges, gift for wife, Africa->Peru (agent said no bears in Africa; single source, popular list, hedged as \"until Bond was told\"). Left out: Selfridges, first book 1958 (NPR title \"A Bear Named Paddington\" vs. \"A Bear Called Paddington\" elsewhere), evacuee inspiration, sales."
+},
+{
+  "id": "dyk-0081",
+  "topic": "totenberg-stradivarius-theft",
+  "title": "The Stradivarius That Vanished for 35 Years",
+  "cats": [
+    "music",
+    "crime",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Cambridge, Massachusetts, USA",
+  "date": "1980 to 2015",
+  "hook": "In 1980, a violinist left his priceless Stradivarius in his office for a few minutes, and it was gone for 35 years.",
+  "text": "In 1980, a violinist left his priceless Stradivarius in his office for a few minutes, and it was gone for 35 years.\n\nThe violinist was Roman Totenberg, and the violin was known as the Ames Stradivarius. After a concert in his honour in Massachusetts, he put it in his office and went to a reception. When he came back, it had vanished. Police suspected a former student, who had been seen nearby, but did not have enough evidence to search his flat.\n\nTotenberg died in 2012 without seeing it again. But in 2015, the widow of the suspect sent photos of an old violin to an appraiser. He realised it was a real Stradivarius, and called the FBI. Agents arrived within about two hours, and the violin went back to Totenberg's three daughters.",
+  "question": "Where do you think it was for all that time?",
+  "sources": [
+    {
+      "title": "Stradivari and the search for brilliance",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/stories/magazine/stradivari-and-the-search-for-brilliance/"
+    },
+    {
+      "title": "A Rarity Reclaimed: Stolen Stradivarius Recovered After 35 Years",
+      "publisher": "NPR / YourClassical",
+      "url": "https://www.yourclassical.org/story/2015/08/06/a-rarity-reclaimed-stolen-stradivarius-recovered-after-35-years"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Totenberg, Stradivarius stolen 1980 (both; YourClassical: after a concert), recovered 2015, FBI (both). Science History Institute: Ames Strad, concert in his honour at Pickman Hall, put in office, reception, suspect former student seen nearby, police refused warrant (circumstantial), Totenberg died 2012, widow sent photos to appraiser who called FBI, back within two hours to three daughters. Text says \"thief's widow\" - source says suspect Johnson died 2011 without confessing, wife Thanh Tran; thief not proven -> REVISE wording to \"the suspect's widow\". Left out: Elmer glue, restoration, Mira Wang."
+},
+{
+  "id": "dyk-0082",
+  "topic": "taj-mahal-construction-dates",
+  "title": "Nobody Agrees When the Taj Mahal Was Finished",
+  "cats": [
+    "ancient",
+    "love",
+    "history",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Agra, India",
+  "date": "1631 to 1650s",
+  "hook": "The Taj Mahal is one of the most famous buildings on Earth, yet historians cannot agree on when it was finished.",
+  "text": "The Taj Mahal is one of the most famous buildings on Earth, yet historians cannot agree on when it was finished.\n\nIt was built for Mumtaz Mahal, the wife of the Mughal emperor Shah Jahan. She died on 17 June 1631 after giving birth to their fourteenth child, and work began the next year. A court chronicler said it was finished in around 12 years. An inscription on the gate gives 1648. And a French jewel merchant, Tavernier, said it took about 16 years for the tomb itself, and several more for the rest.\n\nHe also said that over 20,000 workers were used, along with more than 1,000 elephants. Shah Jahan was later imprisoned in Agra Fort by his own son, and he was buried beside his wife.",
+  "question": "Which date would you trust?",
+  "sources": [
+    {
+      "title": "Shah Jahan Builds the Taj Mahal",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/architecture/shah-jahan-builds-taj-mahal"
+    },
+    {
+      "title": "A husband’s love built the Taj Mahal but cost him an empire",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/history-magazine/article/a-husbands-love-built-the-taj-mahal-but-cost-him-an-empire"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Mumtaz died 1631 (EBSCO 17 June 1631 after 14th child; NatGeo 1631 childbirth), Shah Jahan imprisoned in Agra Fort by Aurangzeb, buried beside Mumtaz (NatGeo), construction began 1632 (EBSCO), dates: Lahori ~1644 twelve years, gate inscription 1648, Tavernier ~16 years mausoleum plus more (EBSCO); NatGeo: tomb 16 years, complex 1653. Workers 20,000 + 1,000 elephants attributed to Tavernier (NatGeo: 1676 account). EBSCO: \"more than 20,000 ... more than 1,000 elephants\" stated flatly; text attributes to Tavernier per NatGeo. Left out: love legend, black Taj, gemstones, architect."
+},
+{
+  "id": "dyk-0083",
+  "topic": "kitty-genovese-38-witnesses-myth",
+  "title": "The 38 Witnesses Who Mostly Were Not",
+  "cats": [
+    "psychology",
+    "crime",
+    "history"
+  ],
+  "len": "short",
+  "location": "Queens, New York, USA",
+  "date": "13 March 1964",
+  "hook": "Psychology textbooks have repeated for decades that 38 people watched a woman being murdered and did nothing, but the real story is more complicated.",
+  "text": "Psychology textbooks have repeated for decades that 38 people watched a woman being murdered and did nothing, but the real story is more complicated.\n\nKitty Genovese was killed in Queens, New York, in the early hours of 13 March 1964. Two weeks later, a front-page newspaper story said that 38 law-abiding citizens had watched, and that not one had phoned the police. That tale appeared in all ten of the most popular psychology textbooks surveyed in 2008.\n\nBut researchers who looked at the trial testimony say it was not like that. The attacker was scared off by a shout from a window, and the second attack took place in a hallway, out of view. At least one person is said to have called the police, and a woman stayed with Genovese until the ambulance came.\n\nThe bystander effect itself is still studied. It is just that this famous story was not the whole truth.",
+  "question": "What would you have done?",
+  "sources": [
+    {
+      "title": "Tall tales",
+      "publisher": "American Psychological Association",
+      "url": "https://www.apa.org/gradpsych/2012/09/tall-tales"
+    },
+    {
+      "title": "The truth behind the story of Kitty Genovese and the bystander effect",
+      "publisher": "British Psychological Society",
+      "url": "https://bps.org.uk/research-digest/truth-behind-story-kitty-genovese-and-bystander-effect"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 38 witnesses myth (both), attacker twice, scared off by a shout, second attack out of sight (both), bystander effect not disputed (BPS). APA: Times story 27 March, all 10 textbooks (2008 American Psychologist), woman held Genovese until ambulance, a man had another resident call police. Disputed: Latane disputes the research methodology; calls count not settled -> \"is said to have\". Left out: Moseley name, Skoller half a dozen, affidavit."
+},
+{
+  "id": "dyk-0084",
+  "topic": "clever-hans-horse",
+  "title": "The Horse Who Seemed to Do Maths",
+  "cats": [
+    "animals",
+    "psychology",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Berlin, Germany",
+  "date": "1904 to 1907",
+  "hook": "In the early 1900s, a German horse called Clever Hans seemed to be able to do arithmetic, and huge crowds came to see him.",
+  "text": "In the early 1900s, a German horse called Clever Hans seemed to be able to do arithmetic, and huge crowds came to see him.\n\nHis owner, a maths teacher called Wilhelm von Osten, would ask a question, and Hans would tap out the answer with his hoof. He appeared to read clocks, and even answer people he had never met. A board of inquiry looked for a year and a half, and found no trickery.\n\nThen in 1907, the psychologist Oskar Pfungst tested him. Hans failed when the questioner did not know the answer, or when he could not see the questioner's face. He was not counting at all. He was reading tiny, unintentional cues from the people around him.\n\nToday, scientists still use the name Clever Hans effect for this kind of accidental influence.",
+  "question": "Which is more impressive, the maths or the mind-reading?",
+  "sources": [
+    {
+      "title": "The “Clever Hans Phenomenon” revisited",
+      "publisher": "Communicative & Integrative Biology (PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3921203"
+    },
+    {
+      "title": "How a “psychic” horse named Clever Hans changed the way we do science",
+      "publisher": "Nautilus",
+      "url": "https://nautil.us/how-a-psychic-horse-named-clever-hans-changed-the-way-we-do-science-1284622/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: von Osten owner, tapped answers (PMC), Pfungst found Hans answered correctly only when questioner knew answer and Hans could see them (both), reading involuntary cues (both). PMC: maths teacher, 1904 Berlin, board investigated about a year and a half, no hoax, read clocks, answered people he had never met. Clever Hans effect (Nautilus; PMC). \"Thousands of people believed it\" -> Nautilus says huge crowds; REVISE if strict. Left out: Hans fate (killed or eaten, unknown), Stumpf, telepathy/randomisation."
+},
+{
+  "id": "dyk-0085",
+  "topic": "loch-ness-surgeons-photo-hoax",
+  "title": "The Monster Photo That Was a Toy Submarine",
+  "cats": [
+    "legends",
+    "british",
+    "ridiculous",
+    "crime"
+  ],
+  "len": "short",
+  "location": "Loch Ness, Scotland",
+  "date": "1934",
+  "hook": "The most famous photograph of the Loch Ness Monster, published in 1934, turned out to be a toy submarine with a model head stuck on top.",
+  "text": "The most famous photograph of the Loch Ness Monster, published in 1934, turned out to be a toy submarine with a model head stuck on top.\n\nThe Daily Mail printed it as the work of a London surgeon, and it became the defining image of the monster.\n\nThen, almost 60 years later, a man called Christian Spurling, then in his nineties, confessed. He said the hoax was cooked up by Marmaduke Wetherell, who was angry at the Daily Mail after an earlier embarrassment over some fake footprints. Spurling built the model, and Wetherell and his son took the picture at the loch.\n\nThe surgeon had been persuaded to hand it over as his own. A few people still question parts of the confession, but most now think the photo was a hoax.",
+  "question": "Do you still want Nessie to be real?",
+  "sources": [
+    {
+      "title": "The Beast of Loch Ness: Birth of a Legend",
+      "publisher": "PBS NOVA",
+      "url": "https://www.pbs.org/wgbh/nova/lochness/legend3.html"
+    },
+    {
+      "title": "Photograph of the Loch Ness Monster",
+      "publisher": "Science Museum Group",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8871645/photograph-of-the-loch-ness-monster"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1934, Daily Mail, surgeon attribution, hoax, toy submarine with model head/neck, Wetherell, revealed almost 60 years later (both). NOVA: Spurling aged 93 confessed, Marmaduke bitter at Daily Mail after hippo-foot affair, Spurling built model, Marmaduke and Ian staged shot, Chambers persuaded Wilson to sell it, most believe hoax, some doubts (Richard Smith). Science Museum: waves gave trick away (not used). \"In the 1990s\" - confession public 1994 (NOVA article says 1994); hedged. Toy submarine wording \"model head stuck on top\" (NOVA: attached head and neck to conning tower). Fake footprints = \"hippo foot\" per NOVA (hoaxer Marmaduke Wetherell). Left out: Boyd, 1975 article, Chambers name, Wilson naming."
+},
+{
+  "id": "dyk-0086",
+  "topic": "apollo-13-mailbox",
+  "title": "Saved by a Sock and Some Duct Tape",
+  "cats": [
+    "space",
+    "survival",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Space, between the Moon and Earth",
+  "date": "April 1970",
+  "hook": "In April 1970, three astronauts survived a crisis in space with the help of a sock, a plastic bag and a lot of duct tape.",
+  "text": "In April 1970, three astronauts survived a crisis in space with the help of a sock, a plastic bag and a lot of duct tape.\n\nAn oxygen tank had exploded on Apollo 13, so the crew had to shelter in the lunar module, a craft that was supporting three people. Before long, carbon dioxide from their own breathing was building up. There were spare filters in the command module, but they were square, and the holes in the lunar module were round.\n\nEngineers on the ground designed a fix and tested it, then talked the crew through it. The astronauts built it from things on board, including a sock, a plastic bag, the cover of a flight manual and lots of tape. They nicknamed it the mailbox. And the carbon dioxide levels began to fall.",
+  "question": "What is in your bag that could save your life?",
+  "sources": [
+    {
+      "title": "Putting a Square Peg in a Round Hole",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/image-article/putting-square-peg-round-hole"
+    },
+    {
+      "title": "Apollo 13: We Have a Solution, Part 3",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/amp/apollo-13-we-have-a-solution-part-3-2650248460"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: oxygen tank exploded, LM used as lifeboat (NASA), CO2 buildup, CM lithium hydroxide canisters used (both), mailbox name (NASA), designed and tested on the ground (NASA), square vs round (IEEE), sock/plastic bag/flight manual cover/lots of duct tape (IEEE \"and so on\"), CO2 levels immediately fell (IEEE). \"supporting three people\" fine. Month April 1970 not stated on opened pages (well-known; REVIEW if strict: both pages lack the date; date field only). Text claims \"sock\" per IEEE, which cites Lovell book; hedged by list. Left out: Smylie, names of craft."
+},
+{
+  "id": "dyk-0087",
+  "topic": "potato-chip-origin-myth",
+  "title": "Who Really Invented the Potato Chip?",
+  "cats": [
+    "food",
+    "history",
+    "business"
+  ],
+  "len": "short",
+  "location": "Saratoga Springs, New York, USA",
+  "date": "1853 (legend)",
+  "hook": "Everyone knows the story of the potato chip: an angry chef, a fussy customer, and a plate of paper-thin fried potatoes, but it may never have happened.",
+  "text": "Everyone knows the story of the potato chip: an angry chef, a fussy customer, and a plate of paper-thin fried potatoes, but it may never have happened.\n\nThe story goes that in 1853, the chef George Crum, at Moon's Lake House in Saratoga Springs, New York, was sent back a plate of fried potatoes that were too thick. In revenge, he sliced them wafer-thin, and the customer, the millionaire Cornelius Vanderbilt, loved them.\n\nBut historians have found problems. One writer says Vanderbilt spent that summer in Europe. And in 1849, a newspaper had already praised a cook called Eliza for her potato frying. One cookbook from the early 1800s already had a recipe for potatoes fried in slices.\n\nSo experts say Crum helped make the chip popular, but probably not that he invented it.",
+  "question": "Do you believe the legend, or the historians?",
+  "sources": [
+    {
+      "title": "The story of the invention of the potato chip is a myth",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/story-invention-potato-chip-myth"
+    },
+    {
+      "title": "How the Potato Chip Took Over America",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/curious-history-potato-chip-180979232/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: legend 1853, Moon's Lake House, Crum, Vanderbilt (both); July 1849 Herald report on Eliza (both); Crum popularised not invented (Smithsonian); true origin unknown (JSTOR). JSTOR: Vanderbilt in Europe that summer, Moons bought in 1854. Smithsonian: Kitchiner 1817 recipe (JSTOR page does not mention it; search snippet claimed 1822 - conflict, use Smithsonian 1817 only; single source -> REVIEW, maybe say \"a cookbook from the early 1800s\"). Left out: Moons purchase date, 1885 mention, ads, Tappenden etc."
+},
+{
+  "id": "dyk-0088",
+  "topic": "adams-jefferson-same-day-1826",
+  "title": "Two Presidents, One Day, Fifty Years On",
+  "cats": [
+    "coincidences",
+    "history",
+    "deaths"
+  ],
+  "len": "short",
+  "location": "Virginia and Massachusetts, USA",
+  "date": "4 July 1826",
+  "hook": "On 4 July 1826, exactly 50 years after the Declaration of Independence, two former American presidents died on the same day.",
+  "text": "On 4 July 1826, exactly 50 years after the Declaration of Independence, two former American presidents died on the same day.\n\nThomas Jefferson died at Monticello in Virginia, shortly after noon, aged 83. Several hours later, John Adams died at his home in Quincy, Massachusetts, aged 90. They had once been friends, then rivals, and had written to each other again for years.\n\nNeither man knew that the other had died. Newspapers reported that Adams's last words were that Jefferson still survived. He was mistaken.\n\nMany people at the time saw this as more than chance, though the Library of Congress calls it a coincidence.",
+  "question": "Coincidence, or something more?",
+  "sources": [
+    {
+      "title": "Thomas Jefferson and John Adams die",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://history.com/this-day-in-history/thomas-jefferson-and-john-adams-die"
+    },
+    {
+      "title": "Deaths of John Adams and Thomas Jefferson on July 4th",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/headlinesandheroes/2022/07/deaths-of-john-adams-and-thomas-jefferson-on-july-4th/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 4 July 1826, Jefferson 83 died first at Monticello, Adams 90, died hours later (History five hours; LOC several hours), Adams last words about Jefferson surviving (History quote; LOC \"according to newspaper reports\"). LOC: 50th anniversary, shortly after noon, Quincy, reconciled by letters from 1812, neither knew, called a coincidence, many believed it was more. \"who had signed it\": NOT stated on opened pages (Jefferson wrote and Adams helped; both signed historically but pages do not say) -> REVISE hook/text to remove \"who had signed it\". Left out: Monroe 1831, Webster eulogy."
+},
+{
+  "id": "dyk-0089",
+  "topic": "mark-twain-halleys-comet",
+  "title": "The Writer Who Rode Halley’s Comet",
+  "cats": [
+    "coincidences",
+    "space",
+    "history"
+  ],
+  "len": "short",
+  "location": "Missouri and Connecticut, USA",
+  "date": "1835 and 1910",
+  "hook": "Mark Twain was born in a year when Halley’s Comet passed by, and he is credited with saying he would leave with it too.",
+  "text": "Mark Twain was born in a year when Halley’s Comet passed by, and he is credited with saying he would leave with it too.\n\nTwain, whose real name was Samuel Clemens, was born on 30 November 1835. The comet had reached its closest point to the Sun two weeks earlier. He is said to have remarked that he came in with the comet, and expected to go out with it.\n\nAnd that is more or less what happened. The comet’s next closest point to the Sun was on 20 April 1910, and Twain died the following day.\n\nOne detail often gets repeated wrongly, though. The comet was not at its closest to Earth on either date. It was at its brightest about a month after he died.",
+  "question": "Would you want to leave with a comet?",
+  "sources": [
+    {
+      "title": "Did Mark Twain Predict His Own Death with Halley’s Comet?",
+      "publisher": "Snopes",
+      "url": "https://www.snopes.com/fact-check/mark-twain-halleys-comet/"
+    },
+    {
+      "title": "Scientist of the Day: Mark Twain",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/mark-twain/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: birth 30 Nov 1835, died 21 April 1910 (both), tied to Halley passages 1835 and 1910 (both), he predicted/is credited (Snopes: attributed not verified; Linda Hall paraphrase). Snopes: perihelion 16 Nov 1835 (two weeks before), 20 April 1910 (day before death), closest approach to Earth not on those days, brightest around May 14-22 1910 (about a month after). Left out: exact quote wording. Text says \"more or less\" and \"is said to\". The phrase \"Mark Twain ... real name Samuel Clemens\" standard (Snopes)."
+},
+{
+  "id": "dyk-0090",
+  "topic": "ok-word-origin-1839",
+  "title": "OK Began as a Silly Joke",
+  "cats": [
+    "words",
+    "history",
+    "ridiculous"
+  ],
+  "len": "quick",
+  "location": "Boston, USA",
+  "date": "23 March 1839",
+  "hook": "The word OK began as a joke in a Boston newspaper in 1839.",
+  "text": "The word OK began as a joke in a Boston newspaper in 1839. At the time, there was a craze for deliberately misspelled abbreviations, and OK stood for \"oll korrect\", a silly spelling of \"all correct\". It only really took off the following year, when supporters of President Martin Van Buren, nicknamed Old Kinderhook, formed OK Clubs.",
+  "question": "What is your favourite everyday word?",
+  "sources": [
+    {
+      "title": "The Hilarious History of “OK”",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/wordplay/the-hilarious-history-of-ok-okay"
+    },
+    {
+      "title": "How One Man Discovered the Obscure Origins of the Word “OK”",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/how-one-man-discovered-the-obscure-origins-of-the-word-ok-180953258/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Boston Morning Post 1839 (both), oll korrect = all correct (both), abbreviation craze (both), Van Buren Old Kinderhook OK Clubs in 1840 (both). Smithsonian: 23 March 1839; Read research 1960s. MW: Old Kinderhook mistakenly thought to be origin. Hedging: \"took off\" claim -> MW \"popularized the word\" (REVIEW wording \"only really took off\"). Left out: Choctaw theories, Greco 1975, Read."
+},
+{
+  "id": "dyk-0091",
+  "topic": "pompeii-graffiti",
+  "title": "The Walls of Pompeii Were Full of Gossip",
+  "cats": [
+    "ancient",
+    "cultures",
+    "history",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Pompeii, Italy",
+  "date": "79 AD",
+  "hook": "Before Mount Vesuvius buried Pompeii in 79 AD, its walls were covered with insults, jokes and love notes, and thousands survive.",
+  "text": "Before Mount Vesuvius buried Pompeii in 79 AD, its walls were covered with insults, jokes and love notes, and thousands survive.\n\nArchaeologists have recorded more than 11,000 examples of graffiti in Pompeii alone. Many were scratched into plaster in tiny letters, and the word graffiti comes from an Italian word meaning scratched. They include greetings to friends, poetry, restaurant reviews, insults, election notices, and even grocery lists with prices.\n\nShopkeepers, soldiers and enslaved people all left their mark, and children sketched gladiators they had seen in the arena.\n\nBecause the writers were ordinary people, the graffiti tell us about everyday life in a way that grand monuments never could.",
+  "question": "What would your wall have said?",
+  "sources": [
+    {
+      "title": "Pompeii’s Graffiti Captures Every Joke, Boast and Argument of an Ancient Roman City",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/pompeiis-graffiti-captures-every-joke-boast-and-argument-of-an-ancient-roman-city-frozen-in-time-180987831/"
+    },
+    {
+      "title": "Episode 7: If these walls could talk",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/podcasts/overheard/article/episode-7-these-walls-could-talk-pompeii-graffiti"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Vesuvius 79 (Smithsonian 79 CE; NatGeo notes eruption date debated - only year used), thousands of graffiti (Smithsonian >11,000 in Pompeii), scratched small letters, graffiti = scratched (NatGeo), varied messages incl. love, insults, grocery lists with prices (NatGeo), election notices, restaurant reviews (Smithsonian), authors incl. shopkeepers, soldiers, enslaved people (Smithsonian), children drew gladiators (Smithsonian). Hook \"love notes\": Smithsonian lists love and rivalry. Left out: 90 percent erased, brothels, ads, dipinti, exact date of eruption."
+},
+{
+  "id": "dyk-0092",
+  "topic": "lizzie-magie-landlords-game",
+  "title": "The Woman Who Invented Monopoly to Protest Landlords",
+  "cats": [
+    "business",
+    "inventions",
+    "history"
+  ],
+  "len": "short",
+  "location": "USA",
+  "date": "1904",
+  "hook": "Monopoly was not invented by a man in the Great Depression, but by a woman in 1904 who wanted to show how unfair landlords could be.",
+  "text": "Monopoly was not invented by a man in the Great Depression, but by a woman in 1904 who wanted to show how unfair landlords could be.\n\nHer name was Lizzie Magie, and her game was called The Landlord's Game. It came with two sets of rules: one where you try to ruin everybody else, and another where everyone gains together. Homemade copies spread, and it was played by students and by Quakers, who added street names from Atlantic City.\n\nIn the 1930s, a man called Charles Darrow sold a version to Parker Brothers, and it was presented as his own idea. In 1935, the company paid Magie $500 for her patent, with no royalties.\n\nThe true story was largely forgotten for decades, until researchers in the 1970s began to uncover it.",
+  "question": "Which rules would you have played by?",
+  "sources": [
+    {
+      "title": "Lizzie Magie and the history of Monopoly",
+      "publisher": "British Library",
+      "url": "https://www.bl.uk/stories/blogs/posts/lizzie-magie-and-the-history-of-monopoly"
+    },
+    {
+      "title": "Monopoly Was Designed to Teach the 99% About Income Inequality",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/monopoly-was-designed-teach-99-about-income-inequality-180953630/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Magie, Landlord's Game patented 1904 (both), two rule sets (both), spread as homemade copies incl. Quaker version Atlantic City (both), Darrow sold version to Parker Brothers 1935 as his own (both), Magie sold patent for $500 in 1935 (both; BL: no royalties). BL: story forgotten until 1970s, Anspach. Darrow story disputed - both sources dispute it. Quakers \"added street names from Atlantic City\" (BL). Hook \"wanted to show how unfair landlords could be\": BL \"harms of landlord monopolies\". Left out: 1906 company, 1940 census, sales numbers."
+},
+{
+  "id": "dyk-0093",
+  "topic": "sandwich-earl-origin",
+  "title": "The Earl of Sandwich Probably Did Not Do That",
+  "cats": [
+    "food",
+    "words",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1762",
+  "hook": "You have probably heard that the sandwich was named after an earl who did not want to leave the gambling table, but nobody can prove it.",
+  "text": "You have probably heard that the sandwich was named after an earl who did not want to leave the gambling table, but nobody can prove it.\n\nThe food is usually linked to John Montagu, the 4th Earl of Sandwich. But the earliest known use of the word is in the journal of the historian Edward Gibbon in 1762, which mentions men eating \"a bit of cold meat, or a Sandwich\", and does not name the earl.\n\nThe gambling story comes from a French travel writer, Pierre-Jean Grosley, who did not mention Montagu by name, and who may even have made it up.\n\nSo as one language expert puts it, naming it after Montagu is very likely. But why, we just do not know.",
+  "question": "Would you rather believe the legend?",
+  "sources": [
+    {
+      "title": "Who Invented the Sandwich?",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/news/sandwich-inventor-john-montagu-earl-of-sandwich"
+    },
+    {
+      "title": "Sandwich",
+      "publisher": "Wordorigins.org",
+      "url": "https://www.wordorigins.org/big-list-entries/sandwich"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Earl John Montagu 4th Earl, earliest known use Gibbon 1762 \"a bit of cold meat, or a Sandwich\" (both; date within 1762 differs: History 24 Nov, wordorigins 27 July -> only \"1762\" used), Grosley account (both; History: may have made it up; wordorigins: does not name Montagu), \"We just don't know\" (wordorigins). \"Nobody can prove it\" fine. Wordorigins.org is a hobby site (Gerald Cohen? actually Barry Popik-style) - REVIEW as second source; consider swapping for OED/Etymonline. Left out: Rodger, Turkey claim, verb use."
+},
+{
+  "id": "dyk-0094",
+  "topic": "eddie-the-eagle-1988",
+  "title": "The Worst Ski Jumper Who Changed the Rules",
+  "cats": [
+    "sport",
+    "british",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Calgary, Canada",
+  "date": "February 1988",
+  "hook": "The worst ski jumper at the 1988 Winter Olympics became so famous that the Olympics changed its rules to stop anyone doing it again.",
+  "text": "The worst ski jumper at the 1988 Winter Olympics became so famous that the Olympics changed its rules to stop anyone doing it again.\n\nMichael Edwards, a plasterer from Cheltenham, had failed to qualify as an Alpine skier, so he switched to ski jumping, which Britain had no team for. He had almost no money, and was staying at a hospital in Finland when he found out he had made the Olympic team.\n\nAt Calgary, he arrived as Britain's first Olympic ski jumper. Fans greeted him at the airport with a banner reading \"Welcome to Calgary, Eddie The Eagle\", and the nickname stuck. He finished last, wearing thick glasses under his goggles, but he left as a worldwide hero.\n\nAfterwards, tougher entry rules were brought in, and they became known as the Eddie the Eagle Rule.",
+  "question": "Is taking part really the point?",
+  "sources": [
+    {
+      "title": "Olympic cinderellas: how a British plasterer became ski jumping legend Eddie the Eagle",
+      "publisher": "Olympics.com (IOC)",
+      "url": "https://olympics.com/en/news/olympic-cinderellas-how-a-british-plasterer-became-ski-jumping-legend-eddie-the-"
+    },
+    {
+      "title": "Eddie Edwards",
+      "publisher": "Olympedia",
+      "url": "https://www.olympedia.org/athletes/85413"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: plasterer from Cheltenham, Calgary 1988, first British Olympic ski jumper (Olympics.com), nickname from airport banner (Olympedia), Eddie the Eagle Rule afterwards (both; Olympedia: 1990). Olympics.com: failed Alpine qualification 1984, switched, no funding, hospital in Finland (called \"mental hospital\" there; softened to \"hospital\"), thick glasses under goggles (pink goggles). Finished last: Olympics.com says last in events; Olympedia table 58th and 55th - unresolved -> text says \"finished last\"; REVIEW (Olympedia caveat: unclear field sizes). Left out: records, film, 1992."
+},
+{
+  "id": "dyk-0095",
+  "topic": "marie-tharp-ocean-floor",
+  "title": "The Woman Who Mapped the Ocean Floor From Dry Land",
+  "cats": [
+    "science",
+    "history",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Lamont Observatory, New York, USA",
+  "date": "1952 to 1977",
+  "hook": "Marie Tharp helped draw the first maps of the ocean floor without being allowed on the research ships that collected the data.",
+  "text": "Marie Tharp helped draw the first maps of the ocean floor without being allowed on the research ships that collected the data.\n\nIn the 1950s, women were not welcomed on research vessels. So her colleague Bruce Heezen went to sea and gathered the depth readings, while Tharp stayed in the office at Columbia University, and plotted them by hand.\n\nShe noticed a V-shaped valley running down the middle of the Mid-Atlantic Ridge. She thought it was a rift valley, which would support the idea of continental drift. Heezen first dismissed it as \"girl talk\". But in 1959, the explorer Jacques Cousteau towed a camera across the Atlantic, and it showed cliffs on each side of the valley.\n\nTogether, Tharp and Heezen went on to produce a map of the whole ocean floor in 1977.",
+  "question": "What is hiding in the deep that we have not mapped yet?",
+  "sources": [
+    {
+      "title": "Saluting Marie Tharp, the trailblazing scientist whose maps shook the world",
+      "publisher": "Columbia Magazine",
+      "url": "https://magazine.columbia.edu/article/saluting-marie-tharp-trailblazing-scientist-whose-maps-shook-world"
+    },
+    {
+      "title": "Marie Tharp",
+      "publisher": "NOAA National Centers for Environmental Information",
+      "url": "https://ncei.noaa.gov/news/marie-tharp"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: women not allowed/welcomed on research vessels, Heezen at sea and Tharp drew maps (both), V-shaped notch/rift valley (both), Heezen \"girl talk\" (both), first map of North Atlantic published (both), 1977 whole ocean-floor map (both). Columbia: 1948 Lamont, Cousteau 1959 camera showed cliffs, did not board ship until 1968. NOAA: died 2006 aged 86. Text says \"first map of the ocean floor\" but sources say first map of the North Atlantic floor (1959) and full-ocean-floor map 1977 -> hook says \"the first map of the ocean floor\" -> REVISE to \"the first detailed maps of the ocean floor\". Left out: dates of ships ban end, Ewing, Navy ship renaming."
+},
+{
+  "id": "dyk-0096",
+  "topic": "tardigrades-in-space-2007",
+  "title": "The Tiny Animals That Survived Open Space",
+  "cats": [
+    "animals",
+    "space",
+    "science",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Low Earth orbit",
+  "date": "September 2007",
+  "hook": "In 2007, scientists sent about 3,000 microscopic animals called water bears into orbit, and many came back alive.",
+  "text": "In 2007, scientists sent about 3,000 microscopic animals called water bears into orbit, and many came back alive.\n\nWater bears, or tardigrades, are tiny creatures, about a millimetre long at most. They live in damp moss and lichen, and when it dries out, they can shut down and wait for water to return. For 12 days they flew on a European Space Agency capsule called Foton-M3, and some were exposed to the vacuum of open space and cosmic radiation.\n\nMost of them survived the vacuum, and were about as likely to be alive as those left on the ground. Strong sunlight was more of a problem, and many died from its ultraviolet rays. But some survivors even laid eggs that hatched.",
+  "question": "Would you have bet on a water bear?",
+  "sources": [
+    {
+      "title": "Tiny animals survive exposure to space",
+      "publisher": "European Space Agency",
+      "url": "https://www.esa.int/Science%5FExploration/Human%5Fand%5FRobotic%5FExploration/Research/Tiny%5Fanimals%5Fsurvive%5Fexposure%5Fto%5Fspace"
+    },
+    {
+      "title": "Tardigrades become first animals to survive vacuum of space",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/tardigrades-become-first-animals-to-survive-vacuum-of-space"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: September 2007, Foton-M3, tardigrades survived (both). ESA: about 3,000, 12 days, largest species just over 1 mm, survive drying up to 10 years. NatGeo: ten days in orbit (conflict 10 vs 12 days; ESA capsule 12 days, NatGeo/CORDIS exposure 10 days -> text says \"flew for 12 days\" ESA and exposure not timed), most survived vacuum about as well as ground controls, UV the main problem, survivors laid viable eggs. Text \"no more than about a millimetre\" (ESA: largest just over 1 mm; NatGeo none) -> REVISE to \"about a millimetre long at most\". Left out: percentages, DNA repair, ISS Expose."
+},
+{
+  "id": "dyk-0097",
+  "topic": "bayeux-tapestry-embroidery",
+  "title": "The Bayeux Tapestry Is Not a Tapestry",
+  "cats": [
+    "british",
+    "history",
+    "words",
+    "ancient"
+  ],
+  "len": "short",
+  "location": "Bayeux, France",
+  "date": "about 1070",
+  "hook": "The Bayeux Tapestry, the most famous picture of 1066, is not a tapestry at all.",
+  "text": "The Bayeux Tapestry, the most famous picture of 1066, is not a tapestry at all.\n\nA true tapestry is woven on a loom. This one is an embroidery, with wool thread stitched onto linen cloth. It is about 70 metres long, and tells the story of how William of Normandy and Harold fought over the English throne, ending with the Battle of Hastings. It has 58 scenes, each with a short Latin caption.\n\nIt was probably ordered in the 1070s by Bishop Odo of Bayeux, William's half-brother. One account says it also has the first known picture of Halley's Comet, shown near Harold's coronation.",
+  "question": "What would your story look like in stitches?",
+  "sources": [
+    {
+      "title": "Bayeux Tapestry: a 1,000-year-old embroidery",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/archaeology/bayeux-tapestry-a-1-000-year-old-embroidery-depicting-william-the-conquerors-victory-and-king-harolds-grisly-death"
+    },
+    {
+      "title": "An embroidered scene",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/history-magazine/article/anglo-saxon-england-defeat-unfolds-across-bayeux-tapestry"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: embroidery of wool on linen (both), about 230 feet / 70 m long (both), Odo likely commissioned about 1070 (NatGeo ~1070; Live Science 1070s) - text \"probably ordered in the 1070s\" fine, William half-brother (NatGeo). 58 scenes with Latin captions (Live Science). First known depiction of Halley's Comet at Harold coronation (Live Science only; single source -> REVIEW or hedge \"is described as\"). \"A true tapestry is woven on a loom\" is a definition (not in sources opened, standard) REVIEW. Left out: Matilda legend, missing panel, location move."
+},
+{
+  "id": "dyk-0098",
+  "topic": "nobel-premature-obituary",
+  "title": "Did a Wrong Obituary Create the Nobel Prizes?",
+  "cats": [
+    "business",
+    "history",
+    "legends",
+    "deaths"
+  ],
+  "len": "short",
+  "location": "France",
+  "date": "1888",
+  "hook": "There is a famous story that the Nobel Prizes exist because a newspaper published Alfred Nobel's obituary by mistake, but historians are not sure it is true.",
+  "text": "There is a famous story that the Nobel Prizes exist because a newspaper published Alfred Nobel's obituary by mistake, but historians are not sure it is true.\n\nThe story goes like this. In 1888, Alfred's brother Ludvig died in France, and a French newspaper confused the two of them. It supposedly ran an obituary of Alfred, calling him a \"merchant of death\".\n\nNobel signed the will that created the prizes in 1895, and he never publicly explained why. But no copy of the obituary has ever been found, and some historians call the whole tale a myth.\n\nOthers think it may have been one of several reasons, along with his friendship with a peace campaigner.",
+  "question": "Would you want to read your own obituary?",
+  "sources": [
+    {
+      "title": "Did a Premature Obituary Inspire the Nobel Prize?",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/news/did-a-premature-obituary-inspire-the-nobel-prize"
+    },
+    {
+      "title": "Blame sloppy journalism for the Nobel Prizes",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/blame-sloppy-journalism-for-the-nobel-prizes-1172688/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 1888 Ludvig died, French newspaper confusion, \"merchant of death\", (both), no original found (History) / every telling relies on same two quotes (Smithsonian), may be myth or one of several factors (both; Smithsonian: Foundation says unhappy but probably not only factor). History: will signed 27 November 1895 in Paris; Nobel never publicly explained motives; Bertha von Suttner friendship. Text \"dynamite inventor\" (not stated on opened pages; known) REVIEW. Left out: newspaper name, Foundation quote, economics 1968."
+},
+{
+  "id": "dyk-0099",
+  "topic": "kwolek-kevlar-1965",
+  "title": "The Cloudy Liquid Nobody Wanted to Spin",
+  "cats": [
+    "inventions",
+    "science",
+    "history"
+  ],
+  "len": "short",
+  "location": "DuPont laboratory, USA",
+  "date": "1965",
+  "hook": "In 1965, a chemist noticed a thin, cloudy liquid that most scientists would have thrown away, and it became Kevlar.",
+  "text": "In 1965, a chemist noticed a thin, cloudy liquid that most scientists would have thrown away, and it became Kevlar.\n\nStephanie Kwolek worked at the chemical company DuPont, which was looking for a new generation of light, strong fibres. Her mixture was runny and cloudy, rather than thick and clear, and that is the sort of result researchers would normally reject.\n\nBut she went with her instinct, and insisted on spinning it into fibre. It turned out stiffer and stronger than anything made before, and it spun beautifully.\n\nIt was later sold as Kevlar, which is about five times stronger than steel by weight, and is used in bulletproof vests, tyres, helmets and ropes.",
+  "question": "What would you have done with a strange cloudy liquid?",
+  "sources": [
+    {
+      "title": "Stephanie L. Kwolek",
+      "publisher": "Science History Institute",
+      "url": "https://sciencehistory.org/education/scientific-biographies/stephanie-l-kwolek/"
+    },
+    {
+      "title": "Stephanie Kwolek",
+      "publisher": "Lemelson-MIT Program",
+      "url": "https://lemelson.mit.edu/resources/stephanie-kwolek"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Kwolek at DuPont, thin/cloudy liquid, strong new fibre, five times stronger than steel (SHI; Lemelson: by weight), Kevlar uses (vests both; tyres/helmets/ropes across both). SHI: 1965, new generation of lightweight fibres, spun beautifully, liquidity worried team. Lemelson: fluid and cloudy rather than viscous and clear, most researchers would reject, acting on instinct insisted on spinning, much stiffer and stronger than any before, marketed 1971. Left out: technician, car tyre goal (not on page), liquid crystal details."
+},
+{
+  "id": "dyk-0100",
+  "topic": "lego-name-and-fires",
+  "title": "How a Carpenter’s Bad Luck Became Lego",
+  "cats": [
+    "business",
+    "words",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Billund, Denmark",
+  "date": "1932 to 1949",
+  "hook": "Lego started with a carpenter who had survived a string of workshop fires and a wave of bad luck.",
+  "text": "Lego started with a carpenter who had survived a string of workshop fires and a wave of bad luck.\n\nOle Kirk Christiansen ran a woodworking shop in Billund, in Denmark. A fire destroyed it in 1924, and the world economy collapsed a few years later. His wife died in 1932, and money was tight, so he turned to making cheap wooden toys instead of furniture. A wooden duck, with a beak that opened and closed when it was pulled, became a bestseller.\n\nHe invented the name himself, by squashing together two Danish words: leg godt, meaning play well. Company lore says that he held a contest among his workers to name the business, and then the winning idea was his own.\n\nAnother fire destroyed the factory in 1942, and after the war, he started making plastic bricks.",
+  "question": "What would you have named your company?",
+  "sources": [
+    {
+      "title": "A 90 year history of the LEGO name",
+      "publisher": "The LEGO Group",
+      "url": "https://www.lego.com/en-ae/aboutus/news/2026/february/90-year-history-of-the-lego-name"
+    },
+    {
+      "title": "The disastrous backstory behind the invention of Lego bricks",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/articles/the-disastrous-backstory-behind-the-invention-of-lego-bricks"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Ole Kirk, Billund Denmark, leg godt = play well (both), wooden toys started 1932 in Depression (both), wooden duck bestseller (History). Lego.com: contest as company lore, winning idea his own, bottle of homemade wine prize (not used). History: 1924 fire destroyed shop (sons, wood chips), 1929 crash, wife died 1932, laid off staff, 1942 fire during occupation, plastic after WWII, plastic bricks 1949. Hedge: \"Company lore\" for the contest. \"Two workshop fires\" - there were three fires per History (1924, 1942, later ~1960); opening line says survived two fires -> REVISE hook to \"a series of workshop fires\". Left out: Kiddicraft, 1955 interlocking."
 }
 ]);
