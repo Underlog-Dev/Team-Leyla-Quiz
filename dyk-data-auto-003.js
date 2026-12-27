@@ -453,5 +453,160 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "Both agree: cast knew of the puppet/creature but not the blood and gore; reaction is said to be genuine. Hurt knew in advance (Mental Floss: Scott hid details from all except Hurt). Left out: Veronica Cartwright blood-spray detail and Yaphet Kotto anecdote (single-sourced), blood ingredients, studio location."
+},
+{
+  "id": "dyk-0538",
+  "topic": "why-spanish-flu-spanish",
+  "title": "The Flu That Wasn't Really Spanish",
+  "cats": [
+    "butterfly",
+    "words"
+  ],
+  "len": "short",
+  "location": "Spain and Europe",
+  "date": "1918",
+  "hook": "The 1918 pandemic got the name Spanish flu not because it started in Spain, but because Spain was one of the few countries free to talk about it.",
+  "text": "The 1918 pandemic got the name Spanish flu not because it started in Spain, but because Spain was one of the few countries free to talk about it.\n\nSpain stayed neutral in the First World War, so its newspapers could report on the outbreak openly. In countries fighting the war, censors held back flu news to protect morale. Madrid papers were covering the illness by May 1918, and readers elsewhere assumed that was where it had begun. When Spain's King Alfonso XIII fell ill, that only added to the idea.\n\nMost experts now say Spain was probably not the source at all, and the true origin is still debated.",
+  "question": "What other names have you heard for something that was actually named after the wrong place?",
+  "sources": [
+    {
+      "title": "The flu that wasn't Spanish",
+      "publisher": "UK Government History blog (history.blog.gov.uk)",
+      "url": "https://history.blog.gov.uk/2018/09/13/the-flu-that-wasnt-spanish/"
+    },
+    {
+      "title": "Why Was It Called the Spanish Flu?",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/why-was-it-called-the-spanish-flu"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both agree: Spain neutral, press uncensored, Madrid coverage in May 1918, King ill, origin not Spain and unsettled. Left out: death tolls (sources differ), first-known-case claim (History.com only), King Alfonso named from History.com only (gov blog says \"Spanish King\")."
+},
+{
+  "id": "dyk-0539",
+  "topic": "coca-cola-atlanta-prohibition-pemberton",
+  "title": "The Fizzy Drink Born of a Booze Ban",
+  "cats": [
+    "butterfly",
+    "business"
+  ],
+  "len": "short",
+  "location": "Atlanta, Georgia, USA",
+  "date": "1880s",
+  "hook": "Coca-Cola owes its existence partly to a ban on alcohol in Atlanta.",
+  "text": "Coca-Cola owes its existence partly to a ban on alcohol in Atlanta.\n\nPharmacist John Pemberton had been selling French Wine Coca, a coca-and-wine tonic inspired by the French drink Vin Mariani. When Atlanta brought in prohibition in the 1880s, wine was no longer an option. So he left it out and made a sweet, non-alcoholic syrup instead.\n\nWhen the ban was lifted, Pemberton went back to making his wine version. Sadly, he died in August 1888, not long after the business was set up as a company, and he never saw what his syrup would become.",
+  "question": "Would you have guessed a fizzy drink started as a temperance tonic?",
+  "sources": [
+    {
+      "title": "John Pemberton",
+      "publisher": "MIT Lemelson Center",
+      "url": "https://lemelson.mit.edu/resources/john-pemberton"
+    },
+    {
+      "title": "John Stith Pemberton (1831-1888)",
+      "publisher": "New Georgia Encyclopedia",
+      "url": "https://www.georgiaencyclopedia.org/articles/business-economy/john-stith-pemberton-1831-1888/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both agree: French Wine Coca based on Vin Mariani; Atlanta prohibition led to wine-free syrup; he went back to wine after repeal in 1887; died 16 Aug 1888. Left out: exact ban year (1885 vs 1886 conflict), sale price, formula contents, who named it (sources conflict: Robinson vs Pemberton)."
+},
+{
+  "id": "dyk-0540",
+  "topic": "radium-girls-lip-pointing",
+  "title": "The Women Who Painted Watches That Glowed",
+  "cats": [
+    "butterfly",
+    "science"
+  ],
+  "len": "short",
+  "location": "New Jersey, USA",
+  "date": "1910s-1928",
+  "hook": "Thousands of young women once painted glowing watch dials with radium paint, and they were told it was safe to point the brushes with their lips.",
+  "text": "Thousands of young women once painted glowing watch dials with radium paint, and they were told it was safe to point the brushes with their lips.\n\nFrom the 1910s into the 1920s, workers at factories including one in Orange, New Jersey, painted numerals on watch and clock dials. Shaping the brush tip between their lips meant swallowing tiny amounts of radium every time. Years later, many fell ill, with painful teeth and jaws, anaemia and brittle bones, and a number of them died.\n\nFive women took the company to court, and the case was settled in 1928. The case is remembered as an important moment in the fight for safer workplaces.",
+  "question": "Why do you think it took so long for the danger to be taken seriously?",
+  "sources": [
+    {
+      "title": "New Jersey's Radium Girls and the NIST-trained scientist who came to their aid",
+      "publisher": "NIST",
+      "url": "https://nist.gov/blogs/taking-measure/new-jerseys-radium-girls-and-nist-trained-scientist-who-came-their-aid"
+    },
+    {
+      "title": "The Radium Girls",
+      "publisher": "Science Museum Group",
+      "url": "https://blog.sciencemuseumgroup.org.uk/the-radium-girls/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both agree: lip-pointing, radium paint, Orange NJ plant, illness incl. jaw/bone problems, five women sued, settlement June 1928. Left out: when the suit began (1925 vs 1927), settlement sums (differ), death totals (SMG only), the lip-pointing ban and safety legislation (SMG only)."
+},
+{
+  "id": "dyk-0541",
+  "topic": "vesna-vulovic-fall-1972",
+  "title": "The Flight Attendant Who Fell Six Miles and Lived",
+  "cats": [
+    "survival",
+    "history"
+  ],
+  "len": "short",
+  "location": "Over Czechoslovakia",
+  "date": "26 January 1972",
+  "hook": "In January 1972, a flight attendant fell from about 33,000 feet without a parachute, and she survived.",
+  "text": "In January 1972, a flight attendant fell from about 33,000 feet without a parachute, and she survived.\n\nVesna Vulović was working on a Yugoslav airliner, a DC-9, when it broke apart in mid-air over Czechoslovakia. A bomb in the baggage hold was blamed, though nobody was ever arrested. Everyone else on board died.\n\nVesna was trapped in a section of the tail. Accounts say it tumbled through pine trees and landed on a steep, snowy, wooded slope, and the snow helped to cushion the impact. A local man found her and raised the alarm.\n\nShe suffered terrible injuries, including a fractured skull and broken legs, ribs and pelvis, and was paralysed for a while. But she recovered and walked again. In 1985, Guinness World Records listed her for the highest fall survived without a parachute.",
+  "question": "Would you ever have the nerve to board a plane again after something like that?",
+  "sources": [
+    {
+      "title": "How Vesna Vulović survived the highest fall ever with no parachute",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/news/2022/4/how-vesna-vulovic-survived-the-highest-fall-ever-with-no-parachute-697786.html"
+    },
+    {
+      "title": "Vesna Vulovic, stewardess who survived jet crash in 1972, dies in Belgrade",
+      "publisher": "CBS News / AP",
+      "url": "https://www.cbsnews.com/amp/news/vesna-vulovic-stewardess-who-miraculously-survived-jet-crash-in-1972-dies"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both agree: 26 Jan 1972, DC-9 broke up over Czechoslovakia, bomb suspected and no arrests, she fell about 33,000 ft in the tail section onto a wooded snowy slope, found by a local man, fractured skull/legs/ribs/pelvis, temporary paralysis, Guinness 1985. Left out: coma length (several days vs 10 days), the exact 33,333 ft figure, the shoot-down theory, and who she replaced (Guinness only)."
+},
+{
+  "id": "dyk-0542",
+  "topic": "bar-tailed-godwit-pacific-flight",
+  "title": "The Bird That Flies Across the Pacific Without Stopping",
+  "cats": [
+    "animals",
+    "science"
+  ],
+  "len": "short",
+  "location": "Alaska to New Zealand",
+  "date": "Studied from 2005 onwards",
+  "hook": "Every autumn, a wading bird called the bar-tailed godwit sets off from Alaska and flies to New Zealand without landing once.",
+  "text": "Every autumn, a wading bird called the bar-tailed godwit sets off from Alaska and flies to New Zealand without landing once.\n\nThe distance is roughly 11,000 kilometres, and the birds cannot stop to rest or feed on the sea. Scientists once assumed they hopped down the Asian coast. Then researchers noticed that hardly any marked birds were being spotted there, and the evidence pointed to a direct flight across the central Pacific.\n\nIn 2007, satellite transmitters confirmed it. A female godwit known as E7 was tracked flying about 11,500 kilometres in one go, which National Geographic described at the time as the longest non-stop flight ever measured.\n\nThe bird is a wader with long legs and a long beak, built for mudflats, not marathons.",
+  "question": "Could you go nine days without a snack, let alone a break?",
+  "sources": [
+    {
+      "title": "Alaska Bird Makes Longest Nonstop Flight Ever Measured",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/animals/article/alaska-bird-longest-mirgation"
+    },
+    {
+      "title": "Crossing the ultimate ecological barrier: evidence for an 11,000 km-long nonstop flight from Alaska to New Zealand",
+      "publisher": "USGS (Gill et al., The Condor)",
+      "url": "https://www.usgs.gov/publications/crossing-ultimate-ecological-barrier-evidence-11000-km-long-non-stop-flight-alaska-new"
+    },
+    {
+      "title": "Bar-tailed godwit migration",
+      "publisher": "Te Ara, Encyclopedia of New Zealand",
+      "url": "https://teara.govt.nz/node/10146"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "All agree: about 11,000 km, direct non-stop, Alaska to New Zealand, not along the Asian coast. USGS gives the evidence (few marked birds on the Asian mainland); NatGeo and Te Ara say non-stop/no feeding. NatGeo only: 2007 satellite tracking, E7, 11,500 km, nine days, so the nine-day figure appears only in the closing question, not as a stated fact in the text. Left out: weight, fuel."
 }
 ]);
