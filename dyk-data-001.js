@@ -4222,5 +4222,780 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "Lemelson: hiking with dog, burrs on clothing and fur, microscope, tiny hooks, two-sided fastener, weaver in France, nylon better than cotton, name velour+crochet. WIPO: 1941 Jura walk, hundreds of tiny hooks, two strips hooks/loops, nearly eight years R&D with French weaver, cotton then nylon, name velours+crochet. CONFLICT/omitted: year of idea (WIPO 1941; Lemelson gives 1955 for design/patent; WIPO patents 1951/54/55) -> no years in text; walk vs hunting trip -> \"out walking\". REVIEW: \"worked for years\" (WIPO ~8 yrs)."
+},
+{
+  "id": "dyk-0151",
+  "topic": "hope-diamond-posted-1958",
+  "title": "The Hope Diamond Came by Post",
+  "cats": [
+    "everyday",
+    "legends",
+    "history"
+  ],
+  "len": "short",
+  "location": "New York to Washington, D.C., USA",
+  "date": "November 1958",
+  "hook": "The famous Hope Diamond, said to be cursed, was delivered to a museum by the postman.",
+  "text": "The famous Hope Diamond, said to be cursed, was delivered to a museum by the postman.\n\nIn November 1958, the New York jeweller Harry Winston gave the 45.52-carat diamond to the Smithsonian. Instead of an armoured van, he sent it by registered post. The postage was $2.44, with extra to insure it for a million dollars.\n\nIn Washington, letter carrier James Todd collected the parcel and took it to the museum.\n\nMrs Winston told reporters her family had owned the gem without ill effects. Todd later suffered a run of bad luck, but he told a reporter he did not believe in the curse.",
+  "question": "Would you trust the post with it?",
+  "sources": [
+    {
+      "title": "Delivering the Hope Diamond",
+      "publisher": "Smithsonian National Postal Museum",
+      "url": "https://postalmuseum.si.edu/delivering-the-hope-diamond"
+    },
+    {
+      "title": "Hope Diamond Delivered by Mail",
+      "publisher": "United States Postal Service",
+      "url": "https://about.usps.com/who/profile/history/pdf/hope-diamond.pdf"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Postal Museum: mailed 8 Nov 1958 by Winston employee, total $145.29 (postage $2.44 + $1m insurance), carrier James G. Todd took to Smithsonian, Mrs Winston dismissed curse, Todd had misfortunes within a year, said he did not believe it. USPS: 45.52 carats, registered first-class mail 8 Nov 1958, postage $2.44, insurance $142.85, Todd picked up 10 Nov. CONFLICT/omitted: exact insurance fee not given in text beyond \"extra\". REVIEW: \"Todd later suffered bad luck\" kept vague; \"armoured van\" is contrast framing (Winston chose mail as safest way per USPS)."
+},
+{
+  "id": "dyk-0152",
+  "topic": "mary-rose-1545-raised-1982",
+  "title": "Henry VIII's Ship Rose From the Mud",
+  "cats": [
+    "british",
+    "history",
+    "war"
+  ],
+  "len": "short",
+  "location": "The Solent, Portsmouth, England",
+  "date": "1545 and 1982",
+  "hook": "Henry VIII's warship the Mary Rose sank in front of him in 1545, and was lifted from the seabed more than 400 years later.",
+  "text": "Henry VIII's warship the Mary Rose sank in front of him in 1545, and was lifted from the seabed more than 400 years later.\n\nShe was built at Portsmouth and served for 34 years. On 19 July 1545, she sank in the Solent, between Portsmouth and the Isle of Wight, while the king watched. The cause has never been firmly settled, but many historians think she capsized after a sharp turn let water pour in through her open gunports.\n\nDivers found the wreck in 1971, and she was raised on 11 October 1982. Thousands of Tudor objects, preserved in the Solent mud, are now displayed in a museum in Portsmouth.",
+  "question": "What Tudor object would you most like to see?",
+  "sources": [
+    {
+      "title": "Mary Rose",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/maritime-history/mary-rose"
+    },
+    {
+      "title": "Mary Rose 40",
+      "publisher": "Mary Rose Trust",
+      "url": "https://maryrose.org/40/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RMG: built Portsmouth for Henry VIII, sank 19 July 1545 Solent while Henry watched, cause not firmly established (sharp turn, water via gunports), found 1971, artefacts up to 19,000 in Portsmouth museum run by Trust; page metadata says raised 1981 but body says 1982. Mary Rose Trust: 1511-1545 served 34 years, built Portsmouth Dockyard, found 1 May 1971 (Alexander McKee), raised 11 October 1982. CONFLICT/omitted: crew numbers (400/500/700), raise year 1981 vs 1982 (Trust says 1982), \"many historians think\" is hedge for capsize explanation (RMG only). REVIEW: second source for capsizing explanation not on Trust page."
+},
+{
+  "id": "dyk-0153",
+  "topic": "stonehenge-bluestones-wales",
+  "title": "The Stones That Walked to Stonehenge",
+  "cats": [
+    "ancient",
+    "british",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Wiltshire, England and Pembrokeshire, Wales",
+  "date": "around 2500 BC",
+  "hook": "Some of the stones at Stonehenge were brought from Wales, more than a hundred miles away.",
+  "text": "Some of the stones at Stonehenge were brought from Wales, more than a hundred miles away.\n\nThe smaller stones, called bluestones, were traced to two ancient quarries in the Preseli hills in Pembrokeshire. They weigh one or two tons each. Researchers found stone tools, ramps and platforms there, and a sunken track that was probably the way out.\n\nThe giant sarsen stones, some weighing up to thirty tons, travelled a much shorter way. Scientists say that fifty of the fifty-two came from West Woods in Wiltshire, about fifteen miles away.\n\nHow the stones were actually moved is still a matter of speculation.",
+  "question": "How would you have moved a stone that big?",
+  "sources": [
+    {
+      "title": "Specific Stonehenge quarries identified by new research",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/adventure/article/151207-stonehenge-bluestone-discovery-archaeology"
+    },
+    {
+      "title": "Researchers Solve a Question About Stonehenge Megaliths' Origin",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2020/07/29/896913640/researchers-solve-a-question-about-stonehenge-megaliths-origin"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo: two Preseli quarries, bluestones 1-2 tons, tools, ramps, platforms, loading bay, sunken road likely exit, transport inferred not proven; distance ~180 miles (conflict with 140/nearly 200 in same article). NPR: 50 of 52 sarsens from West Woods ~15 miles, bluestones traced to Wales nearly 125 miles, up to 30 tons, transport \"subject of speculation\". CONFLICT: Wales distance 125 (NPR) vs 180 (NatGeo) -> \"more than a hundred miles\"."
+},
+{
+  "id": "dyk-0154",
+  "topic": "royal-oak-charles-ii-1651",
+  "title": "The King in the Tree",
+  "cats": [
+    "rulers",
+    "british",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Boscobel, Shropshire, England",
+  "date": "6 September 1651",
+  "hook": "In 1651, the future King Charles II spent a whole day hiding in an oak tree while enemy soldiers searched the woods below.",
+  "text": "In 1651, the future King Charles II spent a whole day hiding in an oak tree while enemy soldiers searched the woods below.\n\nHe had been beaten at the Battle of Worcester on 3 September, and was on the run. On 6 September, he reached Boscobel House, in Shropshire. He and a soldier called William Careless climbed into an oak that had been pollarded, which means its branches had been cut back, so they grew thick and bushy.\n\nFrom the tree, they watched Parliamentarian soldiers hunting through the wood. The soldiers did not find them.\n\nCharles got safely away and was later restored to the throne. The story is said to have inspired pubs named the Royal Oak, and Oak Apple Day.",
+  "question": "Could you stay still in a tree all day?",
+  "sources": [
+    {
+      "title": "History of Boscobel House and the Royal Oak",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/boscobel-house-and-the-royal-oak/history/"
+    },
+    {
+      "title": "Charles II Hides in the Boscobel Oak",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/charles-ii-hides-boscobel-oak"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "English Heritage: Worcester 3 Sept 1651, reached Boscobel ~dawn 6 Sept, Charles and Major William Careless hid in pollarded oak all day, saw soldiers searching, restored 29 May 1660, Oak Apple Day. History Today: 6 Sept 1651, Charles and Colonel Carlis in oak, soldiers did not find them, Worcester 3 Sept, Royal Oak pubs and oak-apple day inspired. CONFLICT/omitted: Careless rank (Major vs Colonel) -> \"a soldier\"; pub counts; Pepys account later. REVIEW: \"the story is said to have inspired pubs\" HT only."
+},
+{
+  "id": "dyk-0155",
+  "topic": "browning-barrett-secret-courtship-1846",
+  "title": "The Poets Who Wed in Secret",
+  "cats": [
+    "love",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "12 September 1846",
+  "hook": "Two of Britain's best-known poets, Elizabeth Barrett and Robert Browning, married in secret in 1846, and she went home afterwards as if nothing had happened.",
+  "text": "Two of Britain's best-known poets, Elizabeth Barrett and Robert Browning, married in secret in 1846, and she went home afterwards as if nothing had happened.\n\nTheir romance began with letters, after Browning wrote to her about her poems. Over twenty months, they exchanged 574 of them. Her strict father disliked Browning, so most of the courtship was hidden.\n\nOn 12 September 1846, while her family was away, she slipped out and married him at St Marylebone Parish Church. She then returned home for a week, still keeping the secret, before the two left for Italy. Her father never spoke to her again.\n\nHer Sonnets from the Portuguese, written in secret before the wedding, were published in 1850.",
+  "question": "Would you have kept a secret like that?",
+  "sources": [
+    {
+      "title": "Elizabeth Barrett Browning",
+      "publisher": "Poets.org (Academy of American Poets)",
+      "url": "https://poets.org/node/45663"
+    },
+    {
+      "title": "Elizabeth Barrett and Robert Browning elope",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/September-12/elizabeth-barrett-and-robert-browning-elope"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Poets.org: 574 letters over twenty months, began after her 1844 Poems, eloped 1846 to Florence, father opposed and never spoke to her again, Sonnets from the Portuguese 1850 written in secret before marriage. History: father viewed Browning as fortune hunter, secret courtship, 12 Sept 1846 St Marylebone while family away, home a week, then Italy, never saw father again, Sonnets 1850. CONFLICT/omitted: \"best-known\" is framing (both treat as well known). Omitted: Flush the dog, son 1849. REVIEW: \"Britain's best-known poets\" soft claim - consider \"two famous poets\" at final check."
+},
+{
+  "id": "dyk-0156",
+  "topic": "lully-conducting-staff-death-1687",
+  "title": "The Composer Who Conducted Himself to Death",
+  "cats": [
+    "deaths",
+    "music",
+    "history"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "1687",
+  "hook": "The French composer Jean-Baptiste Lully died in 1687 after hitting his own foot with his conducting stick.",
+  "text": "The French composer Jean-Baptiste Lully died in 1687 after hitting his own foot with his conducting stick.\n\nLully kept the singers in time by beating a long cane on the floor. While rehearsing a Te Deum, a grand hymn of thanks written to celebrate the king's recovery from illness, he struck his foot by mistake.\n\nThe wound became infected, and gangrene set in. Lully died on 22 March 1687, aged fifty-four.\n\nHe worked for Louis XIV, the Sun King, so his music was played at the glittering court of Versailles.",
+  "question": "Is that the strangest way to go?",
+  "sources": [
+    {
+      "title": "Jean-Baptiste Lully",
+      "publisher": "Palace of Versailles",
+      "url": "https://en.chateauversailles.fr/discover/history/great-characters/lully"
+    },
+    {
+      "title": "Death of the Florentine",
+      "publisher": "Opéra national de Paris",
+      "url": "https://www.operadeparis.fr/en/magazine/350-years/case/death-of-the-florentine"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Versailles: 1632-1687, rehearsing Te Deum for king return to health, injured foot with cane, infection, died 22 March 1687. Paris Opera: died 1687 aged 54, rehearsing Te Deum at Feuillants, beat time with cane, struck foot, inflamed, gangrene days later. CONFLICT/omitted: performance vs rehearsal -> text says rehearsing; amputation refusal omitted (not on opened pages); date of injury omitted. REVIEW: \"no batons in those days\" Opera page says conducting not yet a profession (unsupported) - softened to \"no batons\"; check; Louis XIV \"Sun King\" and Versailles courtly music (Versailles page: \"The Sun King's musician\")."
+},
+{
+  "id": "dyk-0157",
+  "topic": "nix-v-hedden-tomato-1893",
+  "title": "The Day the Supreme Court Ruled on Tomatoes",
+  "cats": [
+    "food",
+    "history",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Washington, D.C., USA",
+  "date": "10 May 1893",
+  "hook": "In 1893, the US Supreme Court had to decide whether a tomato is a fruit or a vegetable.",
+  "text": "In 1893, the US Supreme Court had to decide whether a tomato is a fruit or a vegetable.\n\nIt came down to tax. A law from 1883 put a tariff on imported vegetables, but not on fruit. The Nix family imported tomatoes from the Caribbean and argued they were fruit. The customs collector at the port of New York, Edward Hedden, charged them the tax anyway.\n\nThe court ruled unanimously for Hedden. The judges accepted that, botanically, a tomato is the fruit of a vine. But in everyday language, they said, people treat tomatoes as vegetables.\n\nThe ruling only applied to the tariff. It did not change the science.",
+  "question": "Fruit or vegetable, in your kitchen?",
+  "sources": [
+    {
+      "title": "Tomatoes Have Legally Been Vegetables Since 1893",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/even-supreme-court-maintains-tomato-vegetable-180963133/"
+    },
+    {
+      "title": "The Supreme Court and the Great Tomato Controversy",
+      "publisher": "Chicago-Kent College of Law",
+      "url": "https://blogs.kentlaw.iit.edu/iscotus/supreme-court-great-tomato-debate"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: decided 10 May 1893, Tariff Act 1883 10% on vegetables, Nix family tomatoes, Hedden collector port of NY, Gray opinion unanimous, botanically fruit but common usage vegetable, dictionaries and merchants. Chicago-Kent: John Nix & Co fruit importer, Caribbean tomatoes, Tariff Act 3 March 1883, vegetables taxed not fruit, ordinary meaning, quote \"Botanically speaking, tomatoes are the fruit of a vine\". CONFLICT/omitted: 10% rate, six years to reach court, state symbol decisions. REVIEW: quote paraphrased; blog has typos - check against opinion at final pass."
+},
+{
+  "id": "dyk-0158",
+  "topic": "isner-mahut-wimbledon-2010",
+  "title": "The Tennis Match That Would Not End",
+  "cats": [
+    "sport",
+    "british",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Wimbledon, London",
+  "date": "22 to 24 June 2010",
+  "hook": "In 2010, a first-round match at Wimbledon lasted eleven hours and five minutes, spread across three days.",
+  "text": "In 2010, a first-round match at Wimbledon lasted eleven hours and five minutes, spread across three days.\n\nJohn Isner of the United States played Nicolas Mahut of France, starting at 6pm on Tuesday 22 June. Play was stopped because of fading light, and then stopped again the next evening, in the final set.\n\nIn the end, Isner won the fifth set 70 games to 68. That one set took eight hours and eleven minutes, and the match had 183 games in total. The previous longest match had taken six hours and thirty-three minutes.\n\nMahut said they had played the greatest match ever, in the greatest place to play tennis.",
+  "question": "How long could you play for?",
+  "sources": [
+    {
+      "title": "Longest professional tennis match",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/longest-professional-tennis-match"
+    },
+    {
+      "title": "American Isner Wins Marathon Wimbledon Match",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/american-isner-wins-marathon-wimbledon-match/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Guinness: 11h5m, 6pm Tue 22 June 2010 start, ended 24 June, suspended for fading light after 2h52 then in fifth set. CBS/AP: 70-68, 183 games, fifth set 8h11m, suspended two nights running, previous longest 6h33 (2004 French Open), Mahut quote paraphrased. CONFLICT/omitted: fifth-set time 8h10 (Wimbledon.com) vs 8h11 -> used 8h11 (CBS); \"stopped the next evening\" - Guinness says suspended again in fifth set; CBS says two nights running. REVIEW: Mahut quote (paraphrase)."
+},
+{
+  "id": "dyk-0159",
+  "topic": "gros-michel-banana-panama-disease",
+  "title": "The Banana We Lost",
+  "cats": [
+    "food",
+    "science",
+    "business"
+  ],
+  "len": "short",
+  "location": "Central America and the Caribbean",
+  "date": "1890s to 1960",
+  "hook": "The banana you eat today is not the banana your grandparents ate.",
+  "text": "The banana you eat today is not the banana your grandparents ate.\n\nFrom around the 1890s until about 1960, the banana Americans ate was a variety called Gros Michel. It had big bunches and tough fruit that stood up well to being shipped.\n\nBut growers planted nothing else, which made the whole crop easy prey for Panama disease, a fungus that makes banana plants wilt. It spread from farm to farm, and when plantations were infected, growers moved on and cleared fresh land.\n\nBy 1960, Gros Michel was largely wiped out, and the industry switched to a variety called Cavendish, which is the one on the shelf today.",
+  "question": "Would you taste the old one?",
+  "sources": [
+    {
+      "title": "The Beloved, Bedeviled Banana",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/the-beloved-bedeviled-banana"
+    },
+    {
+      "title": "Panama Disease of Banana: Spread by Humans? (Part 1)",
+      "publisher": "American Phytopathological Society",
+      "url": "https://apsnet.org/edcenter/apsnetfeatures/Pages/PanamaDiseasePart1.aspx"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "JSTOR Daily: Gros Michel eaten 1890s to about 1960 (approximate), monoculture, Panama disease Fusarium, spread by irrigation/trains/workers, abandoned plantations new jungle cleared, replaced late 1950s, by 1960 largely wiped out, Cavendish. APS: Gros Michel dominant export, large bunches resisted mechanical damage, extremely susceptible, shift to Cavendish began mid-1900s, prime soils infested, Cavendish later threatened by TR4. CONFLICT/omitted: loss dollar figures, TR4 current status, taste claims (not on opened pages). REVIEW: \"banana Americans ate\" US-centric, matches sources; \"the one on the shelf today\" generalisation."
+},
+{
+  "id": "dyk-0160",
+  "topic": "bannister-four-minute-mile-1954",
+  "title": "The Mile Nobody Thought Possible",
+  "cats": [
+    "sport",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Iffley Road, Oxford, England",
+  "date": "6 May 1954",
+  "hook": "On 6 May 1954, a 25-year-old medical student ran a mile in under four minutes, something many people had thought impossible.",
+  "text": "On 6 May 1954, a 25-year-old medical student ran a mile in under four minutes, something many people had thought impossible.\n\nRoger Bannister was running at the Iffley Road track in Oxford, in a match between the Amateur Athletic Association and Oxford University. It had been windy and wet, and the wind nearly caused the attempt to be called off.\n\nHis friends Chris Brasher and Chris Chataway helped by setting the pace. Brasher led for the first half-mile, and Chataway took over near the end.\n\nBannister finished in three minutes, 59.4 seconds, beating the world record set by Sweden's Gunder Hägg in 1945.",
+  "question": "What goal feels impossible to you?",
+  "sources": [
+    {
+      "title": "The first four-minute mile",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/may-6/first-four-minute-mile"
+    },
+    {
+      "title": "A turning point in history",
+      "publisher": "World Athletics",
+      "url": "https://worldathletics.org/news/news/a-turning-point-in-history"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "History: 6 May 1954 Iffley Road AAA v Oxford, Bannister 25 medical student, 3:59.4, windy and raining, Brasher pacemaker led first half-mile, Hagg 1945 record. World Athletics: Brasher and Chataway paced, Chataway took over at bell, wind nearly caused attempt to be called off, Hagg 1945 record 4:01.4. CONFLICT/omitted: Hagg time (4:01.3 vs 4:01.4), crowd size (recollection ~1,200), wind speed, \"many people thought impossible\" is framing (World Athletics piece: \"barrier considered unbreakable\"), wet vs windy only. REVIEW: \"near the end\" for Chataway = \"at the bell\"."
+},
+{
+  "id": "dyk-0161",
+  "topic": "trafalgar-square-norwegian-tree-1947",
+  "title": "London's Christmas Tree Comes From Norway",
+  "cats": [
+    "cultures",
+    "british",
+    "war"
+  ],
+  "len": "short",
+  "location": "Trafalgar Square, London",
+  "date": "since 1947",
+  "hook": "Every year since 1947, the huge Christmas tree in Trafalgar Square has been a gift from Norway.",
+  "text": "Every year since 1947, the huge Christmas tree in Trafalgar Square has been a gift from Norway.\n\nIt is a thank-you from the people of Oslo for Britain's support of Norway during the Second World War. The tree is a Norwegian spruce, usually over twenty metres tall, and often fifty to sixty years old.\n\nIt is chosen in a forest near Oslo, then felled in November, at a ceremony attended by the Lord Mayor of Westminster, the British ambassador to Norway and the Mayor of Oslo. It travels to London by sea and road.\n\nAfter Christmas, it is chipped up and composted.",
+  "question": "Would you have thought of that as a thank-you?",
+  "sources": [
+    {
+      "title": "Christmas at Trafalgar Square",
+      "publisher": "Greater London Authority",
+      "url": "https://www.london.gov.uk/who-we-are/city-halls-buildings-and-squares/trafalgar-square/christmas"
+    },
+    {
+      "title": "The Trafalgar Square Christmas tree",
+      "publisher": "City of Oslo",
+      "url": "https://www.oslo.kommune.no/english/politics/the-city-council/the-mayor/the-trafalgar-square-christmas-tree/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "GLA: Norway gives London tree every year since 1947 as thanks for WWII support, Norwegian spruce over 20 m (also says 25 m elsewhere), 50-60 years old, felled in November at ceremony with Lord Mayor of Westminster, British ambassador to Norway and Mayor of Oslo, shipped by sea, trucked, chipped and composted after Twelfth Night. Oslo: tree every year since 1947 as thank-you, symbol of friendship, transport by truck and ship, composted. CONFLICT/omitted: height 20 vs 25 m -> \"usually over twenty\"; \"chosen in a forest near Oslo\" GLA only; carbon claims omitted."
+},
+{
+  "id": "dyk-0162",
+  "topic": "lorenz-butterfly-effect-1961",
+  "title": "The Rounding Error That Changed Science",
+  "cats": [
+    "butterfly",
+    "science",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "MIT, Cambridge, Massachusetts, USA",
+  "date": "winter 1961",
+  "hook": "In the winter of 1961, a meteorologist at MIT typed in a slightly rounded number, and discovered the butterfly effect.",
+  "text": "In the winter of 1961, a meteorologist at MIT typed in a slightly rounded number, and discovered the butterfly effect.\n\nEdward Lorenz was running a simple computer model of the weather, made from twelve equations. To save time, he restarted a run from the middle, using numbers from a printout. The computer stored 0.506127, but the printout showed 0.506. He assumed the tiny difference would not matter.\n\nWithin a few months of simulated weather, the new run looked nothing like the old one.\n\nLorenz realised that tiny changes can grow, which makes the weather impossible to forecast far ahead. His butterfly image, a flap of wings in Brazil causing a tornado in Texas, came later.",
+  "question": "What small change has made a big difference to you?",
+  "sources": [
+    {
+      "title": "When the Butterfly Effect Took Flight",
+      "publisher": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2011/02/22/196987/when-the-butterfly-effect-took-flight/"
+    },
+    {
+      "title": "This Month in Physics History: Edward Lorenz",
+      "publisher": "American Physical Society",
+      "url": "https://aps.org/publications/apsnews/200301/history.cfm"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "MIT TR: .506127 to .506, 12-variable model, diverged over two months of simulated weather, butterfly image from 1972 talk (seagull first), 1965 two-week forecasts impossible. APS: winter 1961, 12 differential equations, restarted midway using printout, six decimals vs three, divergence within a few virtual months, butterfly image Brazil/Texas. CONFLICT/omitted: seagull wording, who titled 1972 talk, coffee break. REVIEW: \"Within a few months of simulated weather\" (APS) vs \"two months\" (MIT)."
+},
+{
+  "id": "dyk-0163",
+  "topic": "real-dick-whittington",
+  "title": "The Real Dick Whittington Had No Cat",
+  "cats": [
+    "legends",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1397 to 1423",
+  "hook": "Dick Whittington, the hero of the pantomime, was a real man, but as far as anyone knows he never had a cat.",
+  "text": "Dick Whittington, the hero of the pantomime, was a real man, but as far as anyone knows he never had a cat.\n\nRichard Whittington was a younger son of a gentry family in Gloucestershire, so he was not the poor boy of the story. He went to London and became a successful cloth merchant. He lent money to the kings of England, and in 1397, the king chose him as Mayor of London. Londoners then elected him in 1406 and 1419.\n\nHe was also generous, funding a library at Guildhall, a refuge for unmarried mothers, and the rebuilding of Newgate Prison.\n\nThe cat tale was attached to him long after he died.",
+  "question": "Do you know the pantomime?",
+  "sources": [
+    {
+      "title": "The Real Dick Whittington",
+      "publisher": "Lord Mayor's Show",
+      "url": "https://lordmayorsshow.london/history/dick-whittington"
+    },
+    {
+      "title": "Guildhall Library's 600th anniversary exhibition",
+      "publisher": "City of London Corporation",
+      "url": "https://news.cityoflondon.gov.uk/guildhall-librarys-600th-anniversary-exhibition-offers-love-letter-to-founder-and-city-of-londons-famous-son/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Lord Mayor's Show: younger son of Sir William Whittington of Pauntley, Glos, mercer, sold to Richard II, lent to Crown, June 1397 King chose him, elected Oct 1397, 1406, 1419 (\"thrice\"), cat story late 16th C attached to him, not poor, no known cat. City of London: appointed 1397, re-elected 1406 and 1419, lent to three kings nearly 60 times, funded refuge for unmarried mothers at St Thomas' Hospital, Newgate, first Guildhall library, cat question \"vexed\", myth 17th C. CONFLICT/omitted: cat origin century (16th vs 17th), terms count (three per both; others say four), \"Lord Mayor\" title. REVIEW: \"in 1397 the king chose him as Mayor\" (the title Lord Mayor omitted)."
+},
+{
+  "id": "dyk-0164",
+  "topic": "poon-lim-raft-133-days-1942",
+  "title": "133 Days Alone on a Raft",
+  "cats": [
+    "survival",
+    "war",
+    "british"
+  ],
+  "len": "short",
+  "location": "South Atlantic Ocean",
+  "date": "23 November 1942 to 5 April 1943",
+  "hook": "Poon Lim survived for 133 days alone on a raft in the Atlantic Ocean, after his ship was sunk in 1942.",
+  "text": "Poon Lim survived for 133 days alone on a raft in the Atlantic Ocean, after his ship was sunk in 1942.\n\nHe was a steward on the British merchant ship Ben Lomond, which was torpedoed on 23 November 1942. The raft carried about fifty days of food and water.\n\nAccording to a press report from 1943, when his supplies ran out, he made a fishing hook from a nail and ate raw fish and seagulls. He also collected water by spreading out a lifejacket on the raft.\n\nOn 5 April 1943, a Brazilian fishing boat picked him up. He was able to walk ashore. His 133 days is still the longest recorded survival alone on a raft, and the King awarded him the British Empire Medal.",
+  "question": "What would you do first?",
+  "sources": [
+    {
+      "title": "Longest time adrift at sea - alone",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/longest-time-adrift-at-sea-alone"
+    },
+    {
+      "title": "Feat of Endurance (Wairarapa Times-Age, 20 October 1943)",
+      "publisher": "National Library of New Zealand (Papers Past)",
+      "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/WAITA19431020.2.47"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Guinness: record 133 days, Second Steward Poon Lim, SS Ben Lomond torpedoed 23 Nov 1942, picked up by Brazilian fishing boat off Salinopolis 5 April 1943, able to walk ashore. Papers Past (wartime wire report): 25-year-old Chinese steward, 133 days, ~fifty days of food and water, hook from nail, raw fish and seagulls, lifejacket water, Brazilian fisherman, BEM from the King. CONFLICT/omitted: ship spelling (Benlomond vs Ben Lomond), age (24/25), raft details, sole-survivor claim, U-boat name. REVIEW: survival tactics single-sourced to 1943 press report (hedged in text). \"His 133 days is still the longest\" - Guinness phrase \"longest recorded survival alone on a raft\" (page may be dated)."
+},
+{
+  "id": "dyk-0165",
+  "topic": "cnut-waves-legend",
+  "title": "King Cnut Never Meant to Stop the Sea",
+  "cats": [
+    "legends",
+    "rulers",
+    "british"
+  ],
+  "len": "short",
+  "location": "England",
+  "date": "c. 1035 / 12th century",
+  "hook": "You probably know King Cnut as the king who foolishly tried to stop the tide, but that is not what the old story says.",
+  "text": "You probably know King Cnut as the king who foolishly tried to stop the tide, but that is not what the old story says.\n\nIn the version written down by the chronicler Henry of Huntingdon, more than a century after Cnut died in 1035, the king tires of his courtiers' flattery. He orders the sea to stop, gets his feet wet, and makes a point: only God has power over nature.\n\nAccording to the story, he then hung his crown on a crucifix and never wore it again.\n\nThere is no earlier evidence that it ever happened, so it may be a tale about humility rather than history.",
+  "question": "Have you ever heard the story told the other way round?",
+  "sources": [
+    {
+      "title": "Turning the tide",
+      "publisher": "British Library",
+      "url": "https://www.bl.uk/stories/blogs/posts/turning-the-tide"
+    },
+    {
+      "title": "Viking emperor Knut facts",
+      "publisher": "HISTORY (UK)",
+      "url": "https://www.history.co.uk/articles/viking-emperor-knut-facts"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "BL: first attributed to Henry of Huntingdon, written more than a century after Cnut died in 1035; no earlier evidence; Henry's point only God controls nature; crown placed over crucifix, never worn again. HISTORY: Henry 12th-century chronicle, courtiers flatter, orders tide to stop, shows even a pious king has no control, doubt it happened, \"impossible to tell for definite\". CONFLICT/omitted: HISTORY says \"two centuries after\" vs BL \"more than a century\" -> used BL phrase; Cnut's empire details omitted. REVIEW: \"gets his feet wet\" paraphrase of both."
+},
+{
+  "id": "dyk-0166",
+  "topic": "eleanor-crosses-edward-i-1290",
+  "title": "Twelve Crosses for a Queen",
+  "cats": [
+    "love",
+    "rulers",
+    "british"
+  ],
+  "len": "short",
+  "location": "Harby, Lincoln to London, England",
+  "date": "1290",
+  "hook": "When his queen died in 1290, King Edward I marked her last journey with twelve stone crosses.",
+  "text": "When his queen died in 1290, King Edward I marked her last journey with twelve stone crosses.\n\nEleanor of Castile had been about thirteen when she was married to the fifteen-year-old Edward. She died on 28 November 1290, at Harby in Nottinghamshire, aged forty-nine. Her body was carried south to Westminster Abbey, where her funeral took place on 17 December.\n\nEdward then had a cross put up at each place where the procession had stopped, from Lincoln to London.\n\nOnly three survive today, at Geddington, Northampton and Waltham Cross.",
+  "question": "Have you ever walked past one of them?",
+  "sources": [
+    {
+      "title": "Eleanor of Castile and the Eleanor Cross",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/members-area/past-lives/eleanor-of-castile"
+    },
+    {
+      "title": "On the trail of love: the Eleanor Crosses",
+      "publisher": "Westminster Abbey",
+      "url": "https://www.westminster-abbey.org/about-the-abbey/abbey-review/stories/on-the-trail-of-love-the-eleanor-crosses"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "EH: Eleanor shortly before 13th birthday, Edward 15; died 28 Nov 1290 aged 49 at Harby, Notts; 12 crosses at stopping points; three survive at Northampton, Geddington, Waltham. Abbey: died 28 Nov 1290 Harby, body to London Dec 1290, funeral 17 Dec 1290 at Westminster Abbey, 12 crosses \"at each town where the procession stopped\", three survive. CONFLICT/omitted: procession length (EH 21 days), \"overnight\" stops (Abbey does not say), Charing etymology (Abbey cierring vs other claims), poison legend, cross dates. REVIEW: \"from Lincoln to London\" per both."
+},
+{
+  "id": "dyk-0167",
+  "topic": "mignonette-richard-parker-poe-1884",
+  "title": "Poe's Story Came True, Sort Of",
+  "cats": [
+    "coincidences",
+    "survival",
+    "crime"
+  ],
+  "len": "short",
+  "location": "South Atlantic Ocean",
+  "date": "1838 and 1884",
+  "hook": "In 1838, Edgar Allan Poe wrote a shipwreck story in which a castaway named Richard Parker is chosen to die.",
+  "text": "In 1838, Edgar Allan Poe wrote a shipwreck story in which a castaway named Richard Parker is chosen to die.\n\nForty-six years later, in 1884, the yacht Mignonette sank on her way from England to Sydney. Four men escaped in a lifeboat with almost no food, and one of them, a cabin boy, was also called Richard Parker. He did not survive, and the captain and mate were later tried for his death.\n\nWhen the case hit the news, the Times reprinted part of Poe's tale, and a newspaper called the shared name a singular coincidence.",
+  "question": "Would you believe it if it were fiction?",
+  "sources": [
+    {
+      "title": "Pym and the Mignonette (Freeman's Journal, 10 December 1884)",
+      "publisher": "Edgar Allan Poe Society of Baltimore",
+      "url": "https://eapoe.org/PAPERS/misc1851/18841210.htm"
+    },
+    {
+      "title": "Evening Post, 14 March 1885",
+      "publisher": "National Library of New Zealand (Papers Past)",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/EP18850314.2.45"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Poe Society transcription of 1884 article: Dudley and Stephens \"killed and ate ... the boy Parker\", sentenced to death, mercy recommended; Times correspondent reprinted Pym; \"a singular coincidence\"; notes: boy full name Richard Parker. Papers Past 1885: Times reprinted Pym during Mignonette excitement; in Pym, Parker is chosen by lots and stabbed; shared name noted. CONFLICT/omitted: boy's age (17 vs 19), cannibalism details deliberately not spelled out (family audience), rescue details, the later pardon. REVIEW: 1838 (Pym publication, Mental Floss/other) vs 1837 claims omitted; \"forty-six years\" arithmetic; Pym details not opened in Poe original."
+},
+{
+  "id": "dyk-0168",
+  "topic": "handel-messiah-dublin-premiere-1742",
+  "title": "Messiah Was First Heard in Dublin",
+  "cats": [
+    "music",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Fishamble Street, Dublin",
+  "date": "13 April 1742",
+  "hook": "Handel's Messiah, one of the most famous pieces of music ever written, was first performed in Dublin, not London.",
+  "text": "Handel's Messiah, one of the most famous pieces of music ever written, was first performed in Dublin, not London.\n\nThe date was 13 April 1742, in a brand-new concert hall in Fishamble Street. Handel's recent operas had failed in London, and a trip to Dublin gave him a fresh start.\n\nHe had expected the hall to hold about six hundred people. Newspaper adverts asked the ladies to come without their hooped skirts, and the gentlemen without their swords, to squeeze more in.\n\nAbout a hundred extra people managed to cram inside.",
+  "question": "Would you have worn the hoop?",
+  "sources": [
+    {
+      "title": "The story behind the triumphant premiere of Handel's Messiah",
+      "publisher": "Gramophone",
+      "url": "https://gramophone.co.uk/feature/the-story-behind-the-triumphant-premiere-of-handels-messiah"
+    },
+    {
+      "title": "Music in 18th-century Dublin",
+      "publisher": "Trinity College Dublin Library",
+      "url": "https://www.tcd.ie/library/exhibitions/in-tune/music_in_18thcentury_dublin.php"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Gramophone: premiere 13 April 1742, Great Music Hall Fishamble Street newly opened, Handel estimated 600, about 100 extra crammed in, ladies \"without Hoops\" gentlemen \"without their swords\", last operas failed in London. TCD: first performance in Fishamble Street 13 April 1742. Classical Music (also opened, same facts): ~700 packed, half-guinea tickets, charity. CONFLICT/omitted: \"traffic jams\" headline (refers to Jan series), charity beneficiaries (not in Gramophone/TCD), who invited him, hall name variants, performers count. REVIEW: \"about a hundred extra\" from Gramophone; \"a fresh start\" interpretive from \"chance to escape London pressure\"."
+},
+{
+  "id": "dyk-0169",
+  "topic": "princess-elizabeth-ats-mechanic-1945",
+  "title": "The Princess Who Fixed Army Trucks",
+  "cats": [
+    "war",
+    "british",
+    "rulers"
+  ],
+  "len": "short",
+  "location": "Camberley, Surrey, England",
+  "date": "1945",
+  "hook": "In 1945, the future Queen Elizabeth II trained as an army mechanic and truck driver.",
+  "text": "In 1945, the future Queen Elizabeth II trained as an army mechanic and truck driver.\n\nPrincess Elizabeth was eighteen, and she was determined to do her bit for the war effort. Her father, King George VI, had ruled against it, but she got her way and joined the Auxiliary Territorial Service, the women's branch of the army, in February 1945.\n\nAt a training centre in Camberley, she learned to service, maintain and drive heavy army vehicles, and she studied mechanics and map reading.\n\nHer service number was 230873. She went home to Windsor Castle each evening.",
+  "question": "Could you change a tyre?",
+  "sources": [
+    {
+      "title": "Why Queen Elizabeth signed up in the Second World War",
+      "publisher": "Imperial War Museums",
+      "url": "https://www.iwm.org.uk/history/why-queen-elizabeth-signed-up-in-the-second-world-war"
+    },
+    {
+      "title": "Princess Elizabeth training with the Auxiliary Territorial Service",
+      "publisher": "Royal Collection Trust",
+      "url": "https://col.rct.uk/collection/2080729/princess-elizabeth-training-with-the-auxiliary-territorial-service"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "IWM: enlisted ATS Feb 1945 aged 18, father had ruled against, \"got her way\", course covering mechanics theory and map reading, ATS No.1 Mechanical Transport Training Centre Camberley, returned to Windsor each evening. RCT: joined early 1945, trained as mechanic, service number 230873, April 1945 photo. CONFLICT/omitted: rank (newsreel Second Subaltern vs Junior Commander), 1944 vs 1945 enlistment (some other sites), \"first woman in royal family\" claim, \"no driving licence\" claim. REVIEW: IWM Elizabeth page says ruled against \"any women's auxiliary\" (paraphrased as \"it\")."
+},
+{
+  "id": "dyk-0170",
+  "topic": "invisible-gorilla-experiment-1999",
+  "title": "The Gorilla Half of Us Missed",
+  "cats": [
+    "psychology",
+    "science",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Harvard University, USA",
+  "date": "1999",
+  "hook": "In 1999, psychologists at Harvard showed people a short film in which a person in a gorilla suit walks across a basketball game, and about half of viewers never saw it.",
+  "text": "In 1999, psychologists at Harvard showed people a short film in which a person in a gorilla suit walks across a basketball game, and about half of viewers never saw it.\n\nDaniel Simons and Christopher Chabris asked viewers to count how many passes one team made. Meanwhile, someone in a gorilla suit walked into the middle of the game, faced the camera, thumped their chest and left. They were on screen for about nine seconds.\n\nThe effect is called inattentional blindness: when you are focused on one thing, you can miss something obvious.\n\nEven people who knew about the gorilla missed other surprises in a later version.",
+  "question": "Did you spot the gorilla when you first saw it?",
+  "sources": [
+    {
+      "title": "Perception and attention: inattentional blindness",
+      "publisher": "American Psychological Association",
+      "url": "https://www.apa.org/monitor/apr01/blindness"
+    },
+    {
+      "title": "Expecting the unexpected does not improve one's chances of seeing it",
+      "publisher": "University of Illinois",
+      "url": "https://news.illinois.edu/expecting-the-unexpected-does-not-improve-ones-chances-of-seeing-it/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "APA: Simons & Chabris 1999 Harvard, basketball film, count passes of one team, gorilla suit person walked into middle, faced camera, thumped chest, left; ~nine seconds; half failed to notice. Illinois (2010): late 1990s experiment, nearly nine seconds, about half didn't notice, \"inattentional blindness\"; Monkey Business Illusion: familiar viewers all spotted gorilla but not more of other events (17% vs 29%, not statistically significant). CONFLICT/omitted: amnesia debate (Wolfe) not included; \"person\" not \"woman\" (sources vary); umbrella-woman 25%. REVIEW: \"even people who knew... missed other surprises\" - 17% saw one or both vs 29%, non-significant; phrased loosely (did not do better)."
+},
+{
+  "id": "dyk-0171",
+  "topic": "koala-fingerprints-1996",
+  "title": "Koalas Have Fingerprints Like Ours",
+  "cats": [
+    "animals",
+    "body",
+    "crime"
+  ],
+  "len": "quick",
+  "location": "Adelaide, Australia",
+  "date": "1996",
+  "hook": "Koalas have fingerprints that are almost impossible to tell apart from human ones.",
+  "text": "Koalas have fingerprints that are almost impossible to tell apart from human ones.\n\nScientists at the University of Adelaide found them in the 1990s, and even a microscope could hardly separate the two. The koala's prints probably evolved separately from ours.\n\nSo could a koala fool a detective? The scientist who found them said that is extremely unlikely.",
+  "question": "Why might a koala need fingerprints?",
+  "sources": [
+    {
+      "title": "Koalas have fingerprints almost identical to ours",
+      "publisher": "PBS NOVA",
+      "url": "https://www.pbs.org/wgbh/nova/article/koala-fingerprints"
+    },
+    {
+      "title": "Koalas Have Human-like Fingerprints",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/14007-koalas-human-fingerprints.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NOVA: Henneberg noticed mid-1990s at Adelaide wildlife park, koalas only non-primates with fingerprints, microscope cannot distinguish, 1996 Independent quote \"extremely unlikely that koala prints would be found at the scene of a crime\". Live Science: found by University of Adelaide anatomists in 1996, almost identical, evolved independently (ancestors split ~70 my ago). CONFLICT/omitted: \"only non-primates\" claim omitted (Live Science mentions other animals sporadically per abstract), divergence figures (70 vs 100+ my), grasping purpose hypothesis (not in text). REVIEW: \"found them in the 1990s\" covers mid-1990s vs 1996; \"probably evolved separately\" hedged."
+},
+{
+  "id": "dyk-0172",
+  "topic": "snow-white-1937-disneys-folly",
+  "title": "Disney's Folly",
+  "cats": [
+    "screen",
+    "business",
+    "history"
+  ],
+  "len": "short",
+  "location": "Los Angeles, California, USA",
+  "date": "21 December 1937",
+  "hook": "Before Snow White and the Seven Dwarfs came out in 1937, some people reportedly called it Disney's Folly.",
+  "text": "Before Snow White and the Seven Dwarfs came out in 1937, some people reportedly called it Disney's Folly.\n\nWalt Disney had made his name with short cartoons, like Mickey Mouse, but he wanted more room for his characters, so he decided on a full-length animated film. Many people expected it to fail.\n\nThe film took about three years and cost well over a million dollars, an enormous sum for 1937. Nearly two million separate paintings went into it.\n\nIt premiered in Los Angeles on 21 December 1937, and went on to earn far more than it cost.",
+  "question": "Which Disney film is your favourite?",
+  "sources": [
+    {
+      "title": "How Disney's Snow White elevated animation to new heights",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/disney-snow-white-full-length-animated-feature-film"
+    },
+    {
+      "title": "The Origin of Disney's Snow White and the Seven Dwarfs",
+      "publisher": "The Walt Disney Family Museum",
+      "url": "https://waltdisney.org/snow-white-and-seven-dwarfs-characters"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY: premiere 21 Dec 1937 Carthay Circle Theatre LA; about three years, $1.4 million; nearly 2 million paintings; earned about $8 million internationally; \"Disney's Folly\" reportedly a repeated press story. Family Museum: first feature-length animated film made in America; premiere Dec 1937 Carthay Circle; Walt wanted more room for characters, \"applause wasn't enough\". CONFLICT/omitted: cost ($1.4m HISTORY vs ~$1.5m other sites) -> text uses \"well over a million dollars\" (HISTORY $1.4m); \"first full-length\" claim omitted; mortgage story omitted; \"many times what it cost\" from $8m vs $1.4m (derived)."
+},
+{
+  "id": "dyk-0173",
+  "topic": "great-wave-hokusai-1831",
+  "title": "The Tiny Mountain in the Great Wave",
+  "cats": [
+    "cultures",
+    "history",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Edo (Tokyo), Japan",
+  "date": "about 1831",
+  "hook": "In one of the most famous Japanese prints ever made, The Great Wave, the real star of the series is the tiny mountain in the background.",
+  "text": "In one of the most famous Japanese prints ever made, The Great Wave, the real star of the series is the tiny mountain in the background.\n\nIt was made by the artist Hokusai, probably in 1831, as part of a series called Thirty-six Views of Mount Fuji. Hokusai was in his seventies by the time the series was finished.\n\nIn this print, Fuji is small and distant, and the foam from the wave looks like snow falling on its peak.",
+  "question": "Did you spot the mountain before?",
+  "sources": [
+    {
+      "title": "Under the Wave off Kanagawa (The Great Wave)",
+      "publisher": "The British Museum",
+      "url": "https://www.britishmuseum.org/collection/object/A_2008-3008-1"
+    },
+    {
+      "title": "Under the Wave off Kanagawa, from the series Thirty-Six Views of Mount Fuji",
+      "publisher": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/24645/under-the-wave-off-kanagawa-kanagawa-oki-nami-ura-also-known-as-the-great-wave-from-the-series-thirty-six-views-of-mount-fuji-fugaku-sanjurokkei"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "BM: Hokusai designed, Nishimuraya Yohachi published, series Thirty-six Views of Mt Fuji, published about 1829-1833 when Hokusai was in late sixties and early seventies, print \"probably late 1831\", Fuji small and distant, foam falls like snow on summit. AIC: series begun 1830 when he was 70, tiny Fuji beneath wave. CONFLICT/omitted: boat count (two vs three), \"most famous\" - BM says \"one of the most famous and widely reproduced\" -> hook softened to \"one of the most famous\" (BM). Series start date 1829 vs 1830 omitted."
+},
+{
+  "id": "dyk-0174",
+  "topic": "victoria-cross-metal-myth",
+  "title": "The Victoria Cross Metal Myth",
+  "cats": [
+    "war",
+    "british",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Woolwich and Donnington, England",
+  "date": "1856 onwards",
+  "hook": "You may have heard that every Victoria Cross is made from Russian guns captured in the Crimean War, but historians now doubt it.",
+  "text": "You may have heard that every Victoria Cross is made from Russian guns captured in the Crimean War, but historians now doubt it.\n\nThe medal was created by Royal Warrant on 29 January 1856, and the Russian-gun story has been repeated for well over a century. The National Army Museum calls it a legend.\n\nIn 2020, a Newcastle University researcher scanned fifty medals and found that, since the First World War, they have been cast from metal from several sources.\n\nThe metal used today comes from a cannon part kept at an army depot in Shropshire, and it may have come from a gun captured in China.",
+  "question": "Does a medal mean less if the story is not quite true?",
+  "sources": [
+    {
+      "title": "Victoria Cross not made from captured Crimean guns after all",
+      "publisher": "Newcastle University",
+      "url": "https://www.ncl.ac.uk/press/articles/archive/2020/05/victoriacross"
+    },
+    {
+      "title": "Victoria Cross",
+      "publisher": "National Army Museum",
+      "url": "https://nam.ac.uk/explore/victoria-cross"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Newcastle: VC instituted 1856; belief all VCs from Russian guns; Marriott 2020 XRF on 50 medals 1856-2013; since WWI multiple sources; current cascabel stored at Donnington, Shropshire, may be from gun captured in 1860 Second Anglo-Chinese War; Sebastopol claim in a newspaper of the time, Strand 1901, MoD still asserts. NAM: Royal Warrant 29 Jan 1856; legend first 111 crosses from Russian guns; alternative theory Chinese cannon from First China War at Woolwich. CONFLICT/omitted: which Chinese war (1839-42 vs 1860) -> text says only \"captured in China\" with \"may have\"; \"well over a century\" from Strand 1901 (repetition); Royal Collection Trust says still cast from Crimean guns (disagrees; not used). REVIEW: Marriott at Newcastle, \"researcher\" (doctoral student at the time)."
+},
+{
+  "id": "dyk-0175",
+  "topic": "mozart-requiem-anonymous-commission-1791",
+  "title": "Mozart's Mysterious Last Commission",
+  "cats": [
+    "music",
+    "deaths",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Vienna, Austria",
+  "date": "1791 to 1793",
+  "hook": "In 1791, a stranger asked Mozart to write a Requiem, and refused to say who it was for.",
+  "text": "In 1791, a stranger asked Mozart to write a Requiem, and refused to say who it was for.\n\nMozart was paid an advance, and worked on it in the last months of his life. He died on 5 December 1791 with the piece unfinished.\n\nHis widow, Constanze, was in debt, so she asked others to complete it, and in the end his pupil Franz Xaver Süssmayr did.\n\nThe patron is thought to have been Count Franz von Walsegg, who is said to have wanted to pass the Requiem off as his own. It was first performed in full on 14 December 1793, billed as the Count's work.",
+  "question": "Would you have taken the job?",
+  "sources": [
+    {
+      "title": "Mozart: Requiem",
+      "publisher": "Boston Symphony Orchestra",
+      "url": "https://www.bso.org/works/mozart-requiem"
+    },
+    {
+      "title": "A ghostly commission: the dark legend of Mozart's Requiem",
+      "publisher": "Classical Music magazine",
+      "url": "https://www.classical-music.com/features/works/story-behind-mozarts-requiem/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "BSO (Swafford): Mozart worked on Requiem last five months, died 5 Dec 1791, unfinished; Süssmayr completed the typically-performed version; Walsegg commissioned anonymously intending to pass off as own; first complete performance 14 Dec 1793 at Wiener Neustadt billed as Walsegg's; Constanze first asked another student. Classical Music: July 1791 stranger via middleman, secrecy, initial payment; Walsegg \"prime suspect\"; Constanze in debt; Süssmayr completed; Walsegg premiered 14 Dec 1793. CONFLICT/omitted: BSO \"worked on last five months\" vs July start (kept \"last months\"); stranger described \"masked\" in one summary (omitted); poisoning/funeral-music legend omitted; how much is Mozart debated (omitted); \"refused to say who it was for\" per both (anonymity). REVIEW: \"is said to have wanted to pass off\" hedged since BSO states intention flatly, classical-music hedges."
 }
 ]);
