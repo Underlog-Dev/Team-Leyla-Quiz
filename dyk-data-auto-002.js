@@ -408,7 +408,7 @@ DYK.add([
   ],
   "verified": "2026-12-27",
   "status": "verified",
-  "notes": "Both: 15 Sept 1830, opening day, Parkside, struck by Rocket, fatal. Left out: driver, place of death, Wellington handshake, speeds (conflict/single-source). A "first inter-city railway" claim was dropped because neither page states it."
+  "notes": "Both: 15 Sept 1830, opening day, Parkside, struck by Rocket, fatal. Left out: driver, place of death, Wellington handshake, speeds (conflict/single-source). A first-inter-city-railway claim was dropped because neither page states it."
 },
 {
   "id": "dyk-0520",

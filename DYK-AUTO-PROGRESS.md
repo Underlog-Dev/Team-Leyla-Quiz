@@ -1,8 +1,8 @@
 # Did You Know? overnight progress (auto branch)
-RUNNING since 2026-12-27T05:45Z (run 2)
-IDLE, finished 2026-12-27 UTC (run 1 ended early: slow source fetching). Next run number: 2. Next auto file: dyk-data-auto-002.js. Next id: dyk-0506.
-Total now: 230 verified (225 manual incl. dyk-research merge + 5 auto).
-Run 1 ids added (dyk-data-auto-001.js): dyk-0501 henry-i-lampreys-1135, dyk-0502 mars-climate-orbiter-units-1999, dyk-0503 isadora-duncan-scarf-1927, dyk-0504 francis-bacon-frozen-chicken-1626, dyk-0505 psycho-shower-scene-1960.
-Held back: phineas-gage (already dyk-0021; second Smithsonian page failed to fetch).
-REVIEW: Bacon and Duncan stories are deliberately hedged/short because the two sources conflict on details.
-Shortfall: only 5 of the 20-25 target this run. Emptiest categories to favour next: deaths, butterfly, psychology, screen, coincidences, food, rulers, music.
+IDLE, finished 2026-12-27 UTC (run 2). Next run number: 3. Next auto file: dyk-data-auto-003.js. Next id: dyk-0523.
+Total now: 247 verified (225 manual + 22 auto).
+Run 2 ids added (dyk-data-auto-002.js): dyk-0506 to dyk-0522: milgram-obedience-yale-1961, asch-line-conformity-1950s, futility-titan-novel-titanic, charles-vi-glass-delusion, boycott-word-origin-1880, maverick-word-origin-texas, serendipity-walpole-1754, toll-house-cookie-ruth-wakefield, birdseye-inuit-frozen-food, peach-melba-escoffier, rite-of-spring-premiere-1913, wizard-of-oz-hamilton-ebsen-1938, citizen-kane-hearst-campaign-1941, huskisson-liverpool-manchester-railway-1830, reichelt-eiffel-parachute-1912, kokura-nagasaki-clouds-1945, lamarr-antheil-frequency-hopping-patent.
+Held back: cleopatra-vs-moon-landing (no opened page covers the Moon-landing date; needs a NASA page), mary-celeste (duplicate of dyk-0023).
+REVIEW: Run 2 researched through sub-agents whose fetch tool returns page summaries, not raw text. Asch used Swarthmore + The Psychologist (BPS). Reichelt, Huskisson and Peach Melba are thin and deliberately hedged. Toll House, Wizard of Oz, Charles VI, Rite of Spring hedge conflicting accounts. Citizen Kane Oscar detail (one win of nine nominations) came from PBS/HISTORY pages, not Smithsonian; spot-check.
+Shortfall: 17 of the 20-25 target (one candidate dropped as duplicate, one held). Emptiest categories next: butterfly, psychology, coincidences, rulers, food, music, deaths, screen.
+Run 1 (dyk-data-auto-001.js): dyk-0501 to dyk-0505 (henry-i-lampreys-1135, mars-climate-orbiter-units-1999, isadora-duncan-scarf-1927, francis-bacon-frozen-chicken-1626, psycho-shower-scene-1960). Held back in run 1: phineas-gage (already dyk-0021). Bacon and Duncan stories are hedged because sources conflict.
