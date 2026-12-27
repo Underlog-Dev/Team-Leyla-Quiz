@@ -151,5 +151,159 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "Both: 1812, Gerry signed a bill he disliked, salamander-like district, Boston Gazette 26 March 1812, Tisdale artist, Gerry later vice president. Left out: who coined the word (LOC says unidentified, Smithsonian credits a dinner party and a poet, so stated as unsettled), pronunciation (neither page covers it)."
+},
+{
+  "id": "dyk-0549",
+  "topic": "william-conqueror-funeral-caen",
+  "title": "The Conqueror's Disastrous Funeral",
+  "cats": [
+    "deaths",
+    "british",
+    "rulers"
+  ],
+  "len": "short",
+  "location": "Rouen and Caen, Normandy",
+  "date": "11th century",
+  "hook": "William the Conqueror, the man who won England at Hastings, reportedly had one of the worst funerals in royal history.",
+  "text": "William the Conqueror, the man who won England at Hastings, reportedly had one of the worst funerals in royal history.\n\nAccording to the chroniclers, he was injured when the pommel of his saddle was driven into his stomach. He was carried to Rouen, where he died. His body was then taken to Caen for burial.\n\nThat is where the trouble starts. The medieval writer Orderic Vitalis says the body would not fit the coffin. When the attendants forced it in, the swollen body burst, and an intolerable stench filled the church.\n\nThe story comes from a chronicler writing for readers who loved a dramatic tale, so treat it with a pinch of salt.",
+  "question": "Would you have stayed for the rest of the service?",
+  "sources": [
+    {
+      "title": "William the Conqueror's Exploding Corpse",
+      "publisher": "Historic UK",
+      "url": "https://www.historic-uk.com/HistoryUK/HistoryofEngland/William-The-Conqueror-Exploding-Corpse/"
+    },
+    {
+      "title": "The British King Whose Corpse Exploded During His Funeral",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/royalty/british-king-whose-corpse-exploded-during-his-funeral"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: saddle injury, death at Rouen, burial at Caen, the bursting-body account comes from Orderic Vitalis. Left out: the year and the embalming knight (the pages differ in detail), and any claim the bursting is certainly true. Historic UK itself warns chroniclers liked a good yarn; stated as such."
+},
+{
+  "id": "dyk-0550",
+  "topic": "mansa-musa-pilgrimage-gold-1324",
+  "title": "The King Who Shook the Price of Gold",
+  "cats": [
+    "rulers",
+    "business",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Mali and Cairo",
+  "date": "1324",
+  "hook": "In 1324, the ruler of Mali made a pilgrimage to Mecca so lavish that it is said to have disturbed the value of gold in Egypt.",
+  "text": "In 1324, the ruler of Mali made a pilgrimage to Mecca so lavish that it is said to have disturbed the value of gold in Egypt.\n\nMansa Musa ruled one of the wealthiest kingdoms in West Africa, with its riches built on gold and salt. His journey involved a huge caravan. Sources disagree on the numbers, but all describe an enormous entourage with a great deal of gold.\n\nWhen he reached Cairo, he and his people spent and gave away so much that, according to a medieval Arab historian, they pushed the price of gold down.\n\nHe later brought architects and scholars home, and Timbuktu grew into a centre of learning. Some say he was the richest person in history, though nobody can measure it.",
+  "question": "How much gold would you take on a holiday?",
+  "sources": [
+    {
+      "title": "A Golden Age King: Mansa Musa's Reign",
+      "publisher": "Northwestern Magazine",
+      "url": "https://magazine.northwestern.edu/features/caravans-of-gold-fragments-in-time/a-golden-age-king-mansa-musas-reign"
+    },
+    {
+      "title": "Mansa Musa (Musa I of Mali)",
+      "publisher": "National Geographic Education",
+      "url": "https://education.nationalgeographic.org/resource/mansa-musa-musa-i-mali/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: Mali, 1324 hajj, vast caravan and gold, gold value fell in Egypt, architects and scholars brought back, Timbuktu as a centre of learning, richest-person claim described as belief. Left out: all caravan and camel numbers (Northwestern and National Geographic differ), the 12-year length of the price effect (NatGeo only), student and manuscript counts (Northwestern only)."
+},
+{
+  "id": "dyk-0551",
+  "topic": "nichelle-nichols-mlk-star-trek",
+  "title": "The Night Martin Luther King Kept Uhura on Board",
+  "cats": [
+    "screen",
+    "space",
+    "history"
+  ],
+  "len": "short",
+  "location": "Beverly Hills, California",
+  "date": "1960s",
+  "hook": "Nichelle Nichols, who played Lieutenant Uhura on Star Trek, once handed in her resignation, and a chance meeting changed her mind.",
+  "text": "Nichelle Nichols, who played Lieutenant Uhura on Star Trek, once handed in her resignation, and a chance meeting changed her mind.\n\nAt a fundraiser for the NAACP in Beverly Hills, she met Dr Martin Luther King Jr. When she told him she was leaving the show, he told her, \"You cannot leave.\"\n\nOn the Monday, she went back and withdrew her resignation.\n\nYears later, she worked with NASA to recruit astronauts, and Charles Bolden is among the people named as recruits.",
+  "question": "Which fictional character first made you feel you could do something?",
+  "sources": [
+    {
+      "title": "Science Fiction's Most Famous Comm Officer Visits Goddard",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/centers/goddard/news/features/2012/nichols-visit.html"
+    },
+    {
+      "title": "Q&A: Nichelle Nichols, aka Lt. Uhura, and NASA",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/q-a-nichelle-nichols-aka-lt-uhura-and-nasa-1-18848566/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: she planned to leave the show, met King at an NAACP fundraiser in Beverly Hills, he said \"You cannot leave\", she withdrew her resignation the following Monday, she later recruited for NASA and Charles Bolden is named. Left out: her reason for leaving (NASA: \"first love\"; Smithsonian: Broadway), the rest of King's words (the pages quote different passages), and the date of NASA recruiting (NASA page only)."
+},
+{
+  "id": "dyk-0552",
+  "topic": "loving-v-virginia-1967",
+  "title": "The Marriage That Went to the Supreme Court",
+  "cats": [
+    "love",
+    "history"
+  ],
+  "len": "short",
+  "location": "Virginia and Washington, D.C.",
+  "date": "1958-1967",
+  "hook": "In 1958, Richard and Mildred Loving got married, and that was enough to get them arrested.",
+  "text": "In 1958, Richard and Mildred Loving got married, and that was enough to get them arrested.\n\nThey had travelled to Washington, D.C., to marry, because mixed-race marriages were against Virginia law. Back home, they were charged. Their sentence was suspended on one condition: that they stay away from Virginia for 25 years.\n\nMildred eventually wrote to the Attorney General, Robert F. Kennedy, who pointed her towards the American Civil Liberties Union.\n\nOn 12 June 1967, the US Supreme Court ruled unanimously in their favour. Sixteen states still had similar bans, and the ruling struck them down.",
+  "question": "What do you think it took for them to keep going?",
+  "sources": [
+    {
+      "title": "Mildred and Richard: The Love Story That Changed America",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/mildred-and-richard-the-love-story-that-changed-america"
+    },
+    {
+      "title": "Loving v. Virginia (1967)",
+      "publisher": "Encyclopedia Virginia",
+      "url": "https://encyclopediavirginia.org/entries/loving-v-virginia-1967/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: married in Washington D.C. in 1958, arrested/charged in Virginia, 25 years away from the state as the condition, letter to Robert Kennedy and ACLU, unanimous Supreme Court ruling 12 June 1967, 16 states still had bans. Left out: the year of the letter (1963 vs 1964), details of the arrest night and jail time (pages differ), Loving Day (History only)."
+},
+{
+  "id": "dyk-0553",
+  "topic": "doctor-who-theme-delia-derbyshire-1963",
+  "title": "The Doctor Who Theme Was Made With Scissors and Tape",
+  "cats": [
+    "music",
+    "screen",
+    "british"
+  ],
+  "len": "short",
+  "location": "Britain",
+  "date": "1963",
+  "hook": "The original Doctor Who theme, first heard in 1963, was built from tape recordings, cut up and stuck back together by hand.",
+  "text": "The original Doctor Who theme, first heard in 1963, was built from tape recordings, cut up and stuck back together by hand.\n\nThe tune itself was written by the composer Ron Grainer. But the sound that people still remember was realised by Delia Derbyshire, who realised it note by note, cutting and splicing pieces of tape.\n\nIt is described as one of the very first television themes made entirely from electronic sounds, and her version stayed on the air into the 1980s.",
+  "question": "Can you hum it right now?",
+  "sources": [
+    {
+      "title": "Doctor Who theme: Ron Grainer (composer) and Delia Derbyshire (musician and arranger)",
+      "publisher": "National Film and Sound Archive of Australia",
+      "url": "https://nfsa.gov.au/collection/curated/asset/102424-doctor-who-theme-ron-grainer-composer-and-delia-derbyshire-musician"
+    },
+    {
+      "title": "Forebears: Delia Derbyshire, Electronic Music's Forgotten Pioneer",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2017/10/16/557556328/forebears-delia-derbyshire-electronic-music-s-forgotten-pioneer"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: 1963, Grainer composed it, Derbyshire realised it by cutting and joining tape, electronic, among the first TV themes of its kind (hedged: NFSA \"believed to be the first\", NPR \"one of the very first\"), used until the 1980s (NFSA says 1980, NPR \"1980s\"). Left out: the sound sources (NFSA only), BBC Radiophonic Workshop (NPR only), the \"Most of it\" anecdote (NPR only, labelled legend)."
 }
 ]);
