@@ -428,5 +428,98 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "Both: collapse 5 August 2010, 33 miners, rationing food, rescue in October 2010, routines and psychological support. History: contact on day 17, the note, few days of rations, capsule, 12-13 October. NatGeo: heat and humidity, psychologists, 13 October, depth 2,100 ft (History says nearly half a mile, so given as about half a mile). Left out: the capsule name (neither page gives it)."
+},
+{
+  "id": "dyk-0558",
+  "topic": "adidas-puma-dassler-brothers-feud",
+  "title": "Two Brothers, Two Brands, One Divided Town",
+  "cats": [
+    "business",
+    "cultures",
+    "sport"
+  ],
+  "len": "short",
+  "location": "Herzogenaurach, Bavaria, Germany",
+  "date": "1924-1948",
+  "hook": "Adidas and Puma, two of the biggest sportswear brands on Earth, were born from a family quarrel in one small German town.",
+  "text": "Adidas and Puma, two of the biggest sportswear brands on Earth, were born from a family quarrel in one small German town.\n\nBrothers Adolf and Rudolf Dassler started a shoe business together in Herzogenaurach in Bavaria. It was called Gebrueder Dassler Schuhfabrik, the Dassler Brothers Shoe Factory, and dated from 1924.\n\nBy 1948 they had split for good. Adolf, known as Adi, founded Adidas. Rudolf went on to found the company that became Puma. The feud divided the whole town.\n\nThe brothers barely spoke again, and they are buried on opposite sides of the same cemetery.",
+  "question": "Are you team Adidas or team Puma?",
+  "sources": [
+    {
+      "title": "The Adidas-Puma rivalry",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/adidas-puma-rivalry-dassler"
+    },
+    {
+      "title": "The family feud behind Adidas and Puma",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/family-feud-behind-adidas-puma"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: Herzogenaurach, Gebrueder Dassler Schuhfabrik 1924, split by 1948, Adi founded Adidas and Rudi the firm that became Puma, town divided, brothers never properly reconciled, buried on opposite sides of the cemetery. Left out: exact registration dates (History only), the wartime stories (the pages differ on who did what), the 2009 staff match (Mental Floss only), death years (History gives both, Mental Floss only Adi)."
+},
+{
+  "id": "dyk-0559",
+  "topic": "hat-trick-cricket-origin-1858",
+  "title": "The Cricketer Who Was Given a Hat",
+  "cats": [
+    "words",
+    "sport",
+    "british"
+  ],
+  "len": "quick",
+  "location": "England",
+  "date": "1858",
+  "hook": "The term hat-trick is said to come from a cricketer called H.H. Stephenson, in 1858.",
+  "text": "The term hat-trick is said to come from a cricketer called H.H. Stephenson, in 1858. He took three wickets with three balls in a row, and was given a hat, or the money to buy one. Experts are not sure which. The phrase then spread to many other sports.",
+  "question": "Would you swap a hat-trick for a hat?",
+  "sources": [
+    {
+      "title": "Tracing the origins of the hat-trick",
+      "publisher": "ICC",
+      "url": "https://www.icc-cricket.com/news/tracing-the-origins-of-the-hat-trick"
+    },
+    {
+      "title": "Where Does the Phrase \"Hat Trick\" Come From?",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/56326/where-does-phrase-hat-trick-come"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: H.H. Stephenson, 1858, three wickets in three balls, a hat (or money for one: ICC says unclear, Mental Floss says a hat bought with a collection), spread to other sports. Left out: the ground (Mental Floss only), first printed use and other claimed origins (the pages differ)."
+},
+{
+  "id": "dyk-0560",
+  "topic": "greyfriars-bobby-edinburgh-1872",
+  "title": "Greyfriars Bobby and the Long Vigil",
+  "cats": [
+    "british",
+    "love",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Greyfriars Kirkyard, Edinburgh",
+  "date": "1858-1872",
+  "hook": "Edinburgh's most famous dog is said to have sat by his master's grave for fourteen years.",
+  "text": "Edinburgh's most famous dog is said to have sat by his master's grave for fourteen years.\n\nThe master was John Gray, who died in 1858 and was buried in Greyfriars Kirkyard. The little terrier, Bobby, is said to have kept watch at the grave until he died himself, in 1872.\n\nWhen a city rule meant dogs needed licences, the Lord Provost paid for Bobby's, and the dog received his own collar.\n\nHow much of the tale is true has long been debated, and the Edinburgh museums say the exact origins of the story have been lost with time. The legend, though, is firmly part of the city.",
+  "question": "Do you think a dog could really be that loyal?",
+  "sources": [
+    {
+      "title": "Greyfriars Bobby",
+      "publisher": "Museums & Galleries Edinburgh",
+      "url": "https://edinburghmuseums.org.uk/node/7001"
+    },
+    {
+      "title": "Greyfriars Bobby: Scotland's Most Famous Dog",
+      "publisher": "History Hit",
+      "url": "https://www.historyhit.com/greyfriars-bobby-scotlands-most-famous-dog/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: John Gray died 1858 and buried at Greyfriars, Bobby watched the grave 14 years, Lord Provost paid the licence, Bobby died 1872, accuracy debated. Left out: Gray's job (the pages differ), breed (History Hit only), statue details (History Hit only), the Auld Jock alternative and the replacement-dog speculation (one page each)."
 }
 ]);
