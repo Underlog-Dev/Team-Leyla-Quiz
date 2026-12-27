@@ -1,0 +1,45 @@
+# Did You Know? - research progress tracker
+Keep this file updated after every batch so later sessions never repeat work.
+
+## Status (27 Dec 2026) - UPDATED: batch 001 done
+- Section built and working (menu tile, selection, reader, pages, read-aloud, streamer mode).
+- **Verified stories published: 3 of the 1,000 target** (dyk-0001 Emu War, dyk-0002 Operation Mincemeat, dyk-0003 Christmas Truce), each checked against two opened sources from two organisations.
+- Next free id: dyk-0004. Next file: dyk-data-002.js.
+- Data goes in `dyk-data-001.js`, `dyk-data-002.js` ... (each calls `DYK.add([...])`). Add each file as a `<script>` between the `DYK-DATA` markers in index.html and to the FILES list in sw.js. Check with `node dyk-validate.js` before shipping.
+
+## The rule for a story to be published (status "verified")
+1. At least 2 sources from 2 different organisations, each actually opened and read (not just a search snippet).
+2. Every name, date, place, number and quote checked against them. No Wikipedia, Reddit, social media or viral videos as evidence.
+3. Disputed claims left out or clearly labelled as disputed. If it can't be verified, replace the story.
+4. `text` begins with the `hook`; length matches its reading time (quick 10-20 s, short 30-60 s, deep 60-180 s at about 2.6 words a second); British English; no invented thoughts or dialogue.
+
+## Candidate backlog (NOT yet researched - ideas only, not claims)
+Great Emu War 1932 | Great London Beer Flood 1814 | Tsutomu Yamaguchi (both atomic bombings) | Violet Jessop | Dancing plague 1518 | Great Molasses Flood, Boston 1919 | Franz Ferdinand's driver | Percy Spencer and the microwave | Tambora eruption and Frankenstein | origin of "quarantine" | the first computer "bug" | Operation Mincemeat | Anglo-Zanzibar War 1896 | Mary Celeste | Christmas Truce 1914 | why Britain drives on the left | Pepsi and Soviet ships | white wedding dresses (Queen Victoria) | early chainsaw history.
+DONE: Emu War, Operation Mincemeat, Christmas Truce. HELD: Violet Jessop - the two opened sources (National Geographic, Maritime History Archive) disagree on her parents' nationality and only one gives the Olympic collision and Britannic injury details, so a third source (e.g. Britannica / Encyclopedia Titanica) is needed before publishing.
+Note: sources that conflict on a number or date are stated as a range or left out, never picked arbitrarily. Useful pages found to open next time: harbourtrust.gov.au (Meredith), australiangeographic.com.au (Emu Wars), nationalgeographic.com (Jessop), mha.mun.ca (Jessop), iwm.org.uk (Mincemeat, Christmas Truce), nationalww2museum.org (Mincemeat), smithsonianmag.com (Christmas Truce).
+
+## Verified entries per category
+Hidden History 3 | Wars & Military 3 | Extraordinary Love & Friendship 1 | Ridiculous Real-Life Events 1 | every other category 0 (stories in several categories counted once in the total of 3).
+
+## Delivery rules (user, 27 Dec 01:11)
+- ONE cumulative master database (dyk-data-001.js). Batches of 25 are internal save points only.
+- Never send files unprompted. Send the full cumulative file only when the user says "Send me the latest file".
+- Never remove stories or change IDs. When the user confirms an upload, record the version and keep working.
+- Keep working without pausing; target stays 1,000 verified.
+## Held / needs a second source
+- Violet Jessop (parentage conflict), Tambora & Frankenstein (one opened source so far: OUP blog).
+
+## Master log (updated 27 Dec ~02:00)
+Verified and saved in dyk-data-001.js: 16 of 1,000. Next id: dyk-0017.
+Done topics: emu-war-1932, operation-mincemeat-1943, christmas-truce-1914, boston-molasses-flood-1919, london-beer-flood-1814, dancing-plague-1518, yamaguchi-two-bombs-1945, microwave-percy-spencer, anglo-zanzibar-war-1896, pig-war-1859, great-stink-1858, pepsi-navy-1989, tambora-frankenstein-1815, onoda-lubang-1974, carrington-event-1859, sarajevo-wrong-turn-1914.
+Candidates still to research: apollo-12-lightning, krakatoa-1883-sound, hedy-lamarr, halifax-explosion-1917, shackleton-endurance, mary-celeste, violet-jessop (needs 3rd source).
+
+## Update 27 Dec ~02:30
+Verified and saved: 20 of 1,000 (dyk-0001 to dyk-0020). Next id: dyk-0021.
+Added since last log: apollo-12-lightning-1969, krakatoa-sound-1883, halifax-explosion-1917, shackleton-endurance-1914.
+Held: violet-jessop (needs 3rd source), mary-celeste, hedy-lamarr (not yet researched).
+
+## Update 27 Dec ~03:00
+Verified and saved: 26 of 1,000 (dyk-0001 to dyk-0026). Next id: dyk-0027.
+Milestone 25 reached. Added: phineas-gage-1848, hedy-lamarr-1942, mary-celeste-1872, tunguska-1908, futility-titan-1898, curie-notebooks-radioactive.
+Held: violet-jessop (3rd source needed).

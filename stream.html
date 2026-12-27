@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Team Leyla – Streamer mode</title>
-<link rel="icon" href="icon-192.png"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="topten.css">
+<link rel="icon" href="icon-192.png"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="topten.css"><link rel="stylesheet" href="dyk.css">
 <style>body>.shell-top{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap}html,body{overflow:auto!important;height:auto!important}body.shell{background:linear-gradient(rgba(10,3,30,.5),rgba(10,3,30,.5)),#12062f url(bg-mode.jpg) center/cover fixed;position:static!important}</style></head>
 <body class="shell"><div class="shell-top" id="top"><button class="btn primary menu" data-shell="menu">🎮 Return to menu</button><a class="btn small cam" href="index.html" onclick="try{var w=document.getElementById('game').contentWindow;sessionStorage.setItem('tl-switch',(w.App&&w.App.view)||'1')}catch(e){}" title="Switch streamer mode off">🎥 Streamer ON – tap to switch off</a></div><div class="shell-wrap">
 <div class="shell-box"><iframe id="game" src="index.html?embed=1" title="Team Leyla game"></iframe></div>
@@ -17,7 +17,7 @@
   window.addEventListener('message',function(ev){
     if(ev.origin!==location.origin||ev.source!==f.contentWindow||!ev.data)return; var m=ev.data;
     if(m.t==='ctl'){
-      if(m.bg&&/^bg-[a-z-]+\.jpg$/.test(m.bg))document.body.style.backgroundImage='linear-gradient(rgba(10,3,30,.35),rgba(10,3,30,.35)),url('+m.bg+')';
+      if(m.bg&&/^(bg|dyk)-[a-z-]+\.jpg$/.test(m.bg))document.body.style.backgroundImage='linear-gradient(rgba(10,3,30,.35),rgba(10,3,30,.35)),url('+m.bg+')';
       var had=document.activeElement&&document.activeElement.id, val=had&&document.activeElement.value;
       side.innerHTML=TOP+(m.html||'<div class="shell-note">Nothing private on this screen – use the box.</div>');
       var cls=(m.cls||'').split(/\s+/).filter(function(c){return c&&c!=='embedded'}); document.body.className='shell '+cls.join(' ');
