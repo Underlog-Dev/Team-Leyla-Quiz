@@ -305,5 +305,128 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "Both: 1963, Grainer composed it, Derbyshire realised it by cutting and joining tape, electronic, among the first TV themes of its kind (hedged: NFSA \"believed to be the first\", NPR \"one of the very first\"), used until the 1980s (NFSA says 1980, NPR \"1980s\"). Left out: the sound sources (NFSA only), BBC Radiophonic Workshop (NPR only), the \"Most of it\" anecdote (NPR only, labelled legend)."
+},
+{
+  "id": "dyk-0554",
+  "topic": "war-of-jenkins-ear-1739",
+  "title": "The War Named After a Sailor's Ear",
+  "cats": [
+    "ridiculous",
+    "british",
+    "war"
+  ],
+  "len": "short",
+  "location": "Caribbean and Britain",
+  "date": "1739",
+  "hook": "The War of Jenkins' Ear, which began in 1739, really is named after a sailor's ear.",
+  "text": "The War of Jenkins' Ear, which began in 1739, really is named after a sailor's ear.\n\nRobert Jenkins was a British sea captain whose ship, the Rebecca, was stopped and searched by Spanish coast guards. Jenkins said they cut off his ear. Years later, the story goes, he was called before Parliament and produced the ear itself to show what had been done.\n\nPublic anger grew, and Britain and Spain went to war in 1739. The fighting spread across the Caribbean and the coast of South America.\n\nSome details of the tale are doubted, but the name stuck.",
+  "question": "What small thing would you need to see before you backed a war?",
+  "sources": [
+    {
+      "title": "War of Jenkins' Ear",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/War_of_Jenkins%27_Ear/"
+    },
+    {
+      "title": "War of Jenkins' Ear",
+      "publisher": "Historic UK",
+      "url": "https://www.historic-uk.com/HistoryUK/HistoryofEngland/War-of-Jenkins-Ear/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: Jenkins, ship Rebecca, Spanish coast guards, ear, Parliament/Commons, war from 1739, named from the ear. Left out: the 1731 date (WHE only; Historic UK says the date is not recorded), the cutlass detail, the claim the ear was shown to the king (WHE calls it likely apocryphal), and the merger into larger wars (WHE only). Fighting area (Caribbean, South America) from WHE only but uncontroversial; hedged elsewhere."
+},
+{
+  "id": "dyk-0555",
+  "topic": "eyam-plague-village-1665",
+  "title": "The Village That Shut Itself In",
+  "cats": [
+    "british",
+    "survival",
+    "history"
+  ],
+  "len": "short",
+  "location": "Eyam, Derbyshire, England",
+  "date": "1665-1666",
+  "hook": "In 1665, the people of Eyam in Derbyshire made one of the hardest decisions in English history: to stay put and face the plague.",
+  "text": "In 1665, the people of Eyam in Derbyshire made one of the hardest decisions in English history: to stay put and face the plague.\n\nIt began when a bundle of cloth arrived from London. The damp cloth carried fleas, and the man who received it, George Viccars, died on 7 September 1665.\n\nThe rector, William Mompesson, and the former minister, Thomas Stanley, persuaded the villagers to quarantine themselves rather than flee and spread the disease. Food and supplies were left at boundary points, and coins were paid by dropping them into vinegar to cleanse them.\n\nMany villagers died. Accounts give different totals, but a large share of the village was lost.",
+  "question": "Would you have stayed?",
+  "sources": [
+    {
+      "title": "Wool, fleas and plague",
+      "publisher": "Wellcome Collection",
+      "url": "https://wellcomecollection.org/stories/wool--fleas--plague"
+    },
+    {
+      "title": "How One Small English Village Sacrificed Itself to Stop the Plague From Spreading",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/652711/eyam-england-bubonic-plague-village"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: cloth from London with fleas, Viccars died 7 Sept 1665, Mompesson and Stanley persuaded quarantine, supplies left at boundary places, coins cleansed (vinegar / running water). Left out: the death total (Wellcome caption says half, Mental Floss says 260 of about 800), Stanley's title (the pages differ), end date (Mental Floss only), the genetics claim (Wellcome only). Mental Floss misprints 1655; Wellcome gives 1665."
+},
+{
+  "id": "dyk-0556",
+  "topic": "lycurgus-cup-roman-nanotechnology",
+  "title": "The Roman Cup That Changes Colour",
+  "cats": [
+    "ancient",
+    "science",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "British Museum, London",
+  "date": "4th century AD",
+  "hook": "There is a Roman glass cup in the British Museum that looks green from the front and red when it is lit from behind.",
+  "text": "There is a Roman glass cup in the British Museum that looks green from the front and red when it is lit from behind.\n\nThe Lycurgus Cup dates from the fourth century AD. Its scene shows King Lycurgus caught in a tangle of vines. The colour trick comes from the glass itself, which contains tiny particles of gold and silver, some as small as 50 nanometres across.\n\nIn simple terms, the particles are fine enough to scatter some light and let other light through, so the colour you see depends on where the light comes from.\n\nThe museum bought the cup in the 1950s.",
+  "question": "Do you think the Roman glassmakers knew what they were doing?",
+  "sources": [
+    {
+      "title": "This 1,600-Year-Old Goblet Shows That the Romans Were Nanotechnology Pioneers",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/this-1600-year-old-goblet-shows-that-the-romans-were-nanotechnology-pioneers-787224/"
+    },
+    {
+      "title": "Discover the Lycurgus Cup",
+      "publisher": "British Museum (Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/story/discover-the-lycurgus-cup/mwWBqnUNwgBpLQ?hl=en"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: fourth-century AD, glass with gold and silver particles, particles as small as 50 nm, green lit from the front and red lit from behind, Lycurgus caught in vine, British Museum, acquired in the 1950s. Left out: exact manufacture place and range (Google only), the optical explanation (Smithsonian describes electrons in the metal; Google gives a shorter size-based explanation), the story told about why Lycurgus was punished (the pages differ)."
+},
+{
+  "id": "dyk-0557",
+  "topic": "chile-miners-rescue-2010",
+  "title": "33 Men Underground for 69 Days",
+  "cats": [
+    "survival",
+    "psychology"
+  ],
+  "len": "short",
+  "location": "San Jose mine, Atacama region, Chile",
+  "date": "August-October 2010",
+  "hook": "On 5 August 2010, a collapse trapped 33 miners about half a mile underground in northern Chile.",
+  "text": "On 5 August 2010, a collapse trapped 33 miners about half a mile underground in northern Chile.\n\nThey had only a few days' worth of emergency food, so they rationed what they had. After 17 days a drill broke through, and the men sent up a note: \"We are fine in the refuge, the 33.\"\n\nThen came the long wait. The men set up a system of jobs and routines to keep their spirits up, and psychologists helped them cope with the heat, the humidity and the waiting.\n\nOn 12 and 13 October 2010, rescuers lifted every one of them to the surface, one at a time, in a capsule.",
+  "question": "What would be the first thing you would eat?",
+  "sources": [
+    {
+      "title": "Chilean miners are rescued after 69 days underground",
+      "publisher": "History.com",
+      "url": "https://www.history.com/this-day-in-history/chilean-miners-are-rescued-after-69-days-underground"
+    },
+    {
+      "title": "How psychology helped the Chilean miners survive",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/chilean-miners-rescue-psychological-strategy"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: collapse 5 August 2010, 33 miners, rationing food, rescue in October 2010, routines and psychological support. History: contact on day 17, the note, few days of rations, capsule, 12-13 October. NatGeo: heat and humidity, psychologists, 13 October, depth 2,100 ft (History says nearly half a mile, so given as about half a mile). Left out: the capsule name (neither page gives it)."
 }
 ]);
