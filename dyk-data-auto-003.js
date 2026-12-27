@@ -608,5 +608,35 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "All agree: about 11,000 km, direct non-stop, Alaska to New Zealand, not along the Asian coast. USGS gives the evidence (few marked birds on the Asian mainland); NatGeo and Te Ara say non-stop/no feeding. NatGeo only: 2007 satellite tracking, E7, 11,500 km, nine days, so the nine-day figure appears only in the closing question, not as a stated fact in the text. Left out: weight, fuel."
+},
+{
+  "id": "dyk-0543",
+  "topic": "babies-more-bones-than-adults",
+  "title": "Babies Have Far More Bones Than You Do",
+  "cats": [
+    "body",
+    "science"
+  ],
+  "len": "short",
+  "location": "The human body",
+  "date": "At birth",
+  "hook": "You started life with roughly a hundred more bones than you have now.",
+  "text": "You started life with roughly a hundred more bones than you have now.\n\nA newborn baby has somewhere between about 270 and 300 bones, depending on who is counting and how, while most adults have 206. Nothing goes missing. Instead, many of a baby's bones begin as soft, rubbery cartilage, and as the child grows, pieces harden and fuse together into single bones.\n\nThe skull is a good example. Babies are born with several skull bones separated by gaps, which lets the head squeeze and mould as it comes into the world. The famous soft spot closes within a year or two as the skull hardens.\n\nThere is no fixed date when it all finishes. Fusion carries on until around puberty or a little after.",
+  "question": "Can you remember being quite that bendy?",
+  "sources": [
+    {
+      "title": "How Many Bones Does a Baby Have?",
+      "publisher": "Cleveland Clinic",
+      "url": "https://health.clevelandclinic.org/how-many-bones-does-a-baby-have"
+    },
+    {
+      "title": "How Many Bones Are in the Human Body, and Other Fascinating Facts About Skeletons",
+      "publisher": "Discover Magazine",
+      "url": "https://www.discovermagazine.com/how-many-bones-are-in-the-human-body-and-other-fascinating-facts-about-45520"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both agree: adults have 206; babies have many more, many starting as cartilage, which ossify and fuse. Numbers differ (Cleveland 275-300; Discover about 300 and later 270), hence the 270-300 range. Skull gaps and the fontanelle closing in 1-2 years and fusion to puberty are Cleveland only (Discover just says skull bones fuse in infancy), so phrased generally. Left out: ages of specific fusions."
 }
 ]);
