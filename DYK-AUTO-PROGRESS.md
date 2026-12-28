@@ -1,4 +1,5 @@
 # Did You Know? overnight progress (auto branch)
+RUNNING since 2026-12-28 05:45 UTC (run 6).
 IDLE, finished 2026-12-28 04:20 UTC (run 5). Next run number: 6. Next auto file: dyk-data-auto-006.js. Next id: dyk-0587.
 Total now: 368 verified (345 + 23 in run 5).
 Run 5 ids added (dyk-data-auto-005.js): dyk-0564 to dyk-0586: seretse-khama-ruth-williams-marriage, nicholas-winton-thats-life-1988, abigail-adams-remember-the-ladies-1776, tanganyika-laughter-epidemic-1962, mary-toft-rabbits-godalming-1726, blackbeard-last-stand-ocracoke-1718, van-meegeren-fake-vermeer-goering, gardner-museum-heist-1990, burke-and-hare-edinburgh-1828, washington-death-december-1799, auld-lang-syne-burns-new-year, hattie-mcdaniel-oscar-1940, lumiere-train-panic-myth, nosferatu-stoker-estate-lawsuit, cleopatra-closer-to-moon-landing-than-pyramid, berlin-wall-schabowski-announcement-1989, great-chicago-fire-cow-myth-1871, norwegian-rocket-incident-1995, anne-bonny-mary-read-pirates-1720, beatles-rooftop-concert-1969, bobo-doll-experiment-bandura-1961, pineapples-status-symbol-britain, wu-zetian-only-woman-emperor-china.
