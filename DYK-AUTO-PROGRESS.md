@@ -1,4 +1,5 @@
 # Did You Know? overnight progress (auto branch)
+RUNNING since 2026-12-28 03:45 UTC (run 5)
 IDLE, finished 2026-12-28 00:00 UTC (run 4). Next run number: 5. Next auto file: dyk-data-auto-005.js. Next id: dyk-0564.
 Total now: 345 verified (282 manual incl. merged dyk-research work + 43 earlier auto + 20 run 4).
 Run 4 ids added (dyk-data-auto-004.js): dyk-0544 to dyk-0563: hershey-titanic-ticket-cancelled-1912, isidor-ida-straus-titanic-1912, ea-nasir-copper-complaint-tablet, pastry-war-france-mexico-1838, gerrymander-word-origin-1812, william-conqueror-funeral-caen, mansa-musa-pilgrimage-gold-1324, nichelle-nichols-mlk-star-trek, loving-v-virginia-1967, doctor-who-theme-delia-derbyshire-1963, war-of-jenkins-ear-1739, eyam-plague-village-1665, lycurgus-cup-roman-nanotechnology, chile-miners-rescue-2010, adidas-puma-dassler-brothers-feud, hat-trick-cricket-origin-1858, greyfriars-bobby-edinburgh-1872, eddington-eclipse-1919-einstein, ada-blackjack-wrangel-island-1923, fosbury-flop-1968-olympics.
