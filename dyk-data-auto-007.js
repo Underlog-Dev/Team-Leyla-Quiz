@@ -552,5 +552,195 @@ DYK.add([
   "verified": "2026-12-28",
   "status": "verified",
   "notes": "TCM: female dog wanted, male stunt dog Pal cast, publicity kept secret, original female replaced for heavy shedding. Country Life: nine male dogs. NPR: \"played by male dogs\". Encyclopedia.com: Pal male collie, descendants played role. Left out: year 1943 (not on TCM page as fetched), any reason about size or coat (unsupported)."
+},
+{
+  "id": "dyk-0630",
+  "topic": "abebe-bikila-barefoot-marathon-rome-1960",
+  "title": "The Barefoot Marathon Champion",
+  "cats": [
+    "sport",
+    "history"
+  ],
+  "len": "short",
+  "location": "Rome, Italy",
+  "date": "1960",
+  "hook": "At the 1960 Olympics in Rome, an Ethiopian runner won the marathon without any shoes on.",
+  "text": "At the 1960 Olympics in Rome, an Ethiopian runner won the marathon without any shoes on.\n\nAbebe Bikila ran the race barefoot and finished at the Arch of Constantine, setting a world and Olympic record of 2 hours 15 minutes 16.2 seconds, according to World Athletics. He was the first athlete from sub-Saharan Africa to win an Olympic gold medal.\n\nWhy was he barefoot? Accounts differ. One says no shoes fitted him in Rome, another says his shoes gave him blisters, and Google Arts and Culture says it was not poverty but how he always trained. Whatever the reason, it made him famous.",
+  "question": "Could you run a marathon in bare feet?",
+  "sources": [
+    {
+      "title": "Abebe Bikila wins the marathon at the 1960 Olympic Games in Rome",
+      "publisher": "World Athletics",
+      "url": "https://worldathletics.org/heritage/news/abebe-bikila-1960-olympic-marathon-victory"
+    },
+    {
+      "title": "Barefooted Bikila steps in for heroic marathon triumph",
+      "publisher": "Olympics.com",
+      "url": "https://olympics.com/en/news/barefooted-bikila-steps-in-for-heroic-marathon-triumph"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Barefoot win 1960 Rome: World Athletics, Olympics.com, Daily Maverick, Google Arts & Culture. First from (sub-Saharan/black) Africa to win Olympic gold: all four. Arch of Constantine finish and record time: World Athletics (Daily Maverick agrees on arch). Reason for barefoot: sources conflict, so presented as differing. Left out: \"Ethiopia first gold\" (Daily Maverick only), date."
+},
+{
+  "id": "dyk-0631",
+  "topic": "eric-liddell-sunday-heat-paris-1924",
+  "title": "The Runner Who Would Not Race on a Sunday",
+  "cats": [
+    "sport",
+    "history",
+    "british"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "July 1924",
+  "hook": "Eric Liddell, a Scottish sprinter, gave up his best event at the 1924 Olympics because the heats were on a Sunday.",
+  "text": "Eric Liddell, a Scottish sprinter, gave up his best event at the 1924 Olympics because the heats were on a Sunday.\n\nLiddell was a devout Christian who would not compete on the Sabbath. When he learned the 100 metres heats were scheduled for a Sunday, he stepped aside from the event and switched to the 400 metres.\n\nIt paid off. He won the 400 metres final in 47.6 seconds, an Olympic record that stood until 1936, with an American runner second. He also took bronze in the 200 metres. The film Chariots of Fire dramatised the story, but Olympics.com says he actually knew about the Sunday heats months in advance.",
+  "question": "What would you give up for something you believed in?",
+  "sources": [
+    {
+      "title": "The story of Abrahams and Liddell at Paris 1924",
+      "publisher": "Olympics.com",
+      "url": "https://olympics.com/en/news/the-story-of-abrahams-and-liddell-at-paris-1924"
+    },
+    {
+      "title": "Centenary: Eric Liddell, 400m, Paris 1924",
+      "publisher": "World Athletics",
+      "url": "https://worldathletics.org/heritage/news/centenary-eric-liddell-400m-paris-1924-olympic-games"
+},
+    {
+      "title": "Eric Liddell",
+      "publisher": "University of Edinburgh",
+      "url": "https://www.ed.ac.uk/about/people/plaques/liddell"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: 100m heats on Sunday, Liddell would not run, won 400m in 47.6; Olympics.com: Olympic record until 1936, knew in January 1924. Edinburgh University plaque page: 400m gold and 200m bronze. Left out: final date (World Athletics only), \"world record\" (footnote, conflicts), second-place margin. Runner-up's name left out (sources spell it differently)."
+},
+{
+  "id": "dyk-0632",
+  "topic": "percy-shaw-cats-eyes-halifax-1934",
+  "title": "The Man Who Invented Cat’s Eyes",
+  "cats": [
+    "inventions",
+    "british",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Halifax, Yorkshire, England",
+  "date": "1934",
+  "hook": "The reflective studs that mark the middle of British roads were invented by a Halifax road contractor called Percy Shaw.",
+  "text": "The reflective studs that mark the middle of British roads were invented by a Halifax road contractor called Percy Shaw.\n\nHis design, patented in 1934, set glass reflectors in a rubber block in the road. When a tyre pressed it down, rainwater cleaned the glass, which made the studs self-cleaning.\n\nThe story goes that the idea came on a foggy night, when Shaw saw a cat’s eyes shining in the dark. That legend comes from one museum page, so treat it as a tale. Shaw was awarded the OBE in 1965 and died in 1976.",
+  "question": "Would you have noticed the cat?",
+  "sources": [
+    {
+      "title": "Percy Shaw",
+      "publisher": "Calderdale Museums",
+      "url": "https://museums.calderdale.gov.uk/percy-shaw"
+    },
+    {
+      "title": "Percy Shaw and the Catseyes",
+      "publisher": "MyLearning",
+      "url": "https://www.mylearning.org/stories/inventors-and-inventions-from-yorkshire/percy-shaw-and-the-catseyes"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: born Halifax, road contractor, patent 1934, glass reflectors in rubber block, self-cleaning by rainwater, OBE 1965, died 1976. Cat story: Calderdale only, hedged. Left out: headlights detail (unsupported), orders figures. REVIEW: MyLearning may not be independent of Calderdale; patent 1934 vs granted 1935 (text says patented 1934 loosely)."
+},
+{
+  "id": "dyk-0633",
+  "topic": "space-pen-vs-pencil-myth",
+  "title": "The Space Pen Myth",
+  "cats": [
+    "space",
+    "legends",
+    "science"
+  ],
+  "len": "short",
+  "location": "United States",
+  "date": "1960s",
+  "hook": "The popular story says NASA spent millions on a pen while the Soviets just used a pencil, but it is not true.",
+  "text": "The popular story says NASA spent millions on a pen while the Soviets just used a pencil, but it is not true.\n\nIn fact both sides used pencils at first. In 1965 NASA bought 34 mechanical pencils for about $129 each, which caused an outcry. Pencils had problems in space: their tips could flake and float about, and they could burn.\n\nA man named Paul Fisher developed a pressurised pen that writes in any position and offered it to NASA in 1965. It was tested and used on Apollo, and the Soviets later bought Fisher pens too: 100 pens and 1,000 cartridges for Soyuz. Scientific American says Fisher reportedly funded the work himself.",
+  "question": "Why do you think the pencil story spread so widely?",
+  "sources": [
+    {
+      "title": "The Saga of Writing in Space",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/saga-writing-space"
+    },
+    {
+      "title": "Fact or Fiction?: NASA Spent Millions to Develop a Pen That Would Write in Space, whereas the Soviet Union Used a Pencil",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/fact-or-fiction-nasa-spen/"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: myth; both used pencils; 1965 NASA pencil purchase (34 at $128.89, NASM); Fisher pressurised pen offered 1965; used on Apollo; Soviets bought Fisher pens (100 pens, 1,000 cartridges). Pencil problems: SciAm flaking/flammable. Fisher funding: SciAm only, hedged. Left out: pen prices (conflict), Apollo 11 repair story, Soviet order year. SciAm headline reconstructed: REVIEW."
+},
+{
+  "id": "dyk-0634",
+  "topic": "krikalev-last-soviet-citizen-mir-1991",
+  "title": "The Cosmonaut Who Left a Country and Came Back to Another",
+  "cats": [
+    "space",
+    "history",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Mir space station, in orbit",
+  "date": "1991 to 1992",
+  "hook": "Sergei Krikalev took off from the Soviet Union and, months later, came back to a country that no longer existed.",
+  "text": "Sergei Krikalev took off from the Soviet Union and, months later, came back to a country that no longer existed.\n\nHe launched to the Mir space station from Baikonur on 18 May 1991 for a planned stay of about five months. While he was in orbit, the Soviet Union came to an end in late December 1991.\n\nHis return was delayed because the newly independent state of Kazakhstan, where the launch site stood, and a lack of money made replacement plans difficult. He landed near Arkalyk after about 312 days in space. The media nickname “the last Soviet citizen” is not an official title, but it caught people’s imagination.",
+  "question": "How strange would it be to come home to a different country?",
+  "sources": [
+    {
+      "title": "The Last Soviet Citizen",
+      "publisher": "Discover Magazine",
+      "url": "https://www.discovermagazine.com/the-last-soviet-citizen-1492"
+    },
+    {
+      "title": "Cosmonaut Sergei Krikalev: The Last Soviet Citizen",
+      "publisher": "HistoryNet",
+      "url": "https://www.historynet.com/cosmonaut-sergei-krikalev-the-last-soviet-citizen/"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: launched 18 May 1991 from Baikonur to Mir, planned about five months, still in orbit when USSR ended Dec 1991, delayed by Kazakhstan independence and money/logistics, landed near Arkalyk after about 312 days, nickname. Nickname not official: Discover says so. Left out: return date (Discover only), USSR end date (25 vs 26 Dec)."
+},
+{
+  "id": "dyk-0635",
+  "topic": "forssmann-self-catheterisation-1929",
+  "title": "The Doctor Who Put a Tube Into His Own Heart",
+  "cats": [
+    "body",
+    "science",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Germany",
+  "date": "1929",
+  "hook": "In 1929 a young German doctor threaded a thin tube through a vein in his own arm and into his own heart.",
+  "text": "In 1929 a young German doctor threaded a thin tube through a vein in his own arm and into his own heart.\n\nWerner Forssmann then had an X-ray taken to prove it had worked. The Nobel Prize website says he went ahead despite his boss forbidding it, and TIME says older colleagues dismissed it as a circus stunt.\n\nThe technique later became the basis for heart studies. In 1956 Forssmann shared the Nobel Prize in Physiology or Medicine with Richards and Cournand, researchers at Columbia University who developed the method for research and diagnosis. A bold, risky idea ended up helping countless patients.",
+  "question": "Would you have had the nerve to try it?",
+  "sources": [
+    {
+      "title": "Werner Forssmann – Facts",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/1956/forssmann/facts/"
+    },
+    {
+      "title": "Medicine: Into the Heart",
+      "publisher": "TIME",
+      "url": "https://time.com/archive/6804796/medicine-into-the-heart"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: 1929 catheter via own arm vein into heart, X-ray, shared 1956 Nobel, basis for heart studies. Boss ban: Nobel only. \"Circus stunt\": TIME only. Left out: quote, colleague who started insertion, nurse, prize money. Removed first names; TIME gives surnames only."
 }
 ]);
