@@ -478,5 +478,185 @@ DYK.add([
   "verified": "2026-12-28",
   "status": "verified",
   "notes": "Both: 1957, Fielding and Chavannes, textured wallpaper for the Beat generation. Packaging success later and Sealed Air from Smithsonian (founded 1960); Mental Floss mentions a trademark. Removed unsupported \"engineer\" and \"flopped\" wording. New Jersey is Mental Floss only. Greenhouse insulation (Smithsonian only) and IBM left out."
+},
+{
+  "id": "dyk-0653",
+  "topic": "nowruz-new-day-3000-years",
+  "title": "Nowruz: The 3,000-Year-Old New Year",
+  "cats": [
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Iran, Central Asia and beyond",
+  "date": "Spring equinox",
+  "hook": "Nowruz means new day, and it is a new year celebrated for more than 3,000 years.",
+  "text": "Nowruz means new day, and it is a new year celebrated for more than 3,000 years. It falls on the spring equinox, usually around 21 March, and is marked by hundreds of millions of people across the Balkans, the Caucasus, Central Asia, the Middle East and beyond.\n\nA classic feature is the haft-sin table, set with seven items whose Persian names begin with the letter sin, such as apples, garlic, vinegar and sprouts. Households may also leap over fires or streams to cleanse the old year.\n\nUNESCO has recognised it as intangible cultural heritage, and the United Nations has its own International Day of Nowruz on 21 March.",
+  "question": "What would you put on a table to start a year well?",
+  "sources": [
+    {
+      "title": "International Day of Nowruz",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/observances/international-nowruz-day"
+    },
+    {
+      "title": "Nowruz: The Persian New Year",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/nowruz-persian-new-year"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: new day, 3,000+ years, spring equinox (UN: usually 21 March; HISTORY: 19-22), UNESCO recognition, UN day on 21 March. Haft-sin and fire/stream leaping are HISTORY only; hedged with \"may\". UN gives 300 million people; text says \"hundreds of millions\". Item list: apples, garlic, vinegar per HISTORY; sprouts (sabzeh) described as sprouted wheat or lentils is a gloss - REVIEW; simplify if wanted. Years of recognition omitted (UN page only)."
+},
+{
+  "id": "dyk-0654",
+  "topic": "sullivan-ballou-letter-1861",
+  "title": "The Letter Written a Week Before Bull Run",
+  "cats": [
+    "love",
+    "war"
+  ],
+  "len": "short",
+  "location": "Washington, D.C., United States",
+  "date": "14 July 1861",
+  "hook": "On 14 July 1861, Major Sullivan Ballou sat in an army camp near Washington and wrote his wife a letter that is still read today.",
+  "text": "On 14 July 1861, Major Sullivan Ballou sat in an army camp near Washington and wrote his wife a letter that is still read today. Ballou, a lawyer from Providence, was serving with the 2nd Rhode Island Infantry.\n\nThe letter was addressed to his wife, Sarah, and in it he wrote that if he did not return, she should never forget how much he loved her, and that when his last breath escaped on the battlefield, it would whisper her name.\n\nOne week later, at the Battle of First Bull Run, Ballou was killed. His letter has become one of the best-known of the American Civil War.",
+  "question": "If you had one letter to leave behind, what would you say?",
+  "sources": [
+    {
+      "title": "\"My Very Dear Wife\": The Last Letter of Major Sullivan Ballou",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/articles/-my-very-dear-wife-the-last-letter-of-major-sullivan-ballou.htm"
+    },
+    {
+      "title": "Sullivan Ballou Letter",
+      "publisher": "American Battlefield Trust",
+      "url": "https://www.battlefields.org/learn/primary-sources/sullivan-ballou-letter"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: letter dated 14 July 1861, Camp Clark, Washington, to his wife (Sarah), First Bull Run (Battlefield Trust lists 21 July 1861). Regiment, lawyer from Providence, death at Manassas and \"one of the most famous\" are NPS only. Letter text quoted from both pages (paraphrased). Recovery of body in 1862 and Ken Burns omitted (single or no source)."
+},
+{
+  "id": "dyk-0655",
+  "topic": "mesmer-animal-magnetism-1784-commission",
+  "title": "Mesmerised by a Fake Fluid",
+  "cats": [
+    "words",
+    "psychology"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "1784",
+  "hook": "The word mesmerised comes from a doctor whose famous cure turned out to be all in the mind.",
+  "text": "The word mesmerised comes from a doctor whose famous cure turned out to be all in the mind. Franz Mesmer, an eighteenth-century physician who worked in Vienna and then Paris, believed illness came from blockages of an invisible fluid, which he called animal magnetism.\n\nIn 1784 the French authorities set up inquiries into his methods, and one was headed by the American Benjamin Franklin. They concluded that the effects came from the imagination of the patients, not from any magnetic fluid.\n\nMesmer's theory was dismissed, but his name lived on, and mesmerise later became another word for hypnotising someone.",
+  "question": "Have you ever been so absorbed that you were mesmerised?",
+  "sources": [
+    {
+      "title": "Mesmerized",
+      "publisher": "Science History Institute (Distillations)",
+      "url": "https://sciencehistory.org/stories/magazine/mesmerized"
+    },
+    {
+      "title": "Mesmerize (Weird Words)",
+      "publisher": "World Wide Words",
+      "url": "https://worldwidewords.org/ww-mes1.html"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: Mesmer, animal magnetism and fluid, Paris, 1784 inquiries including Franklin, imagination, name entering language. Science History says one royal commission with Franklin and Lavoisier; World Wide Words says two inquiries (Guillotin and Franklin) - wording \"inquiries ... one headed by Franklin\" covers both. Date mesmerise entered English not in either source - omitted. \"Worked in Vienna\" WWW; Vienna to Paris SHI."
+},
+{
+  "id": "dyk-0656",
+  "topic": "hawthorne-studies-lighting-cicero-1924",
+  "title": "The Factory Where Everyone Worked Harder Because You Were Watching",
+  "cats": [
+    "psychology",
+    "business"
+  ],
+  "len": "short",
+  "location": "Cicero, Illinois, United States",
+  "date": "1924 to early 1930s",
+  "hook": "In the 1920s, a Chicago factory ran an experiment on lighting that taught psychologists something they were not looking for.",
+  "text": "In the 1920s, a Chicago factory ran an experiment on lighting that taught psychologists something they were not looking for. At the Hawthorne Works, a Western Electric plant in Cicero, Illinois, researchers began studying workers from 1924, first trying out brighter lighting on one group.\n\nProductivity rose, as expected. But it also rose in other groups, and even when the lighting was reduced. The researchers suggested that being observed might itself be changing how people worked.\n\nThat idea became known as the Hawthorne effect. Many scholars now argue the original studies were flawed, and whether the effect is real is still debated.",
+  "question": "Do you work harder when someone is watching?",
+  "sources": [
+    {
+      "title": "Walking through snow to get to work",
+      "publisher": "The Psychologist (British Psychological Society)",
+      "url": "https://bps.org.uk/psychologist/walking-through-snow-get-work"
+    },
+    {
+      "title": "Hawthorne Effect",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/hawthorne-effect"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: Hawthorne Works, Western Electric, Cicero, from 1924 to early 1930s, lighting first, productivity rose even when lighting went down, debate over validity. \"Rose in other groups\" BPS (control group also improved). Who coined the term differs (Landsberger vs French, 1950) - omitted. \"Chicago factory\" - both say near/suburb of Chicago."
+},
+{
+  "id": "dyk-0657",
+  "topic": "landsteiner-abo-blood-groups-1901",
+  "title": "The Footnote That Gave Us Blood Groups",
+  "cats": [
+    "inventions",
+    "body",
+    "science"
+  ],
+  "len": "quick",
+  "location": "Vienna, Austria",
+  "date": "1901",
+  "hook": "Blood groups were identified in 1901.",
+  "text": "Blood groups were identified in 1901. In that year the scientist Karl Landsteiner published a paper sorting human blood into A, B and O types, which made transfusions far safer. He won the Nobel Prize in 1930.",
+  "question": "Do you know your own blood group?",
+  "sources": [
+    {
+      "title": "Discovery of Human Blood Groups",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/history/discovery-human-blood-groups"
+    },
+    {
+      "title": "Karl Landsteiner (1868-1943)",
+      "publisher": "Iranian Journal of Public Health (via National Library of Medicine)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6077641"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: 1901 paper, ABO groups, Nobel 1930. Footnote (1900) and transfusion safety from EBSCO only; PMC editorial is thin and garbled. Austrian/Vienna: PMC gives Vienna birth. Rockefeller page also read earlier (agreeing) but the Nobel page failed to load. Hook slightly compressed - REVIEW."
+},
+{
+  "id": "dyk-0658",
+  "topic": "ghana-fantasy-coffins-teshie-kane-kwei",
+  "title": "The Ghanaian Carpenter Who Built an Aeroplane for a Funeral",
+  "cats": [
+    "cultures",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Teshie, Accra, Ghana",
+  "date": "1950s",
+  "hook": "In Ghana, you can be buried in a coffin shaped like a fish, an eagle, a camera or a Coca-Cola bottle.",
+  "text": "In Ghana, you can be buried in a coffin shaped like a fish, an eagle, a camera or a Coca-Cola bottle. The tradition is linked to a carpenter called Seth Kane Kwei from Teshie, a coastal community in Accra.\n\nAccording to his family, in the 1950s his grandmother, who had always wished to travel by plane, died, and he built her an aeroplane-shaped coffin. Fishermen then began ordering fish coffins, and the idea spread.\n\nThe coffins are designed to reflect the life of the person, often their job, dreams or even their vices, and the Ga people say the dead continue their work in the afterlife.",
+  "question": "What shape of coffin would sum up your life?",
+  "sources": [
+    {
+      "title": "Meet the fantasy coffin-designers of Accra, Ghana",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/meet-the-fantasy-coffin-designers-accra-ghana"
+    },
+    {
+      "title": "Sprucing Up the Pine Box: Inside Ghana's Novelty Coffin Industry",
+      "publisher": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/articles/3516"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: Teshie/Accra, Kane Kwei, 1950s, grandmother and aeroplane coffin, fishermen/fish coffins, coffins represent the deceased life/work, shapes incl. eagle, Coca-Cola bottle, camera. Ga afterlife belief NatGeo. Attributions are family accounts (Kane Kwei descendants quoted in both) so \"according to his family\". Chief palanquin story (Atlas only) omitted. Descendant relationships differ - omitted. Grandmother \"wished to travel\" is NatGeo; Atlas says airport recently built."
 }
 ]);
