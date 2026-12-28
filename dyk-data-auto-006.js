@@ -599,5 +599,125 @@ DYK.add([
   "verified": "2026-12-28",
   "status": "verified",
   "notes": "Both: passage/exit in theatre or stadium for crowds; not a purging room; Macrobius used the word (late 4th c. per History.com); Huxley 1923 Antic Hay (History.com says OED cites; SciAm less specific, hedged \"said to\"); Seneca joke (SciAm). Left out: Colosseum entrance numbers, Mumford, myth start date (sources differ). Mental Floss also supports."
+},
+{
+  "id": "dyk-0607",
+  "topic": "viking-horned-helmets-myth-wagner-opera",
+  "title": "Vikings and the Horned Helmet Myth",
+  "cats": [
+    "history",
+    "ancient"
+  ],
+  "len": "short",
+  "location": "Scandinavia and Germany",
+  "date": "1800s",
+  "hook": "The horned Viking helmet is one of history's best-known images, and it mostly comes from the nineteenth century.",
+  "text": "The horned Viking helmet is one of history's best-known images, and it mostly comes from the nineteenth century.\n\nNo Viking-age helmet with horns has ever been found. The one famous surviving helmet from the era, the Gjermundbu helmet from Norway, found in 1943 and dated to the 10th century, has no horns at all.\n\nThe look was popularised by 19th-century artists and costume designers. Carl Emil Doepler made horned helmets for Wagner's Ring cycle in the 1870s, and Swedish painter Malmström also used them. Earlier finds of ancient horned helmets, older than the Vikings, may have inspired them.\n\nSo it is safest to say that no horned helmets have been found, rather than that Vikings never wore one.",
+  "question": "Which other historical costume do you think is actually wrong?",
+  "sources": [
+    {
+      "title": "Did Vikings Really Wear Horned Helmets?",
+      "publisher": "History.com",
+      "url": "https://www.history.com/news/did-vikings-really-wear-horned-helmets"
+    },
+    {
+      "title": "Facts vs. fiction: how the real Vikings compared to the brutal warriors of lore",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/facts-vs-fiction-how-the-real-vikings-compared-to-the-brutal-warriors-of-lore"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: no horned Viking-era helmet found; Gjermundbu helmet 1943, 10th c., hornless; 19th-c. artists/costumes; Doepler for Wagner's Ring (1870s; NatGeo 1876); Malmström (first name differs, omitted); older horned helmets may have inspired. Left out: ceremonial horned headgear claims, Oseberg tapestry (NatGeo only), Wagner year exact."
+},
+{
+  "id": "dyk-0608",
+  "topic": "hymn-to-ninkasi-sumerian-beer-goddess",
+  "title": "The Ancient Hymn to the Goddess of Beer",
+  "cats": [
+    "ancient",
+    "food"
+  ],
+  "len": "short",
+  "location": "Mesopotamia",
+  "date": "about 1800 BC",
+  "hook": "About 4,000 years ago, the Sumerians sang a hymn to Ninkasi, their goddess of beer.",
+  "text": "About 4,000 years ago, the Sumerians sang a hymn to Ninkasi, their goddess of beer.\n\nThe hymn praises Ninkasi and seems to walk through how beer was made: baking barley dough called bappir, mashing or malting, fermenting and filtering. Because of this, some people call it a recipe.\n\nBut that is a stretch. The text is notoriously hard to translate, and scholars note that details, such as when germination was stopped, are unclear. The claim that it is \"the oldest beer recipe\" has been challenged, and you could not reliably brew from it.\n\nStill, it shows how seriously people in ancient Mesopotamia treated beer, with a goddess and a song to go with it.",
+  "question": "If you had a goddess of your favourite food, what would her hymn say?",
+  "sources": [
+    {
+      "title": "The Hymn to Ninkasi, Goddess of Beer",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/article/222/the-hymn-to-ninkasi-goddess-of-beer"
+    },
+    {
+      "title": "A Sip From an Ancient Sumerian Drinking Song",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/a-sip-from-an-ancient-sumerian-drinking-song-125002995/"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: hymn to Ninkasi, goddess of beer; steps described incl. bappir, malting/mashing, fermenting, filtering; about 4,000 years old (WHE ~1800 BC); translation hard, not a clear recipe. Left out: name meaning, Alulu tablet, 70 beers, Anchor Brewing revival (WHE only), tavern-keeper song and alcohol doubts (Smithsonian only)."
+},
+{
+  "id": "dyk-0609",
+  "topic": "carrington-event-1859-telegraph-sparks",
+  "title": "The Solar Storm That Made Telegraphs Spark",
+  "cats": [
+    "science",
+    "space"
+  ],
+  "len": "short",
+  "location": "England and North America",
+  "date": "1859",
+  "hook": "In 1859, a storm from the Sun made telegraph machines spark, shocked their operators, and let some messages be sent with the batteries unplugged.",
+  "text": "In 1859, a storm from the Sun made telegraph machines spark, shocked their operators, and let some messages be sent with the batteries unplugged.\n\nOn 1 September, British astronomer Richard Carrington saw two bright white patches burst out near sunspots. About 18 hours later a huge geomagnetic storm hit the Earth. Auroras were seen as far south as Cuba, and telegraph systems failed across wide areas.\n\nOperators received shocks and saw sparks fly from their equipment. In Boston, operators disconnected their batteries and kept sending messages using only the current from the aurora.\n\nToday it is known as the Carrington Event, and it is a favourite warning of what a similar storm could do to modern technology.",
+  "question": "What would stop working in your house if the grid went down?",
+  "sources": [
+    {
+      "title": "A Perfect Solar Superstorm: The 1859 Carrington Event",
+      "publisher": "History.com",
+      "url": "https://www.history.com/news/a-perfect-solar-superstorm-the-1859-carrington-event"
+    },
+    {
+      "title": "Storms from the Sun",
+      "publisher": "US National Academies Press",
+      "url": "https://www.nationalacademies.org/read/10249/chapter/5"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: 1 Sept 1859 Carrington saw white patches; major storm followed (NAP ~18 hours later); auroras to Cuba; telegraph failures, shocks, sparks; Boston operators unplugged batteries and sent on auroral current. Left out: ice cores/size comparison, atom bomb claim (dubious), 28 Aug failures (History.com only), exact location of Carrington (near London vs Redhill)."
+},
+{
+  "id": "dyk-0610",
+  "topic": "dancing-plague-strasbourg-1518",
+  "title": "The Dancing Plague of 1518",
+  "cats": [
+    "mysteries",
+    "psychology"
+  ],
+  "len": "short",
+  "location": "Strasbourg",
+  "date": "July 1518",
+  "hook": "In July 1518, a woman began dancing in a Strasbourg street, and within about a month hundreds were said to have joined her.",
+  "text": "In July 1518, a woman began dancing in a Strasbourg street, and within about a month hundreds were said to have joined her.\n\nHer name was Frau Troffea, and she started on 14 July. Within days more than 30 people had joined in, and by the end of the month roughly 400 were affected, a figure from a family chronicle.\n\nThe authorities sent dancers to a shrine of St Vitus, and the episode faded by September. Reports claim that some of the dancers died, though the numbers are unverified.\n\nNobody knows for sure why it happened. The ergot theory is disputed, and many modern experts favour mass psychogenic illness, perhaps linked to stress and desperation.",
+  "question": "Can you think of something that spreads through crowds like this today?",
+  "sources": [
+    {
+      "title": "The dancing plague of 1518",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania"
+    },
+    {
+      "title": "The Dancing Plague of 1518",
+      "publisher": "The Public Domain Review",
+      "url": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: began 14 July 1518, Frau Troffea; 30+ within days; about 400 in a month; sent to St Vitus shrine; faded by September; cause unsettled, ergot disputed, mass psychogenic illness leading view. Deaths unverified and differ (several vs 15 a day), so only \"reports claim some died\". 400 figure from a chronicle (PDR). Left out: Waller, dance stages, shrine timing (differs)."
 }
 ]);
