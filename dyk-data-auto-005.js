@@ -644,5 +644,95 @@ DYK.add([
   "verified": "2026-12-28",
   "status": "verified",
   "notes": "Mental Floss + TIME + Queen's: Thursday 30 Jan 1969, roof of Apple building on Savile Row, unannounced, ~42 minutes, last live public performance. Left out: police stopping it and Let It Be filming (single-source/mixed), who complained, set list, Billy Preston. Sky HISTORY gave 29 Jan and was not used."
+},
+{
+  "id": "dyk-0584",
+  "topic": "bobo-doll-experiment-bandura-1961",
+  "title": "The Doll That Changed How We Think Children Learn",
+  "cats": [
+    "psychology",
+    "science"
+  ],
+  "len": "short",
+  "location": "United States",
+  "date": "1961",
+  "hook": "In 1961, psychologists showed nursery-school children an adult hitting an inflatable doll, and then watched what the children did next.",
+  "text": "In 1961, psychologists showed nursery-school children an adult hitting an inflatable doll, and then watched what the children did next.\n\nThe study, led by Albert Bandura, found that children who had seen the adult behave aggressively towards the Bobo doll went on to copy many of the same physical and verbal acts. Children who saw a non-aggressive adult, or no adult at all, showed much less aggression.\n\nThe results challenged the idea that learning depends only on rewards and punishments. They suggested that children also learn by watching and imitating other people.",
+  "question": "What have you picked up just by watching someone else?",
+  "sources": [
+    {
+      "title": "Transmission of Aggression Through Imitation of Aggressive Models",
+      "publisher": "Classics in the History of Psychology (York University)",
+      "url": "https://psychclassics.yorku.ca/Bandura/bobo.htm"
+    },
+    {
+      "title": "Bandura and Bobo",
+      "publisher": "Association for Psychological Science",
+      "url": "https://www.psychologicalscience.org/publications/observer/obsonline/bandura-and-bobo.html"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: 1961 study, children watched an adult model act aggressively towards an inflatable Bobo doll, those children then copied it, non-aggressive/no model produced less aggression, finding challenged reward-and-punishment-only accounts. Stanford nursery-school setting from the York page only. Left out: 72 children and sex differences (single source), donation of the doll."
+},
+{
+  "id": "dyk-0585",
+  "topic": "pineapples-status-symbol-britain",
+  "title": "The Fruit You Rented to Impress the Neighbours",
+  "cats": [
+    "british",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Britain",
+  "date": "17th to 19th centuries",
+  "hook": "There was a time when a pineapple in Britain was so expensive and so impressive that people hired one just to show it off.",
+  "text": "There was a time when a pineapple in Britain was so expensive and so impressive that people hired one just to show it off.\n\nIn early modern Britain, pineapples were rare and costly, and a status symbol for the wealthy. A painting is said to show Charles II being presented with one, and Ham House holds a copy of it. In Scotland, the Dunmore Pineapple, a pineapple-shaped stone building on an estate near Falkirk, is a striking example of the craze.\n\nIn Victorian times, you could rent a pineapple for a dinner party, leaves and all, so that guests admired it rather than ate it.",
+  "question": "What would you rent to look more impressive?",
+  "sources": [
+    {
+      "title": "King Pine, The Pineapple",
+      "publisher": "Historic UK",
+      "url": "https://www.historic-uk.com/CultureUK/King-Pineapple/"
+    },
+    {
+      "title": "Pineapple mania: art history's fixation with an exotic fruit",
+      "publisher": "Art UK",
+      "url": "https://batch.artuk.org/discover/stories/pineapple-mania-art-historys-fixation-with-an-exotic-fruit"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: pineapples rare, costly, status symbol; Charles II presented-with-pineapple painting (Historic UK says c.1677 and names the gardener; Art UK says a copy is at Ham House); Dunmore Pineapple near Falkirk; pineapples hired out for show. Rental date differs between pages (Historic UK 16th-18th c.; Art UK 19th c.), so only 'Victorian times' per Art UK is used and hedged; if reviewing, consider softening. Left out: price in today's money, Columbus, James Dole, 'King Pine' nickname."
+},
+{
+  "id": "dyk-0586",
+  "topic": "wu-zetian-only-woman-emperor-china",
+  "title": "The Concubine Who Became Emperor",
+  "cats": [
+    "rulers",
+    "ancient"
+  ],
+  "len": "short",
+  "location": "China",
+  "date": "690",
+  "hook": "Wu Zetian began her life at court as a young concubine, and ended it as the only woman to rule China as emperor in her own right.",
+  "text": "Wu Zetian began her life at court as a young concubine, and ended it as the only woman to rule China as emperor in her own right.\n\nShe entered the palace as a concubine of Emperor Taizong. After his death she returned to court and rose to become empress of his son, Gaozong, and held real power as his rule went on.\n\nIn 690 she proclaimed herself emperor, replaced the Tang dynasty with her own Zhou dynasty, and ruled until she was forced from power around 705. Her reign mixed reforms with purges of rivals, and she died soon after.",
+  "question": "Do you think she was a ruthless tyrant or a clever survivor?",
+  "sources": [
+    {
+      "title": "Wu Zetian: The Only Woman Emperor in Chinese History",
+      "publisher": "Origins, The Ohio State University",
+      "url": "https://origins.osu.edu/read/wu-zetian-woman-emperor-china"
+    },
+    {
+      "title": "Wu Zetian",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Wu_Zetian"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: lived 624-705, began as concubine of Taizong, became empress of Gaozong, proclaimed herself emperor 690, Zhou replaced Tang, forced from power in 704/705 and died soon after, reign mixed reforms and purges. 'Only woman emperor': OSU title and WHE text. Left out: Gaozong's death year (683/684), exact end year, reforms in detail, naming details. World History Encyclopedia is a nonprofit publisher; Britannica could not be opened."
 }
 ]);
