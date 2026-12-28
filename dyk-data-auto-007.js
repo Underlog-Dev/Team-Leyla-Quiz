@@ -535,7 +535,7 @@ DYK.add([
   "location": "Hollywood, United States",
   "date": "1940s",
   "hook": "Lassie is a female character, but the dogs who played her have all been male.",
-  "text": "Lassie is a female character, but the dogs who played her have all been male.\n\nIn the first film, Lassie Come Home, the filmmakers wanted a female dog. According to Turner Classic Movies, a male stunt dog called Pal performed so well that he won the starring role, and the studio publicity team kept it quiet that “she” was a he. The original female dog was replaced because she was shedding heavily.\n\nCountry Life says all nine dogs who played Lassie in the MGM films and the TV series were male, and Pal’s descendants carried on the role. It is a lovely bit of movie magic.",
+  "text": "Lassie is a female character, but the dogs who played her have all been male.\n\nIn the first film, Lassie Come Home, the filmmakers wanted a female dog. According to Turner Classic Movies, a male stunt dog called Pal performed so well that he won the starring role, and the studio publicity team kept it quiet that “she” was a he. The original female dog was replaced because she was shedding heavily.\n\nCountry Life says all nine dogs who played Lassie in the MGM films and the TV series were male. Encyclopedia.com adds that Pal’s descendants later played the role. It is a lovely bit of movie magic.",
   "question": "Would you have spotted the difference on screen?",
   "sources": [
     {
