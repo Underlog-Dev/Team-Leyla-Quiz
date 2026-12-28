@@ -622,7 +622,7 @@ DYK.add([
   "location": "Savile Row, London",
   "date": "30 January 1969",
   "hook": "On 30 January 1969, the Beatles climbed onto the roof of their Apple building in London and played one last show.",
-  "text": "On 30 January 1969, the Beatles climbed onto the roof of their Apple building in London and played one last show.\n\nThe unannounced concert on Savile Row lasted around 42 minutes. It was the last time the band played in public together.\n\nIt was never advertised, yet it is remembered as one of the most famous gigs in rock history.",
+  "text": "On 30 January 1969, the Beatles climbed onto the roof of their Apple building in London and played one last show.\n\nThe unannounced concert on Savile Row lasted around 42 minutes. It was the last time the band played in public together.\n\nIt took place on a Thursday, high above central London, and nobody had been told it was coming. It was never advertised, yet it is remembered as one of the most famous gigs in rock history.",
   "question": "Would you have stopped to look up?",
   "sources": [
     {
