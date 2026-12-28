@@ -719,5 +719,35 @@ DYK.add([
   "verified": "2026-12-28",
   "status": "verified",
   "notes": "Both: began 14 July 1518, Frau Troffea; 30+ within days; about 400 in a month; sent to St Vitus shrine; faded by September; cause unsettled, ergot disputed, mass psychogenic illness leading view. Deaths unverified and differ (several vs 15 a day), so only \"reports claim some died\". 400 figure from a chronicle (PDR). Left out: Waller, dance stages, shrine timing (differs)."
+},
+{
+  "id": "dyk-0611",
+  "topic": "bakewell-pudding-legend-white-horse-inn",
+  "title": "The Pudding Born of a Cook's Mistake",
+  "cats": [
+    "food",
+    "british"
+  ],
+  "len": "short",
+  "location": "Bakewell, Derbyshire",
+  "date": "1800s (legend)",
+  "hook": "Bakewell pudding is said to have been invented by accident, though nobody can prove it.",
+  "text": "Bakewell pudding is said to have been invented by accident, though nobody can prove it.\n\nThe legend places the mistake at the White Horse Inn in Bakewell, now the Rutland Arms. The landlady, Mrs Greaves, gave her cook instructions for a jam tart. The cook, so the story goes, put the egg and almond mixture on top of the jam instead of mixing it into the pastry.\n\nThe result sold so well that the inn kept making it.\n\nThere is no documented source for the tale, and accounts do not agree on when it happened, ranging from the 1820s to the 1860s, so it is best told as a legend. Several Bakewell shops still claim to hold the true recipe.",
+  "question": "What is the best accident you have ever had in the kitchen?",
+  "sources": [
+    {
+      "title": "The History of the Bakewell Pudding",
+      "publisher": "Historic UK",
+      "url": "https://www.historic-uk.com/CultureUK/Bakewell-Pudding"
+    },
+    {
+      "title": "A Brief History of Bakewell Pudding",
+      "publisher": "Culture Trip",
+      "url": "https://theculturetrip.com/europe/united-kingdom/england/articles/a-brief-history-of-bakewell-pudding"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both (and Cooksinfo): legend at White Horse Inn (now Rutland Arms); Mrs Greaves; cook put egg/almond mix on top of jam; sold well; no documented source. Date differs (1820s Historic UK, 1860s Culture Trip, 1869 Cooksinfo) so a range is given. Left out: Mrs Wilson (Culture Trip only), Eliza Acton recipe 1845 (Cooksinfo only), strawberry vs jam."
 }
 ]);
