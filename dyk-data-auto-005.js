@@ -484,5 +484,165 @@ DYK.add([
   "verified": "2026-12-28",
   "status": "verified",
   "notes": "Cleopatra died 30 BC (National Geographic); Apollo 11 landing 20 July 1969 (NASA); Khufu's Great Pyramid c. 2550-2560 BC (Archaeology Magazine ~2551-2528 BC reign; National Geographic ~2550 BC). Arithmetic holds with any of the dates. Left out: precise building date and duration, her manner of death."
+},
+{
+  "id": "dyk-0579",
+  "topic": "berlin-wall-schabowski-announcement-1989",
+  "title": "The Press Conference That Opened the Wall",
+  "cats": [
+    "butterfly",
+    "history"
+  ],
+  "len": "short",
+  "location": "East Berlin",
+  "date": "9 November 1989",
+  "hook": "On 9 November 1989, an East German spokesman made an announcement at a press conference that changed the course of history.",
+  "text": "On 9 November 1989, an East German spokesman made an announcement at a press conference that changed the course of history.\n\nGunter Schabowski told reporters that East Germans could travel to the West under new rules, and said they would take effect immediately. Within hours, crowds were heading for the border crossings.\n\nAs the night went on, crossings opened and East and West Berliners met and embraced. The next day, thousands gathered at the Brandenburg Gate and people climbed on the Wall itself, with East German police largely unable to stop them.",
+  "question": "Can you think of a small slip that turned into something huge?",
+  "sources": [
+    {
+      "title": "The Day the Berlin Wall fell in November 1989",
+      "publisher": "German Federal Government (Bundesregierung)",
+      "url": "https://www.bundesregierung.de/breg-en/service/the-day-berlin-wall-fell-in-november-1989-404490"
+    },
+    {
+      "title": "The Fall Of The Berlin Wall in photos",
+      "publisher": "Imperial War Museums",
+      "url": "https://www.iwm.org.uk/history/8-photos-of-the-fall-of-the-berlin-wall"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: 9 Nov 1989, Schabowski announced new travel rules, effective immediately, crowds at crossings within hours, crossings opened that night, crowds at Brandenburg Gate and on the Wall on 10 Nov. Left out: 'the rules were meant to be less sweeping' and the 11.30pm Bornholmer Strasse rush (IWM only), who ordered gates opened, exact quote wording."
+},
+{
+  "id": "dyk-0580",
+  "topic": "great-chicago-fire-cow-myth-1871",
+  "title": "Did a Cow Really Burn Down Chicago?",
+  "cats": [
+    "legends",
+    "history"
+  ],
+  "len": "short",
+  "location": "Chicago",
+  "date": "1871",
+  "hook": "Everyone knows the story: in October 1871, Mrs O'Leary's cow kicked over a lantern and set Chicago alight.",
+  "text": "Everyone knows the story: in October 1871, Mrs O'Leary's cow kicked over a lantern and set Chicago alight.\n\nThe fire did begin on Sunday 8 October, in or near the O'Leary family's barn on DeKoven Street, and it burned for days. Roughly 300 people died and around 100,000 were left homeless. But the cow story is a legend. Catherine O'Leary always denied it, and the cause of the fire has never been proven.\n\nIn 1997 the Chicago City Council passed a resolution clearing Mrs O'Leary and her cow.",
+  "question": "Why do you think the cow story stuck?",
+  "sources": [
+    {
+      "title": "What (or Who) Caused the Great Chicago Fire?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/what-or-who-caused-the-great-chicago-fire-61481977/"
+    },
+    {
+      "title": "Chicago Fire of 1871",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/topics/19th-century/great-chicago-fire"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: started Sunday 8 Oct 1871 at/near O'Leary barn on DeKoven Street, cow legend, Catherine O'Leary denied it, cause never proven, 1997 City Council resolution, about 300 deaths and about 100,000 homeless. Left out: who started the cow story, other theories, damage cost, structures count (single source)."
+},
+{
+  "id": "dyk-0581",
+  "topic": "norwegian-rocket-incident-1995",
+  "title": "The Day Yeltsin Opened the Nuclear Briefcase",
+  "cats": [
+    "butterfly",
+    "war"
+  ],
+  "len": "short",
+  "location": "Russia and Norway",
+  "date": "25 January 1995",
+  "hook": "On 25 January 1995, a rocket meant to study the Northern Lights briefly put the world closer to disaster than anyone would have liked.",
+  "text": "On 25 January 1995, a rocket meant to study the Northern Lights briefly put the world closer to disaster than anyone would have liked.\n\nRussian early-warning radar detected the launch and it was treated as a possible missile attack. Norway had given notice of the launch, but the warning did not reach the people who needed it. Boris Yeltsin was handed the nuclear briefcase and Russian forces were put on alert.\n\nNo nuclear response was ordered. Within minutes it became clear the rocket was heading away from Russia, and the alert ended. It is remembered as one of the nuclear close calls of the post-Cold War era.",
+  "question": "Are you surprised that a missed phone call could matter so much?",
+  "sources": [
+    {
+      "title": "Nuclear Close Calls: The Norwegian Rocket Incident",
+      "publisher": "Atomic Heritage Foundation",
+      "url": "https://ahf.nuclearmuseum.org/ahf/history/nuclear-close-calls-norwegian-rocket-incident"
+    },
+    {
+      "title": "When Yeltsin Reached for the Nuclear Briefcase",
+      "publisher": "Nuclear Threat Initiative",
+      "url": "https://www.nti.org/analysis/articles/when-yeltsin-reached-for-the-nuclear-briefcase/"
+    },
+    {
+      "title": "Russia activates its nuclear command systems for the first time",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/January-25/near-launching-of-russian-nukes"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "At least two of three: scientific rocket studying Northern Lights, detected by Russian radar and treated as possible attack, warning from Norway did not reach the right people, Yeltsin given the briefcase and forces alerted, no nuclear response, alert ended within minutes. Date 25 Jan 1995 (AHF, HISTORY). Left out: launch site (Andoya vs Spitsbergen), rocket type, 35 countries notified, minute-by-minute timeline. 'one of the nuclear close calls' is AHF's own framing."
+},
+{
+  "id": "dyk-0582",
+  "topic": "anne-bonny-mary-read-pirates-1720",
+  "title": "The Pirates Who Pleaded Their Bellies",
+  "cats": [
+    "crime",
+    "history"
+  ],
+  "len": "short",
+  "location": "Jamaica",
+  "date": "1720",
+  "hook": "Two of the most famous pirates of the Golden Age were women, and they avoided the gallows with a clever legal argument.",
+  "text": "Two of the most famous pirates of the Golden Age were women, and they avoided the gallows with a clever legal argument.\n\nAnne Bonny and Mary Read sailed in the Caribbean with Captain John \"Calico Jack\" Rackham. In 1720 his crew was captured and taken to Jamaica for trial, and Rackham was executed.\n\nBonny and Read escaped the same fate by saying they were pregnant, which is known as pleading their bellies. They were granted stays of execution and sent to prison instead.",
+  "question": "Would the pirate life have appealed to you?",
+  "sources": [
+    {
+      "title": "Bonny and Read in Jamaica",
+      "publisher": "Smithsonian Ocean",
+      "url": "https://ocean.si.edu/node/108528"
+    },
+    {
+      "title": "Who were Anne Bonny and Mary Read?",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/maritime-history/real-pirates-anne-bonny-mary-read"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: sailed with Calico Jack Rackham, crew captured 1720, trial in Jamaica, Rackham executed, women escaped execution by claiming pregnancy. Left out: capture details, Rackham's hanging place, Read's death, Bonny's fate (uncertain)."
+},
+{
+  "id": "dyk-0583",
+  "topic": "beatles-rooftop-concert-1969",
+  "title": "The Concert on the Roof",
+  "cats": [
+    "music",
+    "british"
+  ],
+  "len": "short",
+  "location": "Savile Row, London",
+  "date": "30 January 1969",
+  "hook": "On 30 January 1969, the Beatles climbed onto the roof of their Apple building in London and played one last show.",
+  "text": "On 30 January 1969, the Beatles climbed onto the roof of their Apple building in London and played one last show.\n\nThe unannounced concert on Savile Row lasted around 42 minutes. It was the last time the band played in public together.\n\nIt was never advertised, yet it is remembered as one of the most famous gigs in rock history.",
+  "question": "Would you have stopped to look up?",
+  "sources": [
+    {
+      "title": "10 Facts About The Beatles's 1969 Rooftop Concert",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/74607/10-facts-about-beatles-final-rooftop-show"
+    },
+    {
+      "title": "The Beatles Performed Their Last Live Gig 50 Years Ago. Here's the Story Behind the Rooftop Concert",
+      "publisher": "TIME",
+      "url": "https://time.com/5515655/beatles-rooftop-concert/"
+    },
+    {
+      "title": "The Conversation: Get Back - When The Beatles rocked the rooftop",
+      "publisher": "Queen's University Gazette",
+      "url": "https://www.queensu.ca/gazette/stories/conversation-get-back-when-beatles-rocked-rooftop"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Mental Floss + TIME + Queen's: Thursday 30 Jan 1969, roof of Apple building on Savile Row, unannounced, ~42 minutes, last live public performance. Left out: police stopping it and Let It Be filming (single-source/mixed), who complained, set list, Billy Preston. Sky HISTORY gave 29 Jan and was not used."
 }
 ]);
