@@ -299,5 +299,155 @@ DYK.add([
   "verified": "2026-12-28",
   "status": "verified",
   "notes": "Both: died Paris 1849; wanted heart returned to Poland; smuggled home; kept in pillar of Holy Cross Church Warsaw; secret April 2014 inspection, 13 people, 1,000+ photos, no samples taken. Left out: who smuggled it (Atlas Obscura only), cognac, Nazi seizure, wax."
+},
+{
+  "id": "dyk-0597",
+  "topic": "allegri-miserere-mozart-transcription-1770",
+  "title": "The Teenager Who Wrote Down a Secret Choir Piece",
+  "cats": [
+    "music",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Sistine Chapel, Rome",
+  "date": "1770",
+  "hook": "The story goes that 14-year-old Mozart heard a guarded piece of choral music once and wrote the whole thing out from memory.",
+  "text": "The story goes that 14-year-old Mozart heard a guarded piece of choral music once and wrote the whole thing out from memory.\n\nIn spring 1770, Mozart visited Rome and heard Allegri's Miserere in the Sistine Chapel. The piece was closely protected for use in the chapel's own services. According to the tale, he wrote it down afterwards, then went back to hear it again to check his copy.\n\nIt is a lovely story, but it comes with warnings. Classic FM notes that Mozart may have heard the piece before. The popular claim that copying it risked excommunication appears to be legend: a Vatican researcher quoted by Aleteia found no papal order of that kind.\n\nWhatever happened exactly, the tale has made the piece famous.",
+  "question": "Could you write down a song after hearing it once?",
+  "sources": [
+    {
+      "title": "Did a teenage Mozart really transcribe Allegri's Miserere...?",
+      "publisher": "Classic FM",
+      "url": "https://classicfm.com/composers/mozart/guides/mozart-allegri-miserere"
+    },
+    {
+      "title": "When Mozart proved himself a child prodigy at the Vatican",
+      "publisher": "Aleteia",
+      "url": "https://aleteia.org/2025/06/29/when-mozart-proved-himself-a-child-prodigy-at-the-vatican/"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: Mozart 14, spring 1770; wrote from memory after hearing in Sistine Chapel and went back to check; piece closely guarded. Excommunication claim presented as legend (Aleteia quotes researcher finding no such order; Classic FM calls it a claim). Left out: voice counts (Classic FM inconsistent), exact days (Aleteia only), London publication (Classic FM only)."
+},
+{
+  "id": "dyk-0598",
+  "topic": "rachmaninoff-first-symphony-disaster-hypnosis-dahl",
+  "title": "The Disaster That Silenced Rachmaninoff",
+  "cats": [
+    "music",
+    "psychology"
+  ],
+  "len": "short",
+  "location": "St Petersburg and Moscow, Russia",
+  "date": "1897-1901",
+  "hook": "Sergei Rachmaninoff's first symphony flopped so badly in 1897 that he barely wrote music for about three years.",
+  "text": "Sergei Rachmaninoff's first symphony flopped so badly in 1897 that he barely wrote music for about three years.\n\nThe premiere, in St Petersburg and conducted by Alexander Glazunov, went badly. Reports suggest it was poorly performed, and there was a rumour the conductor was drunk, though that is only a rumour.\n\nRachmaninoff suffered a crisis of confidence and largely stopped composing. He then saw a doctor, Dr Dahl, who used hypnosis and positive suggestion to help rebuild his belief in himself.\n\nIt worked. Rachmaninoff wrote his Second Piano Concerto, dedicated it to Dahl, and it was premiered in 1901 to a warm reception. It is now one of the best-loved concertos ever written.",
+  "question": "Have you ever bounced back from a really bad day at work or school?",
+  "sources": [
+    {
+      "title": "Eight things you didn't know about Rachmaninoff's Piano Concerto No. 2",
+      "publisher": "London Symphony Orchestra",
+      "url": "https://lso.co.uk/eight-things-you-didnt-know-about-rachmaninoffs-piano-concerto-no-2"
+    },
+    {
+      "title": "How hypnosis helped Rachmaninoff compose his beloved Piano Concerto No. 2",
+      "publisher": "WRTI",
+      "url": "https://www.wrti.org/post/how-hypnosis-helped-rachmaninoff-compose-his-beloved-piano-concerto-no-2"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both LSO and WRTI: 1897 premiere badly received; largely stopped composing about three years; Dr Dahl used hypnosis/positive suggestion; Second Piano Concerto dedicated to Dahl; 1901 warm premiere. Premiere city and Glazunov, drunk-conductor rumour from WOSU and YourClassical (flagged as rumour; \"performed poorly\"). Left out: \"depression\" label (LSO only; WRTI says distress), Dahl first name (spelled differently), exact dates."
+},
+{
+  "id": "dyk-0599",
+  "topic": "fawlty-towers-gleneagles-torquay-sinclair-1970",
+  "title": "The Rude Hotel Owner Behind Basil Fawlty",
+  "cats": [
+    "screen",
+    "british"
+  ],
+  "len": "short",
+  "location": "Torquay, Devon",
+  "date": "1970",
+  "hook": "When the Monty Python team checked into a Torquay hotel in 1970, they met a landlord so rude that John Cleese took note.",
+  "text": "When the Monty Python team checked into a Torquay hotel in 1970, they met a landlord so rude that John Cleese took note.\n\nThe Pythons stayed at the Gleneagles Hotel while filming in Devon. The owner, Donald Sinclair, was eccentric and often rude to guests. One famous story says he threw Eric Idle's bag out of the hotel because he feared it might be a bomb.\n\nCleese drew on Sinclair when creating Basil Fawlty for Fawlty Towers. The hotel was later demolished and replaced by retirement housing.\n\nIt is worth remembering that Sinclair's family disputed the comparison, so the safest description is that the show was inspired by him, rather than that he was simply Basil in real life.",
+  "question": "What is the worst service you have ever had in a hotel or restaurant?",
+  "sources": [
+    {
+      "title": "Monty Python team stay in hotel that inspired Fawlty Towers",
+      "publisher": "History (UK)",
+      "url": "https://history.co.uk/this-day-in-history/11-may/monty-python-team-stay-in-hotel-that-inspired-fawlty-towers"
+    },
+    {
+      "title": "13 High-Strung Facts About Fawlty Towers",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/entertainment/tv/13-high-strung-facts-about-fawlty-towers"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: Pythons stayed at Gleneagles, Torquay; owner Donald Sinclair rude/eccentric; threw Idle's bag out fearing a bomb (window vs street, so \"out of the hotel\"); Cleese drew on him for Basil; hotel later demolished for retirement housing. 1970 is History.co.uk only (single, kept as the scene-setting year, matches known history). Family dispute is History.co.uk only; wording hedged. Left out: quotes, Gilliam, Sybil."
+},
+{
+  "id": "dyk-0600",
+  "topic": "singin-in-the-rain-gene-kelly-fever",
+  "title": "Gene Kelly's Feverish Rain Dance",
+  "cats": [
+    "screen",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Hollywood, California",
+  "date": "1952",
+  "hook": "One of the happiest dance numbers in film history was reportedly filmed while its star had a fever of about 103°F.",
+  "text": "One of the happiest dance numbers in film history was reportedly filmed while its star had a fever of about 103°F.\n\nGene Kelly splashed through the title number of Singin' in the Rain in 1952, grinning, tapping and twirling an umbrella. According to the stories, he was ill with a fever of about 103°F, which is around 39°C, while it was being shot.\n\nThe number was filmed over more than one day, not in a single go. The exact temperature is an anecdote rather than a recorded measurement, and accounts vary a little, so treat the number as \"about\".\n\nThere is also a rumour about milk being added to the rain, but sources disagree on it, so it is best left as a rumour.",
+  "question": "Would you have the energy to dance in the rain with a fever?",
+  "sources": [
+    {
+      "title": "Singin' in the Rain (film)",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/music/singin-rain-film"
+    },
+    {
+      "title": "15 Toe-Tapping Facts About Singin' in the Rain",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/66159/15-toe-tapping-facts-about-singin-rain"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: Kelly had a fever of about 103F (39C) while shooting the rain number; filmed over more than one day. Reported anecdote, hedged. Milk-in-the-rain claim conflicts (TCM vs EBSCO), kept only as \"rumour, sources disagree\". Left out: 101-103 range, wool suit shrinking."
+},
+{
+  "id": "dyk-0601",
+  "topic": "johnny-cash-proposes-june-carter-london-ontario-1968",
+  "title": "The Proposal in the Middle of a Concert",
+  "cats": [
+    "love",
+    "music"
+  ],
+  "len": "short",
+  "location": "London, Ontario, Canada",
+  "date": "February 1968",
+  "hook": "In February 1968, Johnny Cash stopped a concert in Ontario to ask June Carter to marry him in front of the crowd.",
+  "text": "In February 1968, Johnny Cash stopped a concert in Ontario to ask June Carter to marry him in front of the crowd.\n\nThe moment happened on stage in London, Ontario, with an audience of about 7,000 people, a figure credited to the Cash family's official site. June said yes.\n\nIt had taken a long time to get there. Biography.com reports that earlier proposals had reportedly not worked out, so this one came after earlier attempts, and this time it was in the middle of a show.\n\nThe quotes people repeat about that night come from recollections years later, so details of exactly what was said vary. But the main fact is firm: the crowd saw it happen.",
+  "question": "Would you rather propose in public or in private?",
+  "sources": [
+    {
+      "title": "How Johnny Cash Proposed to Wife June Carter Cash",
+      "publisher": "NBC Insider",
+      "url": "https://www.nbc.com/nbc-insider/how-johnny-cash-proposed-to-wife-june-carter-cash"
+    },
+    {
+      "title": "Johnny Cash and June Carter love story",
+      "publisher": "Biography.com",
+      "url": "https://www.biography.com/musicians/a30936593/johnny-cash-june-carter-love-story-relationship"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: on-stage proposal in London, Ontario, February 1968; about 7,000 audience (NBC attributes to johnnycash.com, Biography repeats); June accepted. Biography.com says earlier proposals reportedly failed (\"reportedly\"). Quotes are later recollections (NBC) so left out. Left out: exact date, song, wedding date/place (NBC single)."
 }
 ]);
