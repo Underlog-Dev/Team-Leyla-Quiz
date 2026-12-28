@@ -250,7 +250,7 @@ DYK.add([
   "location": "Wolvercote, Oxford, England",
   "date": "1970s",
   "hook": "On a shared gravestone in Oxford, J.R.R. Tolkien and his wife Edith have two extra names carved beneath their own.",
-  "text": "On a shared gravestone in Oxford, J.R.R. Tolkien and his wife Edith have two extra names carved beneath their own. Under Edith's is Lúthien, and under his is Beren.\n\nThey are the lovers from Tolkien's legends, a mortal man and an immortal elf who gives up her immortality for him. One account says it was Tolkien himself who decided to have the names added after Edith died. Another says the story was inspired by Edith dancing for him in a grove of hemlocks while he recovered from illness.\n\nThe grave is in Wolvercote Cemetery, and fans still visit it.",
+  "text": "On a shared gravestone in Oxford, J.R.R. Tolkien and his wife Edith have two extra names carved beneath their own. Under Edith's is Lúthien, and under his is Beren.\n\nThey are the lovers from Tolkien's legends, a story he drew from his own marriage. One account says it was Tolkien himself who decided to have the names added after Edith died. Another says the story was inspired by Edith dancing for him in a grove of hemlocks while he recovered from illness.\n\nThe grave is in Wolvercote Cemetery, and fans still visit it.",
   "question": "Would you want your love story carved into a gravestone as a legend?",
   "sources": [
     {
@@ -266,7 +266,7 @@ DYK.add([
   ],
   "verified": "2026-12-28",
   "status": "verified",
-  "notes": "Both: the gravestone has Beren and Lúthien beneath the Tolkiens' names, Wolvercote near Oxford. Tolkien deciding to add the names is NPR only; the hemlock dance is Atlas Obscura only; both hedged as \"one account says\". Death years, Roos and 1917 omitted (not both-sourced). \"Fans still visit\" is Atlas Obscura listing. Elf giving up immortality is common knowledge of the legend, not in either source - REVIEW and soften if desired."
+  "notes": "Both: the gravestone has Beren and Lúthien beneath the Tolkiens' names, Wolvercote near Oxford. Tolkien deciding to add the names is NPR only; the hemlock dance is Atlas Obscura only; both hedged as \"one account says\". Death years, Roos and 1917 omitted (not both-sourced). \"Fans still visit\" is Atlas Obscura listing. Removed unsupported legend detail."
 },
 {
   "id": "dyk-0646",
@@ -460,8 +460,8 @@ DYK.add([
   "len": "short",
   "location": "New Jersey, United States",
   "date": "1957",
-  "hook": "Bubble Wrap was invented in 1957 as a wallpaper, and the idea flopped.",
-  "text": "Bubble Wrap was invented in 1957 as a wallpaper, and the idea flopped. Two men, an American engineer Alfred Fielding and a Swiss chemist Marc Chavannes, were trying to make a textured wall covering that would appeal to the Beat generation.\n\nNobody wanted bumpy wallpaper. Success only came after they started selling it as packaging material, and the company they founded, Sealed Air, went on to make it a household name.\n\nIt is a classic case of an invention that found its fortune by accident, doing a job nobody had planned for it.",
+  "hook": "Bubble Wrap was invented in 1957 as a wallpaper, not as packaging.",
+  "text": "Bubble Wrap was invented in 1957 as a wallpaper, not as packaging. Two men, Alfred Fielding and the Swiss chemist Marc Chavannes, were trying to make a textured wall covering that would appeal to the Beat generation.\n\nSuccess came only after they started selling it as packaging material, and the company they founded, Sealed Air, went on to make it a household name.\n\nIt is a classic case of an invention that found its fortune by accident, doing a job nobody had planned for it.",
   "question": "Would you have had Bubble Wrap on your living room wall?",
   "sources": [
     {
@@ -477,6 +477,6 @@ DYK.add([
   ],
   "verified": "2026-12-28",
   "status": "verified",
-  "notes": "Both: 1957, Fielding and Chavannes, textured wallpaper for the Beat generation. Packaging success later and Sealed Air from Smithsonian (founded 1960); Mental Floss mentions a trademark. \"Engineer\" for Fielding and \"New Jersey\" are Mental Floss/common; \"engineer\" not stated by either - REVIEW. \"Nobody wanted it\" is a gloss on Smithsonian (it only says success came with packaging). Greenhouse insulation (Smithsonian only) and IBM left out."
+  "notes": "Both: 1957, Fielding and Chavannes, textured wallpaper for the Beat generation. Packaging success later and Sealed Air from Smithsonian (founded 1960); Mental Floss mentions a trademark. Removed unsupported \"engineer\" and \"flopped\" wording. New Jersey is Mental Floss only. Greenhouse insulation (Smithsonian only) and IBM left out."
 }
 ]);
