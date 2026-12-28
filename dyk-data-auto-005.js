@@ -324,5 +324,165 @@ DYK.add([
   "verified": "2026-12-28",
   "status": "verified",
   "notes": "Agreed: died 14 Dec 1799 at Mount Vernon, ill after cold wet weather on 12 Dec, repeated bleeding incl. at his request, burial not rushed (Mount Vernon + Constitution Center: three days). Left out: number of bleedings, blood quantity (pages differ), overseer name, time of death, fear of premature burial as motive (single source), remedies (single source)."
+},
+{
+  "id": "dyk-0574",
+  "topic": "auld-lang-syne-burns-new-year",
+  "title": "The Song Nobody Quite Knows the Words To",
+  "cats": [
+    "music",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Scotland",
+  "date": "1790s",
+  "hook": "Millions of people sing Auld Lang Syne every New Year, and the poet most linked to it said he did not make it up himself.",
+  "text": "Millions of people sing Auld Lang Syne every New Year, and the poet most linked to it said he did not make it up himself.\n\nRobert Burns reworked the Scots words in the late 1780s. He said he had taken the song down from an old man's singing, though scholars think Burns wrote at least some of the verses, and earlier versions of the song exist.\n\nHe sent it to publishers, and it was printed in the 1790s, the decade he died. The tune published by the editor George Thomson later became the standard melody, and the song is now sung at the turn of the year around the world.",
+  "question": "Do you know all the words, or just the first line?",
+  "sources": [
+    {
+      "title": "Why we sing 'Auld Lang Syne' on New Year's Eve",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/auld-lang-syne-new-years-eve-tradition"
+    },
+    {
+      "title": "Auld Acquaintance for the New Year: Burns's Auld Lang Syne",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/folklife/2013/12/auld-acquaintance-for-the-new-year-burnss-auld-lang-syne/"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: Burns reworked it in the late 1780s, said he took it from an old man's singing, scholars think he wrote at least part and earlier versions exist, published in the 1790s, sung worldwide at New Year. Left out: exact publication year (1796 vs 1799), Hogmanay spread and Guy Lombardo (National Geographic only), who exactly chose the tune."
+},
+{
+  "id": "dyk-0575",
+  "topic": "hattie-mcdaniel-oscar-1940",
+  "title": "The Oscar Winner Seated at the Back",
+  "cats": [
+    "screen",
+    "history"
+  ],
+  "len": "short",
+  "location": "Los Angeles",
+  "date": "1940",
+  "hook": "On 29 February 1940, Hattie McDaniel became the first African American to win an Oscar.",
+  "text": "On 29 February 1940, Hattie McDaniel became the first African American to win an Oscar.\n\nShe won Best Supporting Actress for playing Mammy in Gone with the Wind. The ceremony was held at the Ambassador Hotel in Los Angeles, whose nightclub had a policy against Black patrons. The producer David O. Selznick arranged an exception so that she could attend.\n\nAccounts say she was seated at a separate table towards the back, away from her white co-stars. It was a night of real triumph, played out against the segregation of the day.",
+  "question": "How would you have felt walking up to collect that award?",
+  "sources": [
+    {
+      "title": "Was 'Gone With the Wind' Actress Hattie McDaniel Forced to Sit in the Back at the Oscars?",
+      "publisher": "Snopes",
+      "url": "https://www.snopes.com/fact-check/hattie-mcdaniel-oscars-seat/"
+    },
+    {
+      "title": "The Mystery-and Controversy-Surrounding Hattie McDaniel's Missing Oscar",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/625393/hattie-mcdaniel-missing-oscar-award"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: 12th Academy Awards 29 Feb 1940, Ambassador Hotel, Best Supporting Actress for Gone with the Wind, first Black Oscar winner, hotel's no-Black-patrons policy with exception arranged by Selznick, seated apart at the back (hedged as 'accounts say'). Snopes is a fact-check site: its page itself says some seating detail is not photographically confirmed. Left out: exact table position, Atlanta premiere, other details."
+},
+{
+  "id": "dyk-0576",
+  "topic": "lumiere-train-panic-myth",
+  "title": "The Train That Probably Never Scared Anyone",
+  "cats": [
+    "screen",
+    "history"
+  ],
+  "len": "short",
+  "location": "France",
+  "date": "1890s",
+  "hook": "The story goes that early cinema audiences screamed and fled when a film showed a train steaming towards them.",
+  "text": "The story goes that early cinema audiences screamed and fled when a film showed a train steaming towards them.\n\nThe film is real: a short silent by the Lumiere brothers, about fifty seconds long, showing a train arriving at La Ciotat station. The panic is much shakier. Film scholar Martin Loiperdinger calls it cinema's founding myth, and says the stories are not backed by evidence from the time.\n\nAtlas Obscura notes there are no surviving audience accounts of a stampede. Journalists did marvel at how lifelike the picture looked, and that may be where the legend started.",
+  "question": "Has a film ever made you jump out of your seat?",
+  "sources": [
+    {
+      "title": "Did a Silent Film About a Train Really Cause Audiences to Stampede?",
+      "publisher": "Atlas Obscura",
+      "url": "https://atlasobscura.com/articles/did-a-silent-film-about-a-train-really-cause-audiences-to-stampede"
+    },
+    {
+      "title": "Lumiere's Arrival of the Train: Cinema's Founding Myth",
+      "publisher": "University of Minnesota Press (via Project MUSE)",
+      "url": "https://muse.jhu.edu/article/171125/summary"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: film exists (Lumiere brothers, train arriving at La Ciotat), the panic story is a likely myth (Loiperdinger, 'founding myth'), not backed by contemporary evidence. Atlas Obscura: no surviving accounts, journalists praised the realism. Project MUSE page was a summary only. Left out: screening date (1895/1896/1898 differ), audience size, venue."
+},
+{
+  "id": "dyk-0577",
+  "topic": "nosferatu-stoker-estate-lawsuit",
+  "title": "The Vampire Film a Court Tried to Destroy",
+  "cats": [
+    "screen",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Germany",
+  "date": "1922",
+  "hook": "In 1922, a German film studio made an unofficial version of Dracula and hoped nobody would notice.",
+  "text": "In 1922, a German film studio made an unofficial version of Dracula and hoped nobody would notice.\n\nNosferatu, directed by F. W. Murnau, changed the names, so Count Dracula became Count Orlok, but the story was clearly Bram Stoker's. His widow, Florence Stoker, sued the studio, Prana, for copyright infringement, and won.\n\nA German court ordered every copy destroyed. It never fully worked. Prints had already travelled abroad, copies kept circulating, and today Nosferatu is regarded as a classic of silent horror.",
+  "question": "Would you have watched a film that was supposed to be destroyed?",
+  "sources": [
+    {
+      "title": "How 'Nosferatu' Reinvented the Vampire",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/vampire-nosferatu-dracula"
+    },
+    {
+      "title": "How the Classic Vampire Movie 'Nosferatu' Cheated Court-Ordered Death",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/entertainment/movies/how-nosferatu-vampire-movie-went-worldwide"
+    },
+    {
+      "title": "Nosferatu (Germany 1922)",
+      "publisher": "British Film Institute",
+      "url": "https://www.bfi.org.uk/education-research/education/gothic-classroom/nosferatu-1922"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "HISTORY + Mental Floss agree: 1922 German silent by Murnau, unauthorised Dracula adaptation with names changed, Florence Stoker sued Prana and won, court ordered copies destroyed but copies survived. Prints abroad: Mental Floss. BFI page is thin. Left out: year of destruction order (only one source), London Film Society copy, damages."
+},
+{
+  "id": "dyk-0578",
+  "topic": "cleopatra-closer-to-moon-landing-than-pyramid",
+  "title": "Cleopatra and the Pyramid Problem",
+  "cats": [
+    "ancient",
+    "history"
+  ],
+  "len": "short",
+  "location": "Egypt",
+  "date": "30 BC",
+  "hook": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+  "text": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.\n\nThe pyramid was built for the pharaoh Khufu, around 2560 BC, though sources give slightly different dates. Cleopatra VII died in 30 BC. Apollo 11 landed on the Moon on 20 July 1969.\n\nThat puts roughly 2,500 years between the pyramid and Cleopatra, but only about 2,000 years between Cleopatra and the first footsteps on the Moon. Which means that by her day, the Great Pyramid was already ancient history.",
+  "question": "Which feels stranger: Cleopatra and the Moon, or Cleopatra and the pyramid?",
+  "sources": [
+    {
+      "title": "Key facts about Cleopatra's life and legacy",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/cleopatra-egypt-pharaoh-life-history"
+    },
+    {
+      "title": "Apollo 11 Mission Overview",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/humans-in-space/apollo-11-mission-overview/"
+    },
+    {
+      "title": "Secrets of the Seven Wonders: Great Pyramid of Giza",
+      "publisher": "Archaeology Magazine (Archaeological Institute of America)",
+      "url": "https://archaeology.org/issues/november-december-2025/collection/great-pyramid-of-giza/secrets-of-the-seven-wonders/"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Cleopatra died 30 BC (National Geographic); Apollo 11 landing 20 July 1969 (NASA); Khufu's Great Pyramid c. 2550-2560 BC (Archaeology Magazine ~2551-2528 BC reign; National Geographic ~2550 BC). Arithmetic holds with any of the dates. Left out: precise building date and duration, her manner of death."
 }
 ]);
