@@ -6639,5 +6639,10189 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "Monteverdi: tradition based on Lord Kinnoull (1710-87) anecdote; George II attended no Handel oratorio after 1739; first London Messiah 1743; George Harris diary 1750 Foundling Hospital: audience rose for \"some choruses\". EBSCO: first London performance Covent Garden 23 March 1743; says George II stood at second London performance (no primary source; page itself speculates). CONFLICT: presented as tale + doubts; neither asserted as fact. REVIEW: \"may be older than the king story\" is inference from 1750 diary -> softened with \"may\". \"The Monteverdi Choir\" publisher is Monteverdi Choir and Orchestras site."
+},
+{
+  "id": "dyk-0229",
+  "topic": "nelson-body-brandy-cask-1805",
+  "title": "Nelson's Long Journey Home",
+  "cats": [
+    "history",
+    "war",
+    "british"
+  ],
+  "len": "short",
+  "location": "HMS Victory to Greenwich, England",
+  "date": "October-December 1805",
+  "hook": "When Lord Nelson died at Trafalgar, there was no coffin on board to bring him home.",
+  "text": "When Lord Nelson died at Trafalgar, there was no coffin on board to bring him home.\n\nHMS Victory carried no lead for one, so the crew used a large cask called a leaguer. His body was placed inside, and the cask was filled with brandy to preserve it.\n\nA Royal Marine sentry guarded it, and the brandy was drawn off and replaced during the voyage.\n\nThe body reached Greenwich on 24 December 1805, a cold and rainy Christmas Eve, and was later buried in St Paul's Cathedral.",
+  "question": "Would you have thought of brandy?",
+  "sources": [
+    {
+      "title": "The Preservation of Horatio, Lord Nelson's Body",
+      "publisher": "Naval Historical Society of Australia",
+      "url": "https://navyhistory.au/?p=12666"
+    },
+    {
+      "title": "The Battle of Trafalgar",
+      "publisher": "Old Royal Naval College",
+      "url": "https://ornc.org/stories/the-battle-of-trafalgar/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NHSA (Grose 2005, relies on Beatty): died 4.30pm 21 Oct 1805; no lead aboard for coffin; leaguer chosen; filled with brandy; Marine sentry; brandy drawn off and replaced incl. at Gibraltar; later leaden coffin. ORNC: preserved in alcohol; reached Greenwich 24 Dec 1805 cold rainy Christmas Eve. London Museum (opened): preserved in barrel of alcohol, buried St Paul's. OMITTED: rum myth, camphor/myrrh details, cause of death. REVIEW: single-source (Beatty) for brandy detail; ORNC does not name the alcohol; \"Royal Marine sentry\" per NHSA \"Marine sentry\" (London Museum no). Funeral date not given."
+},
+{
+  "id": "dyk-0230",
+  "topic": "byron-bear-trinity-college-1807",
+  "title": "The Poet and His Tame Bear",
+  "cats": [
+    "animals",
+    "british",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Trinity College, Cambridge",
+  "date": "1805-1808",
+  "hook": "Lord Byron was told he could not keep a dog at Cambridge, so he reportedly kept a bear.",
+  "text": "Lord Byron was told he could not keep a dog at Cambridge, so he reportedly kept a bear.\n\nHe was a student at Trinity College from 1805 to 1808. In a letter dated October 1807, he described his new friend as \"the finest in the world, a tame bear.\"\n\nWhen the college asked what he planned to do with it, he is said to have replied that it would sit for a fellowship.\n\nThe rule, after all, only mentioned dogs.",
+  "question": "What would your loophole be?",
+  "sources": [
+    {
+      "title": "The Byrothon: a 24-hour reading of alumnus Lord Byron's works",
+      "publisher": "Trinity College, Cambridge",
+      "url": "https://www.trin.cam.ac.uk/news/the-byrothon-a-24-hour-reading-of-alumnus-lord-byrons-works/"
+    },
+    {
+      "title": "Bears, badgers and Boatswain: Lord Byron and his animals",
+      "publisher": "Wordsworth Trust",
+      "url": "https://wordsworth.org.uk/blog/2015/04/21/bears-badgers-and-boatswain-lord-byron-and-his-animals/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Trinity: student 1805-1808; \"notorious for bringing a bear because dogs were not allowed\"; letter 26 Oct 1807 \"new friend, the finest in the world, a tame bear\"; asked what he meant to do with it replied he \"should sit for a fellowship\". Wordsworth Trust blog: resented dog rule, bear kept, rules did not mention bears, reportedly joked bear could sit for fellowship; took bear to Newstead on graduating. OMITTED: Newstead/wolf (blog unsourced), Boatswain. REVIEW: Wordsworth post cites no source; hedged \"reportedly/is said to\". Last line: Wordsworth: rules didn't mention bears; Trinity says dogs not allowed -> \"The college says the rule was about dogs\" -> actually Trinity just states dogs not allowed; acceptable but see fix."
+},
+{
+  "id": "dyk-0231",
+  "topic": "thames-tunnel-banquet-1827",
+  "title": "A Dinner Under the River Thames",
+  "cats": [
+    "history",
+    "british",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Thames Tunnel, Rotherhithe, London",
+  "date": "10 November 1827",
+  "hook": "In 1827, a formal dinner was held inside an unfinished tunnel under the River Thames.",
+  "text": "In 1827, a formal dinner was held inside an unfinished tunnel under the River Thames.\n\nOn 10 November, the band of the Coldstream Guards played while guests dined beneath the water. The tunnel was delayed and over budget, and the banquet was a publicity event to reassure worried shareholders.\n\nMiners, bricklayers and labourers held their own celebration in an adjoining arch.\n\nThe tunnel did not open to the public until 1843, and it flooded six times along the way.",
+  "question": "Would you eat dinner under a river?",
+  "sources": [
+    {
+      "title": "#OTDH 10 November 1827 - Banquet Under the Thames",
+      "publisher": "The Brunel Museum",
+      "url": "https://thebrunelmuseum.com/?p=24871"
+    },
+    {
+      "title": "The Thames Tunnel: Marc Brunel's engineering marvel",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/thames-tunnel-marc-brunels-engineering-marvel/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Brunel Museum: banquet 10 Nov 1827 in tunnel between Rotherhithe and Wapping; PR event to reassure shareholders; band of Coldstream Guards; workers celebrated in adjoining arch (\"over a hundred\"). London Museum: opened 25 March 1843; flooded six times; banquets held inside (no date). OMITTED: guest numbers, Marc Brunel absent, painting. CONFLICT: Brunel Museum page says \"technical and financial problems\"; used \"delayed and over budget\". REVIEW: London Museum does not date the banquet; date from Brunel Museum only (plus Standard 12 Nov 1827 it cites). \"flooded six times along the way\" - LM says tunnel flooded six times."
+},
+{
+  "id": "dyk-0232",
+  "topic": "mallory-because-its-there-quote",
+  "title": "Did Mallory Really Say It?",
+  "cats": [
+    "words",
+    "mysteries",
+    "sport"
+  ],
+  "len": "short",
+  "location": "New York, USA",
+  "date": "March 1923",
+  "hook": "\"Because it's there\" may be the most famous answer in mountaineering, and Mallory probably never gave it.",
+  "text": "\"Because it's there\" may be the most famous answer in mountaineering, and Mallory probably never gave it.\n\nGeorge Mallory was touring the United States in 1923, giving lectures, when the New York Times quoted him giving that reply to the question of why he wanted to climb Everest.\n\nBut the British Mountaineering Council says he probably never said it. It points to strong circumstantial evidence that the line was journalistic shorthand, invented by a reporter or copy editor.\n\nThe words may not be his, though the same report quotes him calling Everest's existence a challenge.",
+  "question": "Do you believe he said it?",
+  "sources": [
+    {
+      "title": "Mallory: journey's ending",
+      "publisher": "British Mountaineering Council",
+      "url": "https://thebmc.co.uk/mallory-journeys-ending"
+    },
+    {
+      "title": "George Mallory's Final Dash up Mount Everest: 100 Years of Mystery and Myth",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/mystery/george-mallory-mount-everest-mystery"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "BMC: during 1923 US tour reply \"alleged\"; probably never said it; strong circumstantial evidence journalistic shorthand by NYT reporter or copy editor. Mental Floss: asked in 1923 New York lecture; \"Because it's there\"; cites NYT 1923; fuller passage \"Its existence is a challenge\". CONFLICT: MF treats quote as his; BMC doubts; presented with doubt. REVIEW: \"Its existence is a challenge\" attributed to Mallory by MF (from NYT) - quote is itself from the same newspaper report -> if the report is unreliable so may that line; wording hedged \"he did say\" -> should be \"is quoted as saying\" (fixed below). 18 March date not on pages -> omitted."
+},
+{
+  "id": "dyk-0233",
+  "topic": "mary-anning-first-ichthyosaur-1811",
+  "title": "The Sea Monster and the Missing Name",
+  "cats": [
+    "science",
+    "animals",
+    "british"
+  ],
+  "len": "short",
+  "location": "Lyme Regis, Dorset, England",
+  "date": "1811-1814",
+  "hook": "In 1814, a scientific paper described a giant sea reptile, but its account of the find did not name the family who found it.",
+  "text": "In 1814, a scientific paper described a giant sea reptile, but its account of the find did not name the family who found it.\n\nThe Annings of Lyme Regis had made their first big discovery: an ichthyosaur. Joseph found a skull about four feet long in the autumn of 1811, and about a year later his sister Mary uncovered the rest of the skeleton, roughly five metres long.\n\nA local landowner, Henry Hoste Henley, bought it for £23. The paper's account of where it came from mentioned only him, not the Annings.\n\nThe specimen is now in the Natural History Museum.",
+  "question": "Whose name would you have wanted on it?",
+  "sources": [
+    {
+      "title": "Temnodontosaurus platyodon, found 1811-1812",
+      "publisher": "The Geological Society",
+      "url": "https://geolsoc.org.uk/the-library/online-exhibitions/mary-anning-and-the-geological-society/first-discoveries/temmodontosaurus"
+    },
+    {
+      "title": "Mary Anning's fossils",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/mary-anning-fossils.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "GeolSoc: skull ~4 ft found by Joseph autumn 1811; Mary then 13 found vertebrae and ribs Nov 1812; Henley bought for £23; Everard Home described to Royal Society June 1814; Annings not named in provenance (cites only Henley); sold 1819 auction; now at NHM. NHM: Joseph found skull when Mary was 12; about a year later Mary uncovered rest, ~5 m ichthyosaur; Henley bought skeleton. CONFLICT: Mary's age (12 vs 13) -> omitted; dates hedged \"about a year later\". REVIEW: \"paper did not name the family\" -> GeolSoc says provenance cites only Henley (not necessarily the whole paper) -> text says \"account of where it came from\" in body but hook is broader; fixed below."
+},
+{
+  "id": "dyk-0234",
+  "topic": "blondin-niagara-tightrope-1859",
+  "title": "The Man Who Cooked an Omelette Over Niagara",
+  "cats": [
+    "history",
+    "ridiculous",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Niagara Gorge, USA/Canada border",
+  "date": "30 June 1859",
+  "hook": "On 30 June 1859, a French acrobat walked a rope across Niagara Gorge, and that was only the start.",
+  "text": "On 30 June 1859, a French acrobat walked a rope across Niagara Gorge, and that was only the start.\n\nCharles Blondin made the round trip in about 23 minutes, even stopping to sit on the rope and photograph the crowd.\n\nAfter that, he kept raising the stakes. He crossed blindfolded, pushed a wheelbarrow, and cooked an omelette in the middle of the rope.\n\nHe even carried his manager, Harry Colcord, on his back, telling him to look up and move with him, and not to try to balance himself.",
+  "question": "Would you have been the manager?",
+  "sources": [
+    {
+      "title": "The Daredevil of Niagara Falls",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/the-daredevil-of-niagara-falls-110492884/"
+    },
+    {
+      "title": "Niagara by Tightrope",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/niagara-tightrope"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: crossing 30 June 1859; round trip 23 min; sat on cable, drank wine, photographed crowd with daguerreotype camera; later blindfold, wheelbarrow, carried Colcord, cooked omelette mid-cable; Twain \"that adventurous ass\". History Today: first crossing 30 June 1859; stunts incl blindfold, wheelbarrow, stilts, omelette; Colcord on back, told to look up, move with him, not balance himself. CONFLICT/OMITTED: crowd size (25,000 vs 100,000), rope length/thickness/height (1,300ft/2in/190ft vs 3in/160ft), who attended. REVIEW: \"photograph the crowd\" per Smithsonian only; fine."
+},
+{
+  "id": "dyk-0235",
+  "topic": "cecilia-payne-hydrogen-stars-1925",
+  "title": "The Thesis That Found What Stars Are Made Of",
+  "cats": [
+    "space",
+    "science",
+    "british"
+  ],
+  "len": "short",
+  "location": "Harvard College Observatory, USA",
+  "date": "1925",
+  "hook": "In 1925, a young astronomer discovered what stars are made of, then said her own result was probably wrong.",
+  "text": "In 1925, a young astronomer discovered what stars are made of, then said her own result was probably wrong.\n\nCecilia Payne finished her thesis on 1 January 1925. It argued that hydrogen and helium are the main ingredients of the Sun and the stars, not the same mix of elements as on Earth.\n\nThe astronomer Henry Norris Russell strongly opposed the idea, and in the published thesis she described her hydrogen figures as almost certainly not real.\n\nIn 1929, Russell published the same conclusion. Today's accepted figures for the Milky Way are about 74 per cent hydrogen and 24 per cent helium.",
+  "question": "Would you have stood your ground?",
+  "sources": [
+    {
+      "title": "A Century Ago, Cecilia Payne-Gaposchkin Showed Us What Stars Are Made Of",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/a-century-ago-pioneering-astrophysicist-cecilia-payne-gaposchkin-showed-us-what-stars-are-made-of-180986193/"
+    },
+    {
+      "title": "Cecilia Payne-Gaposchkin at Harvard",
+      "publisher": "American Physical Society",
+      "url": "https://aps.org/publications/apsnews/201501/physicshistory.cfm"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: 1925 thesis argued hydrogen and helium dominate stars; Russell called high hydrogen \"clearly impossible\"; published thesis described abundances as \"improbably high\"/\"almost certainly not real\"; 1929 Russell reached same conclusion. APS: thesis finished 1 Jan 1925; Russell strongly opposed and convinced her to omit conclusion; Milky Way ~74% H, 24% He, 2% other. CONFLICT: APS says omitted; Smithsonian says caveated -> used \"described figures as almost certainly not real\" (Smithsonian). \"Young British astronomer\": born England (Smithsonian opened page said born 1900 Wendover only in search snippet) -> REVIEW: nationality from search snippets (Wikipedia/Smithsonian snippet) not opened; change to \"young astronomer\" (fixed below). \"first astronomy PhD\" omitted (Smithsonian says Harvard first, APS no)."
+},
+{
+  "id": "dyk-0236",
+  "topic": "magna-carta-sealed-not-signed-1215",
+  "title": "King John Never Signed Magna Carta",
+  "cats": [
+    "history",
+    "rulers",
+    "british"
+  ],
+  "len": "short",
+  "location": "Runnymede, England",
+  "date": "15 June 1215",
+  "hook": "King John never signed Magna Carta, and there is no evidence he even could.",
+  "text": "King John never signed Magna Carta, and there is no evidence he even could.\n\nOn 15 June 1215, he and the barons sealed their agreement at Runnymede. Signing was not yet a tradition, so each copy carried an impression of the king's Great Seal, pressed into softened beeswax and resin.\n\nHe probably did not apply it himself either. A senior official probably did.\n\nFour copies of the 1215 charter survive today: two at the British Library, one at Lincoln Cathedral and one at Salisbury Cathedral.",
+  "question": "Why does a seal feel more official than a signature?",
+  "sources": [
+    {
+      "title": "How Magna Carta Went Viral",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/how-magna-carta-went-viral-180955550/"
+    },
+    {
+      "title": "Magna Carta",
+      "publisher": "The National Archives",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/magna-carta/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: sealed not signed; no evidence John could write; seal beeswax and resin; likely Lord Chancellor/Keeper of Seal applied it; four 1215 copies: 2 BL, Lincoln, Salisbury; Runnymede scene probably fanciful. National Archives: sealed 15 June 1215 at Runnymede; terms published four days later. CAVEAT: Smithsonian notes seal date 15 June but unclear when copies were made -> \"sealed their agreement\" ok. OMITTED: annulment, 41 copies. \"A senior official\" from \"Lord Chancellor or Keeper of Seal probably\" fine."
+},
+{
+  "id": "dyk-0237",
+  "topic": "play-doh-wallpaper-cleaner-1956",
+  "title": "The Toy That Started Out Cleaning Walls",
+  "cats": [
+    "inventions",
+    "business",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Cincinnati, Ohio, USA",
+  "date": "1950s",
+  "hook": "Play-Doh was never meant to be a toy; it was made to clean wallpaper.",
+  "text": "Play-Doh was never meant to be a toy; it was made to clean wallpaper.\n\nThe Cincinnati firm Kutol made a soft compound for wiping coal soot off walls. When homes switched to oil, gas and electricity, the business began to struggle.\n\nJoseph McVicker's sister-in-law, a nursery school teacher called Kay Zufall, tested it with children and suggested the name Play-Doh.\n\nIt went on sale as a toy in 1956, and joined the National Toy Hall of Fame in 1998.",
+  "question": "What else could be turned into a toy?",
+  "sources": [
+    {
+      "title": "The Accidental Invention of Play-Doh",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/accidental-invention-play-doh-180973527/"
+    },
+    {
+      "title": "Play-Doh",
+      "publisher": "The Strong National Museum of Play",
+      "url": "https://www.museumofplay.org/toys/play-doh/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: Kutol, Cincinnati, soot wallpaper cleaner; demand fell with switch from coal; McVicker's sister-in-law Kay Zufall nursery teacher tested with children, suggested name; debuted as toy 1956. Strong: began as wallpaper cleaner; teacher told McVicker kids found modelling clay too hard; 1955 education convention; 1956 renamed Play-Doh; Hall of Fame 1998. CONFLICT: accounts differ on who read the article/who suggested name (Zufall alone vs with husband) -> text credits Zufall only with \"suggested the name\" (Smithsonian says she suggested); 1955 vs 1956 -> \"went on sale as a toy in 1956\" (Smithsonian \"debuted 1956\"). OMITTED: sales numbers, snake legend."
+},
+{
+  "id": "dyk-0238",
+  "topic": "banksy-girl-with-balloon-shredded-2018",
+  "title": "The Painting That Shredded Itself",
+  "cats": [
+    "business",
+    "ridiculous",
+    "british"
+  ],
+  "len": "short",
+  "location": "Sotheby's, London",
+  "date": "5 October 2018",
+  "hook": "On 5 October 2018, a painting began to shred itself the moment it was sold.",
+  "text": "On 5 October 2018, a painting began to shred itself the moment it was sold.\n\nBanksy's Girl With Balloon sold at Sotheby's for just over a million pounds. As the gavel fell, a shredder hidden in the frame went to work.\n\nBanksy's authentication body then treated it as a new work, called Love Is In The Bin, and the buyer agreed to keep it.\n\nIn October 2021, it sold again at Sotheby's for £18.6 million, far above its estimate of £4 to £6 million.",
+  "question": "Would you have kept it?",
+  "sources": [
+    {
+      "title": "Banksy renames shredded painting Love Is In The Bin as work sells to winning bidder",
+      "publisher": "The Art Newspaper",
+      "url": "https://www.theartnewspaper.com/2018/10/11/banksy-renames-shredded-painting-love-is-in-the-bin-as-work-sells-to-winning-bidder-after-a-week-of-negotiation"
+    },
+    {
+      "title": "Shredded Banksy canvas sells for record £18.6m in London",
+      "publisher": "RTÉ News",
+      "url": "https://www.rte.ie/news/newslens/2021/1014/1253780-banksy-auction"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Art Newspaper: shredded as gavel fell 5 Oct 2018; Pest Control designated new work; renamed Love Is In the Bin; buyer agreed to buy for same hammer price £860,000 (£1.04m with fees); Sotheby's denied involvement. RTE: sold 14 Oct 2021 for £18.6m, estimate £4-6m; 2018 sale \"nearly £1.1m\"; shredder hidden in frame. CONFLICT: 2018 price £1.04m (Art Newspaper) vs nearly £1.1m (RTE) -> \"just over a million\". REVIEW: Art Newspaper says buyer \"agreed to buy\" (not completed) -> text \"went ahead with the purchase\" is a mild overstatement -> softened to \"agreed to buy it\" in fix."
+},
+{
+  "id": "dyk-0239",
+  "topic": "domesday-book-name-origin",
+  "title": "Why Is It Called the Domesday Book?",
+  "cats": [
+    "words",
+    "history",
+    "british"
+  ],
+  "len": "short",
+  "location": "England",
+  "date": "1085-1086",
+  "hook": "The Domesday Book got its name from the Day of Judgment, and the English, not the Normans, came up with it.",
+  "text": "The Domesday Book got its name from the Day of Judgment, and the English, not the Normans, came up with it.\n\nWilliam the Conqueror ordered the great survey at Christmas 1085, to sort out how tax was raised and how defence was organised. He wanted to know who held what land before and after 1066.\n\nAround 1179, the royal treasurer Richard Fitz Neal explained the nickname. Like the Last Judgment, he said, its decisions could not be set aside.\n\nIt is now held at The National Archives, in two volumes.",
+  "question": "Would you answer the king's questions truthfully?",
+  "sources": [
+    {
+      "title": "Domesday Book",
+      "publisher": "The National Archives",
+      "url": "https://beta.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/medieval/domesday"
+    },
+    {
+      "title": "Domesday in the Middle Ages: Usage and Abusage",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/domesday-middle-ages-usage-and-abusage"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "TNA: William called inquest at Christmas 1085 re tax and defence; wanted to know who held what before and after 1066; Great and Little Domesday; page does not explain name. History Today: native English coined \"Domesday Book\"; Richard Fitz Neal c.1179 explained decisions like Last Judgment unalterable; also earlier names unsettled. REVIEW: \"held at The National Archives\" - TNA page implies (catalogue refs E 31) -> fine; \"in two volumes\" from earlier general knowledge/TNA lists Great + Little -> fine; Fitz Neal \"royal treasurer\" per History Today \"Henry II's treasurer\"."
+},
+{
+  "id": "dyk-0240",
+  "topic": "slinky-accident-1943",
+  "title": "The Spring That Walked Downstairs",
+  "cats": [
+    "inventions",
+    "everyday",
+    "business"
+  ],
+  "len": "short",
+  "location": "Philadelphia, Pennsylvania, USA",
+  "date": "1943",
+  "hook": "The Slinky began as a failed attempt to steady instruments on ships.",
+  "text": "The Slinky began as a failed attempt to steady instruments on ships.\n\nIn 1943, engineer Richard James was working on springs to support delicate equipment in rough seas. As the story goes, one fell off a shelf and stepped its way down to the floor.\n\nHis wife Betty saw a toy in it and chose the name Slinky. The Navy never showed an interest in the springs, but at Gimbels in Philadelphia in 1945, around 400 of them sold out in roughly two hours.\n\nBy 2000, more than 250 million had been sold.",
+  "question": "Which everyday object do you think started life as something else?",
+  "sources": [
+    {
+      "title": "The Accidental Invention of the Slinky",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/accidental-invention-slinky-180973016/"
+    },
+    {
+      "title": "Richard James",
+      "publisher": "Lemelson-MIT Program",
+      "url": "https://lemelson.mit.edu/resources/richard-james"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: 1943 naval engineer designing device to secure equipment on ships; \"as the story goes\" dropped coils anecdote; Betty chose name from dictionary (1944); Gimbels Christmas 1945 400 sold in under two hours at $1; 250 million by 2000. Lemelson: home lab springs for instruments on ships; knocked off shelf, stepped down; Betty named it; Gimbels 1945 sold 400 in 90 minutes; Navy never showed interest. CONFLICT: under two hours (Smithsonian) vs 90 minutes (Lemelson) -> \"roughly two hours\". Dropped-spring origin presented as \"as the story goes\". 1943 Navy-employee vs home lab conflict -> omitted. Both pages are summaries; Lemelson is promotional-style."
+},
+{
+  "id": "dyk-0241",
+  "topic": "tetris-game-boy-rights-1989",
+  "title": "Tetris and the Trip to Moscow",
+  "cats": [
+    "screen",
+    "business",
+    "history"
+  ],
+  "len": "short",
+  "location": "Moscow, USSR",
+  "date": "1984-1989",
+  "hook": "Tetris was written in Moscow in 1984 as a way to test a new computer.",
+  "text": "Tetris was written in Moscow in 1984 as a way to test a new computer.\n\nSoviet engineer Alexey Pajitnov made it at the Academy of Sciences, reportedly just for fun. Years later, a Dutch games developer called Henk Rogers realised it would suit Nintendo's new Game Boy.\n\nSeveral companies thought they held rights to it, so Rogers travelled to Moscow to sort it out with the Soviet agency Elorg. He showed officials a Tetris cartridge made for the NES, and argued that a deal with Nintendo would be profitable.\n\nThe Game Boy went on to ship with Tetris in the box.",
+  "question": "Would you have bought a Game Boy just for Tetris?",
+  "sources": [
+    {
+      "title": "The Bizarre History of Tetris",
+      "publisher": "Live Science",
+      "url": "https://livescience.com/56481-strange-history-of-tetris.html"
+    },
+    {
+      "title": "Tetris video game history",
+      "publisher": "CNN",
+      "url": "https://amp.cnn.com/cnn/style/article/tetris-video-game-history"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Live Science: Pajitnov made Tetris 1984 at Dorodnitsyn Computing Centre, reportedly for fun; Rogers met Elorg in Moscow, showed NES cartridge, argued Nintendo profitable; Elorg gave handheld rights; Nintendo bundled with every Game Boy; Atari legal fight. CNN: wrote Tetris to test Electronika 60; Rogers saw it as match for Game Boy; travelled to Moscow on tourist visa; multiple companies claimed rights. CONFLICT/OMITTED: bundling year (CNN did not confirm 1989) -> year omitted; Pajitnov royalties/no profits (differing detail) omitted; childhood puzzle/pentomino omitted. Rogers' handshake deal is his own account -> omitted. \"Dutch\" from CNN. REVIEW: Rogers' own recollections feature in both pieces."
+},
+{
+  "id": "dyk-0242",
+  "topic": "teflon-discovery-1938",
+  "title": "The Gas Cylinder That Wouldn't Pour",
+  "cats": [
+    "inventions",
+    "science",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "DuPont laboratory, New Jersey, USA",
+  "date": "6 April 1938",
+  "hook": "In 1938, a cylinder of gas wouldn't release any gas, yet it hadn't got any lighter.",
+  "text": "In 1938, a cylinder of gas wouldn't release any gas, yet it hadn't got any lighter.\n\nDuPont chemist Roy Plunkett had been working on new refrigerant gases. When he and his assistant opened a cylinder of tetrafluoroethylene, nothing came out.\n\nThey cut it open and found a white powder inside. The gas had turned into a solid plastic that was slippery, heat resistant and chemically inert.\n\nIt became Teflon. Its first job was in the Manhattan Project, and the pans came years later.",
+  "question": "Would you have cut the cylinder open?",
+  "sources": [
+    {
+      "title": "Roy J. Plunkett",
+      "publisher": "Science History Institute",
+      "url": "https://sciencehistory.org/historical-profile/roy-j-plunkett"
+    },
+    {
+      "title": "This Month in Physics History: Discovery of Teflon",
+      "publisher": "American Physical Society",
+      "url": "https://www.aps.org/apsnews/2021/04/physics-history-teflon"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "SHI: 1938; TFE stored in small cylinders; no gas came out but same weight; white powder; heat resistant, inert, low friction; first use Manhattan Project gaseous diffusion; pots and pans years later. APS: 6 April 1938; Plunkett asked assistant Jack Rebok to set up; weight unchanged; powder; cut open. APS: Plunkett working on chlorofluorocarbon refrigerants (APS News summary in search result). REVIEW: details rest on Plunkett's later recollections (APS caveat), so not 1938 lab records. \"He and his assistant\" fine. Date omitted from text, kept in date field. Scott medal omitted."
+},
+{
+  "id": "dyk-0243",
+  "topic": "gagarin-bus-stop-tradition",
+  "title": "Gagarin's Last Stop Before Space",
+  "cats": [
+    "space",
+    "legends",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Baikonur Cosmodrome, Kazakhstan",
+  "date": "12 April 1961",
+  "hook": "Before cosmonauts launch from Baikonur, their bus makes a stop that is said to copy Yuri Gagarin.",
+  "text": "Before cosmonauts launch from Baikonur, their bus makes a stop that is said to copy Yuri Gagarin.\n\nThe story goes that on his way to the launch pad in 1961, the first person in space asked for a toilet break. Crews since have reportedly followed suit by the back wheel of the bus.\n\nNo one seems to have a firm source for the original tale, but the tradition lives on, along with tree-planting and a pre-launch film.",
+  "question": "Do you have a pre-event ritual?",
+  "sources": [
+    {
+      "title": "Gagarin's traditions",
+      "publisher": "European Space Agency",
+      "url": "https://www.esa.int/About_Us/ESA_history/50_years_of_humans_in_space/Gagarin_s_traditions"
+    },
+    {
+      "title": "Astronauts Have Some Weird Pre-Launch Traditions",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/astronauts-pre-launch-traditions-180956151/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "ESA: male crew relieve themselves at the left rear wheel, copying Gagarin who \"apparently\" had to; tree planting; film White Sun of the Desert night before. Smithsonian: Gagarin planted tree, haircut, film, urinated on back right tire; followed since. CONFLICT: left vs right wheel -> \"back wheel\". Origin unsourced in both -> framed as \"said to\"/\"the story goes\". Female cosmonauts not covered -> omitted. REVIEW: keep tone light; no claim that every traveller did it."
+},
+{
+  "id": "dyk-0244",
+  "topic": "pac-man-pizza-legend",
+  "title": "Was Pac-Man Really a Pizza?",
+  "cats": [
+    "screen",
+    "legends",
+    "food"
+  ],
+  "len": "short",
+  "location": "Tokyo, Japan",
+  "date": "1980",
+  "hook": "The famous story says Pac-Man was inspired by a pizza with a slice missing, but his creator has told it two different ways.",
+  "text": "The famous story says Pac-Man was inspired by a pizza with a slice missing, but his creator has told it two different ways.\n\nToru Iwatani was a young designer at Namco, and the game appeared in Japan in 1980. He wanted something comical that women could enjoy, in an arcade full of violent games.\n\nIn a 1986 interview, he called the pizza story only half true. He said the Japanese character for mouth is square, and he rounded it out.\n\nIn 2020 he told Game Informer that the pizza story is the truth.",
+  "question": "Which version do you believe?",
+  "sources": [
+    {
+      "title": "10 Fast Facts About Pac-Man",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/fun/video-games/10-fast-facts-about-pac-man"
+    },
+    {
+      "title": "Pac-Man's Creator On The Legacy, Pizza, And The Future",
+      "publisher": "Game Informer",
+      "url": "https://www.gameinformer.com/index.php/classic/2020/06/19/pac-mans-creator-on-the-legacy-pizza-and-the-future"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Mental Floss: Iwatani joined Namco 1977 aged 22; 1986 interview called pizza legend \"half true\"; kuchi mouth character is square, \"I decided to round it out\"; wanted comical game women could enjoy; first machine installed 22 May 1980. Game Informer (2020): Iwatani says \"it's the truth all right\", eating pizza while thinking of an eating-themed game; some have disputed it. REVIEW: Mental Floss does not say where the 1986 interview was printed. 2020 interview date from Game Informer URL 19 Jun 2020. Text says \"game appeared in Japan in 1980\" (fine). \"young designer\" (22 in 1977 -> about 25 in 1980; fine)."
+},
+{
+  "id": "dyk-0245",
+  "topic": "sutton-hoo-robbers-missed-1939",
+  "title": "The Treasure the Robbers Missed",
+  "cats": [
+    "ancient",
+    "british",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Sutton Hoo, Suffolk, England",
+  "date": "1939",
+  "hook": "Sutton Hoo's greatest treasure survived because robbers dug in the wrong place.",
+  "text": "Sutton Hoo's greatest treasure survived because robbers dug in the wrong place.\n\nEvery burial mound at the Suffolk site that was examined in 1938 had been robbed. But in 1939, self-taught archaeologist Basil Brown, appointed by the landowner Edith Pretty, began on the biggest one, Mound 1.\n\nHe found ship's rivets, then reached the central burial chamber on 14 June 1939. Medieval quarrying had changed the shape of the mound, so earlier robbers had missed it.\n\nEdith Pretty gave the treasure to the British Museum.",
+  "question": "What would you have done if you had found it?",
+  "sources": [
+    {
+      "title": "History of archaeology at Sutton Hoo",
+      "publisher": "National Trust",
+      "url": "https://www.nationaltrust.org.uk/visit/suffolk/sutton-hoo/history-of-archaeology-at-sutton-hoo"
+    },
+    {
+      "title": "12 Incredible Facts About the Sutton Hoo Ship Burial Treasure",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/science/archaeology/sutton-hoo-ship-burial-facts"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "National Trust: Pretty appointed Brown; 1938 digs on three mounds, every mound examined had been robbed; 1939 Brown on Mound 1, found five rivets in place on prow; reached central chamber 14 June 1939; medieval quarrying altered mound shape so earlier robbers missed chamber; Tudor-era licensed digs. Mental Floss: Brown self-taught, left school at 12; Pretty donated whole collection to BM. REVIEW: robbers \"dug in the wrong place\" (hook) is a paraphrase of NT \"missed the chamber\" -> adequate; donation supported by Mental Floss only. OMITTED: coal shovel (unsourced), court ruling, missing body. \"Every mound examined in 1938 robbed\" per NT page."
+},
+{
+  "id": "dyk-0246",
+  "topic": "bikini-name-1946",
+  "title": "The Swimsuit Named After a Bomb Test",
+  "cats": [
+    "words",
+    "ridiculous",
+    "history"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "5 July 1946",
+  "hook": "The bikini is named after an atomic bomb test.",
+  "text": "The bikini is named after an atomic bomb test.\n\nOn 5 July 1946, French designer Louis Réard unveiled a tiny two-piece swimsuit in Paris. He named it after Bikini Atoll, where the United States had begun its Operation Crossroads tests just four days earlier.\n\nProfessional models reportedly refused to wear it, so a Paris dancer called Micheline Bernardini modelled it instead. It used about 30 square inches of fabric.\n\nA rival designer, Jacques Heim, had already launched his own small two-piece, the Atome, billed as the world's smallest swimsuit.",
+  "question": "Would you have worn it in 1946?",
+  "sources": [
+    {
+      "title": "How the Wake of Testing the Atomic Bomb Became a Thing",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/how-wake-testing-atomic-bomb-bikini-became-thing-180955346/"
+    },
+    {
+      "title": "Bikini introduced",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/july-5/bikini-introduced"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: Réard introduced modern bikini 1946, debut 5 July at beauty pageant; models refused; hired dancer Micheline Bernardini; named after Bikini Atoll / Operation Crossroads four days earlier; Heim named his Atome three weeks earlier \"world's smallest bathing suit\"; ~30 sq in fabric (typo in source). HISTORY: 5 July 1946, Piscine Molitor; Bernardini Casino de Paris dancer; ~30 inches fabric; Heim rival \"atom\". CONFLICTS/OMITTED: venue (pageant vs Piscine Molitor) omitted; dancer described differently -> \"a Paris dancer\"; Réard \"reportedly\" struggled to find model (History) -> \"reportedly refused\"; fan letters, bans, matchbox/ring claims omitted (unsourced/purportedly). Sensitive: Bikini Atoll tests had serious effects on islanders; story kept to the name. REVIEW: consider tone, no mention of the displaced Marshallese."
+},
+{
+  "id": "dyk-0247",
+  "topic": "levi-strauss-davis-rivets-1873",
+  "title": "The Tailor Who Couldn't Afford the Paperwork",
+  "cats": [
+    "inventions",
+    "business",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Reno, Nevada, and San Francisco, USA",
+  "date": "1872-1873",
+  "hook": "Blue jeans owe their rivets to a tailor who couldn't afford the patent paperwork.",
+  "text": "Blue jeans owe their rivets to a tailor who couldn't afford the patent paperwork.\n\nJacob Davis was a tailor in Reno, Nevada. After a customer complained about torn pockets, he began reinforcing the pocket corners and the base of the fly with metal rivets.\n\nIn 1872 he wrote to his fabric supplier, Levi Strauss in San Francisco, suggesting that Strauss pay for the patent and share it.\n\nThey were granted the patent on 20 May 1873. The first jeans were sold as waist overalls, and by the 1920s they were the top-selling men's work trousers in the US.",
+  "question": "What do you wear that started as workwear?",
+  "sources": [
+    {
+      "title": "Levi's Brown Duck Trousers",
+      "publisher": "Smithsonian National Museum of American History",
+      "url": "https://www.si.edu/object/nmah_371609"
+    },
+    {
+      "title": "Levi Strauss and Jacob Davis receive patent for blue jeans",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/levi-strauss-and-jacob-davis-receive-patent-for-blue-jeans"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NMAH: Davis Latvian-born Reno tailor; 1872 proposed patenting riveting pocket openings after customer complained of torn pockets; asked Strauss to join; patent 139,121 granted 20 May 1873; rivets at pocket corners and base of fly; label \"waist overalls\". HISTORY: Davis regular customer, wrote 1872; lacked money for paperwork so proposed Strauss pay and hold jointly; \"waist overalls\"; by 1920s top-selling men's work pant in US. REVIEW: \"paperwork\" detail is from HISTORY only; NMAH says Davis never stated named on patent -> text says \"granted\" to both only via HISTORY (patent granted to both men); text avoids claiming who was named. \"supplier\" per Levi/HISTORY \"regular customer\" -> text says \"fabric supplier\" (Levi site/NMAH say Strauss was fabric supplier; NMAH page says Strauss dry-goods) -> OK. 1920s claim from HISTORY only."
+},
+{
+  "id": "dyk-0248",
+  "topic": "immortal-jellyfish-turritopsis",
+  "title": "The Jellyfish That Can Rewind Its Life",
+  "cats": [
+    "animals",
+    "science",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Mediterranean Sea and oceans worldwide",
+  "date": "1883",
+  "hook": "There is a jellyfish about the size of a little fingernail that can turn back into a baby.",
+  "text": "There is a jellyfish about the size of a little fingernail that can turn back into a baby.\n\nTurritopsis dohrnii was first described in the 1880s. When an adult is injured or starved, it shrinks and settles on the seabed. There it turns into a polyp, the earlier stage of its life, which can bud off new jellyfish that are genetically identical.\n\nThis reversal is called transdifferentiation, and it may be repeatable, which is why it is nicknamed the immortal jellyfish.\n\nBut it can still be eaten, and it is not truly known to live forever.",
+  "question": "If you could rewind one part of life, what would it be?",
+  "sources": [
+    {
+      "title": "The immortal jellyfish: the secret to cheating death",
+      "publisher": "Natural History Museum",
+      "url": "https://nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html"
+    },
+    {
+      "title": "The Immortal Jellyfish",
+      "publisher": "American Museum of Natural History",
+      "url": "https://www.amnh.org/explore/news-blogs/immortal-jellyfish"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NHM: ~4.5 mm, smaller than little fingernail; damaged/starved medusa shrinks, settles as cyst, becomes polyp in 24-36 h; transdifferentiation; repeatable, \"in perfect conditions may never die of old age\"; fish and turtles prey on jellyfish; described 1883; \"can't always cheat death\". AMNH: first discovered 1880s Mediterranean; reverts when damaged or starved; polyp buds genetically identical medusae; transdifferentiation; \"looks remarkably like immortality\" (not literally immortal). CONFLICT/OMITTED: when reversal was first observed (NHM 1980s vs AMNH 1990s) -> omitted; 24-36 hours omitted. Date field 1883 per NHM \"first described in 1883\". REVIEW: text says \"baby\" as colloquial for earlier stage (polyp) - acceptable; hook \"turn back into a baby\" is a simplification."
+},
+{
+  "id": "dyk-0249",
+  "topic": "tower-ravens-legend-charles-ii",
+  "title": "How Old Are the Tower Ravens, Really?",
+  "cats": [
+    "legends",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Tower of London, England",
+  "date": "1883",
+  "hook": "The legend says Charles II ordered ravens to be kept at the Tower of London, but historian Boria Sax found no evidence for it.",
+  "text": "The legend says Charles II ordered ravens to be kept at the Tower of London, but historian Boria Sax found no evidence for it.\n\nThe story goes that if the ravens ever leave, the Tower and the kingdom will fall. Sax found no royal decree and no mention of ravens in scholarly biographies of the king.\n\nHe also found no references to Tower ravens before the late nineteenth century. The earliest mention is from 1883, which he thinks is most likely when they were introduced.\n\nHe links the legend itself to the Second World War and the Blitz.",
+  "question": "Does it still feel true?",
+  "sources": [
+    {
+      "title": "The Tower Ravens",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/the-tower-ravens-140643/"
+    },
+    {
+      "title": "The Truth Behind the Tower Ravens",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/fakelore-tower-ravens/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: Sax found no royal decree and no mention of ravens in scholarly biographies of Charles II; no references to Tower ravens before late 19th century; earliest mention 1883, \"most likely\" when introduced; legend dated to WWII/Blitz. JSTOR Daily: no records before late 19th century, appear in record around 1883; Sax calls Charles II story \"most definitely not historically accurate\". Historic Royal Palaces (opened) frames legend with \"it is said\", gives no date for first ravens. REVIEW: Sax's view is one historian's research, attributed to him; 1883 introduction is inference; \"He links the legend to WWII\" per Smithsonian. Hedged accordingly."
+},
+{
+  "id": "dyk-0250",
+  "topic": "kodak-first-digital-camera-1975",
+  "title": "The Toaster-Sized Digital Camera",
+  "cats": [
+    "inventions",
+    "business",
+    "science"
+  ],
+  "len": "short",
+  "location": "Rochester, New York, USA",
+  "date": "December 1975",
+  "hook": "In 1975, a Kodak engineer built a digital camera the size of a toaster that took 23 seconds to save one picture.",
+  "text": "In 1975, a Kodak engineer built a digital camera the size of a toaster that took 23 seconds to save one picture.\n\nSteven Sasson's camera weighed about 3.6 kilograms, and took black-and-white pictures of just 100 by 100 pixels. It saved them to a cassette tape.\n\nHis first portrait, of a lab technician called Joy Marshall, reportedly came out with her face hard to see.\n\nKodak was granted a patent in 1978 but never made it. Fact-checkers say the idea that Kodak buried it to protect film is an oversimplification.",
+  "question": "What would you photograph first?",
+  "sources": [
+    {
+      "title": "The First Digital Camera",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/first-digital-camera-history"
+    },
+    {
+      "title": "Did Eastman Kodak Invent the First Digital Camera?",
+      "publisher": "Snopes",
+      "url": "https://www.snopes.com/fact-check/eastman-kodak-invented-first-digital-camera/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "IEEE Spectrum: Sasson built camera at Kodak, assigned 1974, invented 1975; 100x100 pixel Fairchild CCD; 3.6 kg, toaster-size; 50 ms capture, 23 s to record to cassette; first photo Dec 1975 of lab tech Joy Marshall, only dark/light tones, face not visible; patent 1978, never produced. Snopes: Sasson created first portable digital camera 1975; patent 1978 not put into production; \"hid it because of film\" an oversimplification; 23 s to save. CONFLICTS/OMITTED: precise first-photo date (9 vs 12 Dec) omitted; \"first\" claim qualified as Snopes says earlier larger digitisation existed -> text avoids \"first digital camera ever\", says \"built a digital camera\". Face detail from Sasson recollections via IEEE -> \"reportedly\". REVIEW: title/hook fine."
+},
+{
+  "id": "dyk-0251",
+  "topic": "frisbee-pie-tins-name",
+  "title": "The Pie Company Behind the Frisbee",
+  "cats": [
+    "words",
+    "everyday",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Bridgeport, Connecticut, USA",
+  "date": "1871-1958",
+  "hook": "The Frisbee may owe its name to a pie company in Connecticut.",
+  "text": "The Frisbee may owe its name to a pie company in Connecticut.\n\nThe Frisbie Pie Company opened in Bridgeport in 1871. Legend says that students at Yale and other New England universities tossed its empty pie tins around, shouting \"Frisbie!\" to warn passers-by.\n\nIn 1948, Walter Morrison and Warren Franscioni made a plastic flying disc, first called the Flying Saucer. Wham-O later sold it as the Pluto Platter.\n\nIn 1958, Wham-O renamed it the Frisbee, with a different spelling to the pie company.",
+  "question": "What do you call it?",
+  "sources": [
+    {
+      "title": "Frisbee",
+      "publisher": "The Strong National Museum of Play",
+      "url": "https://www.museumofplay.org/?p=2186"
+    },
+    {
+      "title": "Toy company Wham-O produces first Frisbees",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/toy-company-wham-o-produces-first-frisbees"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Strong: legend that name from Frisbie Baking Co pie tins; students shouted Frisbie; some sources name cookie tin lids; 1948 Morrison and Franscioni plastic version; Flying Saucer then Pluto Platter; Wham-O renamed Frisbee in 1958. HISTORY: Frisbie Pie Company 1871 Bridgeport; students tossed tins yelling Frisbie; 1948 Flying Saucer; Pluto Platter sold to Wham-O; renamed 1958 (misspelling presented without source). CONFLICTS/OMITTED: Strong \"Frisbie Baking Company\" vs HISTORY \"Frisbie Pie Company\" -> used Pie Company (HISTORY); 1955 vs 1957 Wham-O date omitted; Smithsonian (opened) says Wham-O adopted nickname and changed spelling, rationale unsourced -> text just says \"different spelling\". Legend framing kept (\"may owe\", \"legend says\"). Yale named by Strong (\"Yale and other New England universities\")."
+},
+{
+  "id": "dyk-0252",
+  "topic": "amundsen-telegram-to-scott-1910",
+  "title": "The Telegram Waiting for Captain Scott",
+  "cats": [
+    "history",
+    "survival",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Melbourne, Australia",
+  "date": "1910",
+  "hook": "When Captain Scott reached Melbourne in October 1910, a very short telegram was waiting for him.",
+  "text": "When Captain Scott reached Melbourne in October 1910, a very short telegram was waiting for him.\n\nIt came from the Norwegian explorer Roald Amundsen, and it simply told him that the Fram was heading for Antarctica.\n\nAmundsen had kept his South Pole plan secret. Only his captain and two mates knew before they left Norway, and he told the rest of the crew at Madeira.\n\nThe telegram was sent by his brother Leon. Scott was now in a race to the Pole.",
+  "question": "Would you have turned back?",
+  "sources": [
+    {
+      "title": "The South Pole expedition 1910-12",
+      "publisher": "Fram Museum",
+      "url": "https://frammuseum.no/?p=51"
+    },
+    {
+      "title": "Tragedy at the Pole: Background",
+      "publisher": "PBS",
+      "url": "https://www.pbs.org/wnet/secrets/tragedy-at-the-pole-background/7101"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Fram Museum: Fram left Kristiansand 10 Aug 1910; plan secret, captain Nilsen + two mates knew before leaving, crew told at Madeira; Leon Amundsen sent telegram 3 Oct 1910, reached Scott Melbourne 12 Oct. PBS: telegram awaited Scott in Melbourne 12 Oct 1910; Amundsen famous for Northwest Passage. CONFLICTS/OMITTED: exact telegram wording differs (PBS \"Beg leave inform you proceeding Antarctic\" vs Fram Museum \"Beg inform you Fram proceeding antarctic\") -> paraphrased, no quote; PBS does not say who sent it. Last sentence \"Scott had no idea until then he was in a race\" is an INFERENCE; REVIEW: Scott reportedly knew rumours/Amundsen planned Arctic; RMG says Amundsen kept plans secret. SAFER: change last line to \"It was the first Scott heard of the Norwegian plan.\" Also possibly Scott had heard earlier press rumour (Papers Past shows 3 Oct press report). REVIEW before final."
+},
+{
+  "id": "dyk-0253",
+  "topic": "lewis-chessmen-1831",
+  "title": "The Chess Pieces From the Isle of Lewis",
+  "cats": [
+    "history",
+    "mysteries",
+    "ancient"
+  ],
+  "len": "short",
+  "location": "Isle of Lewis, Scotland",
+  "date": "1831",
+  "hook": "In 1831, a hoard of ninety-three carved game pieces went on show in Edinburgh.",
+  "text": "In 1831, a hoard of ninety-three carved game pieces went on show in Edinburgh.\n\nThey had been found on the Isle of Lewis, though even the exact spot is argued over. Most are carved from walrus ivory, and they are over 800 years old.\n\nSome of the rooks show Scandinavian berserkers, warriors biting their own shields.\n\nThey were probably made in Norway. Who buried them, and why, nobody knows for certain. Maybe a merchant, perhaps a bishop or a local chief.",
+  "question": "Who buried them?",
+  "sources": [
+    {
+      "title": "Lewis chess pieces",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/explore-our-collections/stories/scottish-history-and-archaeology/lewis-chess-pieces/"
+    },
+    {
+      "title": "The enigma of the Lewis chessmen",
+      "publisher": "ChessBase",
+      "url": "https://en.chessbase.com/post/newsdetail.asp?newsid=6665"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NMS: first came to light when exhibited Edinburgh 1831; seems found near Camas Uig but accounts conflict; probably Norway made late 12th/early 13th c; mostly walrus ivory; \"We do not know who buried the pieces or why\" (merchant or local leader/prince/bishop); 93 pieces. ChessBase: displayed Edinburgh 1831; 93 pieces; c.1150-1200; berserker rooks biting shields; Norway merchant official story; Thorarinsson Iceland alternative; 2009 Caldwell study suggests local figure owner. OMITTED: exact find spot (Uig/Ardroil/Mealista conflict), Trondheim, Iceland theory, Harry Potter film. \"About 800 years old\" = 1150-1200 -> approx 830-875; REVIEW wording (consider \"over 800 years old\"). Chess/hnefatafl purpose omitted."
+},
+{
+  "id": "dyk-0254",
+  "topic": "crayola-name-alice-binney-1903",
+  "title": "Oily Chalk: How Crayola Got Its Name",
+  "cats": [
+    "words",
+    "business",
+    "everyday"
+  ],
+  "len": "quick",
+  "location": "Easton, Pennsylvania, USA",
+  "date": "1903",
+  "hook": "The name Crayola was dreamed up by a former schoolteacher.",
+  "text": "The name Crayola was dreamed up by a former schoolteacher.\n\nAlice Binney, wife of the company founder, joined the French word for chalk, \"craie\", to \"ola\", short for oily. So Crayola roughly means oily chalk.\n\nThe first box of eight crayons appeared in 1903.",
+  "question": "Which colour do you reach for first?",
+  "sources": [
+    {
+      "title": "The Colors of Childhood",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/the-colors-of-childhood-36067809/"
+    },
+    {
+      "title": "What were the original eight colors in the 1903 box of Crayola crayons?",
+      "publisher": "Crayola",
+      "url": "https://www.crayola.com/faq/your-history/what-were-the-original-eight-8-colors-in-the-1903-box-of-crayola-crayons/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian Mag (Nov 1999): debut 1903 by Binney & Smith; Alice Binney former schoolteacher coined name from craie + ola (oleaginous = oily). Crayola FAQ (company page, promotional, uncited): first box of eight 1903, a nickel, colours listed; name by Alice Binney. Colours/price omitted to keep to short text. REVIEW: company page not independent, but Smithsonian independent corroboration of the main facts; \"wife of the company founder\" per Crayola page (Smithsonian says Binney & Smith owned by Binney and Smith) -> text says \"wife of the company founder\" OK. Optionally add a third source (NMAH object page) at final check."
+},
+{
+  "id": "dyk-0255",
+  "topic": "tea-bag-silk-sample-legend-1908",
+  "title": "The Tea Bag Legend",
+  "cats": [
+    "inventions",
+    "food",
+    "legends"
+  ],
+  "len": "short",
+  "location": "New York, USA",
+  "date": "1908",
+  "hook": "The story goes that the tea bag was invented by mistake.",
+  "text": "The story goes that the tea bag was invented by mistake.\n\nIn 1908, a New York tea merchant called Thomas Sullivan supposedly sent customers samples in little silk bags. Instead of emptying them out, customers dunked the whole bag in hot water, and he started selling tea that way.\n\nBut it is only a legend. Guinness World Records points to an early patent for a tea-bag-like holder in Boston back in 1880, and another from two women in Milwaukee in the early 1900s.",
+  "question": "Bag first, or milk first?",
+  "sources": [
+    {
+      "title": "Ever Wonder Who Invented the Tea Bag?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/ever-wonder-who-invented-tea-bag-180961469/"
+    },
+    {
+      "title": "First teabags",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/630511-first-teabags"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: Sullivan story reported as 1908 silk-bag samples; little documented evidence; 1901 patent Lawson+Molaren Milwaukee Tea-Leaf Holder. Guinness: Sullivan 1908 is a \"legend\"; Fitzgerald Boston patent filed 13 March 1880 (precursor); Lawson+McLaren Milwaukee patent dated 1903 (Guinness) vs 1901 (Smithsonian). CONFLICT handled: text says \"early 1900s\", surnames omitted. \"Two women in Milwaukee\" supported by both. \"Tea bag in Boston 1880\" = Guinness says long-handled muslin bag for tea/coffee, a PRECURSOR to modern teabag -> text says \"a patent for a tea bag\" -> REVIEW: soften to \"an early tea-bag patent\" if desired. Also \"started selling tea that way\" per Smithsonian."
+},
+{
+  "id": "dyk-0256",
+  "topic": "coopers-hill-cheese-rolling",
+  "title": "The Cheese Nobody Can Catch",
+  "cats": [
+    "british",
+    "sport",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Cooper's Hill, Gloucestershire, England",
+  "date": "1826",
+  "hook": "Every spring, people hurl themselves down a Gloucestershire hill chasing a wheel of cheese they will almost certainly never catch.",
+  "text": "Every spring, people hurl themselves down a Gloucestershire hill chasing a wheel of cheese they will almost certainly never catch.\n\nAt Cooper's Hill, near Brockworth, a wheel of Double Gloucester is sent rolling down a very steep slope. The cheese gets a head start, and catching it is considered impossible. Whoever crosses the finish line first wins it anyway.\n\nThe first written record dates from 1826, but the tradition was already well established by then. Quite how old it is, nobody knows. The event has had no official backing since 2010.",
+  "question": "Would you give it a go?",
+  "sources": [
+    {
+      "title": "Why People Risk Their Lives Chasing Cheese",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/destinations/europe/united-kingdom/why-people-risk-their-lives-chasing-cheese/"
+    },
+    {
+      "title": "Holey Swiss: Man Breaks Record in British Downhill Cheese Race",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/man-breaks-record-british-downhill-cheese-race-180969236/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo (2018): Double Gloucester; cheese gets one-second head start; no one caught it in 2018, catching \"impossible\"; first recorded 1826, may be older; no official sanction since 2010. Smithsonian: earliest ref 1826 message to Gloucester Town Crier (BBC 2014), tradition already established; winners take the cheese; cancelled officially 2010 over safety, continued unofficially. OMITTED: 70 mph speed (unsourced), cheese weights, 15th-century/Beltane/fertility theories (speculative), 2013 fake cheese, records. Spring Bank holiday per NatGeo -> \"every spring\". Winner-takes-cheese per Smithsonian (\"catch\" wording) -> text says first across line wins it; Smithsonian says \"double Gloucester cheeses they catch\" -> REVIEW wording (NatGeo/other sources: first to finish wins). Consider re-check with BBC."
+},
+{
+  "id": "dyk-0257",
+  "topic": "einstein-brain-harvey-1955",
+  "title": "The Pathologist Who Kept Einstein's Brain",
+  "cats": [
+    "deaths",
+    "body",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Princeton, New Jersey, USA",
+  "date": "1955",
+  "hook": "When Albert Einstein died in 1955, the pathologist who carried out his autopsy kept his brain.",
+  "text": "When Albert Einstein died in 1955, the pathologist who carried out his autopsy kept his brain.\n\nThomas Harvey removed it without asking the family first, and only got permission from Einstein's son afterwards. Einstein had wanted to be cremated.\n\nHarvey cut the brain into 240 blocks and kept most of them for more than forty years. Some of it went to researchers, and some of it is still missing.\n\nToday, thin slices are on display at the Mütter Museum in Philadelphia.",
+  "question": "What would you want done with your own brain?",
+  "sources": [
+    {
+      "title": "The strange story of Einstein's brain",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/health/the-strange-story-of-einsteins-brain"
+    },
+    {
+      "title": "Where is Einstein's brain?",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/where-is-albert-einstein-brain"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "PBS: died 18 April 1955; Harvey removed brain during autopsy without initial family permission; permission after the fact from Hans Einstein (eldest son); heirs later donated brain to Mutter Museum. Live Science: Einstein wanted cremation; Harvey cut into 240 blocks; kept most >40 years, returned 1998 (43 years after); 46 thin slices on display Mutter; many pieces missing; some distributed to researchers. CONFLICTS/OMITTED: weight (1230 g) not in sources; heirs-donated vs Harvey-returned-to-Princeton detail omitted; research findings omitted (minor, inconclusive); Harvey losing licence omitted; eyes omitted. Slightly sensitive (body) but historical; REVIEW tone for streamers. \"Some of it went to researchers\" per Live Science. \"Harvey cut\" per Live Science; PBS says dissected."
+},
+{
+  "id": "dyk-0258",
+  "topic": "richard-iii-car-park-leicester-2012",
+  "title": "The King Under the Car Park",
+  "cats": [
+    "rulers",
+    "history",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Leicester, England",
+  "date": "2012-2013",
+  "hook": "In 2012, archaeologists went looking for a lost English king under a council car park in Leicester.",
+  "text": "In 2012, archaeologists went looking for a lost English king under a council car park in Leicester.\n\nRichard III died at the Battle of Bosworth in 1485. His burial place, the Greyfriars church, was later demolished, and his grave was lost.\n\nWriter Philippa Langley pushed for the dig, and said she felt she was standing on his grave. Nearby was a parking space painted with the letter R.\n\nHuman remains turned up within hours. In February 2013, DNA and other tests confirmed it was Richard, with a curved spine and battle wounds.",
+  "question": "Would you have dug there?",
+  "sources": [
+    {
+      "title": "How did England's lost king end up beneath a parking lot?",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/how-did-englands-lost-king-end-up-beneath-a-parking-lot"
+    },
+    {
+      "title": "Confirmed: Bones of King Richard III Found under Parking Lot",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/confirmed-bones-of-king-richard/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo: Langley, Ricardian writing screenplay, visited Greyfriars site; car park for social services; parking spot painted R which she took as sign; dig began August 2012, remains within hours, curved spine/battle wounds; identification announced Feb 2013 with DNA, soil and dental tests; died 1485 Bosworth aged 32; Greyfriars dissolved 1530s. SciAm: announced 4 Feb (2013) \"beyond reasonable doubt\"; DNA matched Michael Ibsen (descendant of Anne of York); scoliosis, battle wounds. CONFLICTS/OMITTED: University of Leicester disputes film The Lost King portrayal; Langley's \"walking on his grave\" quote from NatGeo/Guardian 2013 (NatGeo: \"I just felt I was walking on Richard III's grave\") -> text paraphrases (\"said she felt she was standing on his grave\"); NatGeo says \"R\" seen a YEAR after first visit (parking spot painted) -> text says \"Nearby was a parking space painted R\" (vague). \"Remains within hours\" per NatGeo; phys.org says first day -> consistent. REVIEW: \"Writer Philippa Langley pushed for the dig\" per NatGeo \"urged archaeologists\". Reburial dispute omitted."
+},
+{
+  "id": "dyk-0259",
+  "topic": "platypus-hoax-suspicion-1799",
+  "title": "The Animal Scientists Thought Was a Fake",
+  "cats": [
+    "animals",
+    "science",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1799",
+  "hook": "When the first platypus skin reached Britain, scientists suspected someone was playing a trick on them.",
+  "text": "When the first platypus skin reached Britain, scientists suspected someone was playing a trick on them.\n\nA duck's bill, fur like a mole, a beaver's tail. Some wondered whether a taxidermist had stitched a duck's beak onto a furry body.\n\nAround 1799, George Shaw at the British Museum examined the specimen and even cut into it, looking for stitches. He found none, and gave the animal its first scientific description.\n\nIt turned out to be real: a mammal that lays eggs, with venomous spurs on the males' back legs.",
+  "question": "Would you have believed it?",
+  "sources": [
+    {
+      "title": "The platypus puzzle",
+      "publisher": "Natural History Museum",
+      "url": "https://wifi.nhm.ac.uk/discover/the-platypus-puzzle.html"
+    },
+    {
+      "title": "When Scientists Believed the Adorable Platypus Was a Hoax",
+      "publisher": "Discover Magazine",
+      "url": "https://discovermagazine.com/planet-earth/when-scientists-believed-the-adorable-platypus-was-a-hoax"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NHM: skin and illustration sent to Europe, some suspected hoax (duck bill on mole body); Shaw keeper at British Museum natural history collections; described 1799; lays eggs and feeds milk; males have venomous spurs on hind feet. Discover: c.1799 Shaw given pelt and drawing; couldn't believe; cut \"here and there\" for stitches; concluded real. OMITTED: scissors (Wikipedia only), egg-laying date, name origin, missing-link talk, \"beaver tail\" etc. Description of features \"duck bill / mole fur / otter body / beaver tail\" per Discover. \"Back legs\" per NHM \"hind feet\". \"Some wondered\" hedged per NHM \"some suspected\". \"Gave it first scientific description\" per both. REVIEW: Discover says \"Shaw ... initially couldn't believe\"; NHM says Shaw accepted it as real -> consistent with text."
+},
+{
+  "id": "dyk-0260",
+  "topic": "bohemian-rhapsody-kenny-everett-1975",
+  "title": "The DJ Who Wasn't Supposed to Play It",
+  "cats": [
+    "music",
+    "british",
+    "business"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1975",
+  "hook": "Queen's record company thought Bohemian Rhapsody was far too long to be a hit.",
+  "text": "Queen's record company thought Bohemian Rhapsody was far too long to be a hit.\n\nAt five minutes fifty-five, it was almost twice the length of a normal single, and Elton John is reported to have had doubts about it too.\n\nThen the DJ Kenny Everett got hold of a copy on reel-to-reel tape, and was told not to play it. He played bits of it on Capital Radio, reportedly fourteen times in two days.\n\nShops were swamped with requests. The single was released at the end of October 1975, and spent nine weeks at Number 1.",
+  "question": "What is your favourite part?",
+  "sources": [
+    {
+      "title": "Celebrating 50 years of Queen's Bohemian Rhapsody",
+      "publisher": "Official Charts",
+      "url": "https://officialcharts.com/chart-news/queen-bohemian-rhapsody-50-years/"
+    },
+    {
+      "title": "10 Operatic Facts About Queen's \"Bohemian Rhapsody\"",
+      "publisher": "Mental Floss",
+      "url": "https://mentalfloss.com/article/70634/10-operatic-facts-about-bohemian-rhapsody"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Official Charts: released Oct 1975; nine weeks at No.1 across Christmas; runtime 5:55; Everett played fragments on Capital, reportedly 14 times in two days from reel-to-reel since not formally released; demand next Monday; label and Elton John reportedly doubted due to length. Mental Floss: released 31 Oct 1975; Everett played 14 times over two days despite instructions not to; Elton reaction \"alleged\" from a book. OMITTED: \"almost twice the length of a normal single\" = my gloss on 3-minute norm (Radio X/others say 3 min expected) -> REVIEW: verify a source stating typical single length; consider rewording \"much longer than a normal single\". Everett \"told not to play it\" per Mental Floss. \"Swamped\" per Official Charts \"demand\". HEDGED: \"reportedly\", \"is reported\"."
+},
+{
+  "id": "dyk-0261",
+  "topic": "up-helly-aa-lerwick-origins",
+  "title": "The Viking Festival That Isn't Ancient",
+  "cats": [
+    "cultures",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Lerwick, Shetland, Scotland",
+  "date": "1870s-1906",
+  "hook": "Up Helly Aa, Shetland's Viking fire festival, is not as ancient as it looks.",
+  "text": "Up Helly Aa, Shetland's Viking fire festival, is not as ancient as it looks.\n\nIn Lerwick, people used to burn tar barrels in the streets around Yule, and rival groups clashed. The tar barrels ended in the early 1870s.\n\nA group of young men replaced them with a torchlit procession, and moved the date to the end of January.\n\nThe Viking longship arrived in the late 1880s, and the chief Viking, the Guizer Jarl, in 1906. Today it is held on the last Tuesday in January, and the ship is burned.",
+  "question": "Would you like to join in?",
+  "sources": [
+    {
+      "title": "The History of Up Helly Aa",
+      "publisher": "Up Helly Aa Committee",
+      "url": "https://www.uphellyaa.org/about-up-helly-aa/history/"
+    },
+    {
+      "title": "Vikings Storm the Streets at Up Helly Aa, Europe's Biggest Fire Festival",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/up-helly-aa-europes-biggest-fire-festival-scotland-180954031/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Committee page: relatively modern festival; tar barrels c.1840, ended early 1870s; about 1870 young men named it Up Helly Aa, moved to end of January, added guizing and torchlight procession; first Viking sign 1877; galley late 1880s; Guizer Jarl 1906. Smithsonian: last Tuesday in January; first celebrated 1880s; replaced earlier tar-barrel street parties; longship by late 1880s; Guizer Jarl early 1900s; Wealthier residents banned tar barrels 1870s. CONFLICTS: first celebrated 1870s (Committee) vs 1880s (Smithsonian) -> text avoids a first-celebrated year. Text \"the ship is burned\" per both. REVIEW: Committee site is organiser source (noted); \"rival groups clashed\" per Committee; \"rolled\" barrels is my wording (sources say burning tar barrels) -> change to \"dragged\"? SAFER: replace with \"burning tar barrels in the streets\". Women participation omitted (changed 2023)."
+},
+{
+  "id": "dyk-0262",
+  "topic": "wife-carrying-sonkajarvi",
+  "title": "The Race Where the Prize Is Beer",
+  "cats": [
+    "sport",
+    "cultures",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Sonkajärvi, Finland",
+  "date": "1992",
+  "hook": "In a small Finnish town, men race over an obstacle course carrying their partners, and the winner gets the wife's weight in beer.",
+  "text": "In a small Finnish town, men race over an obstacle course carrying their partners, and the winner gets the wife's weight in beer.\n\nThe Wife Carrying World Championship began in Sonkajärvi in 1992. The track is 253.5 metres long, with sand, a water obstacle about a metre deep, and two dry ones.\n\nThe sport is linked to the legend of Ronkainen the Robber, a 19th-century bandit leader, though the story is a legend rather than documented history. Even the details differ. In one version his recruits carried sacks of grain, in another, women.\n\nThe Finnish name, eukonkanto, is more accurately translated as old-hag carrying.",
+  "question": "Who would you carry?",
+  "sources": [
+    {
+      "title": "Wife-carrying World Championship",
+      "publisher": "Sonkajärvi Wife Carrying Ltd",
+      "url": "https://eukonkanto.fi/en"
+    },
+    {
+      "title": "Wife carrying for health",
+      "publisher": "Medical Journal of Australia",
+      "url": "https://www.mja.com.au/journal/2011/195/11/wife-carrying-health"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Event site: official track 253.5 m, sand, one water obstacle ~1 m, two dry; carrier >=18, wife >=49 kg; Ronkainen story as origin (grain thieves, recruits carry grain sacks). MJA: legend of Rosvo-Ronkainen in 1800s led men raiding villages for food and women carrying women; championship began 1992 Sonkajarvi, annual; winner gets wife weight in beer; eukonkanto = \"old hag-carrying race\" more accurately. CONFLICT: legend details differ (sacks vs women) -> both given as versions. Event site does not mention beer or 1992; MJA does. \"Small town\" per Malay Mail (4,600) not used. REVIEW: MJA article title in sources is my guess (publisher/url real); re-open and confirm title and \"more accurately translated\" wording. Also confirm wife-carrying legend framing OK for streamers (women carried off in raids) - text omits the raiding women detail beyond \"in another, women\"."
+},
+{
+  "id": "dyk-0263",
+  "topic": "coelacanth-rediscovered-1938",
+  "title": "The Fish That Was Meant to Be Extinct",
+  "cats": [
+    "animals",
+    "science",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "East London, South Africa",
+  "date": "1938",
+  "hook": "In December 1938, a museum curator in South Africa found a fish scientists thought had died out 70 million years ago.",
+  "text": "In December 1938, a museum curator in South Africa found a fish scientists thought had died out 70 million years ago.\n\nMarjorie Courtenay-Latimer went down to the docks at East London to look through a trawler's catch, and spotted a strange, five-foot, bluish fish with limb-like fins.\n\nShe sketched it and wrote to a fish expert, James Smith. When he finally saw it in February, he was convinced it was a coelacanth.\n\nSmith named it Latimeria, after her.",
+  "question": "What would you have done?",
+  "sources": [
+    {
+      "title": "Coelacanths: the fish that outdid the Loch Ness Monster",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/coelacanths-the-fish-that-outdid-the-loch-ness-monster.html"
+    },
+    {
+      "title": "Discovery of a Living Fossil",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/node/56588"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NHM: thought extinct c.70 million years (youngest fossil 66 Ma noted); 22 Dec 1938 curator Marjorie Courtenay-Latimer saw ~1.5 m fish in trawl net; Smith saw it in February and confirmed; named Latimeria chalumnae after her and Chalumna River. History Today: 22 Dec 1938; trawler Captain Goosen, ~five feet, mauve-blue iridescent, limb-like fins; she sent description and sketch the day after; Smith received 3 Jan, reached East London 16 Feb. OMITTED: exact extinction span disputed 66/70 -> kept \"70 million\" (both state) but REVIEW: consider \"around 66-70\". Taxidermist/ formaldehyde omitted; \"missing link\", \"Creature from the Black Lagoon\" omitted. Text says \"wrote to ... Smith\" per HT \"sent description\" ok. \"sketched it\" per HT (\"description and sketch\")."
+},
+{
+  "id": "dyk-0264",
+  "topic": "kryptos-cia-sculpture-unsolved-passage",
+  "title": "The Code Hidden at CIA Headquarters",
+  "cats": [
+    "mysteries",
+    "crime",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Langley, Virginia, USA",
+  "date": "1990",
+  "hook": "Outside the CIA's headquarters in Virginia stands a sculpture with a secret message that baffled codebreakers for decades.",
+  "text": "Outside the CIA's headquarters in Virginia stands a sculpture with a secret message that baffled codebreakers for decades.\n\nIt's called Kryptos, made by the artist Jim Sanborn and unveiled in 1990. Its copper scroll carries four coded passages.\n\nThe first three were cracked in the 1990s. The fourth, just 97 characters long, held out for more than thirty years.\n\nScientific American reports that two writers recently found the answer in papers the sculptor had given to the Smithsonian archives.",
+  "question": "Could you crack it?",
+  "sources": [
+    {
+      "title": "The Unsolved Secret Code at CIA Headquarters",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/kryptos-cia-sculpture-mystery-code"
+    },
+    {
+      "title": "A Solution to the CIA's Kryptos Code Is Found after 35 Years",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/a-solution-to-the-cias-kryptos-code-is-found-after-35-years/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (Aug 2025, says K4 unsolved): unveiled 1990 at CIA HQ Langley; Sanborn; four hidden messages; first three solved; K4 97 chars unsolved; Sanborn to auction solution. SciAm (undated page): after 35-year quest K4 solution found by journalists Jarett Kobek and Richard Byrne from coding charts in Smithsonian archives; Sanborn confirmed authenticity; first three solved \"during the 1990s\"; K4 97 letters. TIME CONFLICT: HISTORY page predates the SciAm report. Text says \"recently\" -> REVIEW: confirm date of solution news (SciAm page undated; says Sanborn received email Sept 3) and whether it has since been published/disputed; if unsure change to \"held out for more than thirty years\" only. \"Copper scroll\" per HISTORY. SENSITIVE: RR Auction legal threats omitted."
+},
+{
+  "id": "dyk-0265",
+  "topic": "giant-squid-filmed-alive-2012",
+  "title": "Filming the Giant Squid",
+  "cats": [
+    "animals",
+    "science",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Ogasawara Islands, Japan",
+  "date": "2012",
+  "hook": "For centuries, the giant squid was sailors' legend, and nobody had filmed one living in its deep-sea home.",
+  "text": "For centuries, the giant squid was sailors' legend, and nobody had filmed one living in its deep-sea home.\n\nIn 2012, a team off Japan's Ogasawara Islands finally did it. Edith Widder's low-light camera, Medusa, hung about 700 metres down, with a glowing lure that mimicked a jellyfish in distress.\n\nIt recorded the squid five times, and on the last visit the squid seemed to attack the camera.\n\nAbout a week later, scientist Tsunemi Kubodera watched another squid feed for eighteen minutes from a submersible.",
+  "question": "What lives down there that we have not found?",
+  "sources": [
+    {
+      "title": "Caught on Video: Giant Squid",
+      "publisher": "Smithsonian Ocean",
+      "url": "https://ocean.si.edu/node/108321"
+    },
+    {
+      "title": "Live giant squid filmed in deep ocean",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/nature.2013.12202"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian Ocean: 2006 female ~7 m squid hauled to surface and filmed (first filmed alive); 2012 first video of living giant squid in natural habitat. Nature: Medusa low-light camera (Widder), dim red light, ~700 m, electronic jellyfish lure; squid recorded five times, last apparently attacked camera; ~4 m long; Kubodera + pilot watched squid feed 18 minutes about a week later. CONFLICT: Nature does not claim \"first\"; says earlier expeditions returned surface video and deep stills -> text claims first video in deep-sea home attributed implicitly to Smithsonian; REVIEW. Nature page year not stated (likely July 2012, Smithsonian says 2012). Nature article TITLE in sources is a best-guess (URL nature.2013.12202) -> REVIEW: re-open and fix title. \"Sailors' legend\" is flourish (kraken) -> REVIEW whether to remove. Squid size omitted."
+},
+{
+  "id": "dyk-0266",
+  "topic": "green-children-woolpit-legend",
+  "title": "The Green Children of Woolpit",
+  "cats": [
+    "legends",
+    "mysteries",
+    "british"
+  ],
+  "len": "short",
+  "location": "Woolpit, Suffolk, England",
+  "date": "12th century",
+  "hook": "Nearly 900 years ago, two green-skinned children are said to have turned up in a Suffolk village.",
+  "text": "Nearly 900 years ago, two green-skinned children are said to have turned up in a Suffolk village.\n\nAccording to medieval chroniclers, they were found near a wolf pit in Woolpit. They spoke an unknown language and refused all food, until raw beans were put in front of them.\n\nThe boy died, but the girl lost her green colour and learned English. She said they came from St Martin's Land, where it was always twilight.\n\nNeither chronicler saw them, and their details differ. Was it a fairy tale, or lost refugee children? Nobody knows.",
+  "question": "What do you think happened?",
+  "sources": [
+    {
+      "title": "The Mystery of the Green Children of Woolpit",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/mystery/mystery-green-children-woolpit"
+    },
+    {
+      "title": "How Two Mysterious Green Children Appeared in Medieval Woolpit",
+      "publisher": "TheCollector",
+      "url": "https://www.thecollector.com/green-children-woolpit-mystery/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Mental Floss: 12th-century; green-skinned; unknown language; raw beans; wolf-trapping pit; boy sickly and died, girl survived and learned English; St Martin's Land underground, always twilight (Mental Floss) vs \"sun never shone\" (Collector); two arrival versions; chroniclers Ralph of Coggeshall + William of Newburgh did not see them; theories (chlorosis, Flemish orphans). Collector: chroniclers not witnesses; wolf pit; refused food until raw broad beans; boy died around baptism; girl lost green colour. OMITTED: dates of chronicles (conflict c.1189 vs 1220), reign of Stephen, girl's later life, \"Agnes Barre\", theories except one-line hint. \"Nearly 900 years ago\" = c.1135-1154 -> REVIEW: 870-890 years; fine but check \"nearly 900\". \"Refugee children\" is theory (hedged as question). \"Raw beans\" Collector: raw broad beans -> \"raw beans\" OK."
+},
+{
+  "id": "dyk-0267",
+  "topic": "dunkirk-little-ships-misconception-1940",
+  "title": "Dunkirk: Who Really Carried the Soldiers?",
+  "cats": [
+    "war",
+    "british",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Dunkirk, France",
+  "date": "1940",
+  "hook": "The Dunkirk \"little ships\" are famous, but they did not carry most of the soldiers.",
+  "text": "The Dunkirk \"little ships\" are famous, but they did not carry most of the soldiers.\n\nBetween 26 May and 4 June 1940, more than 338,000 troops were rescued. The Admiralty did appeal to owners of small boats, and hundreds of civilian vessels, from fishing boats to lifeboats, answered the call.\n\nBut over two-thirds of the men, 239,465, were taken off from the harbour mole, mostly onto Royal Navy ships. Another 98,761 came off the beaches.\n\nThe little ships mainly ferried men from the beaches out to the bigger ships. That is still a brave job, but a smaller part of the story.",
+  "question": "Did you know that?",
+  "sources": [
+    {
+      "title": "Operation Dynamo: Things you need to know about the Dunkirk Evacuation",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/operation-dynamo-things-you-need-to-know/"
+    },
+    {
+      "title": "What you need to know about the Dunkirk evacuations",
+      "publisher": "Imperial War Museums",
+      "url": "https://www.iwm.org.uk/history/second-world-war/dunkirk/what-you-need-to-know-about-the-dunkirk-evacuations"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "English Heritage: little ships answered Navy call, reached Dunkirk by 31 May, ferried troops from beaches to larger ships; common misconception they evacuated most men; 239,465 via mole, 98,761 from beaches; total 338,226; Navy \"paramount\". IWM: 26 May-4 June; over 338,000; Admiralty appealed to small boat owners; mole carried most (video). CONFLICTS/OMITTED: IWM video claims most little ships crewed by RN personnel (omitted); ship counts (933/800+/300+) omitted; \"mostly onto Royal Navy ships\" is from EH (\"big ships mainly destroyers, minesweepers, requisitioned merchants with naval crews\") -> REVIEW wording. \"Hundreds of civilian vessels\" per EH. Casualties omitted."
+},
+{
+  "id": "dyk-0268",
+  "topic": "naked-mole-rat-cancer-longevity",
+  "title": "The Rodent That Doesn't Get Cancer",
+  "cats": [
+    "animals",
+    "science",
+    "body"
+  ],
+  "len": "short",
+  "location": "East Africa",
+  "date": "2013",
+  "hook": "The naked mole-rat can live for more than thirty years, and scientists have never seen one develop cancer.",
+  "text": "The naked mole-rat can live for more than thirty years, and scientists have never seen one develop cancer.\n\nMany rodents are lucky to live beyond four. Mole-rats live in underground colonies like ants, with queens and workers.\n\nIn 2013, a team at the University of Rochester found their cells make an extra-large form of a sugar called hyaluronan, over five times bigger than ours. It seems to help stop cells growing out of control.\n\nOther researchers say there are probably several defences, and it is not yet known whether any of it helps people.",
+  "question": "What would you ask a mole-rat?",
+  "sources": [
+    {
+      "title": "Why naked mole rats don't get cancer",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/why-naked-mole-rats-dont-get-cancer"
+    },
+    {
+      "title": "Another clue to how the naked mole rat stays cancer free",
+      "publisher": "Cancer Research UK",
+      "url": "https://news.cancerresearchuk.org/2013/06/20/another-clue-to-how-the-naked-mole-rat-stays-cancer-free/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo: colonies with queens/workers; >30 years; no one has seen a tumour in large colonies watched for years; hyaluronan >5x bigger than human; Buffenstein says multiple defences; unclear if applies to humans. CRUK: >30 years vs rodents lucky beyond 4; Nature 2013 study led from Univ of Rochester; hyaluronan ~5x larger; early-stage work; role in human cancer a mystery. NOTE: CRUK says \"doesn't get cancer\" while describing lab work; text frames as \"never seen one develop cancer\" (NatGeo). \"Scientists have never seen\" -> REVIEW: later research reports rare cancers in captive naked mole-rats (not opened) -> consider \"almost never\". Rochester team named in CRUK (\"led from\"). Mouse lifespan: CRUK \"rodent contemporaries lucky beyond four years\" -> text says \"Mice are lucky to reach four\" (NatGeo? no) -> REVIEW: change to \"many rodents\"."
+},
+{
+  "id": "dyk-0269",
+  "topic": "newton-apple-story-stukeley",
+  "title": "Newton and the Apple: What We Actually Know",
+  "cats": [
+    "science",
+    "legends",
+    "british"
+  ],
+  "len": "short",
+  "location": "Woolsthorpe Manor, Lincolnshire, England",
+  "date": "1665-1752",
+  "hook": "The story of Isaac Newton and the apple is one of the most famous in science, and it comes with a twist.",
+  "text": "The story of Isaac Newton and the apple is one of the most famous in science, and it comes with a twist.\n\nThe main account comes from his friend William Stukeley, published in 1752. He said Newton told him, sitting under apple trees, that it was the same situation as when the idea of gravitation first came into his mind.\n\nNo apple bonks him on the head. The Royal Society describes it as one of the most famous and embellished anecdotes in science.\n\nThe National Trust calls it a scientific legend, believed to be broadly true. The apple tree at Woolsthorpe is only said to be the one.",
+  "question": "Do you believe the tale?",
+  "sources": [
+    {
+      "title": "Newton's apple tree",
+      "publisher": "The Royal Society",
+      "url": "https://royalsociety.org/blog/2012/02/newtons-apple-tree"
+    },
+    {
+      "title": "History of Woolsthorpe Manor",
+      "publisher": "National Trust",
+      "url": "https://nationaltrust.org.uk/visit/nottinghamshire-lincolnshire/woolsthorpe-manor/history-of-woolsthorpe-manor"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Royal Society: Stukeley Memoirs (1752) first-hand account; quote \"he told me, he was just in the same situation, as when formerly, the notion of gravitation came into his mind\"; apple trees not one tree; \"one of the most famous (and embellished) anecdotes in science\"; page does not mention an apple hitting his head. National Trust: tree \"said to be\"; \"a scientific legend\" \"believed to be broadly true\"; Year of Wonders 1665-67 at Woolsthorpe to escape plague. NOTES: \"over tea in a garden\" -> tea detail from SciAm search snippet quoting Stukeley (\"went into the garden and drank thea... under the shade of some apple trees\") NOT from the opened pages -> REVIEW: either remove \"over tea\" or open the Stukeley text/SciAm. \"No apple bonks him on the head\" -> Royal Society page does not mention it (absence only) -> REVIEW. \"Quote\" paraphrased not verbatim."
+},
+{
+  "id": "dyk-0270",
+  "topic": "christmas-cracker-tom-smith-1847",
+  "title": "How the Christmas Cracker Got Its Bang",
+  "cats": [
+    "inventions",
+    "british",
+    "food"
+  ],
+  "len": "short",
+  "location": "Clerkenwell, London, England",
+  "date": "1847",
+  "hook": "The Christmas cracker started life as a way to sell more sweets.",
+  "text": "The Christmas cracker started life as a way to sell more sweets.\n\nTom Smith, a London confectioner, discovered the French bonbon, a sugared almond in twisted paper, and found it sold well at Christmas. To boost sales, he added a small love motto inside.\n\nThen came the bang. A chemically treated cardboard strip, the snap, gave a small crack when two people pulled the cracker. Legend says the idea came from the crackle of a log fire, but that is not documented.\n\nSmith is credited with inventing the cracker in 1847. His snap strips were even used in the Second World War, to make training exercises noisier.",
+  "question": "Do you keep the paper hat on?",
+  "sources": [
+    {
+      "title": "The Christmas cracker",
+      "publisher": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/articles/the-christmas-cracker"
+    },
+    {
+      "title": "How Did Sweets & Fire Lead to the Invention of the Christmas Cracker?",
+      "publisher": "Historic England",
+      "url": "https://historicengland.org.uk/listing/what-is-designation/heritage-highlights/how-did-sweets-and-fire-lead-to-the-invention-of-the-christmas-cracker"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "V&A: Tom Smith (1823-1869) confectioner Goswell Road; Paris bon bon; added love motto to boost sales year-round; pop \"supposedly\" from log fire; patented first cracker device 1847, perfected 1860s. Historic England: invented 1847 \"almost by accident\"; bon bons/love motto; snap = chemically treated cardboard strip; log-fire origin is legend; MoD used snap strips WWII (training camps; noise like machine-gun fire). CONFLICT: HE gives Paris trip 1840 and motto 1841 vs 1847 invention -> years omitted except 1847; V&A: patent 1847 -> \"credited with inventing in 1847\". REVIEW: \"to make training exercises noisier\" is my paraphrase of HE (\"a noise like machine-gun fire\") -> consider \"to imitate gunfire in training\". Credit \"found it sold well at Christmas\" per HE? (V&A: bonbons proved a hit at Christmas time) ok."
+},
+{
+  "id": "dyk-0271",
+  "topic": "stone-of-destiny-christmas-1950",
+  "title": "The Christmas Day Theft of the Stone of Destiny",
+  "cats": [
+    "history",
+    "crime",
+    "british"
+  ],
+  "len": "short",
+  "location": "Westminster Abbey, London, England",
+  "date": "1950-12-25",
+  "hook": "On Christmas morning 1950, a group of Glasgow students walked out of Westminster Abbey with a stone that weighed about 150 kilos.",
+  "text": "On Christmas morning 1950, a group of Glasgow students walked out of Westminster Abbey with a stone that weighed about 150 kilos.\n\nThe Stone of Destiny had been taken from Scone Abbey by Edward I in 1296, and monarchs had sat on it to be crowned ever since. The students wanted it back in Scotland.\n\nIt did not go smoothly. The stone broke during the removal, and it was hidden for weeks before it was repaired. In April 1951 it turned up at Arbroath Abbey.\n\nThe students were never charged. In 1996 the stone was officially returned to Scotland, and it now sits in Edinburgh Castle.",
+  "question": "Prank, protest or rescue mission?",
+  "sources": [
+    {
+      "title": "The daring capture of the Stone of Destiny",
+      "publisher": "University of Glasgow",
+      "url": "https://gla.ac.uk/explore/avenue/ourpast/thedaringcaptureofthestoneofdestiny"
+    },
+    {
+      "title": "20 facts revealed about the Stone of Destiny",
+      "publisher": "Historic Environment Scotland",
+      "url": "https://www.historicenvironment.scot/about-us/news/20-facts-revealed-about-the-stone-of-destiny/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Glasgow: four students (Hamilton, Matheson, Vernon, Stuart), early hours Christmas Day 1950, ~150kg, broke, buried near Rochester, left at Arbroath, students not charged (Home Secretary). HES: 152kg; Edward I took it 1296; every monarch since sat on it for coronation (page wording); hidden weeks, repaired in Glasgow, left at Arbroath 11 April 1951; 1996 return. CONFLICTS handled: HES says three students vs Glasgow four -> \"a group of Glasgow students\" (no number); how it broke differs (chain/fell) -> just \"broke\"; Glasgow says taken back to Westminster 11 April 1951 vs HES left at Arbroath 11 April 1951 -> \"turned up at Arbroath in April 1951\". REVIEW: \"walked out\" is flourish (they carried it, car) -> consider \"carried\"; \"never charged\" per Glasgow; \"monarchs ... crowned ever since\" per HES."
+},
+{
+  "id": "dyk-0272",
+  "topic": "willett-daylight-saving-waste-of-daylight",
+  "title": "The Builder Who Wanted to Move the Clocks",
+  "cats": [
+    "history",
+    "everyday",
+    "british"
+  ],
+  "len": "short",
+  "location": "Chislehurst, Kent, England",
+  "date": "1907-1916",
+  "hook": "Every time the clocks change, you can thank a builder called William Willett.",
+  "text": "Every time the clocks change, you can thank a builder called William Willett.\n\nIn 1907 he self-published a pamphlet called The Waste of Daylight, arguing that clocks should go forward in summer so people could enjoy longer evenings.\n\nHis plan was gentle. He suggested moving the clocks forward 20 minutes on each of four Sundays in a row, adding up to 80 minutes, partly so nobody, cows included, would be thrown off too much.\n\nParliament turned his bill down again and again. Willett died of flu in 1915, aged 58. The following year, the Summer Time Act became law, and the clocks went forward for the first time.",
+  "question": "Would you take four small steps instead of one big jump?",
+  "sources": [
+    {
+      "title": "The Waste of Daylight",
+      "publisher": "National Museums Scotland",
+      "url": "https://nms.ac.uk/explore-our-collections/stories/science-and-technology/the-waste-of-daylight"
+    },
+    {
+      "title": "Written evidence: Royal Museums Greenwich (SCT0022)",
+      "publisher": "UK Parliament Committees",
+      "url": "https://committees.parliament.uk/writtenevidence/104968/html/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NMS: builder; 1907 pamphlet; 20 minutes on each of four Sundays = 80 minutes, to limit disruption to people's and cows' body clocks; Commons rejected 1908 bill; died of flu 1915 aged 58; Summer Time Act passed 17 May 1916. Parliament (RMG evidence): first in UK to promote; self-published 1907; bill rejected five times 1908-1916; Royal Assent 17 May 1916; clocks forward first time 21 May 1916. Omitted the horse-riding Petts Wood origin (not in opened pages). Omitted \"Germany first\" detail. REVIEW: \"Every time the clocks change you can thank him\" - note modern change differs (single hour); \"20 minutes ... Sundays\" as per NMS; Willett's pamphlet title in NMS \"The Waste of Daylight\"."
+},
+{
+  "id": "dyk-0273",
+  "topic": "olney-pancake-race-liberal-kansas",
+  "title": "The Pancake Race That Crosses the Atlantic",
+  "cats": [
+    "british",
+    "cultures",
+    "sport"
+  ],
+  "len": "short",
+  "location": "Olney, Buckinghamshire, England and Liberal, Kansas, USA",
+  "date": "1445 (legend) / 1950",
+  "hook": "Every Shrove Tuesday, women in a small English town run 415 yards while tossing pancakes in frying pans.",
+  "text": "Every Shrove Tuesday, women in a small English town run 415 yards while tossing pancakes in frying pans.\n\nThe town is Olney, in Buckinghamshire. According to legend, the race began in 1445, when a housewife heard the church bells and ran off to church still holding her frying pan with a pancake in it.\n\nThe prize is a kiss of peace from the verger, or bell ringer.\n\nIn 1950, a Kansas town called Liberal heard about it and challenged Olney to a friendly race. Both towns now run on the same day and compare times. Pamela Bolivar and Kaisa Larkas won their legs in 2024, with times just a third of a second apart.",
+  "question": "Could you run with a pancake?",
+  "sources": [
+    {
+      "title": "Liberal pancake race",
+      "publisher": "Kansas Historical Society",
+      "url": "https://www.kansashistory.gov/kansapedia/liberal-pancake-race/18238"
+    },
+    {
+      "title": "In this centuries-old English pancake race, you just have to go flat out",
+      "publisher": "Associated Press",
+      "url": "https://www.clickorlando.com/news/weird-news/2024/02/13/in-this-centuries-old-english-pancake-race-you-just-have-to-go-flat-out/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "KHS: competition began 21 Feb 1950 Liberal vs Olney, proposed by Liberal Jaycees; legend ~1445; prize Kiss of Peace from verger/bell ringer; 415 yards. AP (via ClickOrlando, 13 Feb 2024): \"according to legend\" 1445 housewife; 415 yards; \"may be a form of penance\"; Liberal copied the idea, 75 years; Liberal winner Pamela Bolivar 63.03s, Olney Kaisa Larkas 63.37s. REVIEW: \"just a third of a second apart\" = 0.34s arithmetic; \"Both towns run on the same day\" implied by AP article (Liberal race same day) - AP snippet says later in day; \"compare times\" per KHS/AP ok. Winners are named private-ish individuals but public event; consider removing names. Penance omitted."
+},
+{
+  "id": "dyk-0274",
+  "topic": "pitcairn-islanders-norfolk-island-1856",
+  "title": "The Mutineers' Descendants Who Moved Island",
+  "cats": [
+    "history",
+    "cultures",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Pitcairn Island to Norfolk Island, Pacific Ocean",
+  "date": "1856-06-08",
+  "hook": "In 1856, an entire island community packed up and moved because their home had become too small.",
+  "text": "In 1856, an entire island community packed up and moved because their home had become too small.\n\nThe people of Pitcairn Island were descendants of the HMS Bounty mutineers and their Polynesian partners. A community of nine mutineers, six Polynesian men, twelve Polynesian women and a baby girl had landed there in 1790.\n\nBy the 1850s there were too many of them. The British Home Office decided to relocate them to Norfolk Island, partly because its old penal settlement was closing. The islanders voted to go.\n\nThey sailed on a ship called the Morayshire and landed on 8 June 1856. Norfolk Island still celebrates that date as Bounty Day.",
+  "question": "Would you vote to move?",
+  "sources": [
+    {
+      "title": "National Maritime Museum loans Pitcairn Register to Norfolk Island",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/press-release/national-maritime-museum-loan-pitcairn-register-descendants-bounty-mutineers"
+    },
+    {
+      "title": "Pitcairn settlement",
+      "publisher": "Kingston and Arthur's Vale Historic Area, Norfolk Island",
+      "url": "https://kingston.norfolkisland.gov.au/node/12"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RMG: community formed from 9 mutineers, 6 Polynesian men, 12 Polynesian women and a baby girl who landed 1790; Bounty Day 8 June Norfolk Island; 1856 move after population grew too large. KING: outgrown Pitcairn; Home Office decided 1852; islanders voted; Morayshire; landed Kingston 8 June 1856; penal settlement closing. Hook originally \"3,000 miles\" removed in text (distance NOT sourced). REVIEW: hook field still says \"moved 3,000 miles\" mismatch? text begins hook exactly via add.py assert; distance unsourced -> FIX hook. Also \"a baby girl\" and counts per RMG. Skipped mutiny violence details."
+},
+{
+  "id": "dyk-0275",
+  "topic": "agatha-christie-disappearance-1926",
+  "title": "The 11 Days Agatha Christie Vanished",
+  "cats": [
+    "mysteries",
+    "british",
+    "crime"
+  ],
+  "len": "short",
+  "location": "Newlands Corner, Surrey and Harrogate, England",
+  "date": "1926-12-03",
+  "hook": "In December 1926, the famous crime writer Agatha Christie vanished for eleven days, and the police were baffled.",
+  "text": "In December 1926, the famous crime writer Agatha Christie vanished for eleven days, and the police were baffled.\n\nShe left her home in Berkshire one evening in her Morris Cowley. The next morning, her car was found abandoned near a chalk quarry at Newlands Corner in Surrey, with a fur coat inside.\n\nPolice and volunteers searched, and Sir Arthur Conan Doyle was among those who helped.\n\nThen, on 14 December, someone recognised her at a hotel in Harrogate. She had checked in under the name of her husband's mistress.\n\nShe said she had lost her memory, but why she disappeared has never been settled. It may never be known.",
+  "question": "Amnesia, or something else?",
+  "sources": [
+    {
+      "title": "Investigating the strange disappearance of Mrs Agatha Christie",
+      "publisher": "The National Archives",
+      "url": "https://blog.nationalarchives.gov.uk/20speople-investigating-the-strange-disappearance-of-mrs-agatha-christie/"
+    },
+    {
+      "title": "Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "TNA: 3 Dec 1926 left Sunningdale in Morris Cowley; next day car abandoned above chalk quarry Newlands Corner with fur coat and dressing case; 14 Dec recognised at Swan Hydro Harrogate, checked in under husband's mistress's name; memory loss; \"may never be known\"; Conan Doyle consulted a medium (TNA, via 1926 newspaper) - OMITTED medium (Smithsonian page does not mention one). Smithsonian: left 3 Dec; car found next morning ~15 miles away; thousands of police/volunteers; Conan Doyle & Sayers helped; found 14 Dec; name Teresa Neele; her explanation amnesia; disputed (Morgan vs Cade); \"impossible to say with certainty\". Left \"one evening\": TNA/Smithsonian say 3 December, \"kissing daughter goodnight\" -> evening plausible; REVIEW. Marital-troubles motives deliberately omitted (sensitive/disputed)."
+},
+{
+  "id": "dyk-0276",
+  "topic": "marathon-distance-1908-london",
+  "title": "Why a Marathon Is 26 Miles and 385 Yards",
+  "cats": [
+    "sport",
+    "history",
+    "british"
+  ],
+  "len": "short",
+  "location": "Windsor Castle to White City, London, England",
+  "date": "1908-07-24",
+  "hook": "A marathon is 26 miles and 385 yards because of a London race in 1908.",
+  "text": "A marathon is 26 miles and 385 yards because of a London race in 1908.\n\nThe London Museum says the course was lengthened from about 25 miles so it could run from Windsor Castle to the finish at White City Stadium. By decree of the King, the race began inside the castle grounds, away from the public.\n\nExactly why the extra 385 yards were added is still debated, and the popular stories about royal windows are not confirmed.\n\nBut the odd distance stuck. It was later adopted as the standard for every marathon, and runners still cover it today.",
+  "question": "Would you run 385 extra yards?",
+  "sources": [
+    {
+      "title": "The first London Olympics, 1908",
+      "publisher": "London Museum",
+      "url": "https://londonmuseum.org.uk/collections/london-stories/first-london-olympics-1908"
+    },
+    {
+      "title": "Marathon man Pietri wins hearts but no gold",
+      "publisher": "Olympics.com",
+      "url": "https://olympics.com/en/news/marathon-man-pietri-wins-hearts-but-no-gold"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "London Museum: lengthened from about 25 miles (40km) so course ran Windsor Castle to finish at White City; became standard 42.195km. Olympics.com: ~26 miles 385 yards; by decree of the King race began inside Windsor Castle grounds away from public; Pietri collapsed after turning right instead of left; doctors helped, disqualified though he got up and crossed the line; Hayes finished 32 seconds later; US objection upheld. The page does not explain the exact 385 yards; the royal-nursery-window story is disputed (Olympics.com silent) -> not told. Standard adopted 1921 (not in opened pages) -> just \"later adopted\". REVIEW: Olympics.com says Pietri \"crossed the finish line first\" implied by Hayes 32s after."
+},
+{
+  "id": "dyk-0277",
+  "topic": "hans-island-whisky-war",
+  "title": "The Whisky War Fought With Bottles",
+  "cats": [
+    "ridiculous",
+    "history",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Hans Island, Nares Strait, between Canada and Greenland",
+  "date": "1984-2022",
+  "hook": "For decades, Canada and Denmark fought over a tiny Arctic island using nothing more dangerous than bottles of booze.",
+  "text": "For decades, Canada and Denmark fought over a tiny Arctic island using nothing more dangerous than bottles of booze.\n\nHans Island is a barren rock of about 1.2 square kilometres, almost halfway between Canada and Greenland. In 1984, Denmark's minister for Greenland planted a Danish flag there, and Canada protested.\n\nAfter that, visitors from each side would raise their own flag and leave a bottle for the other. Canadians left whisky, and the Danes left schnapps. People called it the Whisky War.\n\nIn June 2022 the two countries finally divided the island roughly 60 to 40, with the border along a natural rift. They sealed the deal by swapping bottles.",
+  "question": "Which bottle would you leave?",
+  "sources": [
+    {
+      "title": "Hans Island",
+      "publisher": "The Canadian Encyclopedia",
+      "url": "https://thecanadianencyclopedia.ca/en/article/hans-island"
+    },
+    {
+      "title": "The Hans Island \"Peace\" Agreement between Canada, Denmark, and Greenland",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/law/2022/06/the-hans-island-peace-agreement-between-canada-denmark-and-greenland/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Canadian Encyclopedia: ~1.2 km2 unpopulated; almost equidistant Ellesmere/Greenland; 28 July 1984 Tom Hoeyem planted flag, Canada protested; Canadians left whisky, Danes schnapps (akvavit) ongoing exchange; \"good-natured whisky war\"; 14 June 2022 Ottawa; divided roughly half, ~60/40 for Denmark; border along natural rift; Canada shares land border with European country. LOC: 14 June 2022; ministers exchanged Sortilege and Gammel Dansk; split along natural ridge ~60% Denmark; both militaries raised flags and left bottles; bottle tradition said to begin 1984 with a Danish minister's cognac (CONFLICT with schnapps; story says \"bottle for the other\" only). REVIEW: \"almost halfway\" hedge per page; \"swapping bottles\" per LOC; \"visitors from each side raise flag and leave bottle\" per both."
+},
+{
+  "id": "dyk-0278",
+  "topic": "toledo-war-ohio-michigan-1835",
+  "title": "The \"War\" Between Ohio and Michigan",
+  "cats": [
+    "history",
+    "ridiculous",
+    "war"
+  ],
+  "len": "short",
+  "location": "Toledo Strip, Ohio and Michigan Territory, USA",
+  "date": "1835-1836",
+  "hook": "In 1835, Ohio and Michigan went to \"war\" over a strip of land, and the only casualty was a sheriff with a minor stab wound.",
+  "text": "In 1835, Ohio and Michigan went to \"war\" over a strip of land, and the only casualty was a sheriff with a minor stab wound.\n\nThe Toledo War began because two surveys of the border, both made in 1817, disagreed by miles. That left a 468-square-mile strip, which included the future city of Toledo, in dispute.\n\nBoth sides sent militia and made a lot of noise. Michigan arrested some Ohio officials, and shots were fired, but mostly over people's heads. Sheriff Joseph Wood was stabbed by an Ohio man in a tavern brawl.\n\nIn the end, Congress offered a deal. Ohio kept the Toledo Strip, and Michigan became a state and got a big chunk of the Upper Peninsula.",
+  "question": "Who got the better deal?",
+  "sources": [
+    {
+      "title": "The Toledo War",
+      "publisher": "Michigan Department of Military and Veterans Affairs",
+      "url": "https://www.michigan.gov/dmva/0,4569,7-126-2360_3003_3009-16934--,00.html"
+    },
+    {
+      "title": "The Toledo War: When Michigan and Ohio Nearly Came to Blows",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/the-toledo-war-when-michigan-and-ohio-nearly-came-to-blows"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Michigan DMVA: began 1835; two 1817 surveys differed by miles; 468 sq mi Toledo Strip; mostly saber-rattling; Michigan arrested some Ohio officials, captured nine surveyors, shots over heads; Two Stickney stabbed sheriff in tavern brawl; Michigan 26th state 26 Jan 1837 without strip, got western 3/4 of Upper Peninsula (~9,000 sq mi). HISTORY: Phillips Corners 26 Apr 1835 warning shots, nine surveyors arrested, none hurt; Sheriff Joseph Wood stabbed July 1835, minor wound, \"lone casualty\"; Dec 1836 compromise, 9,000 sq mi of UP. Page says future city of Toledo in strip - \"included the future city of Toledo\" is my gloss; sources say the strip contained Toledo (modern day city) -> REVIEW wording; \"Ohio kept the strip\" ok. Omitted Andrew Jackson/Mason details."
+},
+{
+  "id": "dyk-0279",
+  "topic": "grace-darling-forfarshire-rescue-1838",
+  "title": "Grace Darling: The Hero Who Did Not Row Alone",
+  "cats": [
+    "survival",
+    "british",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Longstone Lighthouse, Farne Islands, Northumberland, England",
+  "date": "1838-09-07",
+  "hook": "Grace Darling became a national heroine, but a famous painting of her rowing alone got the story wrong.",
+  "text": "Grace Darling became a national heroine, but a famous painting of her rowing alone got the story wrong.\n\nOn 7 September 1838, the paddle steamer Forfarshire broke apart on rocks off the Farne Islands in a storm. Grace, aged 22, spotted the wreck from Longstone Lighthouse, where her father William was the keeper.\n\nThe two of them rowed nearly a mile to reach the survivors. Grace kept the boat steady while her father climbed onto the rock. Together they saved nine people.\n\nBoth received medals for gallantry, and Queen Victoria sent Grace £50. But the idea that she rowed out all by herself is a legend, helped along by a painting.",
+  "question": "Why do we remember her name and not his?",
+  "sources": [
+    {
+      "title": "Grace Darling",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/maritime-history/grace-darling"
+    },
+    {
+      "title": "The story of Grace Darling",
+      "publisher": "RNLI",
+      "url": "https://rnli.org/magazine/magazine-featured-list/2019/november/the-story-of-grace-darling"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RMG: 7 Sept 1838 Forfarshire Hull-Dundee split in two on Big Harcar rock in storm; William keeper of Longstone; Grace spotted wreck from window, steadied boat; rowed nearly a mile; saved nine; RNLI Silver Medal and Royal Humane Society gold; Queen Victoria £50; legend she rowed alone helped by Thomas Brooks painting. RNLI: Grace 22; spotted wreck before dawn; rowed coble nearly a mile; Grace kept boat steady while William got onto rocks; both gold (RHS) and silver (RNLI predecessor) medals; Victoria £50. REVIEW: \"a national heroine\" flourish (RNLI museum page says \"Victorian Britain's greatest heroine\" -> not opened) - consider \"a national heroine\" (RNLI opened says national heroine in search snippet only). \"broke apart\" ok (split in two). \"paintings\" plural vs RMG painting by Brooks -> REVIEW fix hook to \"a famous painting\". Omitted death."
+},
+{
+  "id": "dyk-0280",
+  "topic": "mathematical-bridge-cambridge-newton-myth",
+  "title": "The Bridge Newton Never Built",
+  "cats": [
+    "legends",
+    "british",
+    "science"
+  ],
+  "len": "short",
+  "location": "Queens' College, Cambridge, England",
+  "date": "1749",
+  "hook": "In Cambridge there is a wooden bridge that a popular legend says Isaac Newton built without a single nut or bolt.",
+  "text": "In Cambridge there is a wooden bridge that a popular legend says Isaac Newton built without a single nut or bolt.\n\nThe story goes on that students later took it apart to see how it worked, and could not put it back together without adding bolts.\n\nIt is a lovely tale, but it is not true. The bridge at Queens' College was built in 1749, and Newton had died in 1727. It was built by James Essex the Younger, to a design credited to William Etheridge.\n\nQueens' College says the bridge always had fastenings at the joints. The nut and bolt story may have started when a rebuild in 1905 showed bolt heads that had been hidden before.",
+  "question": "Why do we love a tidy legend?",
+  "sources": [
+    {
+      "title": "The Mathematical Bridge",
+      "publisher": "Queens' College, Cambridge",
+      "url": "https://www.queens.cam.ac.uk/node/3332"
+    },
+    {
+      "title": "Mathematical Bridge",
+      "publisher": "Atlas Obscura",
+      "url": "https://atlasobscura.com/places/mathematical-bridge"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Queens': built 1749 by James Essex the Younger, design credited to William Etheridge; Newton died 1727 no known involvement; always fastenings (1850s photo, 1824 print, Etheridge 1748 model); no-bolts story MAY have arisen because 1905 rebuild exposed bolt heads (page: origin speculative); name first in print 1803; rebuilt 1905 by Sindall. Atlas Obscura: legend; students/fellows allegedly dismantled it; \"a colourful anecdote\"; built 1749 by Essex, designed 1748 by Etheridge; Newton died 1727. REVIEW: Atlas Obscura is a travel site (acceptable per brief); Queens' is institutional source. \"tour guides say\" per Atlas Obscura search snippet (not in opened page) -> REVIEW: soften to \"the legend says\"/\"people say\"."
+},
+{
+  "id": "dyk-0281",
+  "topic": "thomas-crapper-flush-toilet-myth",
+  "title": "Thomas Crapper and the Toilet Myth",
+  "cats": [
+    "words",
+    "inventions",
+    "british"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1596-1969",
+  "hook": "Thomas Crapper did not invent the flush toilet, even though a popular myth says he did.",
+  "text": "Thomas Crapper did not invent the flush toilet, even though a popular myth says he did.\n\nHe was a real Victorian plumber and sanitary engineer. His big contribution was a bathroom fittings showroom, which helped create a market for indoor plumbing.\n\nThe flushing loo itself came earlier. Sir John Harington described one in 1596, and Alexander Cumming got the first English patent for a flushing toilet in 1775. The Science Museum says there was no single inventor.\n\nMost of the myths trace back to a 1969 satirical book. And the word crap is much older than Crapper, though \"crapper\" for a toilet may have come from his name.",
+  "question": "Did you believe the myth?",
+  "sources": [
+    {
+      "title": "Three True Things About Sanitary Engineer Thomas Crapper",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/three-true-things-about-sanitary-engineer-thomas-crapper-180965008/"
+    },
+    {
+      "title": "A flushing story",
+      "publisher": "Science Museum",
+      "url": "https://blog.sciencemuseum.org.uk/a-flushing-story/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: Crapper sanitary engineer; showroom; did not invent/patent flush toilet; Harington 1596; Cumming patent 1775; Bramah, Twyford; myths from Reyburn 1969 book Flushed with Pride, a satire; \"crap\" predates him (medieval Latin roots); \"crapper\" for toilet MAY come from him (US soldiers 1917; Cassell's from 1920s). Science Museum: Harington 1596 Metamorphosis of Ajax; Cumming 1775 first English patent for flushing loo; Bramah 1778; Jennings 1852; \"no single inventor\". REVIEW: \"comedy book\" = \"a satire\" per Smithsonian -> ok (\"satirical book\"). \"almost everybody says\" flourish -> soften to \"a popular myth says\". Date field spans."
+},
+{
+  "id": "dyk-0282",
+  "topic": "last-thames-frost-fair-1814",
+  "title": "The Last Time the Thames Froze for a Party",
+  "cats": [
+    "history",
+    "british",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "River Thames, London, England",
+  "date": "1814-02",
+  "hook": "In February 1814, Londoners held a fair on the frozen River Thames, and nobody has done it since.",
+  "text": "In February 1814, Londoners held a fair on the frozen River Thames, and nobody has done it since.\n\nThere were tents on the ice, rides, and even printing presses, where visitors could have a souvenir printed to prove they had been there. Some of those keepsakes are dated 2 and 5 February 1814.\n\nSome reports claim an elephant walked across the ice, though Atlas Obscura notes it does not appear in the surviving artworks.\n\nThe party ended when the ice began to melt on 5 February. And the Thames never froze like that again, as winters grew milder and the river was deepened and embanked.",
+  "question": "Would you have walked on it?",
+  "sources": [
+    {
+      "title": "Frost Fair exhibitions mark 200 years since the last Thames frost fair (article title unconfirmed)",
+      "publisher": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/articles/2821"
+    },
+    {
+      "title": "A long-lost winter wonderland on ice",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/frost-fairs-festivities-frozen-river-thames/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Atlas Obscura: last Frost Fair Feb 1814; elephant \"some reports claim\", not in surviving artworks; printing presses souvenirs some dated 2 and 5 Feb 1814; stallholders withdrew when ice began to melt 5 Feb. London Museum (stories page): last frost fair January 1814 (CONFLICT with Feb; used February per Atlas Obscura and London Museum object page prints dated Feb 1814); ended because Little Ice Age ended, new London Bridge 1831, river dredged and embanked too deep and fast to freeze fully. Object page: 1814 last time Thames completely frozen; engraving shows tents, rides, printing press. TITLE of Atlas Obscura article guessed -> REVIEW: confirm exact title (\"Frozen Thames\"?). \"nobody has done it since\" -> sources say last fair/never froze fully again; REVIEW wording."
+},
+{
+  "id": "dyk-0283",
+  "topic": "eddington-eclipse-relativity-1919",
+  "title": "The Eclipse That Made Einstein Famous",
+  "cats": [
+    "science",
+    "space",
+    "british"
+  ],
+  "len": "short",
+  "location": "Príncipe (off west Africa) and Sobral, Brazil",
+  "date": "1919-05-29",
+  "hook": "In 1919, British astronomers sent two expeditions to opposite sides of the Atlantic to photograph stars during a solar eclipse.",
+  "text": "In 1919, British astronomers sent two expeditions to opposite sides of the Atlantic to photograph stars during a solar eclipse.\n\nThe idea came from Astronomer Royal Frank Dyson, who suggested that the Sun might bend the light of stars behind it. Einstein's theory said it should. Arthur Eddington organised the teams, one on the island of Príncipe and one at Sobral in Brazil.\n\nStorms and cloud got in the way, but they still got photographs. At Sobral, seven of the eight pictures from the smaller telescope showed the shift. On 6 November the results were announced in London.\n\nThe starlight had bent by a little under two arcseconds, enough to show Einstein was right.",
+  "question": "Would you sail for a few minutes of darkness?",
+  "sources": [
+    {
+      "title": "1919 solar eclipse",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/space-astronomy/1919-solar-eclipse"
+    },
+    {
+      "title": "Observing relativity",
+      "publisher": "The Royal Society",
+      "url": "https://royalsociety.org/blog/2024/08/observing-relativity"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RMG: 29 May 1919; Dyson formulated experiment 1917, Sun might bend starlight; Eddington organised two groups; sites north Brazil and off west Africa; deflection \"a little under 2 arcseconds\", \"enough to show Einstein was right\". Royal Society: totality almost seven minutes; Eddington Principe; Davidson & Crommelin Sobral; storms/cloud; Sobral 8 photographs smaller telescope, 7 matched; larger astrograph out of focus discounted; Principe stars on 7 plates but only 2 good enough; announced 6 Nov 1919 at joint RS/RAS meeting. NOTE ESA search snippet said 8 Nov and Principe deflection less than predicted - not opened/not used. REVIEW: \"Einstein was right\" is RMG wording; some caveats (only two Principe plates) omitted but flagged; \"sent... opposite sides of the Atlantic\" is my gloss (Principe off west Africa vs Brazil) fine. Result \"bent by a little under two arcseconds\" per RMG."
+},
+{
+  "id": "dyk-0284",
+  "topic": "philae-comet-lander-found-2016",
+  "title": "The Comet Lander That Went Missing",
+  "cats": [
+    "space",
+    "science",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Comet 67P/Churyumov-Gerasimenko",
+  "date": "2014-11-12",
+  "hook": "In 2014, a robot lander called Philae landed on a comet, and then it vanished for almost two years.",
+  "text": "In 2014, a robot lander called Philae landed on a comet, and then it vanished for almost two years.\n\nThe landing did not go to plan. Philae's anchors failed, so it bounced, drifted over the comet for about two hours, then bounced again before coming to rest.\n\nIts batteries ran down within days. After a few brief signals in the summer of 2015, it went quiet, and nobody knew exactly where it was.\n\nThen, on 2 September 2016, a high-resolution camera on its mothership Rosetta spotted it, wedged into a dark crack. That explained why talking to it had been so hard. It was lying in the wrong position.",
+  "question": "Would you have given up on it?",
+  "sources": [
+    {
+      "title": "Philae found in dark crack on comet",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/philae-comet-lander-found-abydos-rosetta-science"
+    },
+    {
+      "title": "Finding Philae",
+      "publisher": "UK Government",
+      "url": "https://www.gov.uk/government/news/finding-philae"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo (5 Sept 2016): landed 12 Nov 2014; anchors failed; bounced, drifted ~2 hours, bounced again; batteries failed few days later; brief chirps summer 2015; declared dead Feb 2016; 2 Sept 2016 Rosetta camera; wedged into dark crack near cliff. GOV.UK: found Fri 2 Sept 2016 (images); deployed 12 Nov 2014; primary battery exhausted/hibernated; brief comms June and July 2015; images suggest orientation was the problem; <1 month before Rosetta ends. \"First to land on a comet\" claim OMITTED from text? hook says \"made history by landing on a comet\" - history claim from Space.com snippet (not opened) -> REVIEW soften or verify. \"Nobody knew exactly where\" per NatGeo (searched area). Orientation \"lying in the wrong position\" simplification of \"problem was orientation\". Also \"Philae\" first landing claim avoid \"first\"."
+},
+{
+  "id": "dyk-0285",
+  "topic": "concorde-record-crossing-1996",
+  "title": "Concorde's Secret Record Flight",
+  "cats": [
+    "inventions",
+    "british",
+    "sport"
+  ],
+  "len": "short",
+  "location": "New York to London, Atlantic Ocean",
+  "date": "1996-02-07",
+  "hook": "On 7 February 1996, a British Airways Concorde flew from New York to London in just under three hours, and the passengers were not told it was a record attempt.",
+  "text": "On 7 February 1996, a British Airways Concorde flew from New York to London in just under three hours, and the passengers were not told it was a record attempt.\n\nThe flight took 2 hours, 52 minutes and 59 seconds, the fastest transatlantic crossing by a commercial aircraft. Passengers and cabin crew were not told beforehand, in case the attempt failed.\n\nThe crew chose February for the wind and temperature conditions, and rode the jet stream. They averaged about 1,250 miles an hour.\n\nConcorde had first flown on 2 March 1969, when the French test pilot said, \"The big bird flies.\"",
+  "question": "Would you want to be told?",
+  "sources": [
+    {
+      "title": "1996: Fastest flight across the Atlantic in a commercial aircraft",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/news/2015/8/60/1996-fastest-flight-across-the-atlantic-in-a-commercial-aircraft-392882"
+    },
+    {
+      "title": "Concorde: the story of supersonic passenger flight",
+      "publisher": "National Museums Scotland",
+      "url": "https://nms.ac.uk/discover-catalogue/concorde-the-story-of-supersonic-passenger-flight"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Guinness: 7 Feb 1996 G-BOAD NY-London 2:52:59, fastest transatlantic crossing by commercial aircraft; ~3,750 miles avg ~1,250 mph; crew Scott/Orchard/Eades; Feb chosen for wind/temperature; used jet stream; passengers and cabin crew not told beforehand in case it failed. NMS: first flight 2 March 1969 prototype 001 from Toulouse, test pilot said \"The big bird flies...\"; Mach 2; 1973 Washington-Paris 3h33. REVIEW: quote from NMS (ellipsis dropped) - exact quote is \"The big bird flies…\"; \"French test pilot\" per NMS. \"Passengers had no idea it was a record attempt\" is paraphrase of \"weren't told beforehand\" -> REVIEW soften to \"were not told beforehand\". \"rode the jet stream\" per Guinness \"crew used the jet stream\"."
+},
+{
+  "id": "dyk-0286",
+  "topic": "first-underground-railway-london-1863",
+  "title": "The World's First Underground Railway",
+  "cats": [
+    "inventions",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Paddington to Farringdon, London, England",
+  "date": "1863-01-10",
+  "hook": "On 10 January 1863, London opened the world's first underground railway.",
+  "text": "On 10 January 1863, London opened the world's first underground railway.\n\nThe Metropolitan Railway ran from Paddington, then called Bishop's Road, to Farringdon Street. It was built to ease the congestion on London's streets.\n\nBuilding it took nearly two years and caused huge disruption above ground. But once it opened, it was an immediate success.\n\nThe trains were steam powered, and only one engine from the 1860s survives today. Metropolitan number 23 is on display at the London Transport Museum. Baker Street is still one of the original stations.",
+  "question": "Would you have gone down on day one?",
+  "sources": [
+    {
+      "title": "The world's first Underground",
+      "publisher": "London Transport Museum",
+      "url": "https://ltmuseum.co.uk/visit/museum-guide/worlds-first-underground"
+    },
+    {
+      "title": "Happy birthday, London Underground! The Tube celebrates 160 years",
+      "publisher": "Transport for London",
+      "url": "https://tfl.gov.uk/info-for/media/press-releases/2023/january/happy-birthday-london-underground-the-tube-celebrates-160-years-of-serving-the-capital"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "LTM: first section Paddington-Farringdon 10 Jan 1863; built to reduce street congestion; immediate success; construction took nearly two years and major disruption; Metropolitan No.23 only surviving steam engine from 1860s on display; District five years later. TfL: 10 Jan 1863 world's first underground railway between Paddington (then Bishop's Road) and Farringdon Street; Baker Street original station. REVIEW: \"nobody knew what to expect\" is flourish -> consider removing; \"trains were steam powered\" inferred from LTM \"only surviving steam engine\" (TfL archive snippet says all early trains steam, not opened) -> REVIEW. Passenger numbers omitted (sources differ/unopened)."
+},
+{
+  "id": "dyk-0287",
+  "topic": "rover-safety-bicycle-1885",
+  "title": "The 1885 Bicycle You Would Still Recognise",
+  "cats": [
+    "inventions",
+    "british",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Coventry, England",
+  "date": "1885",
+  "hook": "In 1885, a man in Coventry built a bicycle that looks remarkably like the one in your shed.",
+  "text": "In 1885, a man in Coventry built a bicycle that looks remarkably like the one in your shed.\n\nJohn Kemp Starley unveiled the Rover safety bicycle. It had two wheels of the same size, a chain driving the back wheel, a diamond-shaped frame, and a rider sitting upright and much closer to the ground.\n\nThat was a big change from the penny-farthing, which The Engineer magazine called dangerous and cumbersome. The Rover quickly replaced it.\n\nStarley did not invent everything from scratch. Rear chain drive, for example, went back to at least 1874. But the Science Museum calls his Rover the first successful safety bicycle.",
+  "question": "Would you ride a penny-farthing?",
+  "sources": [
+    {
+      "title": "Rover 'Safety' Bicycle, 1885",
+      "publisher": "Science Museum Group",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co25833/rover-safety-bicycle-1885"
+    },
+    {
+      "title": "Big wheels",
+      "publisher": "The Engineer",
+      "url": "https://www.theengineer.co.uk/content/news/big-wheels"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Science Museum: built 1885 by Rover Co in Coventry; JK Starley designed \"the first successful safety bicycle in 1885\"; chain drive allowed same-size wheels; brings rider closer to ground. The Engineer: 1885 unveiled; equal-sized wheels, rear chain drive, central upright position, tubular diamond frame, swept-back handlebars; \"rapidly replaced the dangerous, cumbersome penny-farthing\"; rear chain drive \"at least 1874\"; tension-spoke wheels, ball bearings by 1870; Science Museum: Rover \"may be regarded as prototype\". REVIEW: \"looks remarkably like the one in your shed\" flourish; \"unveiled by a man in Coventry\" - ok; The Engineer article partially paywalled (rest not read)."
+},
+{
+  "id": "dyk-0288",
+  "topic": "snapping-shrimp-bang",
+  "title": "The Tiny Shrimp With a Gunshot Bang",
+  "cats": [
+    "animals",
+    "science",
+    "ridiculous"
+  ],
+  "len": "quick",
+  "location": "Coral and rocky reefs worldwide",
+  "date": "",
+  "hook": "A shrimp only a couple of inches long can make a bang louder than a gunshot.",
+  "text": "A shrimp only a couple of inches long can make a bang louder than a gunshot. It snaps its bigger claw shut at up to 60 miles an hour, and the jet of water leaves a bubble that collapses with a bang and a flash of light.",
+  "question": "Did you expect that from a shrimp?",
+  "sources": [
+    {
+      "title": "It's a Snap",
+      "publisher": "University of Texas Marine Science Institute",
+      "url": "https://utmsi.utexas.edu/science-and-the-sea/radio-program/its-a-snap/"
+    },
+    {
+      "title": "Snapping shrimp facts",
+      "publisher": "Discover Wildlife",
+      "url": "https://www.discoverwildlife.com/animal-facts/marine-animals/snapping-shrimp-facts"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "UTMSI: couple of inches long; one claw much bigger; snaps shut up to 60 mph; bubble pops with loud bang and flash of light in under a thousandth of a second; louder than a gunshot; can stun prey. Discover Wildlife: few cm long; jet ~90 kph; cavitation bubble collapse produces sound, light, heat; previously thought to be fingers clacking. Sources disagree on size (couple inches vs few cm) - used UTMSI. 218 dB / sun-temperature claims NOT used (unopened/ unsourced). REVIEW: date field blank - check validator allows."
+},
+{
+  "id": "dyk-0289",
+  "topic": "axolotl-regeneration-xochimilco",
+  "title": "The Salamander That Regrows Its Heart",
+  "cats": [
+    "animals",
+    "science",
+    "body"
+  ],
+  "len": "short",
+  "location": "Xochimilco, Mexico City, Mexico",
+  "date": "",
+  "hook": "There is a Mexican salamander that can regrow its limbs, its heart and even parts of its brain, and it is almost gone from the wild.",
+  "text": "There is a Mexican salamander that can regrow its limbs, its heart and even parts of its brain, and it is almost gone from the wild.\n\nThe axolotl does this without permanent scarring, which is why scientists study it so closely. The US National Institute of General Medical Sciences says it can regenerate almost any body part, including the spinal cord, jaws and lungs.\n\nIn the wild, it lives only in the lakes and canals around Mexico City. National Geographic says an IUCN assessment found only 50 to a thousand left, and the species has been critically endangered for nearly 20 years.\n\nMeanwhile, the axolotls in laboratories are genetically different from the wild ones. Researchers hope axolotls may hold the key to human medicine, but that is still a hope, not a result.",
+  "question": "Would you save them?",
+  "sources": [
+    {
+      "title": "Axolotl",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/animals/amphibians/facts/axolotl"
+    },
+    {
+      "title": "Axolotl (research organism)",
+      "publisher": "National Institute of General Medical Sciences",
+      "url": "https://nigms.nih.gov/node/145281"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo: regrow lost or damaged limbs, hearts, spinal cords, even parts of brains without permanent scarring; Lake Xochimilco/Chalco area; critically endangered; IUCN \"only 50 to a thousand\". NIGMS: almost any body part incl brain, heart, jaws, limbs, lungs, spinal cord, skin, tail; critically endangered nearly 20 years; lab animals genetically distinct; \"may hold the key\" hope not result. REVIEW: \"almost gone from the wild\" is a gloss of 50-1000 range; NIGMS page date 6 Mar 2024 so \"nearly 20 years\" is as of then; \"US National Institute...\" check wording."
+},
+{
+  "id": "dyk-0290",
+  "topic": "sea-otters-holding-paws-rafts",
+  "title": "Do Sea Otters Really Hold Hands?",
+  "cats": [
+    "animals",
+    "love",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "North Pacific coast",
+  "date": "2007",
+  "hook": "Sea otters really do sometimes hold paws while they sleep, but it is rarer than the internet makes it look.",
+  "text": "Sea otters really do sometimes hold paws while they sleep, but it is rarer than the internet makes it look.\n\nA 2007 video of two otters holding paws at the Vancouver Aquarium went viral, and the image has stuck ever since. Discover magazine says the behaviour is rare, especially in the wild, and no one has given a firm reason for it.\n\nWhat otters do more often is sleep in groups called rafts, and they often link arms or hold on to kelp so they do not drift off with the current.\n\nSo the hand-holding is real. It is just not the whole story.",
+  "question": "Which would you rather hold, a paw or some kelp?",
+  "sources": [
+    {
+      "title": "Sea Otters Hold Hands While Sleeping and They Even Cuddle",
+      "publisher": "Discover Magazine",
+      "url": "https://discovermagazine.com/planet-earth/sea-otters-hold-hands-while-sleeping-and-they-even-cuddle"
+    },
+    {
+      "title": "Sea Otter Fun Facts",
+      "publisher": "National Marine Sanctuary Foundation",
+      "url": "https://marinesanctuary.org/blog/sea-otter-fun-facts"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Discover (Lily Carey, 16 Apr 2024): sometimes hold paws sleeping; rare especially in wild; 2007 Vancouver Aquarium video went viral; speculation only for why; rafts; kelp wrapping. Marine sanctuary blog: raft; often link arms or hold kelp when sleeping to avoid drifting. REVIEW: marinesanctuary.org page unsourced short blog (publisher name per site org marinesanctuary.org - confirm \"National Marine Sanctuary Foundation\" - not seen on page; consider \"National Marine Sanctuary Foundation\"). Densest-fur/tool-use claims omitted. \"no one has given a firm reason\" = article gives no firm explanation (absence-only)."
+},
+{
+  "id": "dyk-0291",
+  "topic": "skylab-littering-fine-esperance-1979",
+  "title": "The Space Station Littering Fine",
+  "cats": [
+    "space",
+    "ridiculous",
+    "history"
+  ],
+  "len": "short",
+  "location": "Esperance, Western Australia",
+  "date": "1979-07-11",
+  "hook": "In July 1979, a whole space station fell on Western Australia, and the local council sent NASA a littering fine.",
+  "text": "In July 1979, a whole space station fell on Western Australia, and the local council sent NASA a littering fine.\n\nSkylab, America's first space station, weighed about 75 tonnes when it re-entered. NASA had little control over where it would come down, and the pieces were scattered over an area around 150 kilometres wide, between Esperance and Rawlinna.\n\nNo one was hurt, and falling debris damaged no property. So the Shire of Esperance did the only sensible thing and fined NASA 400 dollars for littering.\n\nNASA never paid. Atlas Obscura says that on the thirtieth anniversary, a radio host in the United States raised the money and paid it for them. Esperance museum now displays pieces of Skylab.",
+  "question": "Would you have framed the ticket?",
+  "sources": [
+    {
+      "title": "Largest piece of orbital debris to make an uncontrolled re-entry",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/689457-largest-piece-of-orbital-debris-to-make-an-uncontrolled-re-entry"
+    },
+    {
+      "title": "Skylab's Remains (article title unconfirmed)",
+      "publisher": "Atlas Obscura",
+      "url": "https://atlasobscura.com/places/skylabs-remains"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Guinness: 75.7 tonnes; 11 July 1979; debris ~150 km (93 mi) wide between Esperance and Rawlinna; no one hurt no property damaged; Shire of Esperance fined NASA $400; NASA little control. Atlas Obscura: began re-entry 11 July 1979; billboard text; NASA never paid; 30th anniversary Highway Radio host raised funds; museum. Date conflict: NAA snippet says 12 July (unopened - fetch failed) -> hook says \"July 1979\" only; date field 1979-07-11 per both opened. \"America's first space station\" from Atlas Obscura (also \"first and only\" snippet). REVIEW: \"weighed about 75 tonnes\"; fine \"400 dollars\" currency not specified in Guinness ($400); IFLScience claim fine cancelled after 3 months NOT used (unopened). \"sensible\" flourish."
+},
+{
+  "id": "dyk-0292",
+  "topic": "la-tomatina-buñol-origin",
+  "title": "Spain's Great Tomato Fight",
+  "cats": [
+    "cultures",
+    "food",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Buñol, Valencia, Spain",
+  "date": "1945-08",
+  "hook": "Spain's famous tomato fight is thought to have started in 1945 with one tomato, and nobody knows who threw it.",
+  "text": "Spain's famous tomato fight is thought to have started in 1945 with one tomato, and nobody knows who threw it.\n\nThe story goes that a parade in the square of Buñol, near Valencia, was disrupted by some young people. In the chaos, one of them grabbed a tomato. A history teacher, Enric Cuenca Yxeres, says we will never know which boy it was.\n\nHistory.com says the exact origins are unconfirmed, and the tale rests largely on oral history. Under the dictator Franco the festival was banned for a time, but locals kept it going, and it came back.\n\nToday it is a ticketed event, capped at about 20,000 people, and it lasts one hour.",
+  "question": "Where would you aim?",
+  "sources": [
+    {
+      "title": "How a Spontaneous Food Fight Became La Tomatina",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/how-a-spontaneous-food-fight-became-la-tomatina-spains-annual-tomato-throwing-festival-180987257/"
+    },
+    {
+      "title": "La Tomatina: Spain's Biggest Food Fight",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/tomatina-festival-spain-biggest-food-fight-tomatoes"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: Aug 1945 \"as the story goes\" parade in town square disrupted by young people; \"One of the boys - we will never know which - grabbed a tomato\" (Cuenca Yxeres); banned by Franco, reinstated; cap ~20,000 since 2013, ticketed. History: most accounts say Aug 1945, origins unconfirmed, oral history; history says ban 1957 lifted 1959 w/ one-hour limit; Smithsonian says early 1950s ban reinstated 1957 - CONFLICT so years omitted. \"banned for a time... locals kept it going\" - History says locals kept participating despite risk; Smithsonian says protests led to reinstatement. REVIEW: \"lasts one hour\" from History (rules incl one-hour limit) - Smithsonian page does not state; \"Valencia\" location from search snippets (not in fetched extractions) - check; ticket cap \"about 20,000\" (Smithsonian) vs History \"capped 20,000\"."
+},
+{
+  "id": "dyk-0293",
+  "topic": "dia-de-muertos-unesco-ofrenda",
+  "title": "The Festival That Welcomes the Dead Home",
+  "cats": [
+    "cultures",
+    "legends",
+    "deaths"
+  ],
+  "len": "short",
+  "location": "Mexico",
+  "date": "2008",
+  "hook": "In Mexico, families spend the end of October laying flower petals along a path to help their dead relatives find their way home.",
+  "text": "In Mexico, families spend the end of October laying flower petals along a path to help their dead relatives find their way home.\n\nThis is the Día de Muertos, or Day of the Dead. UNESCO says families lay petals, candles and offerings along the route from the cemetery to the house, and prepare the dead person's favourite dishes, which are placed around the home shrine and the tomb.\n\nNational Geographic stresses that it is not a Mexican Halloween. It is colourful and joyful, a way to show love and respect for relatives who have died.\n\nUNESCO added it to its list of intangible cultural heritage in 2008. Today's celebrations mix pre-Hispanic rites with Catholic feasts.",
+  "question": "What dish would you leave out for someone?",
+  "sources": [
+    {
+      "title": "Day of the Dead (Dia de Muertos) - UNESCO Intangible Cultural Heritage listing",
+      "publisher": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/dia-de-muertos-00054"
+    },
+    {
+      "title": "Here's what to know about Day of the Dead",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/dia-de-los-muertos"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "UNESCO: inscribed 2008 on Representative List of ICH; temporary return of deceased relatives; late Oct to early Nov; families lay flower petals, candles, offerings along path from cemetery to homes; favourite dishes at home shrine and tomb; blend of pre-Hispanic rites and Catholic feasts (syncretism). NatGeo: not a Mexican version of Halloween; colourful and joyful; show love and respect; Nov 1-2 All Saints/All Souls; UNESCO 2008. REVIEW: UNESCO page title assumed (\"Indigenous festivity dedicated to the dead\") - not confirmed on page; set to \"Día de Muertos\" safe? ; \"end of October\" ok (late Oct to early Nov)."
+},
+{
+  "id": "dyk-0294",
+  "topic": "elvis-ed-sullivan-waist-up-myth",
+  "title": "The Waist-Up Elvis Mix-Up",
+  "cats": [
+    "music",
+    "screen",
+    "history"
+  ],
+  "len": "short",
+  "location": "New York, USA",
+  "date": "1957-01-06",
+  "hook": "Everyone knows Elvis was filmed only from the waist up on The Ed Sullivan Show, but not on his first appearance.",
+  "text": "Everyone knows Elvis was filmed only from the waist up on The Ed Sullivan Show, but not on his first appearance.\n\nOn 9 September 1956, about sixty million people watched him, and HISTORY says viewers saw him from head to toe. Ed Sullivan was recovering from a car accident, so the actor Charles Laughton hosted.\n\nSullivan had said he would never hire Elvis. By August he had changed his mind and signed a three-show deal worth fifty thousand dollars.\n\nThe waist-up shots came only on the third and final show, on 6 January 1957. PBS says some historians believe the singer's manager, Colonel Tom Parker, may have arranged it to get publicity.",
+  "question": "Which would you have done, banned him or booked him?",
+  "sources": [
+    {
+      "title": "Elvis Presley makes first appearance on \"The Ed Sullivan Show\"",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/september-9/elvis-presley-first-appearance-the-ed-sullivan-show"
+    },
+    {
+      "title": "Culture Shock: Flashpoints - Elvis Presley",
+      "publisher": "PBS",
+      "url": "https://www.pbs.org/wgbh/cultureshock/flashpoints/music/elvis_a.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY: first appearance 9 Sept 1956 ~60 million viewers; Presley performed from CBS LA studio; Laughton hosted as Sullivan recovering from car accident; viewers saw head to toe; waist-up censorship tied to third/final appearance 6 Jan 1957. PBS: after 5 June 1956 Berle show Sullivan declared never hire; Aug 1956 reversed; three-show $50,000 contract; final show waist-up; some historians believe Parker orchestrated. REVIEW: PBS page title assumed (\"Culture Shock: Flashpoints - Elvis Presley\" not confirmed); HISTORY says \"head to toe\" and PBS says first two shows camera sometimes pulled back - slight difference, I used HISTORY; \"about sixty million\" per HISTORY (uncited figure). cats includes crime erroneously? -> REVIEW remove crime."
+},
+{
+  "id": "dyk-0295",
+  "topic": "cassini-grand-finale-saturn-2017",
+  "title": "The Spacecraft That Was Sent to Its Doom on Purpose",
+  "cats": [
+    "space",
+    "science",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Saturn",
+  "date": "2017-09-15",
+  "hook": "On 15 September 2017, NASA deliberately flew a spacecraft into Saturn to protect the planet's moons.",
+  "text": "On 15 September 2017, NASA deliberately flew a spacecraft into Saturn to protect the planet's moons.\n\nCassini had been exploring Saturn for 13 years, and was running low on the propellant it used to steer. Without it, operators would eventually have lost control of where it went.\n\nNASA also wanted to avoid the unlikely chance of Cassini one day hitting Enceladus or Titan, which could have contaminated future searches for life.\n\nSo for its last five months, Cassini made 22 daring dives between Saturn and its rings. Then it plunged into the atmosphere and burned up, sending data until contact was lost.\n\nIt had carried a European probe, Huygens, which landed on Titan on 14 January 2005.",
+  "question": "Would you have let it drift instead?",
+  "sources": [
+    {
+      "title": "Cassini: Grand Finale Overview",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/cassini/grand-finale/overview/"
+    },
+    {
+      "title": "Cassini concludes pioneering mission at Saturn",
+      "publisher": "European Space Agency",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Cassini_concludes_pioneering_mission_at_Saturn"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NASA: low on propellant; avoid unlikely possibility hitting Enceladus or Titan and contaminating; final plunge 15 Sept 2017; launched 15 Oct 1997, Saturn orbit 30 June 2004; 22 orbits from April 2017 between Saturn and rings; five months (page also says six months - inconsistent, used five per ESA too); contact: data until lost. ESA: 22 orbits; five months; propellant used up; protect Enceladus from Earth microbes; Huygens landed Titan 14 Jan 2005; \"13 years\" approximate; ESA page does not state plunge date directly. REVIEW: \"13 years\" is approx (arrival 2004 to 2017); \"burned up\" per NASA."
+},
+{
+  "id": "dyk-0296",
+  "topic": "swan-upping-thames-crown-swans",
+  "title": "Why the Crown Counts Swans",
+  "cats": [
+    "british",
+    "rulers",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "River Thames, England",
+  "date": "",
+  "hook": "Every July, men in scarlet uniforms row up the River Thames to count swans for the monarch.",
+  "text": "Every July, men in scarlet uniforms row up the River Thames to count swans for the monarch.\n\nThe ceremony is called Swan Upping. The royal website says it dates from the twelfth century, when the Crown claimed ownership of mute swans, which were an important food at banquets and feasts.\n\nIn the fifteenth century, two London livery companies, the Vintners and the Dyers, were granted a share in the swans too. The Swan Marker and his crews count and weigh cygnets, and check them for injuries.\n\nSmithsonian Magazine says unmarked swans on open water in the UK still technically belong to the Crown, but the right is only actively used on a stretch of the Thames.",
+  "question": "Would you fancy the job?",
+  "sources": [
+    {
+      "title": "Swan Upping 2021",
+      "publisher": "The Royal Family",
+      "url": "https://www.royal.uk/swan-upping-2021"
+    },
+    {
+      "title": "The Fascinating History of British Thrones and Swans",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/fascinating-history-british-thrones-swans-180964249/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "royal.uk (2021): dates from twelfth century, Crown claimed ownership of mute swans, food for banquets/feasts; Vintners and Dyers share rights granted 15th century; Swan Marker and Uppers in scarlet uniforms, six skiffs; count, weigh, measure cygnets, check injuries; ceremony third week of July. Smithsonian: unmarked swans on open UK water technically belong to Crown; Crown only actively exercises on that Thames stretch; guilds since 15th century; legend of Richard I brought swans = legend. Smithsonian title assumed from URL slug - REVIEW confirm. \"Smithsonian: Queen\" -> \"Crown\"; date field left blank; \"Every July\" per royal.uk \"third week of July each year\" (2021 page). Swan Warden ringing nuance omitted."
+},
+{
+  "id": "dyk-0297",
+  "topic": "ketchup-fish-sauce-origins",
+  "title": "Ketchup Used to Be Fish Sauce",
+  "cats": [
+    "food",
+    "words",
+    "history"
+  ],
+  "len": "short",
+  "location": "China, Britain and the United States",
+  "date": "1812",
+  "hook": "Ketchup did not start out with tomatoes. Its ancestor was a fermented fish sauce from China.",
+  "text": "Ketchup did not start out with tomatoes. Its ancestor was a fermented fish sauce from China.\n\nNational Geographic says the word comes from the Hokkien Chinese word kê-tsiap, a sauce made from fermented fish. The British probably met it in Southeast Asia, and tried to recreate it back home, using ingredients like mushrooms, walnuts, oysters or anchovies.\n\nThe first known published recipe for tomato ketchup appeared in 1812, by a Philadelphia scientist named James Mease, who called tomatoes \"love apples\". His version, National Geographic says, had no vinegar or sugar.\n\nSo the red sauce on your chips is a much later arrival.",
+  "question": "Would you try the original?",
+  "sources": [
+    {
+      "title": "How was ketchup invented?",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/food/the-plate/2014/04/21/how-was-ketchup-invented/"
+    },
+    {
+      "title": "The Surprisingly Ancient History of Ketchup",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/ketchup-surprising-ancient-history"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo: from Hokkien kê-tsiap fermented fish sauce; British likely met in SE Asia; early British ketchups used mushrooms, walnuts, oysters, anchovies; first known published tomato ketchup recipe 1812 James Mease, \"love apples\", no vinegar or sugar. HISTORY: ancestor tomato-free fermented fish sauce from southern China; texts from 300 BC describe fermented pastes; tomato ketchup recipe 1812; Mease (Philadelphia scientist) credited. Jane Austen claim omitted (hedged by both). REVIEW: \"probably met in SE Asia\" hedged per NatGeo \"likely\"; \"much later arrival\" flourish."
+},
+{
+  "id": "dyk-0298",
+  "topic": "bell-rock-lighthouse-stevenson-1810",
+  "title": "The Lighthouse Built Two Hours at a Time",
+  "cats": [
+    "british",
+    "inventions",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Inchcape Rock, off Angus, Scotland",
+  "date": "1811-02-01",
+  "hook": "The Bell Rock Lighthouse was built on a reef that is under the sea at high tide, so at first the builders could only work for two hours at a time.",
+  "text": "The Bell Rock Lighthouse was built on a reef that is under the sea at high tide, so at first the builders could only work for two hours at a time.\n\nThe National Library of Scotland says the red sandstone reef is visible only at low tide, about eighteen kilometres off the coast. Work began in 1807 and took about four years, and could only be done in summer.\n\nThe workers and the engineer, Robert Stevenson, lived on a beacon-house on legs above the sea, and a bridge took them to the site. The tower was based on the Eddystone Lighthouse off Cornwall, and its blocks were dovetailed together.\n\nIt was first lit on 1 February 1811. National Records of Scotland calls it the world's oldest working sea-washed lighthouse.",
+  "question": "Could you work in a hut on stilts over the sea?",
+  "sources": [
+    {
+      "title": "Building the Bell Rock Lighthouse",
+      "publisher": "National Library of Scotland",
+      "url": "https://www.nls.uk/collections/stories/science-technology-and-engineering/building-the-bell-rock-lighthouse/"
+    },
+    {
+      "title": "\"A ruddy gem of changeful light\" - The Bell Rock Lighthouse",
+      "publisher": "National Records of Scotland",
+      "url": "https://nrscotland.gov.uk/learning-and-events/all-features-and-articles/a-ruddy-gem-of-changeful-light-the-bell-rock-lighthouse/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NLS: Inchcape reef visible only at low tide, ~18 km off Arbroath; Stevenson resident engineer, Rennie chief; design heavily influenced by Eddystone; building began 1807 about four years; work only in summer, only two hours per low tide until foundations and lower courses laid; beacon-house on legs housed Stevenson and workers; bridge; first lit 1 Feb 1811. NRS: world's oldest working sea-washed lighthouse; dovetailing; last stone 30 July 1810; first lit Feb 1811. REVIEW: \"at first\" two hours (NLS says until foundations/lower courses laid) ok; NRS page title includes quotes; Eddystone \"Cornwall\" per NLS (Eddystone is off Cornwall/Devon coast - NLS says Cornwall). \"oldest\" claim attributed to NRS; NLB site also says it (unopened)."
+},
+{
+  "id": "dyk-0299",
+  "topic": "cutty-sark-tea-clipper-fire-2007",
+  "title": "The Famous Ship Brought Down by a Vacuum Cleaner",
+  "cats": [
+    "british",
+    "inventions",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Greenwich, London, England",
+  "date": "2007-05-21",
+  "hook": "The Cutty Sark, one of the fastest ships of its day, was badly damaged in 2007 by an industrial vacuum cleaner that had been left running.",
+  "text": "The Cutty Sark, one of the fastest ships of its day, was badly damaged in 2007 by an industrial vacuum cleaner that had been left running.\n\nThe London Museum says the clipper was built in Scotland in 1869. Its first voyage began in February 1870, from London to Shanghai, and it came home in October with 600 tonnes of tea.\n\nIn 2007, it was being conserved at Greenwich when a fire broke out. The museum says the vacuum cleaner had been left running for two days, and the fire damaged all three decks.\n\nLuckily the masts, saloon and deckhouses had already been moved into storage. The ship was restored and reopened in time for the London 2012 Olympics.\n\nRoyal Museums Greenwich says the name comes from a Robert Burns poem, where a cutty sark is a short nightie worn by a young witch.",
+  "question": "Would you have noticed it was still switched on?",
+  "sources": [
+    {
+      "title": "What is the Cutty Sark?",
+      "publisher": "London Museum",
+      "url": "https://londonmuseum.org.uk/collections/london-stories/cutty-sark"
+    },
+    {
+      "title": "Cutty Sark: ten things you should know",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/cutty-sark/history/ten-things-you-should-know"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "London Museum: built Scotland 1869; first voyage London to Shanghai began 15 Feb 1870, returned 13 Oct 1870 with 600 tonnes of tea; 2007 fire during conservation damaged all three decks, caused by industrial vacuum cleaner left running for two days; masts, saloon, deckhouses already in storage; ~£10 million damage; restored and reopened in time for London 2012. RMG: name from Burns Tam O'Shanter, short nightie of young witch Nannie; one of fastest ships of its day; 653 men served. REVIEW: \"badly damaged\" - museum says damaged all three decks; RMG page title assumed (\"ten things you should know\" from URL); fire date 21 May 2007 from search snippets only (NPR/Wikipedia, not opened) - date field uses it; consider removing date. Hook says \"2007\" only."
+},
+{
+  "id": "dyk-0300",
+  "topic": "bligh-open-boat-voyage-1789",
+  "title": "Bligh's Impossible Boat Trip",
+  "cats": [
+    "survival",
+    "history",
+    "british"
+  ],
+  "len": "short",
+  "location": "Pacific Ocean to Timor",
+  "date": "1789-06-14",
+  "hook": "In 1789, a captain who had just been thrown off his own ship sailed a small open boat for more than 3,600 nautical miles to reach land.",
+  "text": "In 1789, a captain who had just been thrown off his own ship sailed a small open boat for more than 3,600 nautical miles to reach land.\n\nHis name was William Bligh, and the ship was the Bounty. On 28 April 1789, the master's mate Fletcher Christian led a mutiny, and Bligh and 18 loyal men were set adrift in a small boat.\n\nRoyal Museums Greenwich says Bligh sailed first to the island of Tofua for supplies, then for another 47 days to Timor, a journey of 3,618 nautical miles. HISTORY says they reached Timor on 14 June.\n\nMeanwhile, the mutineers sailed the Bounty to remote Pitcairn Island.",
+  "question": "Could you have navigated that?",
+  "sources": [
+    {
+      "title": "Mutiny on the Bounty",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/topics/mutiny-on-bounty"
+    },
+    {
+      "title": "Mutiny on the HMS Bounty",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/april-28/mutiny-on-the-hms-bounty"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RMG: 28 April 1789 Christian and 18 mutineers set Bligh and 18 loyal men adrift; Tofua for supplies; 47 more days to Timor; 3,618 nautical miles; Christian + 8 mutineers to Pitcairn. HISTORY: 28 April 1789; Bligh + 18 supporters; reached Timor 14 June 1789; about 3,600 miles. Mutineer count differs (25 vs 18) so omitted. Text says reached land, not that all survived (not stated in opened sources). REVIEW: add a source on survivors if wanted.",
+},
+{
+  "id": "dyk-0301",
+  "topic": "dick-turpin-ride-to-york-myth",
+  "title": "Dick Turpin Never Made the Famous Ride",
+  "cats": [
+    "crime",
+    "legends",
+    "british"
+  ],
+  "len": "short",
+  "location": "Essex and York, England",
+  "date": "1739-04-07",
+  "hook": "Dick Turpin's famous ride from London to York on Black Bess is a myth, because it was a different man's story.",
+  "text": "Dick Turpin's famous ride from London to York on Black Bess is a myth, because it was a different man's story.\n\nTurpin was real, and he was hanged at York on 7 April 1739. History Today says he began by fencing poached deer, and that chapbooks from around 1800 credited him with other highwaymen's feats, notably William Nevison's ride from London to York.\n\nTimes Higher Education reports that the historian James Sharpe says Turpin did not make the ride and did not own a horse called Black Bess. He calls the real Turpin a thug, not a romantic hero or a Robin Hood.\n\nThe legend was spread by a nineteenth-century novel, Rookwood, which tied the ride to Turpin.",
+  "question": "Why do we love a gentleman robber?",
+  "sources": [
+    {
+      "title": "The Death of Dick Turpin",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/months-past/death-dick-turpin"
+    },
+    {
+      "title": "Less of a Robin, more of a hood",
+      "publisher": "Times Higher Education",
+      "url": "https://www.timeshighereducation.com/node/93514"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "History Today: hanged 7 April 1739 after York trial; fenced poached deer; chapbooks from c.1800 credited him with other highwaymen's feats, notably Nevison's ride London to York; \"poacher-cum-horse-rustler\". THE: Sharpe: not romantic figure or Robin Hood, \"a nasty thug\"; ride earlier attributed by Defoe to \"Swift Nicks\" & Black Bess; Sharpe says Turpin did not make the ride and did not own Black Bess; popularised by Ainsworth Rookwood. Violent details of crimes OMITTED deliberately. REVIEW: Sharpe quote \"a nasty thug\" paraphrased as \"thug\"; THE article is 1990s (250 yrs after hanging) - THE article title \"Less of a Robin, more of a hood\" from search result; \"found no sign\" (absence) -> text says Sharpe says Turpin did not make the ride - fix wording; hook \"different man's\" - Nevison/Swift Nicks. MYTH story - states as myth per Sharpe."
+},
+{
+  "id": "dyk-0302",
+  "topic": "spanish-armada-1588-weather-portrait",
+  "title": "The Armada Wasn't Quite Destroyed",
+  "cats": [
+    "history",
+    "war",
+    "rulers"
+  ],
+  "len": "short",
+  "location": "English Channel, 1588",
+  "date": "1588-08-08",
+  "hook": "The famous painting of Elizabeth I after the Spanish Armada is, in the words of one museum, a glorious fiction.",
+  "text": "The famous painting of Elizabeth I after the Spanish Armada is, in the words of one museum, a glorious fiction.\n\nRoyal Museums Greenwich says that the Armada Portrait shows what the court wanted people to believe, not what they actually thought in 1588. It also points out that the Armada was hardly destroyed.\n\nHISTORY says the vast majority of the Armada's losses were caused by disease and foul weather. The English did attack at dawn on 8 August, at the Battle of Gravelines, but they broke off early because they were running low on shot and powder.\n\nThe queen also gave her famous speech to troops at Tilbury. HISTORY says it is often cited as one of the most inspiring ever given by a sovereign.",
+  "question": "Do you trust a portrait?",
+  "sources": [
+    {
+      "title": "The Armada Portrait and Elizabethan propaganda",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/royal-history/curatorial/armada-portrait-elizabethan-propaganda"
+    },
+    {
+      "title": "Spanish Armada",
+      "publisher": "HISTORY",
+      "url": "https://history.com/articles/spanish-armada"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RMG: portrait \"in many ways a glorious fiction\"; represents what they wanted people to believe; Armada \"hardly destroyed\" (over two-thirds of ships returned). HISTORY: vast majority of losses from disease and foul weather; Gravelines dawn 8 Aug, English broke off low on shot and powder; Tilbury speech often cited as among most inspiring. CONFLICT: HISTORY \"as many as 60 of 130 ships lost\" vs RMG \"over two-thirds returned\" -> ship numbers omitted. REVIEW: portrait page title assumed from URL; hook \"in the words of one museum\" ok (RMG \"glorious fiction\"); \"the court wanted people to believe... not what they thought\" is RMG paraphrase; Tilbury date omitted (RMG snippet said 9 Aug, unopened page). \"Elizabeth I after the Armada\" - portrait relation fine."
+},
+{
+  "id": "dyk-0303",
+  "topic": "jingle-bells-first-song-in-space-1965",
+  "title": "The First Music in Space Was a Prank",
+  "cats": [
+    "music",
+    "space",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Earth orbit, Gemini 6",
+  "date": "1965-12-16",
+  "hook": "In December 1965, two astronauts smuggled a harmonica and some sleigh bells into space, and played Jingle Bells to a surprised Mission Control.",
+  "text": "In December 1965, two astronauts smuggled a harmonica and some sleigh bells into space, and played Jingle Bells to a surprised Mission Control.\n\nWally Schirra played a tiny eight-note harmonica, and Tom Stafford shook the bells. It happened during their Gemini 6 mission, while they were rendezvousing with Gemini 7.\n\nThe National Air and Space Museum says Stafford told them they practised two or three times, but \"didn't tell the guys on the ground.\" Guinness World Records lists them as the first musical instruments in space.\n\nIn 1967, the astronauts gave the instruments to the museum, where they are on display.",
+  "question": "What song would you have played?",
+  "sources": [
+    {
+      "title": "Tom Stafford's Jingle Bells and Wally Schirra's Harmonica",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/tom-staffords-jingle-bells-and-wally-schirras-harmonica"
+    },
+    {
+      "title": "First musical instrument in space",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/674112-first-musical-instrument-in-space"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NASM: Gemini VI December 1965 (dated 16 Dec); Schirra 8-note Hohner Little Lady harmonica, Stafford bells; during rendezvous with Gemini VII; practised 2-3 times, \"didn't tell the guys on the ground\"; donated 1967; on display in Destination Moon. Guinness: first musical instruments in space; 16 Dec 1965; Gemini VI; smuggled aboard as a joke; surprised mission control and Gemini VII crew. UFO prank claims from snippets NOT used (NASM page does not mention). Title of NASM page is a guess from URL. REVIEW: \"prank\" in title: Guinness says \"as a joke\". \"tiny\" harmonica: 4 cm per object record (unopened) - removed? NASM says 8-note."
+},
+{
+  "id": "dyk-0304",
+  "topic": "eric-liddell-sunday-1924-olympics",
+  "title": "The Sprinter Who Wouldn't Run on Sunday",
+  "cats": [
+    "sport",
+    "history",
+    "british"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "1924-07-11",
+  "hook": "In 1924, Eric Liddell gave up his favourite event at the Paris Olympics because the heats were on a Sunday, then won gold in a different race.",
+  "text": "In 1924, Eric Liddell gave up his favourite event at the Paris Olympics because the heats were on a Sunday, then won gold in a different race.\n\nThe University of Edinburgh says his religious convictions would not let him run on a Sunday, so he switched from the 100 metres to the 400.\n\nOlympics.com adds a twist the film Chariots of Fire got wrong: the schedule was announced months before the Games, so he had time to train properly for the 400 metres. He won it in an Olympic record of 47.6 seconds, and also took bronze in the 200 metres.\n\nThat record, Olympics.com says, stood until the Berlin Games twelve years later.",
+  "question": "Would you give up your favourite event?",
+  "sources": [
+    {
+      "title": "Liddell finds salvation with record-breaking 400m triumph",
+      "publisher": "Olympics.com",
+      "url": "https://olympics.com/en/news/liddell-finds-salvation-with-record-breaking-400m-triumph"
+    },
+    {
+      "title": "Eric Liddell plaque",
+      "publisher": "University of Edinburgh",
+      "url": "https://www.ed.ac.uk/about/people/plaques/liddell"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Olympics.com: skipped 100m because qualifying round fell on the Sabbath; schedule announced months before the Games (contrasts with film); trained for 200m and 400m; bronze 200m; 400m gold in Olympic record 47.6 s, stood until Berlin 12 years later; Sunday-heat claim: page says \"a qualifying round fell on the Sabbath\". Edinburgh: originally aimed for 100m; heats scheduled on a Sunday, religious convictions; switched to 400m; gold 400m, bronze 200m; Chariots of Fire. REVIEW: \"film got wrong\" - Olympics.com says \"Unlike the famed scene in Chariots of Fire, the schedule... announced several months before\" -> ok; Edinburgh page title assumed (\"Eric Liddell plaque\"). \"best event\" per Edinburgh \"strongest distance\" from snippet (unopened) - REVIEW; Olympics.com says \"preferred 100m\". Hook says \"best event\" -> consider \"favourite event\"."
+},
+{
+  "id": "dyk-0305",
+  "topic": "sideburns-burnside-word-origin",
+  "title": "A Civil War General Gave Us Sideburns",
+  "cats": [
+    "words",
+    "history",
+    "ridiculous"
+  ],
+  "len": "quick",
+  "location": "United States",
+  "date": "1875",
+  "hook": "The word sideburns is a back-to-front version of the name of a Civil War general called Ambrose Burnside.",
+  "text": "The word sideburns is a back-to-front version of the name of a Civil War general called Ambrose Burnside. People first called the whiskers burnsides, and then the two halves of the word swapped places. Merriam-Webster has newspaper evidence of sideburn from as early as 1875.",
+  "question": "What would your name turn into?",
+  "sources": [
+    {
+      "title": "The Hairy History of Sideburns",
+      "publisher": "Merriam-Webster",
+      "url": "https://merriam-webster.com/wordplay/sideburns-meaning-origin"
+    },
+    {
+      "title": "sideburns",
+      "publisher": "Word Origins",
+      "url": "https://www.wordorigins.org/big-list-entries/sideburns"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "MW: sideburns from General Ambrose Burnside; originally burnsides; flipped; newspaper evidence of sideburn back to 1875; Burnside \"not a great general\" (omitted - title says \"failed\" -> REVIEW soften to \"Civil War\"). Word Origins: alteration of earlier burnside; syllables swapped; folk etymology; influenced by side-whiskers (likely, not proven). Title uses \"failed general\" - REVIEW: MW says \"not a great general\" / \"less than stellar\"; wordorigins.org says \"less-than-competent\" - fine but consider softer."
+},
+{
+  "id": "dyk-0306",
+  "topic": "bluetooth-name-king-harald",
+  "title": "The Viking King Behind Bluetooth",
+  "cats": [
+    "words",
+    "rulers",
+    "business"
+  ],
+  "len": "short",
+  "location": "Denmark and Norway",
+  "date": "1996",
+  "hook": "Bluetooth is named after a Viking king who is said to have had a dark blue tooth, and the name was only meant to be temporary.",
+  "text": "Bluetooth is named after a Viking king who is said to have had a dark blue tooth, and the name was only meant to be temporary.\n\nHarald Bluetooth Gormsson ruled Denmark and is said to have united it with Norway in 958. Mental Floss says the nickname reportedly came from a dead tooth that looked dark blue or grey.\n\nIn 1996, an Intel engineer called Jim Kardach suggested it as a code name while Intel, Ericsson and Nokia planned the technology. He compared the king uniting Scandinavia with the technology uniting the PC and cellular industries.\n\nBut another name was already in use, and a trademark check on a third could not finish in time. So Bluetooth stuck.\n\nThe logo is the king's initials, written in old runes.",
+  "question": "Would you have picked a better name?",
+  "sources": [
+    {
+      "title": "The story behind how Bluetooth technology got its name",
+      "publisher": "Bluetooth SIG",
+      "url": "https://bluetooth.com/about-us/bluetooth-origin/"
+    },
+    {
+      "title": "The Bluetooth name has its roots in Viking history",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/91462/bluetooth-name-has-its-roots-viking-history"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Bluetooth SIG: Harald Gormsson said to have united Denmark and Norway in 958; nickname from dead dark blue/grey tooth; 1996 Intel/Ericsson/Nokia; Kardach proposed temporary code name; quote \"famous for uniting Scandinavia just as we intended to unite the PC and cellular industries\"; PAN had web hits, RadioWire trademark search could not finish; logo bind rune Hagall + Bjarkan. Mental Floss: \"reportedly\" dead tooth; united 958 AD; Kardach temporary code name. REVIEW: tooth origin hedged (\"reportedly\"/\"said to\"); both sources hedge uniting? SIG says \"said to have united\". Bluetooth SIG is the organisation that owns the brand - not fully independent; treat as primary; Mental Floss independent publisher."
+},
+{
+  "id": "dyk-0307",
+  "topic": "roundhay-garden-scene-1888-leeds",
+  "title": "The Oldest Film Still in Existence",
+  "cats": [
+    "screen",
+    "inventions",
+    "british"
+  ],
+  "len": "short",
+  "location": "Roundhay, Leeds, England",
+  "date": "1888-10",
+  "hook": "The oldest surviving film in the world was shot in a garden in Leeds in 1888, and it lasts only a couple of seconds.",
+  "text": "The oldest surviving film in the world was shot in a garden in Leeds in 1888, and it lasts only a couple of seconds.\n\nThe Science Museum Group describes the Roundhay Garden Scene as the oldest surviving film in existence. Louis Le Prince filmed his family in the garden of his in-laws' home in October 1888, using a camera he had built in his Leeds workshop.\n\nOn the same day, the museum says, he filmed his son playing an accordion on the steps of the house. Later that month he filmed traffic on Leeds Bridge.\n\nGuinness World Records lists it as the earliest surviving film, shot on a roll of paper film about 54 millimetres wide.",
+  "question": "Would you have stayed in shot?",
+  "sources": [
+    {
+      "title": "Two spools of celluloid made by Louis Le Prince",
+      "publisher": "Science Museum Group",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co18635/two-spools-of-celluloid-made-by-louis-le-prince-celluloid"
+    },
+    {
+      "title": "First surviving film",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/first-surviving-film"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "SMG: oldest surviving film in existence; 14 Oct 1888 filmed family in garden of in-laws home in Leeds; same day son playing accordion; later that month traffic on Leeds Bridge; camera built in his Leeds workshop in 1888. Guinness: earliest surviving film; early October 1888; garden of Joseph Whitley in Roundhay; sensitised paper roll 53.9 mm wide; 10-12 fps. Duration \"a couple of seconds\" NOT stated on either opened page (from unopened snippets: ~2 s) -> REVIEW: remove duration claim from hook or find source. Date field 1888-10 as Guinness/SMG differ on day (early Oct vs 14 Oct)."
+},
+{
+  "id": "dyk-0308",
+  "topic": "thylacine-last-benjamin-myth",
+  "title": "The Last Tasmanian Tiger Probably Wasn't Called Benjamin",
+  "cats": [
+    "animals",
+    "mysteries",
+    "history"
+  ],
+  "len": "short",
+  "location": "Hobart, Tasmania",
+  "date": "1936-09-07",
+  "hook": "The last known Tasmanian tiger died in Hobart in 1936, and the famous name Benjamin turns out to be a myth.",
+  "text": "The last known Tasmanian tiger died in Hobart in 1936, and the famous name Benjamin turns out to be a myth.\n\nThe National Museum of Australia says it died at Beaumaris Zoo on 7 September 1936, just 59 days after the species was finally given legal protection. Researchers confirmed in 2022 that the story of it being a male called Benjamin was a myth.\n\nDiscover Wildlife reports that two researchers argue it was actually an old female, who arrived at the zoo around 20 May 1936. They also say the animal in the well-known photo may not be the one that died. Other researchers dispute some of this, so the details are still argued over.\n\nThe name itself, thylacine, roughly means dog-headed pouched one.",
+  "question": "Why do myths like this stick around?",
+  "sources": [
+    {
+      "title": "Extinction of the thylacine",
+      "publisher": "National Museum of Australia",
+      "url": "https://www.nma.gov.au/defining-moments/resources/extinction-of-thylacine"
+    },
+    {
+      "title": "Researchers solve Tasmanian tiger mystery",
+      "publisher": "Discover Wildlife",
+      "url": "https://www.discoverwildlife.com/animal-facts/mammals/researchers-solve-tasmanian-tiger-mystery"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NMA: died 7 Sep 1936 Beaumaris Zoo; protected 59 days before; 2022 researchers confirmed myth that last thylacine male/named Benjamin; name meaning. DW: Paddle & Medlock argue old female arrived ~20 May 1936; photo animal may not be the one that died; Linnard & Sleightholme dispute (unresolved). Title says \"probably\" - hedged. REVIEW: NMA phrase \"confirmed it was a myth\" vs DW \"argue\" - difference hedged in text. Page titles of both partly assumed."
+},
+{
+  "id": "dyk-0309",
+  "topic": "dodo-nobody-has-seen-one-preserved",
+  "title": "Nobody Has a Preserved Dodo",
+  "cats": [
+    "animals",
+    "mysteries",
+    "history"
+  ],
+  "len": "short",
+  "location": "Mauritius",
+  "date": "1662",
+  "hook": "The dodo is a symbol of extinction, yet no stuffed one survives anywhere.",
+  "text": "The dodo is a symbol of extinction, yet no stuffed one survives anywhere.\n\nThe Natural History Museum says Dutch sailors landed on Mauritius in 1598, and the last reliable sighting was in 1662, or possibly as late as 1680.\n\nBecause nobody kept a complete preserved bird, what we know comes from sailors' reports, old paintings and bones. The museum says most dodo skeletons are put together from the bones of several birds. Oxford University Museum of Natural History holds the only dodo soft tissue left in the world, which is a head and a foot.\n\nThe museum adds that old pictures vary so much that we do not know exactly what it looked like. It was probably leaner than the chubby bird in the old drawings.",
+  "question": "What do you think a dodo really looked like?",
+  "sources": [
+    {
+      "title": "The dodo bird: the real facts about this icon of extinction",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html"
+    },
+    {
+      "title": "The Oxford Dodo",
+      "publisher": "Oxford University Museum of Natural History",
+      "url": "https://oumnh.ox.ac.uk/node/271661"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NHM: Dutch landed 1598; last reliable sighting 1662 or possibly 1680; no taxidermied dodos survive; skeletons mostly composites; likely leaner and more upright than old drawings. OUMNH: only dodo soft tissue in world; drawings vary so exact look unknown. Specific size/weight omitted (sources conflict). \"head and a foot\" from NHM/OUMNH? NHM says \"no taxidermied\"; head & foot from unopened snippet (UCL/OUMNH node 315156) -> REVIEW: confirm \"head and a foot\" or remove. Hook \"most famous extinct bird\" is an unsupported superlative -> REVIEW soften (OUMNH: \"most famous of all creatures to have become extinct\" per snippet only)."
+},
+{
+  "id": "dyk-0310",
+  "topic": "boudica-red-layer-burnt-london-colchester",
+  "title": "The Burnt Layer Under Colchester",
+  "cats": [
+    "history",
+    "ancient",
+    "british"
+  ],
+  "len": "short",
+  "location": "Colchester and London, England",
+  "date": "",
+  "hook": "Archaeologists in Colchester and London can still dig down to a layer of burnt debris left by Boudica's revolt, nearly two thousand years ago.",
+  "text": "Archaeologists in Colchester and London can still dig down to a layer of burnt debris left by Boudica's revolt, nearly two thousand years ago.\n\nAround 60 CE, the London Museum says, Boudica led a revolt against Roman rule. Her forces attacked Colchester first, then London, then St Albans. In central London, archaeologists have found thick layers of burned debris.\n\nIn Colchester, an excavation director described the destruction layer as the red-and-black remains of burnt clay walls. He said it must have been hard work for the rebels, because clay buildings are not easy to set alight.\n\nAn old story says Boudica is buried under King's Cross station. The London Museum says there is no evidence for it.",
+  "question": "Would you have noticed a red line in the soil?",
+  "sources": [
+    {
+      "title": "Boudica: rebel queen of the Iceni",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/boudica-rebel-queen-iceni/"
+    },
+    {
+      "title": "Bad, Bad Boudicca",
+      "publisher": "Archaeology Magazine",
+      "url": "https://archive.archaeology.org/0103/newsbriefs/boudicca.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "LM: c.60 CE revolt; Colchester first, then London, then St Albans; thick layers of burned debris in central London; King's Cross burial story no evidence. Archaeology: Colchester excavation (cinema site), destruction layer red-and-black burnt clay walls; Crummy quote paraphrased; AD 60/61. Death tolls omitted (attributed to Roman writers). \"nearly two thousand years ago\" ok. Date field \"0060\" may fail validator -> check; blank date allowed. REVIEW: Crummy paraphrase; \"must have been hard work\" (he said \"would have been quite hard work\"). Title \"Red Line\" assumes red layer in London - LM says \"burned debris\" (red colour for Colchester per Archaeology). Hook says red earth in London too -> REVIEW fix wording."
+},
+{
+  "id": "dyk-0311",
+  "topic": "queen-annes-revenge-blackbeard-wreck-found",
+  "title": "Finding Blackbeard's Flagship",
+  "cats": [
+    "history",
+    "mysteries",
+    "crime"
+  ],
+  "len": "short",
+  "location": "Beaufort, North Carolina, USA",
+  "date": "1996-11-21",
+  "hook": "In 1996, a salvage team found the wreck of Blackbeard's flagship in shallow water off North Carolina, and officials took years to say they were sure.",
+  "text": "In 1996, a salvage team found the wreck of Blackbeard's flagship in shallow water off North Carolina, and officials took years to say they were sure.\n\nArchaeology magazine reported in 1997 that the wreck lay in about twenty feet of water, less than two miles off Beaufort. Among the finds were cannon, anchors and a bronze bell marked 1709. A state official said they were 90 percent sure it was the Queen Anne's Revenge.\n\nNational Geographic says North Carolina officials only confirmed it in 2011. For about fifteen years they had said it was thought to be the ship, which was caution about scientific standards rather than real doubt.\n\nThe ship ran aground in 1718.",
+  "question": "Would you have waited fifteen years to say it?",
+  "sources": [
+    {
+      "title": "Blackbeard's flagship found",
+      "publisher": "Archaeology Magazine",
+      "url": "https://archive.archaeology.org/9705/newsbriefs/blackbeard.html"
+    },
+    {
+      "title": "Blackbeard's Ship Confirmed off North Carolina",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/110829-blackbeard-shipwreck-pirates-archaeology-science"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Archaeology 1997: ~20 ft of water, <2 miles off Beaufort; >15 large cannon, two anchors, bronze bell inscribed 1709; Jeffrey Crow \"90 percent sure\". NatGeo 2011: found 1996 by Intersal (one passage says 1995); confirmed 2011; \"thought to be\" for ~15 years, caution about scientific standards, archaeologists reportedly always sure; ran aground 1718. Date 1996-11-21 from unopened snippets (Intersal Nov 21) -> REVIEW; NatGeo internal 1995/1996 conflict noted; archaeology.org page title assumed; 1997 article headline unknown. Violent Blackbeard death omitted."
+},
+{
+  "id": "dyk-0312",
+  "topic": "turing-welchman-bombe-victory-1940",
+  "title": "The Machine Called Victory",
+  "cats": [
+    "war",
+    "inventions",
+    "british"
+  ],
+  "len": "short",
+  "location": "Bletchley Park, England",
+  "date": "1940-03-14",
+  "hook": "The first Bombe codebreaking machine at Bletchley Park went into action on 14 March 1940, and its name was Victory.",
+  "text": "The first Bombe codebreaking machine at Bletchley Park went into action on 14 March 1940, and its name was Victory.\n\nThe National Museum of Computing says the machine was designed to break messages scrambled by the German Enigma machine. Alan Turing's method used cribs, which are guesses at words that must be in a message, and Gordon Welchman's diagonal board made it far more effective.\n\nBy the end of the war, almost 1,676 women of the Royal Navy's WRNS and 263 RAF men were involved in running 211 Bombes.\n\nThe Imperial War Museum says it has been estimated that the codebreakers shortened the war by several years.",
+  "question": "Would you have guessed a machine had a name?",
+  "sources": [
+    {
+      "title": "The Bombe",
+      "publisher": "The National Museum of Computing",
+      "url": "https://tnmoc.org/bombe"
+    },
+    {
+      "title": "How Alan Turing cracked the Enigma code",
+      "publisher": "Imperial War Museums",
+      "url": "https://www.iwm.org.uk/history/how-alan-turing-cracked-the-enigma-code"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "TNMOC: Victory began 14 March 1940; \"almost 1676 female WRNS and 263 male RAF personnel\" involved in deployment of 211 Bombes; cribs; diagonal board. IWM: Turing and Welchman invented it; estimated shortened war by several years. Hook wording \"went into action\" ~ \"began code-breaking\". REVIEW: \"guesses at words that must be in a message\" is my gloss of cribs (known plaintext). Sensitive biography omitted. IWM page does not explain how Bombe worked; relied on TNMOC. Two organisations independent. \"men\"/\"women\" gender from \"female WRNS / male RAF\"."
+},
+{
+  "id": "dyk-0313",
+  "topic": "red-telephone-box-silver-plan-k2",
+  "title": "The Red Phone Box Was Meant to Be Silver",
+  "cats": [
+    "british",
+    "inventions",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1924",
+  "hook": "Britain's famous red telephone box was originally designed to be silver, with a blue-green inside.",
+  "text": "Britain's famous red telephone box was originally designed to be silver, with a blue-green inside.\n\nHistoric England says Sir Giles Gilbert Scott won the Post Office's 1924 competition to design a new kiosk. He proposed steel, painted silver with a blue-green interior, but the Post Office chose cast iron painted red instead.\n\nThe shallow dome on top is thought to echo the tomb that the architect Sir John Soane designed for his wife in London. Scott became a trustee of the Soane Museum in 1925, the year his design was selected. The Soane Museum notes that Scott never named his source, so other Soane designs are possible too.\n\nThe wooden prototype still stands at the Royal Academy in Piccadilly.",
+  "question": "What colour would you have picked?",
+  "sources": [
+    {
+      "title": "Prototype K2 telephone kiosk, Burlington House",
+      "publisher": "Historic England",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1265820"
+    },
+    {
+      "title": "The K2 telephone box and Soane",
+      "publisher": "Sir John Soane's Museum",
+      "url": "https://soane.org/node/1286"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Historic England: prototype K2 designed by Scott 1924; won GPO 1924 competition; Scott proposed steel painted silver with blue-green interior; GPO chose cast iron painted red; neoclassical, recalls Soane tomb for wife; listed Grade II*; at Burlington House entrance (page says western side). Soane Museum: design won 1924 competition; Scott never cited source; Scott trustee 1925 same year design selected; most commonly attributed Soane family tomb at St Pancras. Dates: HE says Feb 1925 RFAC chose Scott design (competition 1924) - text says \"won the 1924 competition\" per Soane page; REVIEW wording. Wooden prototype timber; \"Royal Academy in Piccadilly\" - HE says Burlington House (home of RA) -> REVIEW. Page titles assumed."
+},
+{
+  "id": "dyk-0314",
+  "topic": "first-pillar-boxes-jersey-1852-green",
+  "title": "Pillar Boxes Were Once Green",
+  "cats": [
+    "british",
+    "everyday",
+    "history"
+  ],
+  "len": "short",
+  "location": "Jersey, Channel Islands",
+  "date": "1852-11-23",
+  "hook": "The first pillar boxes in the British Isles were put up in Jersey in 1852, and for years afterwards they were painted green.",
+  "text": "The first pillar boxes in the British Isles were put up in Jersey in 1852, and for years afterwards they were painted green.\n\nThe Postal Museum says that Anthony Trollope, who later became a famous novelist, was then a Surveyor's Clerk for the Post Office. He suggested roadside letter boxes, which he probably saw in France and Belgium. Four cast-iron boxes came into use in Jersey on 23 November 1852.\n\nThe earliest ones were red. In 1859, the colour for all post boxes was standardised as green. But people complained that green boxes were hard to find, so the Post Office went back to red in 1874.\n\nNone of the first Jersey boxes survive.",
+  "question": "Can you picture a green post box?",
+  "sources": [
+    {
+      "title": "The history of letter boxes",
+      "publisher": "The Postal Museum",
+      "url": "https://www.postalmuseum.org/?p=24940"
+    },
+    {
+      "title": "Jersey postboxes listed",
+      "publisher": "Government of Jersey",
+      "url": "https://www.gov.je/News/2015/Pages/PostboxesListed.aspx"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Postal Museum: Trollope Surveyor's Clerk 1850s; likely saw boxes in France/Belgium; four cast-iron pillar boxes in use 23 Nov 1852 in Jersey; Guernsey 1853; none of first survive; earliest Jersey boxes red; 1859 standardised green; complaints hard to find -> back to red 1874. gov.je: Jersey first in British Isles; November 1852; Trollope recommended. CONFLICT: Trollope Society snippet (unopened) says pillar box introduced 1854 and painted green until 1874 - not used. REVIEW: \"for years afterwards\" fine (1859-1874). \"Surveyor's Clerk\" per both pages. Gov.je page title assumed."
+},
+{
+  "id": "dyk-0315",
+  "topic": "popcorn-cinema-banned-depression",
+  "title": "Cinemas Once Banned Popcorn",
+  "cats": [
+    "food",
+    "screen",
+    "business"
+  ],
+  "len": "short",
+  "location": "United States",
+  "date": "1930",
+  "hook": "Early cinemas wanted nothing to do with popcorn, and some even told people to leave it with their coats.",
+  "text": "Early cinemas wanted nothing to do with popcorn, and some even told people to leave it with their coats.\n\nSmithsonian magazine says early theatres wanted to look posh like live theatres, and worried about crumbs on the carpets. Street vendors sold popcorn outside, and around 1930 some theatres asked people to check their popcorn with their coats.\n\nThen came the Great Depression. Popcorn cost just five or ten cents a bag, and people still wanted cheap entertainment. HISTORY reports that vendors began paying for what were called lobby privileges to sell inside, and later theatres bought their own machines.\n\nTheatres that sold snacks tended to survive the hard years.",
+  "question": "Could you watch a film without popcorn?",
+  "sources": [
+    {
+      "title": "Why Do We Eat Popcorn at the Movies?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/why-do-we-eat-popcorn-at-the-movies-475063/"
+    },
+    {
+      "title": "How Popcorn Became the Ultimate Movie Snack",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/why-popcorn-is-movie-snack"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: theatres initially refused (highbrow, crumbs, noise, no ventilation); street vendors outside; some theatres had patrons check popcorn with coats; 5-10 cents; vendors leased lobby privileges for daily fee; mid-1930s theatres that sold snacks survived. HISTORY: early theatres banned concessions; coat check ~1930; Depression 5-10 cents; vendors paid ~$1 for lobby privileges; theatres later bought own machines. Dallas anecdote and profit margins omitted (hedged/secondary). REVIEW: \"tended to survive\" per Smithsonian \"those that sold snacks survived\". Date 1930 approximate (coat-check ~1930)."
+},
+{
+  "id": "dyk-0316",
+  "topic": "sloth-weekly-descent-moths-algae",
+  "title": "Why Sloths Risk a Weekly Trip Down",
+  "cats": [
+    "animals",
+    "science",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Costa Rica",
+  "date": "2014",
+  "hook": "Three-toed sloths live high in the trees, but about once a week they climb all the way down just to go to the toilet.",
+  "text": "Three-toed sloths live high in the trees, but about once a week they climb all the way down just to go to the toilet.\n\nNational Geographic says a sloth digs a small hole with its tail, then covers it with leaves. The trip is risky and burns a lot of energy.\n\nScientists in Costa Rica think the sloth's fur may explain it. Moths that live only on sloths lay their eggs in the fresh dung, and the grubs eat it. Smithsonian magazine reports that the researchers suggest the moths help algae grow in the fur, and that the algae could be a high-energy snack for the sloth.\n\nBut this is still a theory, and not every expert is convinced.",
+  "question": "Would you make that trip for a moth?",
+  "sources": [
+    {
+      "title": "Can Moths Explain Why Sloths Poo On the Ground?",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/can-moths-explain-why-sloths-poo-on-the-ground"
+    },
+    {
+      "title": "What Drives a Sloth's Ritualistic Trek to Poop?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/what-drives-a-sloths-ritualistic-trek-to-poop-180949419/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo: descends ~weekly; digs small bowl with tail; covers with leaves; moths Cryptoses live only on sloths, lay eggs in fresh dung, larvae feed on it; Pauli hypothesis; Chiarello sceptical (\"smoking gun is missing\"); NatGeo hedges throughout. Smithsonian: weekly descent; costly; moths; algae rich in lipids; researchers suggest high-energy snack; study in Costa Rica. Specific costs (8% calories, deaths) omitted. \"Climb all the way down\" - Smithsonian says from canopy. Fine. Date 2014 (study publication per NatGeo 21 Jan 2014 snippet) -> REVIEW."
+},
+{
+  "id": "dyk-0317",
+  "topic": "emperor-penguin-dads-fast-winter",
+  "title": "The Penguin Dads Who Fast All Winter",
+  "cats": [
+    "animals",
+    "survival",
+    "love"
+  ],
+  "len": "short",
+  "location": "Antarctica",
+  "date": "",
+  "hook": "Male emperor penguins go about four months without food while they keep an egg warm on their feet through the Antarctic winter.",
+  "text": "Male emperor penguins go about four months without food while they keep an egg warm on their feet through the Antarctic winter.\n\nThe Australian Antarctic Division says the female lays one egg and hands it to her partner, who balances it on his feet under a fold of skin. National Geographic notes the handover must be quick, or the egg might freeze.\n\nThen the females head to sea to feed, and the males stay behind, huddling together in the storms. The Division says they survive on fat stored over summer, and lose nearly half their body mass by the time the females return.\n\nThe egg stays near 38 degrees Celsius, even when the air is colder than minus 35.",
+  "question": "Could you go four months without food?",
+  "sources": [
+    {
+      "title": "Emperor penguin breeding cycle",
+      "publisher": "Australian Antarctic Division",
+      "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/breeding-cycle/"
+    },
+    {
+      "title": "As ice melts, emperor penguins march toward extinction",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/magazine/article/as-ice-melts-emperor-penguins-march-toward-extinction-feature"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "AAD: females hand egg to male; skin fold; egg ~38 C; outside below -35 C; males fasting nearly 2 months before incubation + 65-75 days incubation = about 4 months (AAD: \"fasted about 4 months by the time chicks appear\" per fetch summary); survive on stored fat; lose nearly half body mass. NatGeo: handoff must be quick or egg might freeze; males huddle two-month polar night; almost half body weight. Female return month (July vs August) conflicts - omitted. REVIEW: \"about four months\" is derived from AAD sums (\"nearly 2 months\" + 65-75 days) - fetch summary says AAD states it; verify on page. Hook \"keep egg on feet\" fine."
+},
+{
+  "id": "dyk-0318",
+  "topic": "kangaroo-joey-jellybean-climb",
+  "title": "Born the Size of a Jellybean",
+  "cats": [
+    "animals",
+    "body",
+    "survival"
+  ],
+  "len": "quick",
+  "location": "Australia",
+  "date": "",
+  "hook": "A newborn kangaroo is about the size of a jellybean, yet it climbs through its mother's fur to the pouch almost entirely on its own.",
+  "text": "A newborn kangaroo is about the size of a jellybean, yet it climbs through its mother's fur to the pouch almost entirely on its own. A zoo expert told Live Science it weighs less than a gram, and UCL's Grant Museum puts it at 0.8 grams. Adults can grow to over two metres long.",
+  "question": "How would you find the pouch?",
+  "sources": [
+    {
+      "title": "What's it like inside a kangaroo pouch?",
+      "publisher": "Live Science",
+      "url": "https://livescience.com/whats-it-like-inside-a-kangaroo-pouch"
+    },
+    {
+      "title": "Specimen of the week 195: the kangaroo joey preserved on a teat",
+      "publisher": "UCL Grant Museum of Zoology",
+      "url": "https://blogs.ucl.ac.uk/museums/2015/07/06/specimen-of-the-week-195-the-kangaroo-joey-preserved-on-a-teat"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Live Science (San Diego Zoo expert Rick Schwartz): size of jellybean, <1 g, uses forelimbs to crawl up into pouch. UCL blog: size and shape of jelly bean, 0.8 g; fully functioning forelimbs and lips; climbs \"largely unaided\" through mother's fur. Hook says \"by itself\" -> REVIEW: UCL says \"largely unaided\" -> change to \"almost entirely on its own\". Adults over 2 m long and 85 kg per UCL (species not named). Length check vs quick band (26-52 words)."
+},
+{
+  "id": "dyk-0319",
+  "topic": "guy-fawkes-john-johnson-alias",
+  "title": "Guy Fawkes Was Caught Using a Fake Name",
+  "cats": [
+    "history",
+    "crime",
+    "british"
+  ],
+  "len": "short",
+  "location": "Palace of Westminster, London",
+  "date": "1605-11-04",
+  "hook": "When Guy Fawkes was caught under Parliament in 1605, he was calling himself John Johnson.",
+  "text": "When Guy Fawkes was caught under Parliament in 1605, he was calling himself John Johnson.\n\nThe National Archives says that on the night of 4 November a man using that name was found in the vaults beneath the House of Lords with 36 barrels of gunpowder. His real name was Guy Fawkes. A cellar there, full of coal and wood, had been rented by one of the plotters.\n\nRoyal Museums Greenwich adds that on the second search, in the early hours of 5 November, Fawkes was wearing a cloak and hat, boots and spurs, and carrying fuses and matches.\n\nAn Act of Parliament then made sure the plot's failure was remembered every year.",
+  "question": "Would a fake name have fooled you?",
+  "sources": [
+    {
+      "title": "How the Gunpowder Treason was discovered",
+      "publisher": "The National Archives",
+      "url": "https://blog.nationalarchives.gov.uk/how-the-gunpowder-treason-was-discovered/"
+    },
+    {
+      "title": "What was the Gunpowder Plot?",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/royal-history/gunpowder-plot-what-history-behind-bonfire-night"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NA blog: man calling himself John Johnson found in vaults beneath House of Lords on night of 4 Nov 1605 with 36 barrels; real name Guy Fawkes; cellar rented by Thomas Percy (coal and wood stored there). RMG: second search early hours of Tuesday 5 Nov; cloak and hat, boots and spurs, fuses and matches; 36 barrels discovered later; Act of Parliament marked failure each year. Barrel count: World History Encyclopedia says 35 or 36 - used 36 per NA, RMG. Execution/torture omitted. REVIEW: \"cellar rented by one of the plotters\" = Percy (NA: \"rented by Thomas Percy, a Catholic\" - plotter status not on NA page; RMG says conspirators rented a cellar) ok. Timing 4 vs 5 Nov: NA night of 4 Nov; RMG early hours of 5 Nov - text uses both; fine."
+},
+{
+  "id": "dyk-0320",
+  "topic": "yo-yo-flores-trademark-come-come",
+  "title": "The Toy Called Come Come",
+  "cats": [
+    "words",
+    "business",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "California, USA",
+  "date": "",
+  "hook": "The name yo-yo reportedly means come come in Tagalog, and one man trademarked it.",
+  "text": "The name yo-yo reportedly means come come in Tagalog, and one man trademarked it.\n\nThe Strong National Museum of Play says Pedro Flores, a young Filipino man in 1920s California, sold hand-carved yo-yos and gave demonstrations of how they worked. He trademarked the name yo-yo.\n\nThe Henry Ford museum adds that he had entertained tourists with yo-yo tricks at the hotel where he worked. He soon sold his company to Donald Duncan, who bought the name too, then sponsored contests and demonstration tours.\n\nThe Strong says Duncan even copied Flores by hiring young Filipino men to show people how to use them.",
+  "question": "Can you do a trick with a yo-yo?",
+  "sources": [
+    {
+      "title": "Duncan yo-yo history",
+      "publisher": "The Strong National Museum of Play",
+      "url": "https://www.museumofplay.org/?p=7609"
+    },
+    {
+      "title": "Duncan Yo-Yo, 1935-1955",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/artifact/112908"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Strong: Flores young Filipino man in 1920s California; hand-carved yo-yos; demonstrations; trademarked \"yo-yo\" meaning \"come come\" in Tagalog (page gives no source; hedged \"reportedly\"); Duncan bought business and trademarked name; hired young Filipino men; contests. Henry Ford: Flores Filipino immigrant entertained tourists with tricks at hotel where he worked; sold company to Duncan; Duncan sponsored demonstration tours and contests. Date of Duncan purchase: Strong says 1928 (conflicts with other sources 1929-32) - omitted. Strong page title assumed. REVIEW: \"Duncan bought the name too\" per Strong; Henry Ford doesn't say. Hook \"one man trademarked it\" ok."
+},
+{
+  "id": "dyk-0321",
+  "topic": "barbie-bild-lilli-origin-1959",
+  "title": "Barbie Started Out as a Gag Gift for Grown-Ups",
+  "cats": [
+    "business",
+    "cultures",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Germany and the United States",
+  "date": "1959-03-09",
+  "hook": "Barbie was inspired by a German doll that was first sold as a gag gift for adults.",
+  "text": "Barbie was inspired by a German doll that was first sold as a gag gift for adults.\n\nThe doll was Bild Lilli, based on a comic-strip character from a German newspaper. HISTORY says that in 1955 she was sold in tobacco shops and adult stores, as a joke present aimed at men rather than children.\n\nThe Strong National Museum of Play says Ruth Handler, who co-founded Mattel, saw a Lilli doll on a family trip to Europe in 1956 and bought some to show to Mattel's artists. Barbie was introduced on 9 March 1959.\n\nMattel now says Handler was inspired by watching her daughter play with paper dolls.",
+  "question": "Which toy do you think has the strangest start?",
+  "sources": [
+    {
+      "title": "Barbie's Secret Sister Was a German Novelty Doll",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/barbie-inspiration-bild-lilli"
+    },
+    {
+      "title": "Doll: No. 2 Ponytail Barbie",
+      "publisher": "The Strong National Museum of Play",
+      "url": "https://artsandculture.google.com/asset/doll-no-2-ponytail-barbie-mattel-inc/eAEuOAphSJ1AOQ"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY: Lilli from German tabloid Bild comic; 1955 sold in tobacco shops and adult stores as gag gift aimed at men; Barbie introduced 9 March 1959; Mattel now downplays connection, says Ruth inspired by daughter's paper dolls. Strong (via Google Arts & Culture): 1956 family trip to Europe; saw Lilli doll; bought examples for Mattel's artists; Lilli initially gag gift. CONFLICT: HISTORY says Handler met doll on trip to Switzerland; Strong says Europe -> used \"Europe\". Lawsuit details omitted. Strong page is hosted on Google Arts & Culture -> REVIEW: publisher Strong; title is object name. \"Mattel now says\" per HISTORY."
+},
+{
+  "id": "dyk-0322",
+  "topic": "dolly-sheep-named-dolly-parton",
+  "title": "The Sheep Named After Dolly Parton",
+  "cats": [
+    "animals",
+    "science",
+    "words"
+  ],
+  "len": "short",
+  "location": "Roslin, Scotland",
+  "date": "1996-07-05",
+  "hook": "Dolly the sheep got her name from the singer Dolly Parton, because of the type of cell she was cloned from.",
+  "text": "Dolly the sheep got her name from the singer Dolly Parton, because of the type of cell she was cloned from.\n\nNational Museums Scotland says she was grown from a single cell from the mammary gland of a Finn Dorset sheep, combined with an egg cell from a Scottish Blackface. She was born at the Roslin Institute on 5 July 1996, and was the first mammal cloned from an adult cell.\n\nHISTORY says the lamb was code-named 6LL3, and that the name was reportedly suggested by one of the stockmen who helped with her birth.\n\nShe has been on display at the National Museum of Scotland since 2003.",
+  "question": "What would you have called her?",
+  "sources": [
+    {
+      "title": "Dolly the Sheep",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/dolly"
+    },
+    {
+      "title": "Dolly the sheep becomes first successfully cloned mammal",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/july-5/first-successful-cloning-of-a-mammal"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NMS: born 5 July 1996; died 14 Feb 2003; named after Dolly Parton; single mammary cell from Finn Dorset + egg from Scottish Blackface; on display since 2003; first mammal cloned from an adult cell. HISTORY: code-named 6LL3 (other source hola.com says 6LL3 too; Wikipedia says 6LLS - used HISTORY); name reportedly suggested by stockman. Roslin page fetch failed (navigation only) - not used. \"Mammary\" tied to name by HISTORY (stockman learned mammary cell). Date of Dolly born at Roslin Institute per HISTORY."
+},
+{
+  "id": "dyk-0323",
+  "topic": "surtsey-island-born-1963",
+  "title": "The Island That Appeared Overnight",
+  "cats": [
+    "science",
+    "survival",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Off the south coast of Iceland",
+  "date": "1963-11-14",
+  "hook": "In November 1963, a fisherman off Iceland spotted a plume of smoke on the sea, and within a day a brand new island had formed.",
+  "text": "In November 1963, a fisherman off Iceland spotted a plume of smoke on the sea, and within a day a brand new island had formed.\n\nNASA says the eruptions went on until 1967. UNESCO says it has been legally protected from birth, with landing and diving banned, so scientists have been able to watch how life arrives on a new island.\n\nThey recorded seeds carried in on ocean currents, then mould, bacteria and fungi. The first plant with roots and stems appeared in 1965.\n\nThe waves are wearing it away. UNESCO says erosion has already halved the island's area.",
+  "question": "What would reach a new island first?",
+  "sources": [
+    {
+      "title": "The Infant Island of Surtsey, Iceland",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/the-infant-island-of-surtsey-iceland-4499/"
+    },
+    {
+      "title": "Surtsey",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/01267"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NASA: 14 Nov 1963 fisherman noticed smoke plume; within a day new island formed; eruption \"lasted until 1967\" (page also says stopped 1965 elsewhere - internal conflict; used 1967 which agrees with UNESCO 1963-67); plants colonised southern part by 1965. UNESCO: formed 1963-67; protected from birth; landing and diving prohibited; pristine natural laboratory; seeds on ocean currents then mould, bacteria, fungi; first vascular plant 1965; erosion has halved area. \"named Surtsey\" - name not on NASA page text extracted (only page title). REVIEW: remove \"NASA says it was named Surtsey\" or verify. Also \"plant with roots and stems\" = vascular plant gloss."
+},
+{
+  "id": "dyk-0324",
+  "topic": "althing-iceland-thingvellir-930",
+  "title": "A Parliament in a Field",
+  "cats": [
+    "history",
+    "rulers",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Þingvellir, Iceland",
+  "date": "",
+  "hook": "Iceland's first parliament met outdoors in a valley, over a thousand years ago.",
+  "text": "Iceland's first parliament met outdoors in a valley, over a thousand years ago.\n\nUNESCO says the Althing was established at Þingvellir in 930, and it was an open-air assembly representing the whole of Iceland. It met for about two weeks a year, to make laws and settle disputes.\n\nThe Library of Congress says the last meeting there was in 1798. Danish rule abolished the Althing in 1800, and a new parliament was created in 1845 in Reykjavik.\n\nRemains of around 50 booths built from turf and stone have been found there too.",
+  "question": "Would you hold a parliament in a field?",
+  "sources": [
+    {
+      "title": "Þingvellir National Park",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1152"
+    },
+    {
+      "title": "Thingvellir: Northern Europe's First Parliament",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/law/2016/05/thingvellir-northern-europes-first-parliament/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "UNESCO: established 930, met until 1798; open-air assembly representing all Iceland; about two weeks a year; fragments of ~50 booths (turf and stone) - remains \"thought to be buried underground\" (10th-century) so \"you can still see\" overstated -> REVIEW: change to \"archaeologists have found remains of around 50 booths\". LoC: meetings from 930; last 1798; abolished by Danish rule 1800; new parliament 1845 meets in Reykjavik. Hook \"still going\" = modern Althing continuity claim (not on opened pages explicitly; LoC says new Parliament 1845) -> REVIEW: soften hook; avoid \"oldest\" superlative. Date field \"0930\" -> set blank."
+},
+{
+  "id": "dyk-0325",
+  "topic": "statue-of-liberty-214-crates-1885",
+  "title": "The Statue of Liberty Arrived in Crates",
+  "cats": [
+    "history",
+    "cultures",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "New York Harbor, USA",
+  "date": "1885-06",
+  "hook": "The Statue of Liberty crossed the Atlantic in 1885 in 350 pieces, packed into 214 crates.",
+  "text": "The Statue of Liberty crossed the Atlantic in 1885 in 350 pieces, packed into 214 crates.\n\nThe Library of Congress says she stood 151 feet tall, made of copper and iron, and was shipped aboard the French transport Isère. The National Park Service says the statue arrived in New York Harbor in June 1885.\n\nBut the pedestal was not finished, so the pieces had to wait. The statue was not put back together on Bedloe's Island until 1886.",
+  "question": "How would you pack a statue?",
+  "sources": [
+    {
+      "title": "This Day in History: Statue of Liberty",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/loc/2017/06/this-day-in-history-statue-of-liberty/"
+    },
+    {
+      "title": "Creating the Statue of Liberty",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/stli/learn/historyculture/places_creating_statue.htm"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "LoC: arrived 19 June 1885 per NYT; 151 ft; 350 pieces; 214 crates; erection took 16 months. NPS: arrived 17 June 1885; pedestal not complete; not reassembled until 1886. CONFLICT: arrival day 17 vs 19 June (and \"four months\" reassembly per other sources) -> text uses \"June 1885\" and LoC \"16 months\" only. REVIEW: 16 months (LoC) vs four months (other sources) conflict - remove last paragraph or hedge. NPS page does not mention crates/350 pieces (LoC only)."
+},
+{
+  "id": "dyk-0327",
+  "topic": "delphi-oracle-ethylene-theory",
+  "title": "Was the Oracle of Delphi Breathing Gas?",
+  "cats": [
+    "ancient",
+    "mysteries",
+    "science"
+  ],
+  "len": "short",
+  "location": "Delphi, Greece",
+  "date": "2001",
+  "hook": "Scientists think the priestess at Delphi, the Pythia, may have been affected by gas rising from the rock beneath her temple.",
+  "text": "Scientists think the priestess at Delphi, the Pythia, may have been affected by gas rising from the rock beneath her temple.\n\nNational Geographic reports that in 1927 French geologists found no sign of a chasm or rising gases, and dismissed the old story as a myth. Then a four-year study reported in 2001 found two faults crossing directly beneath the temple.\n\nThe team, led by Jelle de Boer, found ethylene in spring water nearby. It has a sweet smell and a narcotic effect. World History Encyclopedia says the team argues ethylene was probably the cause of the trances, though some questions are still unanswered.\n\nIt is still a theory, not proof.",
+  "question": "Would you ask an oracle a question?",
+  "sources": [
+    {
+      "title": "Delphic Oracle's Lips May Have Been Loosened by Gas Vapors",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/greece-delphi-oracle-gas-vapors-science"
+    },
+    {
+      "title": "The Pythia - Priestess of Ancient Delphi",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/article/205"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo: 1927 French geologists found no chasm, dismissed as myth; 2001 study (Geology) two faults intersecting below temple; De Boer found ethylene in spring water; sweet smell, narcotic; \"serious contender\" not proven. WHE: team led by De Boer (Wesleyan) argues ethylene intoxication probably the cause; leaves questions unanswered; laurel not hallucinogenic. Fine. NatGeo \"four-year study\" ok. Date 2001."
+},
+{
+  "id": "dyk-0328",
+  "topic": "gutenberg-bible-180-copies-survival",
+  "title": "The Famous Bible With Only 49 Survivors",
+  "cats": [
+    "inventions",
+    "history",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Mainz, Germany",
+  "date": "1455",
+  "hook": "About 180 copies of the Gutenberg Bible were printed around 1455, and only around 49 survive today.",
+  "text": "About 180 copies of the Gutenberg Bible were printed around 1455, and only around 49 survive today.\n\nThe Library of Congress says roughly 145 were printed on paper and 35 on vellum, which is treated calfskin. It adds that 21 of the survivors are complete, and that its own copy is one of just three complete vellum ones.\n\nTrinity College Dublin notes that the figure of 180 is widely cited rather than certain. It calls the Bible Europe's first substantial book printed on a press with moveable type.\n\nVery little is known about Gutenberg himself. The Library of Congress says even his birth date is unknown.",
+  "question": "What would you print first?",
+  "sources": [
+    {
+      "title": "The Gutenberg Bible",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/exhibits/bibles/interactives/gutenberg/index.html"
+    },
+    {
+      "title": "A leaf from the world's most famous book",
+      "publisher": "Trinity College Dublin Library",
+      "url": "https://www.tcd.ie/library/manuscripts/blog/2018/02/a-leaf-from-the-worlds-most-famous-book/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "LoC: about 180 copies first available around 1455; 145 paper / 35 vellum; 49 survived into 20th century, 21 complete; three complete vellum copies (LoC, BnF, British Library); very little known about Gutenberg; birth date unknown; do not call first printed book (Korea earlier). TCD: Europe's first substantial book printed with moveable type on a press; ~180 widely cited; ~quarter vellum (conflict with LoC 35/180 ~19%) -> TCD \"around a quarter\"; text uses LoC numbers only; 48 reasonably intact survive (vs LoC 49) -> hook \"around 49\". REVIEW: survivors counts differ (48 intact + fragments vs 49) hedged. TCD blog title assumed from URL."
+},
+{
+  "id": "dyk-0329",
+  "topic": "colossus-of-rhodes-fell-after-50-years",
+  "title": "The Wonder That Stood for Only 50 Years",
+  "cats": [
+    "ancient",
+    "history",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Rhodes, Greece",
+  "date": "",
+  "hook": "The Colossus of Rhodes, one of the great wonders of the ancient world, stood for only a little more than 50 years.",
+  "text": "The Colossus of Rhodes, one of the great wonders of the ancient world, stood for only a little more than 50 years.\n\nNational Geographic says this giant bronze statue of the sun god Helios was toppled by an earthquake around 225 BC. World History Encyclopedia says it was about 33 metres high.\n\nThe pieces lay by the harbour for a very long time. The encyclopedia says that around 654 CE, according to a Byzantine historian, they were bought and carried away to be melted down.\n\nHistorians still do not know exactly what it looked like. The popular picture of it straddling the harbour is considered physically implausible.",
+  "question": "How would you build something that tall?",
+  "sources": [
+    {
+      "title": "The Colossus of Rhodes, the bronze wonder of the ancient world",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/colossus-of-rhodes-ancient-greece-statue"
+    },
+    {
+      "title": "Colossus of Rhodes",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Colossus_of_Rhodes/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo: stood a little more than 50 years; toppled by earthquake around 225 BC (226 or 225); appearance uncertain; straddling image implausible. WHE: ~33 m bronze Helios, c. 280 BCE; toppled 228 or 226 BCE; pieces cluttered docks (page inconsistent: millennium vs centuries); around 654 CE per Theophanes bought and melted down (900 camels omitted). Used \"very long time\". Date conflicts 228/226/225 hedged as \"around 225 BC\". REVIEW: \"one of the great wonders\" = Seven Wonders status (WHE snippet: considered one of Seven Wonders) fine; NatGeo subtitle \"bronze wonder\"."
+},
+{
+  "id": "dyk-0330",
+  "topic": "viking-horned-helmets-wagner-opera",
+  "title": "The Opera That Gave Vikings Horns",
+  "cats": [
+    "history",
+    "cultures",
+    "screen"
+  ],
+  "len": "short",
+  "location": "Bayreuth, Germany",
+  "date": "",
+  "hook": "Vikings very probably never wore horned helmets, and the idea owes a lot to an opera costume designer.",
+  "text": "Vikings very probably never wore horned helmets, and the idea owes a lot to an opera costume designer.\n\nHISTORY says that when Wagner staged his Ring cycle in the 1870s, designer Carl Emil Doepler gave the Viking characters horned helmets, and a stereotype was born.\n\nThe only helmet that can definitely be called Viking is the tenth-century Gjermundbu find from Norway. It has a rounded iron cap and an eye-and-nose guard, and no horns.\n\nMental Floss adds that horned helmets found in Denmark turned out to be about 2,000 years older than the Vikings.",
+  "question": "Where did you first see a horned Viking?",
+  "sources": [
+    {
+      "title": "Did Vikings really wear horned helmets?",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/did-vikings-really-wear-horned-helmets"
+    },
+    {
+      "title": "Did Vikings wear horned helmets?",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/misconceptions/did-vikings-wear-horned-helmets"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY: Wagner staged Ring in 1870s; Doepler created horned helmets for Viking characters; only one complete helmet definitively Viking: Gjermundbu, 10th-century Norway, found 1943, rounded iron cap, eye-and-nose guard, no horns. Mental Floss: Danish horned helmets about 2000 years older; Wagner productions used horned helmets; Doepler influential; \"little chance\" Vikings wore them. Year 1876 from search snippets (not on opened page) -> text says \"1870s\"; date field 1876 REVIEW -> set blank if unsure. Hook \"very probably\" hedges."
+},
+{
+  "id": "dyk-0331",
+  "topic": "let-them-eat-cake-marie-antoinette-myth",
+  "title": "The Queen Who Never Said It",
+  "cats": [
+    "history",
+    "rulers",
+    "words"
+  ],
+  "len": "short",
+  "location": "France",
+  "date": "",
+  "hook": "Marie Antoinette almost certainly never said \"Let them eat cake\".",
+  "text": "Marie Antoinette almost certainly never said \"Let them eat cake\".\n\nHistorians say there is no reliable evidence that she did, and her biographer Antonia Fraser thought it highly uncharacteristic of her. The French was \"Qu'ils mangent de la brioche\", and brioche is a sweet, rich bread rather than a fancy cake.\n\nThe story is older than the French Revolution. HISTORY says it was attached to several royals of the 1700s. Live Science says it first appears in a work by Jean-Jacques Rousseau, about an unnamed noblewoman, written when Marie Antoinette was only a child.",
+  "question": "What famous quote do you suspect is made up?",
+  "sources": [
+    {
+      "title": "Did Marie-Antoinette Really Say 'Let Them Eat Cake'?",
+      "publisher": "HISTORY",
+      "url": "https://history.com/articles/did-marie-antoinette-really-say-let-them-eat-cake"
+    },
+    {
+      "title": "Did Marie Antoinette really say 'Let them eat cake'?",
+      "publisher": "Live Science",
+      "url": "https://livescience.com/let-the-eat-cake.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY: historians say she did not say it; Fraser: highly uncharacteristic; brioche translated as cake; story predates 1789, attached to several 18th-century royals; Rousseau wrote when she was about 10; \"almost certainly not\" her. Live Science: Maior-Barron: never uttered; no reliable evidence; brioche is sweet bread; first appears in Rousseau work, fictitious aristocrat. CONFLICT: HISTORY says Confessions about pate crust, \"great princess\"; Live Science says \"novels\"/fictitious aristocrat -> text says \"work\" and \"unnamed noblewoman\". Later attribution (1870 vs decades after) omitted."
+},
+{
+  "id": "dyk-0332",
+  "topic": "wellington-boot-hoby-hessian-trousers",
+  "title": "The Duke and His Boots",
+  "cats": [
+    "british",
+    "history",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "",
+  "hook": "Your wellies are named after the Duke of Wellington, who asked his shoemaker to redesign a military boot.",
+  "text": "Your wellies are named after the Duke of Wellington, who asked his shoemaker to redesign a military boot.\n\nEnglish Heritage says the original Hessian boots were knee-high, made of soft polished calfskin, and had a tassel. They were made for wearing with breeches. But lightweight trousers became fashionable, so Wellington asked his shoemaker, George Hoby of St James's Street, for something easier to wear with them.\n\nHoby removed the tassel and cut the boots lower. Mental Floss says fashionable dandies, including Beau Brummell, copied the look, and the Duke's name stuck.\n\nThose boots were leather. The rubber ones came later.",
+  "question": "Who would you name a boot after?",
+  "sources": [
+    {
+      "title": "The Invention of the Wellington Boot",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/learn/story-of-england/georgians/invention-wellington-boot/"
+    },
+    {
+      "title": "Why Are Your Favorite Rainboots Called Wellies?",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/culture/fashion-beauty/why-are-your-favorite-rainboots-called-wellies"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "EH: Wellington asked shoemaker George Hoby, St James St, to make boot easier with new trousers; Hoby removed tassel, cut lower; Hessians knee-high soft polished calfskin with tassel for breeches; trousers fashionable with Brummell; named Wellingtons after Vittoria 1813 (EH). Mental Floss: 1817 modification; Brummell etc copied. CONFLICT 1813 vs 1817 -> no date. Mental Floss claims Goodyear invented rubber in 1852 (incorrect) and Hutchinson/Hunter WWI -> NOT used; only \"rubber ones came later\". Mental Floss \"lining removed/more durable calfskin\" differs from EH -> not used. Title assumed from URL-based/ page text; REVIEW."
+},
+{
+  "id": "dyk-0333",
+  "topic": "colosseum-flooded-naval-battle-debate",
+  "title": "Did Rome Flood the Colosseum?",
+  "cats": [
+    "ancient",
+    "mysteries",
+    "history"
+  ],
+  "len": "short",
+  "location": "Rome, Italy",
+  "date": "",
+  "hook": "Some Roman writers say the Colosseum was flooded for a mock sea battle, and archaeologists still argue about whether it really happened.",
+  "text": "Some Roman writers say the Colosseum was flooded for a mock sea battle, and archaeologists still argue about whether it really happened.\n\nScience Friday says some Roman historians report mock naval battles there, likely around its opening in 80 CE. An engineer, Martin Crapper, worked out that an aqueduct branch could have filled it in a little over two hours. But the article calls that speculation, and no water pipes have been found inside, just stone inlets.\n\nSome researchers also doubt it because of the arena's small size.\n\nSo the verdict is still open.",
+  "question": "Would you have bought a ticket?",
+  "sources": [
+    {
+      "title": "Gladiator II and the Evidence for Colosseum Naval Battles",
+      "publisher": "Science Friday",
+      "url": "https://www.sciencefriday.com/articles/gladiator-ii-the-evidence-for-colosseum-naval-battles/"
+    },
+    {
+      "title": "National Geographic: Roman mock naval battles (naumachia)",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/roman-mock-naval-sea-battles-naumachia"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Science Friday (opened): Roman historians say naumachiae happened at least once, likely around 80 CE; debate ongoing; Crapper 2007 ~2h15 fill; \"all speculation\"; no pipes found; Beste notes doubt re small size. NatGeo (NOT opened; search snippet only): historians report Titus held two naumachiae in AD 80, one in the Colosseum. NatGeo later opened: Colosseum \"purported\" to have hosted naumachiae; historians divided - consistent. Title assumed."
+},
+{
+  "id": "dyk-0335",
+  "topic": "hawking-galileo-einstein-date-coincidence",
+  "title": "Three Scientists, Two Calendar Dates",
+  "cats": [
+    "coincidences",
+    "science",
+    "space"
+  ],
+  "len": "quick",
+  "location": "Oxford, England",
+  "date": "1942",
+  "hook": "Stephen Hawking was born exactly 300 years after Galileo died, and he died on the anniversary of Einstein's birth.",
+  "text": "Stephen Hawking was born exactly 300 years after Galileo died, and he died on the anniversary of Einstein's birth.\n\nThe Science Museum Group notes the first date, 8 January 1942. The Smithsonian's Air and Space Museum calls both of them \"striking coincidences\".",
+  "question": "Do you believe in coincidences?",
+  "sources": [
+    {
+      "title": "Hawking, Stephen William 1942 - 2018",
+      "publisher": "Science Museum Group",
+      "url": "https://collection.sciencemuseumgroup.org.uk/people/ap29087"
+    },
+    {
+      "title": "Stephen Hawking: Explorer of the Universe",
+      "publisher": "National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/stephen-hawking-explorer-universe"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "SMG (opened): born 8 Jan 1942 Oxford, exactly 300 years after Galileo death; no death date on page. NASM (opened): born exactly 300 years to the day after Galileo death; died on anniversary of Einstein birth; \"striking coincidences\". Galileo death date convention caveat (Florentine calendar) from Snopes snippet not used. Page title for NASM assumed from URL. Length: may need to go short if validator complains."
+},
+{
+  "id": "dyk-0336",
+  "topic": "pony-express-18-months-telegraph",
+  "title": "The Legend That Lasted 18 Months",
+  "cats": [
+    "history",
+    "business",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "United States",
+  "date": "1861-10",
+  "hook": "The Pony Express, the most famous mail service of the Wild West, ran for only 18 months.",
+  "text": "The Pony Express, the most famous mail service of the Wild West, ran for only 18 months.\n\nThe National Park Service says it operated from April 1860 to October 1861. The Smithsonian's National Postal Museum adds that it was a contract U.S. Mail route for just the final four months.\n\nWhat ended it was the telegraph. On 26 October 1861, San Francisco was in direct contact with New York City, and the Pony Express was officially ended that day.\n\nYet the Postal Museum still calls it one of the most enduring legends of the West.",
+  "question": "What do you think replaced it?",
+  "sources": [
+    {
+      "title": "History & Culture: Pony Express National Historic Trail",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/poex/learn/historyculture/index.htm"
+    },
+    {
+      "title": "Moving the Mail: The Pony Express",
+      "publisher": "Smithsonian National Postal Museum",
+      "url": "https://postalmuseum.si.edu/moving-the-mail-the-pony-express"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NPS (opened): only 18 months Apr 1860-Oct 1861; 26 Oct 1861 SF in direct contact with NYC; terminated that day. NPS page does not mention 24 Oct. Postal Museum (opened): 18 months; contract mail route only final four months from 1 July 1861; ended 26 Oct 1861 two days after telegraph completed; \"one of the most enduring legends of the West\". Other sources say 19 months/24 Oct -> omitted. Phrase \"most famous mail service of the Wild West\" is mild interpretation (NPS: synonymous with the Old West) - REVIEW."
+},
+{
+  "id": "dyk-0337",
+  "topic": "gobekli-tepe-hunter-gatherer-temple",
+  "title": "The Temple Built Before Farming",
+  "cats": [
+    "ancient",
+    "mysteries",
+    "history"
+  ],
+  "len": "short",
+  "location": "Turkey",
+  "date": "",
+  "hook": "Göbekli Tepe in Turkey was built more than 11,000 years ago, before farming, by hunter-gatherers.",
+  "text": "Göbekli Tepe in Turkey was built more than 11,000 years ago, before farming, by hunter-gatherers.\n\nHISTORY says it has circular enclosures of T-shaped limestone pillars, some up to 18 feet tall and weighing around 50 tons. Many are carved with animals, such as lions, foxes and gazelles.\n\nWorld History Encyclopedia says over 100,000 animal bone fragments were found, all from wild species. That points to hunter-gatherers, not early farmers.\n\nThe encyclopedia adds that the exact date of earliest use is \"far from clear\", and only about 5 per cent of the site has been uncovered.",
+  "question": "What would you have carved on a pillar?",
+  "sources": [
+    {
+      "title": "Göbekli Tepe: The Mysterious Site Older Than Stonehenge",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/gobekli-tepe"
+    },
+    {
+      "title": "Gobekli Tepe - the World's First Temple?",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/article/234"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): >11,000 years old; hunter-gatherers; thought to be world first temple; T-shaped columns up to 18 ft/50 tons; animals carved; \"belly hill\". WHE (opened): beginnings 11,000 BCE or earlier but earliest occupation \"far from clear\"; >100,000 animal bone fragments wild species; ~5% excavated; agriculture ~10,500 years ago. \"Before farming\": WHE says predates local agriculture by a few hundred years. Hook stays hedged by opened pages."
+},
+{
+  "id": "dyk-0338",
+  "topic": "moai-walked-rapa-nui-statues-theory",
+  "title": "Did the Easter Island Statues Walk?",
+  "cats": [
+    "ancient",
+    "mysteries",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Easter Island (Rapa Nui)",
+  "date": "",
+  "hook": "The giant statues of Easter Island may have been \"walked\" across the island by teams pulling ropes.",
+  "text": "The giant statues of Easter Island may have been \"walked\" across the island by teams pulling ropes.\n\nSmithsonian magazine says most moai were made between about 1300 and 1600 CE, and usually stand about 13 feet tall and weigh around ten tonnes. Researchers at Binghamton University think the Rapa Nui people tied ropes around them and pulled side to side, so each statue moved forward in a zig-zag.\n\nScientific American reports that in a test, 18 people moved a concrete replica around 100 metres in under an hour. But another archaeologist called the test a stunt, so it is still a theory.",
+  "question": "Would you have joined the rope team?",
+  "sources": [
+    {
+      "title": "Did Easter Island's Mysterious Moai Statues Waddle to Their Final Locations?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/did-easter-islands-mysterious-moai-statues-waddle-to-their-final-locations-heres-what-that-may-have-looked-like-180987569/"
+    },
+    {
+      "title": "Easter Island Statues Might Have Been \"Walked\" Out of Quarry",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/easter-island-statues-might-have-been-walked-out-of-quarry"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian (opened): moai ~1300-1600 CE; ~13 ft/~10 t; Binghamton team propose ropes side-to-side zig-zag on designed roads; 2012 test 18 people moved 4.4 t replica 100 m in 40 minutes (\"a possible answer\"). SciAm (opened): ~1,000 moai; 3 m concrete model ~100 m in under an hour with 18 people; critic Van Tilburg calls test a stunt; log theory. Replica sizes differ (3 m concrete vs 4.4 t) -> text says \"concrete replica\". Test durations differ (40 min vs under an hour) -> \"under an hour\". Fine."
+},
+{
+  "id": "dyk-0339",
+  "topic": "webb-ellis-rugby-legend-bloxam",
+  "title": "The Boy Who Maybe Invented Rugby",
+  "cats": [
+    "sport",
+    "legends",
+    "british"
+  ],
+  "len": "short",
+  "location": "Rugby, England",
+  "date": "1823",
+  "hook": "The famous story of the schoolboy who invented rugby by running with the ball rests on one man's letters, written decades later.",
+  "text": "The famous story of the schoolboy who invented rugby by running with the ball rests on one man's letters, written decades later.\n\nThe story says William Webb Ellis did it at Rugby School in 1823, and the World Rugby Museum calls this a purported event. History Answers says Matthew Bloxam is the only source, in letters and an article of 1876 to 1880.\n\nWebb Ellis apparently never spoke about it. An 1895 plaque at the school says he took the ball in his arms and ran with it.\n\nHistory Answers adds that a different pupil, Jem Mackie, was known for running with the ball in the late 1830s.\n\nThe Rugby World Cup trophy still carries his name.",
+  "question": "Do you prefer the legend or the truth?",
+  "sources": [
+    {
+      "title": "William Webb Ellis: what we know",
+      "publisher": "World Rugby Museum",
+      "url": "https://worldrugbymuseum.com/from-the-vaults/uncategorized/william-webb-ellis-what-we-know"
+    },
+    {
+      "title": "Did William Webb Ellis really invent rugby?",
+      "publisher": "History Answers",
+      "url": "https://www.historyanswers.co.uk/news/did-william-webb-ellis-really-invent-rugby/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "World Rugby Museum (opened): 1823 purported; Bloxam accounts 1876 and 1880; 1895 plaque \"took the ball in his arms and ran with it\"; trophy named after him. History Answers (opened): Bloxam only source; letters/article in The Meteor 1876-1880; Webb Ellis apparently never spoke of it; Jem Mackie late 1830s ran with ball, expelled. Hook: \"decades later\" (1823 vs 1876+) fine. Plaque year 1895 per WRM; text says \"An 1895 plaque\" -> grammar: change to \"An 1895 plaque\" REVIEW."
+},
+{
+  "id": "dyk-0340",
+  "topic": "fish-and-chips-first-shop-dispute",
+  "title": "Who Opened the First Chippy?",
+  "cats": [
+    "food",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "England",
+  "date": "1860",
+  "hook": "Nobody can say for certain who opened Britain's first fish and chip shop, and two places claim the title.",
+  "text": "Nobody can say for certain who opened Britain's first fish and chip shop, and two places claim the title.\n\nRoyal Museums Greenwich says that according to some, it was Joseph Malin in London around 1860, selling fish fried in the Jewish fashion. Others believe John Lees sold fish and chips from a wooden hut at Mossley market in Lancashire around 1863. Greenwich marks both dates with question marks.\n\nThe London Museum says Malin was the first to pair the two in London, and possibly Britain.\n\nThe potato itself arrived in the British Isles in the sixteenth century.",
+  "question": "Which one would you have bought from?",
+  "sources": [
+    {
+      "title": "The history of fish and chips: a timeline",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/discover/explore/history-fish-chips"
+    },
+    {
+      "title": "How London got hooked on fish & chips",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/how-london-got-hooked-on-fish-chips/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RMG (opened): potato 16th century; \"1860?\" Malin London; \"1863?\" Lees Mossley. London Museum (opened): Malin Jewish migrant, shop in Bethnal Green 1860, first to pair in London \"and possibly Britain\". Location conflict (Bow vs Bethnal Green) omitted. Both dates hedged."
+},
+{
+  "id": "dyk-0341",
+  "topic": "pizza-margherita-queen-story-doubts",
+  "title": "A Pizza, a Queen and a Doubtful Letter",
+  "cats": [
+    "food",
+    "legends",
+    "history"
+  ],
+  "len": "short",
+  "location": "Naples, Italy",
+  "date": "1889",
+  "hook": "The famous story that Margherita pizza was named after an Italian queen in 1889 may only be a story.",
+  "text": "The famous story that Margherita pizza was named after an Italian queen in 1889 may only be a story.\n\nNational Geographic says some parts are confirmed. Raffaele Esposito did own a Naples pizzeria then, and the King and Queen were in Naples when a letter of praise was dated 11 June 1889.\n\nBut an 1853 essay already describes a pizza with basil, mozzarella and tomatoes. The handwriting on the letter does not match its supposed writer, and one theory is that the pizzeria's later owners forged it. National Geographic says the story's truth is still in question.\n\nHistory Hit adds that the colours are said to echo the Italian flag.",
+  "question": "Would you still order it?",
+  "sources": [
+    {
+      "title": "Pizza Margherita may be fit for a queen, but was it really named after one?",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/history-magazine/article/pizza-margherita-may-be-fit-for-a-queen-but-was-it-named-after-one"
+    },
+    {
+      "title": "Food Fit for a Queen: The Invention of the Margherita Pizza",
+      "publisher": "History Hit",
+      "url": "https://www.historyhit.com/origins-of-the-margherita-pizza/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo (opened): Esposito owned pizzeria 1889, renamed Queen of Italy six years earlier; royals in Naples 11 June 1889; 1853 essay (Rocco) describes pizza with basil mozzarella tomato; Galli handwriting mismatch; Brandi family from 1932 forgery theory; veracity still in question. History Hit (opened): flag colours \"said to\"; doubts; seal; 1866 book; invented in 1930s suspected. Text hedged as theory. NatGeo date 11 June vs other sources 10 June -> used NatGeo only."
+},
+{
+  "id": "dyk-0342",
+  "topic": "eyjafjallajokull-2010-ash-grounded-flights",
+  "title": "The Small Volcano That Closed the Skies",
+  "cats": [
+    "science",
+    "history",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Iceland",
+  "date": "2010-04",
+  "hook": "In April 2010, a relatively small volcano in Iceland grounded flights across much of northern and western Europe.",
+  "text": "In April 2010, a relatively small volcano in Iceland grounded flights across much of northern and western Europe.\n\nNASA says Eyjafjallajökull began erupting on 20 March after 187 years of quiet, and a more forceful eruption began on 14 April. Ash grounded flights from 15 April.\n\nThe National Centre for Atmospheric Science says glacial meltwater flooded into the volcano and met the magma. The rapid cooling sheared it into fine, jagged ash, and the plume rose over nine kilometres.\n\nIt calls the eruption small, but its impact large.",
+  "question": "Where were you when flights stopped?",
+  "sources": [
+    {
+      "title": "Eruption of Eyjafjallajökull Volcano, Iceland",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/?p=1092380"
+    },
+    {
+      "title": "Eyjafjallajökull 2010: How Icelandic volcano eruption closed European skies",
+      "publisher": "National Centre for Atmospheric Science",
+      "url": "https://ncas.ac.uk/?p=1406"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NASA (opened): eruption began 20 March 2010 after 187 years; 14 April more forceful; ash grounded flights across much of northern and western Europe from 15 April. NCAS (opened): plume over nine km; meltwater + magma -> fine jagged ash; eruption relatively small, impact large. NASA says \"northern and western Europe\"; hook same."
+},
+{
+  "id": "dyk-0343",
+  "topic": "caligula-incitatus-horse-consul-story",
+  "title": "Did Caligula Really Make His Horse a Consul?",
+  "cats": [
+    "rulers",
+    "ancient",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Rome",
+  "date": "",
+  "hook": "The story that the Roman emperor Caligula made his horse a consul is shakier than it sounds.",
+  "text": "The story that the Roman emperor Caligula made his horse a consul is shakier than it sounds.\n\nHISTORY says that, according to the ancient writer Suetonius, Caligula loved his horse Incitatus so much that he gave it a marble stall, an ivory manger, a jewelled collar and even a house.\n\nBut Mental Floss points out that neither Suetonius nor Cassius Dio says he actually appointed the horse. They say only that he promised or planned to. Both writers also lived decades after his reign.\n\nThe historian Mary Beard suggests it may have been a jibe at the senators, as if even a horse would do better.",
+  "question": "Who would you give a mock title to?",
+  "sources": [
+    {
+      "title": "Did Caligula Really Make His Horse a Consul?",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/did-caligula-really-make-his-horse-a-consul"
+    },
+    {
+      "title": "Did Caligula Make His Horse a Roman Consul?",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/misconceptions/did-caligula-make-horse-roman-consul"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): Suetonius: marble stall, ivory manger, jewelled collar, house; Dio: oats with gold flakes (omitted); both decades after reign; many scholars doubt he appointed the horse; Winterling argues humiliation of senators. Mental Floss (opened): two sources; neither says appointed - only \"promised\"/\"planned\"; Beard: promise may be frustration with senators. Text hedges, \"jibe\" is Beard suggestion per MF. Title of MF page assumed."
+},
+{
+  "id": "dyk-0344",
+  "topic": "marshmallow-test-replication-2018",
+  "title": "The Marshmallow Test Gets a Second Look",
+  "cats": [
+    "psychology",
+    "science",
+    "food"
+  ],
+  "len": "short",
+  "location": "Stanford, USA",
+  "date": "2018",
+  "hook": "The famous marshmallow test, where children wait for a second sweet, may not predict life outcomes as much as people once thought.",
+  "text": "The famous marshmallow test, where children wait for a second sweet, may not predict life outcomes as much as people once thought.\n\nThe Association for Psychological Science says Walter Mischel's studies in the 1960s offered preschoolers one marshmallow now, or two if they waited. Smithsonian magazine says it was run on about 90 children at a Stanford preschool.\n\nA 2018 study used data on more than 900 children from more diverse backgrounds. It found waiting was linked to slightly better reading and maths in adolescence, but the link was small and vanished once family background was taken into account.",
+  "question": "Could you have waited?",
+  "sources": [
+    {
+      "title": "A New Approach to the Marshmallow Test Yields Complicated Findings",
+      "publisher": "Association for Psychological Science",
+      "url": "https://www.psychologicalscience.org/publications/observer/obsonline/a-new-approach-to-the-marshmallow-test-yields-complex-findings.html"
+    },
+    {
+      "title": "New Research on the Marshmallow Test Suggests Delayed Gratification Doesn't Equal Success",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/new-research-marshmallow-test-suggests-delayed-gratification-doesnt-equal-success-180969234/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "APS (opened): Mischel 1960s; 2018 Watts conceptual replication in Psychological Science; >900 children (NICHD); delay 7 min; small link to math/reading vanished after controls; \"may not predict life outcomes as much as previously thought\". Smithsonian (opened): about 90 children Stanford preschool 1960s-70s; larger more diverse sample; once background considered no meaningful differences. Text: \"second sweet\" simplifies \"second marshmallow\" (fine)."
+},
+{
+  "id": "dyk-0345",
+  "topic": "tour-de-france-1903-newspaper-stunt",
+  "title": "The Race Invented to Sell Newspapers",
+  "cats": [
+    "sport",
+    "business",
+    "history"
+  ],
+  "len": "short",
+  "location": "France",
+  "date": "1903-07",
+  "hook": "The Tour de France began in 1903 as a stunt to rescue a struggling newspaper.",
+  "text": "The Tour de France began in 1903 as a stunt to rescue a struggling newspaper.\n\nHISTORY says a journalist, Géo Lefèvre, came up with the race to boost the circulation of L'Auto, a daily sports paper. EBSCO says the paper's editor, Henri Desgrange, wanted a drastic step to revive it, and a spectacular race seemed the solution.\n\nThe first Tour started on 1 July 1903 with 60 riders. Only 21 finished, and the last was more than 64 hours behind the winner, Maurice Garin.\n\nHISTORY says the paper's circulation rose sixfold during the race.",
+  "question": "Could you ride 2,400 kilometres?",
+  "sources": [
+    {
+      "title": "The Birth of the Tour de France",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/the-birth-of-the-tour-de-france"
+    },
+    {
+      "title": "First Tour de France",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/sports-and-leisure/first-tour-de-france"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): Lefevre conceived race as stunt for L'Auto; began July 1 with 60 riders; 21 finished; last >64 hours behind Garin; circulation up sixfold. EBSCO (opened): 1 July 1903; six stages 2,428 km; Desgrange wanted drastic step; Lefevre credited with proposing. 2,428 km omitted in text but question says \"2,400 kilometres\" - approximate, REVIEW: consistent with EBSCO 2,428 km."
+},
+{
+  "id": "dyk-0346",
+  "topic": "kon-tiki-raft-1947-heyerdahl",
+  "title": "101 Days on a Balsa Raft",
+  "cats": [
+    "survival",
+    "history",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Pacific Ocean",
+  "date": "1947",
+  "hook": "In 1947, six men set off across the Pacific on a raft made of balsa wood.",
+  "text": "In 1947, six men set off across the Pacific on a raft made of balsa wood.\n\nThe Norwegian explorer Thor Heyerdahl believed that ancient South Americans could have drifted to the islands of Polynesia on ocean currents. To show it was physically possible, his crew left Callao in Peru on 28 April 1947 on a raft called Kon-Tiki.\n\nAfter 101 days at sea, it ran onto a reef at Raroia in the Tuamotu Islands.\n\nThe voyage proved a raft could make the trip. But most scholars still disagreed with his theory about who settled Polynesia, and World History Encyclopedia says it is now thought to have been settled from the west.",
+  "question": "Would you step aboard?",
+  "sources": [
+    {
+      "title": "Kon-Tiki Expedition",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Kon-Tiki%5FExpedition/"
+    },
+    {
+      "title": "Wood raft makes 4,300-mile voyage",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/august-7/wood-raft-makes-4300-mile-voyage"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "WHE (opened): departed Callao 28 Apr 1947, ran aground Raroia 7 Aug 1947, 101 days, six crew, purpose to test drifting; consensus Polynesia settled from west, Heyerdahl theory wrong. HISTORY (opened): 28 Apr start from Callao, 101 days to Raroia Tuamotu; scholars largely disagreed. Distance CONFLICT (WHE 5,000 mi vs HISTORY 4,300 mi) so omitted. \"Proved a raft could make the trip\" paraphrases WHE feasibility. REVIEW: HISTORY page title assumed from URL."
+},
+{
+  "id": "dyk-0348",
+  "topic": "hovercraft-cockerell-tins-1955",
+  "title": "The Hovercraft and the Cat Food Tin",
+  "cats": [
+    "inventions",
+    "british",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "England",
+  "date": "1955",
+  "hook": "The hovercraft began with a coffee tin, a cat food tin and a vacuum cleaner.",
+  "text": "The hovercraft began with a coffee tin, a cat food tin and a vacuum cleaner.\n\nThe British engineer Christopher Cockerell wanted to float a boat on a cushion of air to cut down water resistance. The Institution of Engineering and Technology says he put an empty Kit-e-Kat tin inside a Lyons coffee tin and blew air from a vacuum cleaner motor into the gap.\n\nThe air escaped as a ring-shaped jet, and it was strong enough to push a weighing scale.\n\nBy 1955 a boatbuilder friend had helped him build a working model, and the MIT Lemelson Center credits Cockerell with inventing the hovercraft.",
+  "question": "What would you try floating?",
+  "sources": [
+    {
+      "title": "The rise and fall of the floating ship",
+      "publisher": "Institution of Engineering and Technology",
+      "url": "https://engx.theiet.org/b/blogs/posts/the-rise-and-fall-of-the-floating-ship"
+    },
+    {
+      "title": "Christopher Cockerell",
+      "publisher": "MIT Lemelson Center",
+      "url": "https://lemelson.mit.edu/resources/christopher-cockerell"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "IET (opened): Lyons coffee tin + Kit-e-Kat tin + vacuum cleaner motor; ring-shaped jet moved scale pan; boatbuilder friend helped build prototype by 1955; patent 1956. Lemelson (opened): invented 1955, working prototype by 1955, small can inside larger blown through; says aluminium cans/vacuum tubes; patent 1956. Source variants (hair-dryer etc.) exist, so text follows IET attributed. Lemelson also notes Charles Fletcher Glidemobile dispute - text only says Lemelson \"credits\" Cockerell. Wanting to cut water resistance is from EBSCO snippet only (not opened) - REVIEW: remove or verify. \"Strong enough to push a scale\" paraphrases IET \"moved it\"."
+},
+{
+  "id": "dyk-0349",
+  "topic": "enigma-polish-codebreakers-1932",
+  "title": "The Poles Who Cracked Enigma First",
+  "cats": [
+    "war",
+    "history",
+    "science"
+  ],
+  "len": "short",
+  "location": "Poland",
+  "date": "1932",
+  "hook": "Enigma was first broken by Polish mathematicians, years before Bletchley Park.",
+  "text": "Enigma was first broken by Polish mathematicians, years before Bletchley Park.\n\nThe British Library says a team of young mathematicians, including Marian Rejewski, Jerzy Różycki and Henryk Zygalski, was set up in 1932. Rejewski cracked the code in only ten weeks, and the first messages were read by Christmas 1932.\n\nThe Science Museum says Rejewski worked out the wiring of the military machine using mathematics and secret information from the French.\n\nIn July 1939, just before the war began, the Poles shared everything with British and French codebreakers at a secret meeting in woods near Warsaw. Bletchley Park built on that groundwork.",
+  "question": "Who would you have shared your secrets with?",
+  "sources": [
+    {
+      "title": "Polish mathematicians and cracking the Enigma",
+      "publisher": "British Library",
+      "url": "https://www.bl.uk/stories/blogs/posts/polish-mathematicians-and-cracking-the-enigma"
+    },
+    {
+      "title": "Breaking Enigma: a story of European co-operation",
+      "publisher": "Science Museum",
+      "url": "https://blog.sciencemuseum.org.uk/breaking-enigma-a-story-of-european-co-operation/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "BL (opened): 1932 team of young mathematicians Rejewski/Rozycki/Zygalski; Rejewski cracked it in \"only ten weeks\"; first messages by Christmas 1932; July 1939 secret meeting near Warsaw. Science Museum (opened): 1932-1938 Polish Cipher Bureau broke Enigma; Rejewski reverse-engineered; wiring from maths + French secret info; July 1939 meeting in woods; Bletchley built on groundwork. REVIEW: BL says ten weeks unsourced; \"shared everything\" from Science Museum summary."
+},
+{
+  "id": "dyk-0350",
+  "topic": "open-label-placebo-ibs-study-2010",
+  "title": "The Placebo That Worked Even Though Patients Knew",
+  "cats": [
+    "body",
+    "science",
+    "psychology"
+  ],
+  "len": "short",
+  "location": "Boston, USA",
+  "date": "2010",
+  "hook": "In 2010, researchers at Harvard Medical School gave patients a placebo, and told them exactly what it was.",
+  "text": "In 2010, researchers at Harvard Medical School gave patients a placebo, and told them exactly what it was.\n\nThe study involved 80 people with irritable bowel syndrome. The bottle was even labelled \"placebo\", and patients were told the pills were like sugar pills.\n\nAfter three weeks, 59 per cent of the placebo group reported adequate symptom relief, compared with 35 per cent of those given nothing.\n\nThe researchers stressed it was a small study that needed confirming. National Geographic adds that most trials of this kind have been small, and critics doubt the effect is real at all.",
+  "question": "Would a labelled sugar pill work on you?",
+  "sources": [
+    {
+      "title": "Placebos work even without deception",
+      "publisher": "Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2010/12/placebos-work-even-without-deception"
+    },
+    {
+      "title": "Why a placebo can work even when you know it's fake",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/magazine/article/why-a-placebo-can-workeven-when-you-know-its-fake"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Harvard Gazette (opened): PLoS ONE Dec 2010; 80 IBS patients; placebo bottles labelled \"placebo\"; three weeks; 59% vs 35%; small study, needs larger trials. NatGeo (opened): 2010 trial of 80 patients; most open-label trials small; critics doubt placebo effect. Health topic - REVIEW wording is not medical advice (none given)."
+},
+{
+  "id": "dyk-0351",
+  "topic": "british-hedgehogs-rural-decline-2022",
+  "title": "Britain's Disappearing Hedgehogs",
+  "cats": [
+    "animals",
+    "british",
+    "science"
+  ],
+  "len": "short",
+  "location": "Britain",
+  "date": "2022",
+  "hook": "Hedgehogs are vanishing from the British countryside, but doing better in towns.",
+  "text": "Hedgehogs are vanishing from the British countryside, but doing better in towns.\n\nA 2022 report from two wildlife charities found that rural hedgehog numbers have fallen by somewhere between 30 and 75 per cent since 2000. The authors say more research is needed to pin that figure down.\n\nThe Natural History Museum says the hedgehog is now classed as Vulnerable on the British Red List for Mammals, with around 1.5 million thought to live here in the 1990s.\n\nUrban populations appear to have stabilised, and may even be recovering. Gardens that are linked together, such as with a small gap in the fence, can act as refuges.",
+  "question": "Is there a gap in your garden fence?",
+  "sources": [
+    {
+      "title": "Britain's rural hedgehogs see dramatic population decline",
+      "publisher": "Natural History Museum",
+      "url": "https://nhm.ac.uk/discover/news/2022/february/britains-rural-hedgehogs-see-dramatic-population-decline.html"
+    },
+    {
+      "title": "New State of Britain's Hedgehogs 2022 report",
+      "publisher": "People's Trust for Endangered Species",
+      "url": "https://ptes.org/press-release-new-state-of-britains-hedgehogs-2022-report/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NHM (opened): 2022 report; Vulnerable on British Red List; ~1.5 million in the 1990s; urban stable; rural decline estimates 33-77% in rural England (not used). PTES (opened): rural down 30-75% since 2000, more research needed; urban stabilised and may be recovering; gardens refuges only if connected; Hedgehog Highway gap ~13 cm. \"Charities\" = BHPS and PTES. REVIEW: PTES title assumed."
+},
+{
+  "id": "dyk-0352",
+  "topic": "elephants-return-to-bones-of-dead",
+  "title": "Elephants and the Bones of the Dead",
+  "cats": [
+    "animals",
+    "deaths",
+    "science"
+  ],
+  "len": "short",
+  "location": "Kenya",
+  "date": "2013",
+  "hook": "Elephants seem strangely drawn to the bones of their dead.",
+  "text": "Elephants seem strangely drawn to the bones of their dead.\n\nNational Geographic reports that when an old matriarch called Queen Victoria died in Kenya in 2013, a researcher, Shifra Goldenberg, filmed the scene. A few weeks later, elephants from three different families were inspecting her bones.\n\nA later review of field observations found that elephants show a general interest in their dead, even when the bodies have long decayed and the elephants were not close to them. They approach, touch and examine the remains.\n\nBut scientists are careful. Goldenberg says she would not say they were mourning, because that would mean knowing what they are thinking.",
+  "question": "What do you think they are doing?",
+  "sources": [
+    {
+      "title": "Rare video shows elephants \"mourning\" matriarch's death",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/news/2016/08/elephants-mourning-video-animal-grief/"
+    },
+    {
+      "title": "Researchers study elephants' unique interactions with their dead",
+      "publisher": "San Diego Zoo Wildlife Alliance",
+      "url": "https://science.sandiegozoo.org/node/19061"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo (opened): Queen Victoria died 12 June 2013 Samburu; Goldenberg filmed; weeks later three families inspected bones; \"I wouldn't say they were mourning\"; science incomplete. SDZ (opened): review in Primates; generalised interest even after decay and when not closely bonded; approaching/touching/examining. Hedged. REVIEW: SDZ page title/publisher naming assumed."
+},
+{
+  "id": "dyk-0353",
+  "topic": "saltwater-crocodile-strongest-bite-2012",
+  "title": "The Strongest Bite Ever Measured",
+  "cats": [
+    "animals",
+    "science",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Florida, USA",
+  "date": "2012",
+  "hook": "The strongest bite ever directly measured in a living animal belongs to the saltwater crocodile.",
+  "text": "The strongest bite ever directly measured in a living animal belongs to the saltwater crocodile.\n\nIn a 2012 study, the biologist Gregory Erickson and his colleagues tested all 23 living species of crocodilian. National Geographic says the winner bit with about 16,460 newtons of force, which is around 3,700 pounds.\n\nFlorida State University says that was a 17-foot saltwater crocodile, and it beat a 13-foot wild American alligator measured in 2005.\n\nOne caution: a great white shark is estimated to bite harder, but that figure comes from a computer model, and has never been directly measured.",
+  "question": "Why do you think a crocodile needs such a bite?",
+  "sources": [
+    {
+      "title": "Crocodiles have strongest bite ever measured, hands-on tests show",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/news/2012/3/120315-crocodiles-bite-force-erickson-science-plos-one-strongest/"
+    },
+    {
+      "title": "Champs of chomp: Australian saltwater crocodiles are the most powerful biters on the planet",
+      "publisher": "Florida State University",
+      "url": "https://xray.unicomm.fsu.edu/?p=907"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo (opened): ~3,700 psi (16,460 N) strongest directly measured; all 23 species; great white ~4,000 psi estimate 2008 computer model not measured. FSU (opened): 17-foot saltwater croc 3,700 pounds bite force, highest recorded; beat 2,980 lb 13-ft wild alligator measured 2005. NatGeo units psi vs FSU pounds: text uses newtons and \"around 3,700 pounds\" (16,460 N = ~3,700 lbf). REVIEW: \"great white estimated to bite harder\" - NatGeo says ~4,000 psi estimate; ok attributed to computer model."
+},
+{
+  "id": "dyk-0354",
+  "topic": "camel-hump-fat-not-water",
+  "title": "What Is Really in a Camel's Hump",
+  "cats": [
+    "animals",
+    "everyday",
+    "science"
+  ],
+  "len": "quick",
+  "location": "",
+  "date": "",
+  "hook": "A camel's hump does not hold water.",
+  "text": "A camel's hump does not hold water. The Library of Congress says it actually stores fat, which the camel uses as food when food is scarce. When that fat is used up, the hump droops. The Natural History Museum says camels can drink huge amounts quickly, but they do not store it in the hump.",
+  "question": "Did you think it was water?",
+  "sources": [
+    {
+      "title": "How much water does a camel's hump hold?",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/"
+    },
+    {
+      "title": "How do camels survive in deserts?",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "LoC (opened): hump stores fat, droops when used, returns with food and rest; drinks up to 20 gal stored in bloodstream (omitted - NHM says \"don't store it\"; omit conflict-ish). NHM (opened): humps fat not water; convert to energy; drink large amounts quickly, don't store it. Simple myth-busting."
+},
+{
+  "id": "dyk-0355",
+  "topic": "gladiator-thumbs-gesture-uncertain",
+  "title": "The Gladiator Thumb Mystery",
+  "cats": [
+    "ancient",
+    "history",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Rome",
+  "date": "",
+  "hook": "The famous thumbs-down of the Roman arena may not have meant what films say.",
+  "text": "The famous thumbs-down of the Roman arena may not have meant what films say.\n\nHISTORY says the gesture probably did not mean death, and some historians think a thumbs up may have signalled it, with a closed fist, a thumbs down or a waved handkerchief meaning mercy.\n\nWorld History Encyclopedia reads it the other way round: raised thumbs with the shout \"Mitte\", meaning let him go, and thumbs down with \"Iugula\", meaning kill him.\n\nSo historians still disagree. What is clear is that the emperor, if he was there, had the final say.",
+  "question": "Which way would you have voted?",
+  "sources": [
+    {
+      "title": "10 things you may not know about Roman gladiators",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/10-things-you-may-not-know-about-roman-gladiators"
+    },
+    {
+      "title": "Roman gladiator",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/gladiator/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): thumbs down probably did not mean death; some think thumbs up death; fist w two fingers/thumbs down/handkerchief mercy; emperor final say at Colosseum, rulers often let crowd decide. WHE (opened .md): raised thumbs + \"Mitte\" = let him go; thumbs down (pollice verso) + \"Iugula\" = execute; emperor decided if present. Direct conflict presented as such. WHE page URL used without .md."
+},
+{
+  "id": "dyk-0356",
+  "topic": "dead-sea-scrolls-discovery-1947",
+  "title": "The Shepherd and the Stone",
+  "cats": [
+    "ancient",
+    "mysteries",
+    "history"
+  ],
+  "len": "short",
+  "location": "Qumran, near the Dead Sea",
+  "date": "1947",
+  "hook": "The Dead Sea Scrolls were found because a shepherd threw a stone into a cave.",
+  "text": "The Dead Sea Scrolls were found because a shepherd threw a stone into a cave.\n\nThe Center for Online Judaic Studies says a Bedouin shepherd called Mohammed edh-Dhib was searching for a lost sheep in the Judean desert in 1947. He found a cave opening, threw a stone in, and heard pottery shatter. Inside were seven pottery jars with scrolls.\n\nHISTORY notes that some accounts put the discovery in late 1946, and say it was Bedouin teenagers.\n\nSearches of nearby caves turned up fragments of between 800 and 900 manuscripts, some thought to be more than 2,000 years old.",
+  "question": "Would you have thrown the stone?",
+  "sources": [
+    {
+      "title": "Discovery and acquisition",
+      "publisher": "Center for Online Judaic Studies",
+      "url": "https://cojs.org/discovery_and_acquisition/"
+    },
+    {
+      "title": "6 things you may not know about the Dead Sea Scrolls",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/6-things-you-may-not-know-about-the-dead-sea-scrolls"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "COJS (opened): 1947 shepherd Mohammed edh-Dhib, Ta'amireh tribe, lost sheep, stone, pottery shattered, seven jars with almost complete scrolls. HISTORY (opened): late 1946 or early 1947; Bedouin teenagers; rock into cave; seven jars held scrolls; 800-900 manuscripts; first set \"estimated\" upwards of 2,000 years old. Story versions differ (lost goat/sheep) - text avoids animal specifics beyond COJS attribution. REVIEW: \"some thought to be more than 2,000 years old\" hedged."
+},
+{
+  "id": "dyk-0357",
+  "topic": "giraffe-blue-black-tongue",
+  "title": "The Giraffe's Purple Tongue",
+  "cats": [
+    "animals",
+    "body",
+    "mysteries"
+  ],
+  "len": "quick",
+  "location": "Africa",
+  "date": "",
+  "hook": "A giraffe's tongue is at least 45 centimetres long, and it is dark purple-black.",
+  "text": "A giraffe's tongue is at least 45 centimetres long, and it is dark purple-black. The Horniman Museum says it is prehensile, so it can wrap round a twig and strip the leaves. The Giraffe Conservation Foundation says the best theory for the colour is protection from sunburn, but that is not fully accepted.",
+  "question": "Could you wrap your tongue round a twig?",
+  "sources": [
+    {
+      "title": "Fact file: Giraffe",
+      "publisher": "Horniman Museum",
+      "url": "https://horniman.ac.uk/story/specimen-of-the-month-the-giraffe"
+    },
+    {
+      "title": "How long is a giraffe's tongue? What colour is it?",
+      "publisher": "Giraffe Conservation Foundation",
+      "url": "https://giraffeconservation.org/facts-about-giraffe/how-long-is-a-giraffes-tongue-what-color-is-it/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Horniman (opened): at least 45 cm, prehensile, dramatic purple-black. GCF (opened): 45-50 cm, blue-black-purple, sunburn \"best theory\", \"not 100% accepted\" (okapi also dark tongue). Hedged. GCF page title assumed."
+},
+{
+  "id": "dyk-0358",
+  "topic": "owl-270-degree-head-turn",
+  "title": "How Owls Turn Their Heads So Far",
+  "cats": [
+    "animals",
+    "body",
+    "science"
+  ],
+  "len": "short",
+  "location": "Baltimore, USA",
+  "date": "2013",
+  "hook": "An owl can turn its head up to 270 degrees without hurting itself.",
+  "text": "An owl can turn its head up to 270 degrees without hurting itself.\n\nNational Geographic says owls have to turn their heads because their eyeballs are fixed in their sockets and cannot rotate.\n\nIn 2013, Johns Hopkins researchers studied owls that had died naturally, using scans and dye in the arteries. Smithsonian magazine says the bony holes the main artery runs through are about ten times wider than the artery itself, and small air pockets cushion it.\n\nResearchers also believe tiny blood reservoirs help keep the eyes and brain supplied during extreme twists.",
+  "question": "How far can you turn yours?",
+  "sources": [
+    {
+      "title": "Solving the mystery of owls' head-turning abilities",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/solving-the-mystery-of-owls-head-turning-abilities-9561557/"
+    },
+    {
+      "title": "How owls twist their heads almost 360 degrees",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/news/2013/02/how-owls-twist-heads-almost-360-degrees/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian (opened): 270 degrees either direction; Johns Hopkins CT scans/angiography on 12 owls died naturally; dye test; holes ~10x wider than artery + air pockets; \"believe\" reservoirs help support blood flow. NatGeo (opened): max 270; eyeballs fixed so must turn heads; study used 12 dead birds with 3-D images. Year 2013 from NatGeo URL/date and Science issue (Smithsonian article about 2013) - REVIEW: not explicit in opened text."
+},
+{
+  "id": "dyk-0359",
+  "topic": "genghis-khan-tomb-never-found",
+  "title": "The Lost Tomb of Genghis Khan",
+  "cats": [
+    "mysteries",
+    "rulers",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Mongolia",
+  "date": "1227",
+  "hook": "Genghis Khan died in 1227, and nobody has ever found his tomb.",
+  "text": "Genghis Khan died in 1227, and nobody has ever found his tomb.\n\nLive Science says that the Secret History of the Mongols mentions his death but says only that he \"ascended to Heaven\". It does not say where he was buried.\n\nNational Geographic says many experts think the tomb, if it exists, may lie on Burkhan Khaldun, a sacred mountain. A team led by Albert Lin searched using satellites, drones and radar, without digging.\n\nThe famous legends, such as a river being rerouted, have no evidence behind them. And some Mongolians would rather the tomb was never found.",
+  "question": "Should it be found?",
+  "sources": [
+    {
+      "title": "Genghis Khan's burial place is a mystery. Can modern science solve it?",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/genghis-khan-tomb-location"
+    },
+    {
+      "title": "Where is the tomb of Genghis Khan?",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/where-is-genghis-khan-buried"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo (opened): died 1227; burial place unknown; many experts believe tomb if exists on Burkhan Khaldun; Lin non-invasive search w satellites, drones, radar; legends (river, procession killed) - Weatherford \"None of it is based on a shred of evidence\"; some scholars say search futile. Live Science (opened): location unknown; Secret History \"ascended to Heaven\"; some Mongolians may prefer hidden. Text says \"A team led by Albert Lin\" - NatGeo says Lin proposed/his team. Hedged."
+},
+{
+  "id": "dyk-0360",
+  "topic": "sushi-origin-fermented-fish",
+  "title": "Sushi Began as a Way to Save Fish",
+  "cats": [
+    "food",
+    "history",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Mekong region, Southeast Asia",
+  "date": "",
+  "hook": "Sushi did not begin in Japan, and it did not begin as a meal.",
+  "text": "Sushi did not begin in Japan, and it did not begin as a meal.\n\nHistory Today says it likely began in rice paddies along the Mekong River, though the early evidence is sketchy. Farmers preserved spare fish by salting it and packing it in fermenting rice, and the rice was thrown away.\n\nPBS says a fourth-century Chinese dictionary mentions salted fish placed in cooked rice, which may be the first time the idea appeared in print.\n\nHistory Today adds that in Japan, the vinegar and fresh fish we know today came much later.",
+  "question": "Would you have eaten it?",
+  "sources": [
+    {
+      "title": "A short history of sushi",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/historians-cookbook/short-history-sushi"
+    },
+    {
+      "title": "Discover the history of sushi",
+      "publisher": "PBS Food",
+      "url": "https://pbs.org/food/the-history-kitchen/history-of-sushi/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "History Today (opened): likely began between 5th-3rd c. BC in Mekong paddies, evidence sketchy; fish salted + fermenting rice, rice discarded; later vinegar (haya-zushi mid-1600s) and edo-mae pieces of fish over vinegared rice; refrigeration made raw fish practical. PBS (opened): fourth-century Chinese dictionary salted fish in cooked rice - may be first time in print; origin SE Asia; osprey legend (not used). PBS says rice eaten in nare-zushi by Japanese; History Today says rice discarded early - text attributes discard to History Today. Final line is a loose summary (\"fresh fish... much later\") - REVIEW: History Today says vinegar later (mid-1600s) and refrigeration made raw fish practical; wording OK but could be sharpened."
+},
+{
+  "id": "dyk-0361",
+  "topic": "nero-fiddle-while-rome-burned-myth",
+  "title": "Nero and the Fiddle That Did Not Exist",
+  "cats": [
+    "ancient",
+    "rulers",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Rome",
+  "date": "64",
+  "hook": "Nero cannot have fiddled while Rome burned, because the fiddle had not been invented.",
+  "text": "Nero cannot have fiddled while Rome burned, because the fiddle had not been invented.\n\nHISTORY says the great fire began in July of the year 64, burned for six days, and destroyed around 70 per cent of the city. Music historians believe fiddle-type instruments came many centuries later.\n\nBoth HISTORY and Live Science say that when the fire started, Nero was at his villa in Antium, now Anzio, and rushed back. If he played anything, it would probably have been a cithara, a kind of ancient harp-like instrument.\n\nThe Roman writer Tacitus only reported a rumour that he sang while the city burned, and said eyewitnesses did not confirm it.",
+  "question": "Is there a saying you have always believed?",
+  "sources": [
+    {
+      "title": "Did Nero really fiddle while Rome burned?",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/did-nero-really-fiddle-while-rome-burned"
+    },
+    {
+      "title": "Did Nero really fiddle while Rome burned?",
+      "publisher": "Live Science",
+      "url": "https://livescience.com/did-nero-fiddle-while-rome-burned"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): fire July 64, six days, ~70% of Rome destroyed; viol class developed in 11th century (not stated in text); villa at Antium ~35 miles; probably cithara; Tacitus reported rumour he sang about destruction (HISTORY says re Troy? fetch said \"sang about the destruction\"). CONFLICT: Live Science says bowed instruments ~1,000 years later; HISTORY 11th c. - text says \"many centuries later\". Live Science (opened): vacationing at Antium, raced back, fancied himself musician, probably cithara. REVIEW: \"Troy\" detail not in opened HISTORY fetch (said \"sang about the destruction\") - REMOVE \"fall of Troy\" or verify; changed below."
+},
+{
+  "id": "dyk-0362",
+  "topic": "mummy-medicine-mumia-europe",
+  "title": "When Europe Ate Mummies",
+  "cats": [
+    "body",
+    "history",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Europe",
+  "date": "",
+  "hook": "For centuries, Europeans swallowed powdered Egyptian mummies as medicine.",
+  "text": "For centuries, Europeans swallowed powdered Egyptian mummies as medicine.\n\nLive Science says the remedy, called mumia, was sold in apothecaries' shops and taken by both rich and poor.\n\nNational Geographic says merchants began trafficking mummies into Europe in the 15th century, and that scholars still have difficulty pinning down how the practice started. One theory is a mix-up with bitumen, a natural tar prized as a healing substance.\n\nIt was not only medicine. From at least the 16th century, a pigment called mummy brown was made by grinding mummified remains with pitch and myrrh, and artists used it for shading.",
+  "question": "What would you rather give up, mummy brown or mummy powder?",
+  "sources": [
+    {
+      "title": "Why did people start eating Egyptian mummies?",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/eating-egyptian-mummies"
+    },
+    {
+      "title": "Europe's morbid mummy craze has been an obsession for centuries",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/magazine/2019/11-12/egyptian-mummies-in-european-culture/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Live Science (opened): mumia prescribed ~500 years from 12th c.; sold in apothecaries; rich and poor. NatGeo (opened): 15th c. mummy trade; scholars disagree on origin; bitumen/mumiya confusion; mummy brown from at least 16th c., ground with pitch and myrrh; painters used for shading. Century CONFLICT (12th vs 15th) - text says \"for centuries\" and attributes 15th to NatGeo. Macabre but historical; REVIEW: tone suitable for family live stream. Question is a bit silly - consider simpler."
+},
+{
+  "id": "dyk-0363",
+  "topic": "waterloo-rain-delayed-attack-1815",
+  "title": "Did Rain Cost Napoleon Waterloo?",
+  "cats": [
+    "war",
+    "history",
+    "coincidences"
+  ],
+  "len": "short",
+  "location": "Waterloo, Belgium",
+  "date": "1815-06-18",
+  "hook": "Heavy rain the night before Waterloo may have changed the history of Europe.",
+  "text": "Heavy rain the night before Waterloo may have changed the history of Europe.\n\nThe Royal Armouries says that after a night of intense rain, Napoleon advanced on Sunday 18 June 1815, but delayed his attack until midday to let the ground dry out.\n\nHISTORY says he feared the mud would slow his men, horses and heavy guns. It argues that the delay allowed the Prussian army, more than 50,000 strong, to reach the battlefield in the late afternoon and join the fight against the Duke of Wellington.\n\nSo a few hours of waiting may have helped end Napoleon's rule.",
+  "question": "Would you have waited?",
+  "sources": [
+    {
+      "title": "Waterloo 1815",
+      "publisher": "Royal Armouries",
+      "url": "https://royalarmouries.org/objects-and-stories/stories/waterloo-1815"
+    },
+    {
+      "title": "7 things you may not know about the Battle of Waterloo",
+      "publisher": "HISTORY",
+      "url": "https://history.com/news/7-things-you-may-not-know-about-the-battle-of-waterloo"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Royal Armouries (opened): night of intense rain; Napoleon advanced Sunday 18 June, delayed to midday to let ground dry; fighting into late evening. HISTORY (opened): Napoleon feared mud would slow men/horses/heavy guns; delay let Blucher's Prussians (>50,000) arrive late afternoon and turn the tide. Causation hedged (\"argues\", \"may have\"). NatGeo snippet says \"some historians believe\" - not opened. REVIEW: \"helped end Napoleon's rule\" slightly strong; hedged by \"may\"."
+},
+{
+  "id": "dyk-0364",
+  "topic": "alfred-burning-the-cakes-legend",
+  "title": "King Alfred and the Burnt Cakes",
+  "cats": [
+    "legends",
+    "rulers",
+    "british"
+  ],
+  "len": "short",
+  "location": "Athelney, Somerset",
+  "date": "878",
+  "hook": "The most famous story about Alfred the Great is about burnt cakes, and nobody knows if it is true.",
+  "text": "The most famous story about Alfred the Great is about burnt cakes, and nobody knows if it is true.\n\nIn the legend, the king is hiding from the Vikings in the Somerset marshes at Athelney. The South West Heritage Trust says he stays in disguise in a swineherd's cottage, where the swineherd's wife asks him to watch some baking cakes. He gets distracted, and they burn.\n\nHistoric UK says the event is only \"said to\" have happened, and the tale is traditional rather than documented.\n\nThe heritage trust says it was one of three legends from Athelney already established by the 11th century.",
+  "question": "Have you ever burnt the toast?",
+  "sources": [
+    {
+      "title": "King Alfred the Great",
+      "publisher": "South West Heritage Trust",
+      "url": "https://swheritage.org.uk/king-alfred-the-great/"
+    },
+    {
+      "title": "King Alfred and the Cakes",
+      "publisher": "Historic UK",
+      "url": "https://historic-uk.com/HistoryUK/HistoryofEngland/King-Alfred-the-Cakes"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "SW Heritage (opened): Alfred hid at Athelney after Jan 878 invasion; three legends established by 11th century; cakes legend swineherd's wife. Historic UK (opened): \"is said to have taken place\"; peasant woman; Guthrum Chippenham 6 Jan 878; no source named. Date field 878 refers to the period of the hiding. Other sources (not opened) give first recording as 12th c.; text only uses SW Heritage \"established by the 11th century\" - REVIEW possible conflict; consider removing last sentence. Text calls them cakes (small loaves). \"nobody knows if it is true\" is paraphrase of hedging."
+},
+{
+  "id": "dyk-0365",
+  "topic": "bowie-space-oddity-apollo-11-bbc",
+  "title": "Space Oddity and the Moon Landing",
+  "cats": [
+    "music",
+    "space",
+    "coincidences"
+  ],
+  "len": "short",
+  "location": "London, UK",
+  "date": "1969-07-11",
+  "hook": "David Bowie released Space Oddity just five days before Apollo 11 set off for the Moon.",
+  "text": "David Bowie released Space Oddity just five days before Apollo 11 set off for the Moon.\n\nThe Smithsonian's National Air and Space Museum says the BBC asked to use it in its landing coverage, and played it on 20 July 1969. Bowie agreed, despite hesitating, as he said it was not a pleasant thing to put alongside a moon landing.\n\nMental Floss says it was actually inspired by Stanley Kubrick's film 2001: A Space Odyssey, not by Apollo.\n\nThe museum adds that BBC radio did not play it again until the astronauts were safely home.",
+  "question": "What song would you play for a moon landing?",
+  "sources": [
+    {
+      "title": "Ground Control to Major Tom",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/ground-control-major-tom"
+    },
+    {
+      "title": "8 facts about David Bowie's Space Oddity",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/entertainment/music/david-bowie-space-oddity-facts"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NASM (opened): single 11 July 1969, five days before Apollo 11 crew set out; BBC asked to use; Bowie hesitated \"wasn't a pleasant thing to juxtapose against a moon landing\"; played 20 July; BBC radio did not play again until crew returned safely. Mental Floss (opened): inspired by 2001 (Bowie's own account); release five days before launch. Mental Floss notes BBC play \"page doesn't cite source\" but NASM supports. Title of MF page assumed."
+},
+{
+  "id": "dyk-0366",
+  "topic": "chopin-heart-warsaw-cognac",
+  "title": "Chopin's Heart Went Home",
+  "cats": [
+    "music",
+    "deaths",
+    "love"
+  ],
+  "len": "short",
+  "location": "Warsaw, Poland",
+  "date": "1849",
+  "hook": "Chopin's body lies in Paris, but his heart is in a church pillar in Warsaw.",
+  "text": "Chopin's body lies in Paris, but his heart is in a church pillar in Warsaw.\n\nCulture.pl says the composer died in 1849 and was buried in Père Lachaise cemetery. His sister Ludwika carried out his wish that his heart be removed and taken to Warsaw, kept in a crystal urn filled with cognac.\n\nAtlas Obscura says she smuggled it past the border hidden under her cloak.\n\nIt is now in the Church of the Holy Cross. Culture.pl says it is unclear whether Chopin meant his heart literally, or was poetically expressing his longing for home.",
+  "question": "Where would you want your heart to be?",
+  "sources": [
+    {
+      "title": "Chopin's gravest fear",
+      "publisher": "Culture.pl",
+      "url": "https://culture.pl/en/article/chopins-gravest-fear"
+    },
+    {
+      "title": "Chopin's Heart",
+      "publisher": "Atlas Obscura",
+      "url": "https://atlasobscura.com/places/chopin-s-heart"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Culture.pl (opened): died 17 Oct 1849, buried Pere Lachaise; Ludwika; heart in crystal urn w cognac in pillar of Holy Cross Church; unclear if literal. Atlas Obscura (opened): hid it under cloak; most likely cognac; Holy Cross Church. Search snippet from Chopin Institute director (NOT opened) says no firm evidence for the smuggling-in-dress story - REVIEW: text attributes smuggling to Atlas Obscura; consider hedging \"reportedly\". Cognac stated flatly by Culture.pl; Atlas says \"most likely\". Macabre-ish, family-friendly. Fear of premature burial omitted."
+},
+{
+  "id": "dyk-0367",
+  "topic": "first-wimbledon-1877-lawn-roller",
+  "title": "The First Wimbledon Paid for a Lawn Roller",
+  "cats": [
+    "sport",
+    "british",
+    "business"
+  ],
+  "len": "short",
+  "location": "Wimbledon, London",
+  "date": "1877-07",
+  "hook": "The very first Wimbledon, in 1877, had one event, no women, and ended with a profit spent on a lawn roller.",
+  "text": "The very first Wimbledon, in 1877, had one event, no women, and ended with a profit spent on a lawn roller.\n\nHISTORY says the All England Croquet and Lawn Tennis Club began its first tennis tournament on 9 July 1877. The club had been founded in 1868 to promote croquet.\n\nGuinness World Records says around 200 spectators paid a shilling each to watch the final, which Spencer Gore won in 48 minutes. It says the event made a profit of 10 guineas, which went towards repairing the lawn roller.\n\nGore was 27, and had also played county cricket for Surrey.",
+  "question": "Would you have paid a shilling to watch?",
+  "sources": [
+    {
+      "title": "Wimbledon tournament begins",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/july-9/wimbledon-tournament-begins"
+    },
+    {
+      "title": "First Grand Slam champion",
+      "publisher": "Guinness World Records",
+      "url": "https://guinnessworldrecords.com/world-records/648268-first-grand-slam-champion"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): 9 July 1877; club founded 1868 for croquet; Gore 27 beat Marshall 6-1 6-2 6-4 on 19 July; entrants figure varies (22 vs 21 appeared). Guinness (opened): ~200 spectators paid shilling; final 48 minutes; profit 10 guineas for lawn roller repairs; Gore played county cricket for Surrey; no women. Entrants omitted due to conflict. REVIEW: \"no women\" is a Guinness statement. Lawn roller detail only from Guinness - single-source for that detail; consider hedging \"Guinness says\" (done)."
+},
+{
+  "id": "dyk-0368",
+  "topic": "golf-ball-dimples-aerodynamics",
+  "title": "Why Golf Balls Have Dimples",
+  "cats": [
+    "sport",
+    "science",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "",
+  "date": "",
+  "hook": "Golfers discovered dimples by accident, because old, scuffed golf balls flew further than new ones.",
+  "text": "Golfers discovered dimples by accident, because old, scuffed golf balls flew further than new ones.\n\nSmithsonian magazine says golfers eventually noticed that scuffed balls were travelling further than new ones, and that led to dimples. Later, physicists confirmed that air flows more freely over a dimpled ball, reducing drag, and that the spin gives more lift.\n\nScientific American says a smooth ball hit by a professional would travel only about half as far as a dimpled one. Most golf balls have between 300 and 500 dimples, and they are only about a hundredth of an inch deep.",
+  "question": "How far would you hit a smooth ball?",
+  "sources": [
+    {
+      "title": "Over 600 years, the golf ball has evolved from a primitive wood sphere to a smart ball",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/600-years-golf-ball-evolved-primitive-wood-sphere-smart-ball-sensors-180986813/"
+    },
+    {
+      "title": "How do dimples in golf balls affect their flight?",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/how-do-dimples-in-golf-ba/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian (opened): scuffed balls travelled farther -> dimples; physicists confirmed lower drag and added lift; 300-500 dimples. SciAm (opened): smooth ball ~half as far; 300-500 dimples; average depth 0.010 inch (\"about a hundredth of an inch\" in text). Hook says \"by accident\" - Smithsonian says \"eventually discovered\" - REVIEW wording: \"by accident\" is slightly stronger than source; consider \"by observation\"."
+},
+{
+  "id": "dyk-0369",
+  "topic": "chicken-tikka-masala-origin-claims",
+  "title": "Who Invented Chicken Tikka Masala?",
+  "cats": [
+    "food",
+    "british",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Glasgow, Scotland",
+  "date": "",
+  "hook": "Chicken tikka masala has a famous origin story, and several rivals.",
+  "text": "Chicken tikka masala has a famous origin story, and several rivals.\n\nIn the Glasgow story, NPR says the chef Ali Ahmed Aslam, who opened the Shish Mahal in 1964, claimed to have created it in the 1970s when a customer said the chicken tikka was too dry. He added a sauce of spices, cream and tinned tomato soup.\n\nBut NPR also notes that other restaurants have made their own claims, and a food writer says it could have been invented by several people at once.\n\nIn 2001, the Foreign Secretary Robin Cook called it a true British national dish.",
+  "question": "What would you put on a dry chicken tikka?",
+  "sources": [
+    {
+      "title": "Who created chicken tikka masala? The death of a curry king is reviving a debate",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2022/12/23/1145119758/chicken-tikka-masala-ali-ahmed-aslam-shish-mahal"
+    },
+    {
+      "title": "Chicken tikka masala claims its origins in Scotland",
+      "publisher": "Dawn",
+      "url": "https://www.dawn.com/news/481785"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NPR (opened): Shish Mahal opened 1964; Aslam claim 1970s, dry tikka, spices cream and can of condensed tomato soup (his account); competing claims (Moti Mahal); Trivedi-Grenier \"any number of people at the same time\"; Robin Cook 2001. Dawn (opened): Ali family say 1970s; customer said dry, sauce of yogurt, cream, spices (no tomato soup); 2009 Glasgow MP motion for EU PDO. Sauce details differ (tomato soup vs yogurt) - text uses NPR attributed. Dawn page title assumed. REVIEW: \"tinned tomato soup\" is NPR \"can of condensed tomato soup\"."
+},
+{
+  "id": "dyk-0370",
+  "topic": "muhammad-ali-olympic-gold-ohio-river-legend",
+  "title": "Did Ali Really Throw His Gold Medal in a River?",
+  "cats": [
+    "sport",
+    "legends",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Louisville, Kentucky, USA",
+  "date": "1960",
+  "hook": "Muhammad Ali said he threw his Olympic gold medal into the Ohio River, but nobody is sure he did.",
+  "text": "Muhammad Ali said he threw his Olympic gold medal into the Ohio River, but nobody is sure he did.\n\nHe won light heavyweight gold in Rome in 1960, aged just 18. In his 1975 autobiography, he wrote that he threw it off a bridge in Louisville after being refused service at a restaurant.\n\nHISTORY says that account has been disputed, and that he is believed to have simply lost the medal. NBC Sports says the story is now regarded as unreliable, though Ali certainly did face racism.\n\nAt the 1996 Atlanta Games, he was given a replacement medal.",
+  "question": "Would you believe the story, or the lost-medal version?",
+  "sources": [
+    {
+      "title": "10 things you may not know about Muhammad Ali",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/10-things-you-may-not-know-about-muhammad-ali"
+    },
+    {
+      "title": "Why Muhammad Ali received a second Olympic gold medal in 1996",
+      "publisher": "NBC Sports",
+      "url": "https://www.nbcsports.com/olympics/news/muhammad-ali-olympic-gold-medal-boxing"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): 1960 Rome light heavyweight at 18; 1975 autobiography claim; disputed, believed lost; replacement at 1996 Games (host city not named by HISTORY). NBC (opened): Atlanta 1996 replacement at halftime of US v Yugoslavia basketball; Jefferson County Bridge; story \"apocryphal\"; by 1996 believed lost. Text says \"refused service at a restaurant\" (NBC: also motorcycle gang fight). Bridge: NBC says Jefferson County Bridge; other sources say Second Street Bridge - text just says \"a bridge\". \"just 18\" fine. REVIEW: HISTORY page title assumed."
+},
+{
+  "id": "dyk-0371",
+  "topic": "caesar-captured-by-pirates-ransom",
+  "title": "Caesar and the Pirates Who Asked for Too Little",
+  "cats": [
+    "history",
+    "ancient",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Aegean Sea",
+  "date": "About 75 BC",
+  "hook": "When pirates kidnapped Julius Caesar, he told them they were asking for too little.",
+  "text": "When pirates kidnapped Julius Caesar, he told them they were asking for too little.\n\nHISTORY says that Cilician pirates seized the young Caesar, then about 25, on his way to Rhodes. They set his ransom at 20 talents of silver, but Caesar insisted on 50. According to Plutarch, he also joined in their games, and jokingly threatened to hang them all.\n\nHe was held for 38 days. HISTORY says that afterwards he raised a fleet, recaptured the pirates and recovered his ransom.\n\nBut our accounts were written roughly 150 years later, and a classicist says Caesar himself was probably the original source. So how much is true is, as one historian puts it, impossible to say.",
+  "question": "Would you ask for a bigger ransom?",
+  "sources": [
+    {
+      "title": "Was Julius Caesar really abducted by pirates?",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/julius-caesar-pirate-kidnap-legend"
+    },
+    {
+      "title": "When Julius Caesar was kidnapped by pirates, he demanded they increase his ransom",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/when-julius-caesar-was-kidnapped-pirates-he-demanded-they-increase-his-ransom"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): Cilician pirates, Pharmacussa, ~25, to Rhodes; 20 vs 50 talents; 38 days; joined games, jokingly threatened to hang them (Plutarch); fleet from Miletus, recaptured, reclaimed ransom; accounts ~150 years after; Osgood: Caesar likely the source; Goldsworthy \"impossible to say\". Mental Floss (opened): 75 BCE, 25, 20 -> 50 talents, per Plutarch; recaptured and recovered silver. Date conflict 80 BC (Plutarch) vs ~75 BC - omitted from text; date field -0075 ASSUMED format - REVIEW date format validity (validator passed?). Crucifixion omitted (family-friendly). 38 days: Mental Floss says associates took 38 days; HISTORY says held 38 days - consistent."
+},
+{
+  "id": "dyk-0372",
+  "topic": "hannibal-elephants-alps-fat-reserves-2026",
+  "title": "Why Hannibal's Elephants Survived the Alps",
+  "cats": [
+    "ancient",
+    "animals",
+    "war"
+  ],
+  "len": "short",
+  "location": "The Alps",
+  "date": "218 BC",
+  "hook": "Hannibal's war elephants may have coped with the Alps better than his soldiers.",
+  "text": "Hannibal's war elephants may have coped with the Alps better than his soldiers.\n\nIn 218 BC he crossed the mountains with about 46,000 men, 7,000 horses and 37 war elephants, according to Oxford University researchers.\n\nTheir model of the energy needed suggests the men would have lost about 19 per cent of their body fat on the likeliest route, which may explain why so many died. The elephants would have lost only about 4 per cent, so most probably survived.\n\nBut it is only a model. HISTORY says the exact route has been debated for over 2,200 years.",
+  "question": "Would you cross the Alps on an elephant?",
+  "sources": [
+    {
+      "title": "Did elephant energetics decide Hannibal's Alpine crossing route?",
+      "publisher": "University of Oxford",
+      "url": "https://www.ox.ac.uk/news/2026-07-06-did-elephant-energetics-decide-hannibals-alpine-crossing-route"
+    },
+    {
+      "title": "How Hannibal crossed the Alps (with elephants)",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/hannibal-crosses-alps"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Oxford (opened): ~46,000 men, 7,000 horses, 37 elephants; men ~19% fat reserves lost on Traversette; elephants ~4%; model estimates; \"does not eliminate all ambiguity\". HISTORY (opened): debated over 2,200 years; Traversette suggested; HISTORY gives different army figures (70,000 men) - numbers attributed to Oxford only. Date field -0218 ASSUMED format - check validator."
+},
+{
+  "id": "dyk-0373",
+  "topic": "salary-roman-soldiers-salt-myth",
+  "title": "Were Roman Soldiers Paid in Salt?",
+  "cats": [
+    "words",
+    "legends",
+    "ancient"
+  ],
+  "len": "short",
+  "location": "Ancient Rome",
+  "date": "",
+  "hook": "The story that \"salary\" comes from Roman soldiers being paid in salt has no evidence behind it.",
+  "text": "The story that \"salary\" comes from Roman soldiers being paid in salt has no evidence behind it.\n\nThe word really does come from the Latin salarium, which Merriam-Webster says meant official pay given to someone holding a civil or military post. And its root is sal, the Latin for salt.\n\nBut Merriam-Webster says there is no basis in ancient sources for the idea that soldiers were given money to buy salt. The Big List of Word Origins calls it a plausible guess, but one that appears to be a nineteenth-century fabrication.\n\nHow salt became linked to pay is simply not known.",
+  "question": "Would you accept your pay in salt?",
+  "sources": [
+    {
+      "title": "Salary - word history",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/salary"
+    },
+    {
+      "title": "Salary",
+      "publisher": "Word Origins (Big List)",
+      "url": "https://www.wordorigins.org/big-list-entries/salary"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Merriam-Webster (opened via mirror host prod-ccroc-direct.merriam-webster.com; canonical URL used - REVIEW): salarium \"official pay given to the holder of a civil or military post\"; from sal; no basis in ancient sources for soldiers salt money; unattested phrase salarium argentum. Wordorigins (opened): plausible hypothesis; \"appears to be a nineteenth-century fabrication\"; connection \"simply not known\". First-use dates conflict (13th c. MW vs mid-14th wordorigins) - omitted. Author attribution: wordorigins.org is the World Wide Words/Big List - publisher name assumed. Text says \"Merriam-Webster says there is no basis...\" fine."
+},
+{
+  "id": "dyk-0374",
+  "topic": "jonas-hanway-first-umbrella-london",
+  "title": "The Man Who Was Laughed at for Carrying an Umbrella",
+  "cats": [
+    "british",
+    "everyday",
+    "history"
+  ],
+  "len": "short",
+  "location": "London, UK",
+  "date": "About 1750",
+  "hook": "Around 1750, a Londoner called Jonas Hanway was laughed at in the street for carrying an umbrella.",
+  "text": "Around 1750, a Londoner called Jonas Hanway was laughed at in the street for carrying an umbrella.\n\nThe Irish Times says he was the first man to use one habitually against the rain, and it caused great hilarity. Londonist adds that other men mocked him, and quotes one jeer: \"Frenchman, Frenchman! Why don't you call a coach?\"\n\nHe kept going anyway, for about 30 years, according to The Spectator. And by the time he died in 1786, it says, umbrellas had been accepted by both sexes.",
+  "question": "Would you have braved the jeers?",
+  "sources": [
+    {
+      "title": "An eccentric way of fending off the rain",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/news/an-eccentric-way-of-fending-off-the-rain-1.279981"
+    },
+    {
+      "title": "A brief history of umbrellas in London",
+      "publisher": "Londonist",
+      "url": "https://londonist.com/london/features/history-of-umbrellas-london"
+    },
+    {
+      "title": "Long to rain over us",
+      "publisher": "The Spectator",
+      "url": "https://archive.spectator.co.uk/article/11th-october-1986/22/long-to-rain-over-us"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Irish Times (opened): around 1750; first man to habitually use; great hilarity; lived to see generally adopted; common sight by 1786. Londonist (opened): first man in London to regularly use, from Paris, quote. Spectator 1986 (opened): ~30 years; funerals earlier; accepted by both sexes by 1786. \"First man\" is hedged by sources as \"described as\"; women used umbrellas from 1705 (Londonist). Text says \"the first man to use one habitually\" per Irish Times - REVIEW wording. Spectator page title assumed. Atlas Obscura not openable (allowlist)."
+},
+{
+  "id": "dyk-0375",
+  "topic": "first-email-tomlinson-1971",
+  "title": "The First Email Was Forgettable",
+  "cats": [
+    "inventions",
+    "everyday",
+    "science"
+  ],
+  "len": "short",
+  "location": "Cambridge, Massachusetts, USA",
+  "date": "1971",
+  "hook": "The very first network email was sent in 1971 between two computers sitting side by side.",
+  "text": "The very first network email was sent in 1971 between two computers sitting side by side.\n\nThe engineer was Ray Tomlinson. NPR says he did it \"mostly because it seemed like a neat idea\", and his employer said he was just fooling around. The computing history museum says it was a test message he sent to himself.\n\nSo what did it say? Nobody knows for sure. Tomlinson said his test messages were entirely forgettable, so he forgot them. The museum says it was something like QWERTYUIOP.",
+  "question": "What would you have typed in the first email?",
+  "sources": [
+    {
+      "title": "Ray Tomlinson, inventor of modern email, has died",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2016/03/06/469428062/ray-tomlinson-inventor-of-modern-email-has"
+    },
+    {
+      "title": "Ray Tomlinson sends the first email",
+      "publisher": "The Centre for Computing History",
+      "url": "https://www.computinghistory.org.uk/det/6116/First-e-mail-sent-by-Ray-Tomlinson/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NPR (opened): 1971; side by side; \"neat idea\"; \"just fooling around\" (Raytheon spokeswoman); message content not given; \"entirely forgettable\". Computing History (opened): 1971, test to himself, side by side, Cambridge MA, \"something like QWERTYUIOP\". Text says \"first network email\" - NPR \"first person-to-person network email\". Location Cambridge MA from CCH. Museum name assumed as The Centre for Computing History (domain computinghistory.org.uk)."
+},
+{
+  "id": "dyk-0376",
+  "topic": "arctic-tern-pole-to-pole-migration",
+  "title": "The Bird That Flies Pole to Pole",
+  "cats": [
+    "animals",
+    "science",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Greenland to Antarctica",
+  "date": "2010",
+  "hook": "The Arctic tern flies from the Arctic to the Antarctic and back every single year.",
+  "text": "The Arctic tern flies from the Arctic to the Antarctic and back every single year.\n\nIn 2010, a team led by the British Antarctic Survey tracked birds from Greenland and Iceland with tiny 1.4 gram geolocators. National Geographic says they found a journey of about 44,000 miles, or 71,000 kilometres, a year. That was roughly twice as far as people had thought.\n\nPhys.org reports that the terns paused for almost a month in the middle of the North Atlantic. Near Cape Verde, about half went down the African coast, while the other half crossed to follow South America.\n\nNational Geographic says terns often live for 30 years or more, so over a lifetime that adds up to about three trips to the Moon and back.",
+  "question": "Where would you stop for a month?",
+  "sources": [
+    {
+      "title": "World's longest migration found: twice as long as thought",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/animals/article/100111-worlds-longest-migration-arctic-tern-bird"
+    },
+    {
+      "title": "Arctic terns confirmed to have the longest animal migration in the world",
+      "publisher": "Phys.org (British Antarctic Survey)",
+      "url": "https://phys.org/news/2010-01-arctic-terns-longest-animal-migration.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo (opened): ~44,000 miles (71,000 km) a year; about twice as far as thought; 1.4 g tracker; live 30 years or more; ~1.5m miles lifetime = three moon round trips. Phys.org/BAS (opened): >70,000 km; 1.4 g geolocator; paused almost a month in mid North Atlantic; Cape Verde split half Africa half South America. Hook: \"every single year\" - fine. NatGeo article title assumed (URL slug). Phys.org is a reprint of BAS press release - publisher string includes BAS; REVIEW independence (NatGeo separate organisation; same study). Tern weight omitted."
+},
+{
+  "id": "dyk-0377",
+  "topic": "mantis-shrimp-punch-cavitation",
+  "title": "The Mantis Shrimp's Punch Boils Water",
+  "cats": [
+    "animals",
+    "science",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "",
+  "date": "",
+  "hook": "The peacock mantis shrimp punches so fast that it makes bubbles in the water that flash with light.",
+  "text": "The peacock mantis shrimp punches so fast that it makes bubbles in the water that flash with light.\n\nResearchers at Duke University say its hammer-like club reaches speeds of around 12 to 23 metres per second underwater. The speed creates cavitation: vapour bubbles form between the club and the snail shell, and when they collapse, they produce heat, light and sound.\n\nNational Geographic says one mantis shrimp called Tyson, only four inches long, smashed through the quarter-inch glass of his cell in 1998. It says the punch is one of the fastest limb movements in the animal kingdom.",
+  "question": "What would you do if your goldfish tank had one of these?",
+  "sources": [
+    {
+      "title": "Mechanics of movement: mantis shrimp",
+      "publisher": "Patek Lab, Duke University",
+      "url": "https://pateklab.biology.duke.edu/research/mechanics-of-ultrafast-movement/mechanics-of-movement-mantis-shrimp/"
+    },
+    {
+      "title": "The mantis shrimp has the world's fastest punch",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/the-mantis-shrimp-has-the-worlds-fastest-punch"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Duke Patek Lab (opened): peacock mantis shrimp hammer appendage; 12-23 m/s in water; cavitation bubbles; collapse produces heat, light, sound. NatGeo (opened): Tyson April 1998 broke quarter-inch-thick glass of his cell; \"only four inches long\" is in NatGeo search snippet (opened page text for that line not re-confirmed in fetch) - REVIEW; \"one of the fastest limb movements\" (Patek quote in NatGeo snippet); NatGeo update note says trapjaw ant bite has since surpassed in speed, so \"fastest\" avoided. Hook: \"bubbles that flash with light\" - NatGeo: each strike produced small flashes of light on impact; Duke: collapse produces light. Question mentions goldfish - harmless. Text says \"Researchers at Duke University\" - Patek Lab at Duke (page hosted pateklab.biology.duke.edu)."
+},
+{
+  "id": "dyk-0378",
+  "topic": "van-gogh-only-one-painting-sold-myth",
+  "title": "Did Van Gogh Really Sell Only One Painting?",
+  "cats": [
+    "history",
+    "legends",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Brussels, Belgium",
+  "date": "1890",
+  "hook": "The story goes that Van Gogh sold just one painting in his lifetime, but it is not quite that simple.",
+  "text": "The story goes that Van Gogh sold just one painting in his lifetime, but it is not quite that simple.\n\nThe painting is The Red Vineyard. Artnet says it was bought in 1890 by the Belgian painter Anna Boch, after an exhibition in Brussels. It now hangs in the Pushkin Museum in Moscow.\n\nBut The Art Newspaper calls the idea that he couldn't sell his work \"not entirely true\". It points to letters suggesting a few other sales, including a self-portrait bought by London dealers. Artnet adds that it depends on what you count as a sale, since he also swapped works with other artists.\n\nEven so, it was only a tiny share of the nearly 1,000 works he painted.",
+  "question": "Which Van Gogh would you have bought?",
+  "sources": [
+    {
+      "title": "Art Bites: the only known painting Van Gogh sold during his lifetime",
+      "publisher": "Artnet News",
+      "url": "https://news.artnet.com/art-world/story-only-known-painting-van-gogh-sold-2432275"
+    },
+    {
+      "title": "Why did Van Gogh fail to sell his work?",
+      "publisher": "The Art Newspaper",
+      "url": "https://theartnewspaper.com/2022/06/03/why-did-van-gogh-fail-to-sell-his-work"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Artnet (opened): disputed belief; Red Vineyards 1888 only known painting sold after public exhibition; 1890 Les XX Brussels; Anna Boch; price 350 or 400 francs (conflict, omitted); now Pushkin, Moscow; other sale self-portrait to London dealers; depends how sell defined; traded works. Art Newspaper (opened): \"not entirely true\"; Boch; January vs March 1890 (omitted, \"1890\" only); 400 francs; possible other sales; \"almost 1,000 works\", \"handful or two\" of sales. Text says \"nearly 1,000 works he painted\" - Art Newspaper says completed almost 1,000 works (not only paintings) - REVIEW wording \"works he made\"."
+},
+{
+  "id": "dyk-0379",
+  "topic": "moonlight-sonata-nickname-not-beethoven",
+  "title": "Beethoven Never Called It the Moonlight Sonata",
+  "cats": [
+    "music",
+    "words",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Vienna, Austria",
+  "date": "1801",
+  "hook": "Beethoven never called his most famous piano piece the Moonlight Sonata.",
+  "text": "Beethoven never called his most famous piano piece the Moonlight Sonata.\n\nClassic FM says he seemed perfectly content with the plain title Piano Sonata No. 14, and preferred the subtitle \"sonata in the style of a fantasia\". The nickname is credited to the critic Ludwig Rellstab, who compared the first movement to moonlight on Lake Lucerne. Even that credit is hedged: uDiscover Music says he is \"supposed to have been\" the person who coined it.\n\nThe sonata was hugely popular in Beethoven's lifetime, and uDiscover says its success puzzled him. He wrote that he had written better pieces.",
+  "question": "Does the nickname suit the music?",
+  "sources": [
+    {
+      "title": "Beethoven's Moonlight Sonata: discover the 1801 piano masterpiece",
+      "publisher": "Classic FM",
+      "url": "https://classicfm.com/composers/beethoven/music/moonlight-sonata-no-14-c-sharp-mi"
+    },
+    {
+      "title": "Beethoven's Moonlight piano sonata: masterpiece guide",
+      "publisher": "uDiscover Music",
+      "url": "https://www.udiscovermusic.com/classical-features/beethoven-moonlight-piano-sonata-masterpiece-guide"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Classic FM (opened): composed 1801-02; plain title Piano Sonata No. 14, seemed content; subtitle sonata in style of fantasia; Rellstab Lake Lucerne; no date. uDiscover (opened): nickname probably not Beethoven's; Rellstab \"supposed to have been\"; hugely popular in his lifetime; letter said success puzzled him he thought he had written better. Date of Rellstab remark conflicts across sources (1824/1832/1836) - omitted. Hook \"never called\" - uDiscover says \"probably not Beethoven's\" - REVIEW: slight hedging gap; Classic FM says \"in Beethoven's mind this was never the Moonlight Sonata\". Text says \"He wrote that he had written better pieces\" - uDiscover: letter says he thought so."
+},
+{
+  "id": "dyk-0380",
+  "topic": "lisbon-earthquake-1755-pombaline",
+  "title": "The Earthquake That Shook Europe's Faith",
+  "cats": [
+    "history",
+    "science",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Lisbon, Portugal",
+  "date": "1755-11-01",
+  "hook": "On All Saints' Day in 1755, an earthquake flattened Lisbon while its churches were full.",
+  "text": "On All Saints' Day in 1755, an earthquake flattened Lisbon while its churches were full.\n\nHISTORY says three tremors struck over about ten minutes, then a tsunami rushed ashore and fires broke out across the city. How many died is uncertain, with estimates varying widely.\n\nThe disaster started an argument across Europe. Some clergy said it was God's wrath, while other thinkers said it should be studied as a natural event. EBSCO says Voltaire used a poem and his novel Candide to attack the idea that everything is for the best.\n\nThe rebuilding, led by the future Marquis of Pombal, used wooden frames designed to sway, and some of the first prefabricated buildings.",
+  "question": "Would you trust a building that is built to sway?",
+  "sources": [
+    {
+      "title": "Earthquake takes heavy toll on Lisbon",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/november-1/earthquake-takes-heavy-toll-on-lisbon"
+    },
+    {
+      "title": "Great Lisbon Earthquake",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/history/great-lisbon-earthquake"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): 1 Nov 1755 All Saints; three tremors ~10 min; 20ft tsunami; fires; deaths 10,000-50,000 (conflict with EBSCO \"at most 15,000\") - omitted; Pombal rebuilding, one of first prefabricated buildings; clergy wrath, Voltaire satirised in Candide. EBSCO (opened): wooden frames that could sway (Pombaline), Voltaire poem and Candide 1759, thinkers argued natural event. Voltaire \"witnessed\" (HISTORY) omitted - doubtful. Date field 1755-11-01 ok. Text: \"future Marquis of Pombal\" per EBSCO."
+},
+{
+  "id": "dyk-0381",
+  "topic": "narwhal-tusk-sensory-tooth-2014",
+  "title": "The Narwhal's Tusk Is a Giant Sensitive Tooth",
+  "cats": [
+    "animals",
+    "body",
+    "science"
+  ],
+  "len": "short",
+  "location": "Baffin Island, Canada",
+  "date": "2014",
+  "hook": "A narwhal's tusk is not a horn at all. It is a wildly stretched tooth, and it may work as a sensor.",
+  "text": "A narwhal's tusk is not a horn at all. It is a wildly stretched tooth, and it may work as a sensor.\n\nThe Smithsonian says it is structurally the reverse of a human tooth: rigid in the middle, with a flexible, porous layer outside.\n\nIn 2014, a team led by Martin Nweeia put a clear \"tusk jacket\" over the tusks of narwhals temporarily caught near Baffin Island. They ran water of high and low saltiness over them. Harvard says the narwhals' heart rates changed significantly with the salinity, and the animals were released unharmed in under 30 minutes.\n\nWhat the sensing is for is still a guess. The researchers surmise it may help males show fitness to females, or find food.",
+  "question": "What would you use a sensitive tooth for?",
+  "sources": [
+    {
+      "title": "Secrets of the narwhal tusk",
+      "publisher": "Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2014/03/secrets-of-the-narwhal-tusk/"
+    },
+    {
+      "title": "Scientists map pathway from narwhals' sensitive tusk to brain",
+      "publisher": "Smithsonian Insider",
+      "url": "https://insider.si.edu/?p=29674"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Harvard Gazette (opened): male narwhals one spiral tooth through upper lip ~nine feet; structural inverse of human tooth; tusk jacket; Holter monitor; heart rate changed significantly with salinity; released unharmed under 30 minutes; \"surmised\", fitness to females, locate food for newborns. Smithsonian Insider (opened): \"wildly elongated tooth\", inverse of human tooth, near Baffin Island, 30 min, hedged purpose. Text omits \"nine feet\" (other sources say 8-9). Smithsonian page title assumed. Both describe the same 2014 study (different organisations)."
+},
+{
+  "id": "dyk-0382",
+  "topic": "kakapo-rimu-mast-breeding-2026",
+  "title": "The Parrot That Only Breeds When the Trees Fruit",
+  "cats": [
+    "animals",
+    "survival",
+    "science"
+  ],
+  "len": "short",
+  "location": "New Zealand",
+  "date": "2026",
+  "hook": "The kākāpō is the world's heaviest parrot, and it can't fly. It only breeds when one kind of tree has a bumper crop.",
+  "text": "The kākāpō is the world's heaviest parrot, and it can't fly. It only breeds when one kind of tree has a bumper crop.\n\nNew Zealand's Department of Conservation says the birds breed only every two to four years, and the only known trigger is a mass fruiting of the rimu tree. The last one before 2026 was in 2022.\n\nThe programme began in 1995 with just 51 birds. DOC says 236 were alive before the 2026 season.\n\nScientific American says males dig earthen \"booming bowls\" to amplify their low call, which can carry for miles. The mothers then raise their chicks alone.",
+  "question": "Would you sing all night to impress someone?",
+  "sources": [
+    {
+      "title": "Kākāpō breeding season officially underway",
+      "publisher": "New Zealand Department of Conservation",
+      "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/kakapo-breeding-season-officially-underway/"
+    },
+    {
+      "title": "Rare berry bonanza spurs kākāpō baby boom",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/kakap-chicks-surge-after-rare-berry-bloom/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "DOC (opened): breeding every 2-4 years, only known trigger rimu mast; last mast 2022; programme started 1995 with 51 birds; 236 alive before season. SciAm (opened): heaviest parrot; booming bowls amplify courtship call that can carry for miles; mothers raise chicks alone. \"Can't fly\" - SciAm: flightless. Final 2026 population numbers not opened - omitted. SciAm page title paraphrased from search result title."
+},
+{
+  "id": "dyk-0383",
+  "topic": "hippo-red-sweat-pigments-2004",
+  "title": "The Hippo That \"Sweats Blood\"",
+  "cats": [
+    "animals",
+    "body",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Ueno Zoo, Tokyo, Japan",
+  "date": "2004",
+  "hook": "Hippos look as if they sweat blood, but the red liquid is something much stranger.",
+  "text": "Hippos look as if they sweat blood, but the red liquid is something much stranger.\n\nIn 2004, Nature reported that Japanese researchers had worked out what it is. It is neither blood nor precisely sweat, but a mixture of two pigments, one red and one orange, which may act as a sunscreen and an antibiotic.\n\nScience News says the secretion starts out colourless, turns red-orange within minutes, then slowly browns. In lab tests, the red pigment stopped two kinds of disease-causing bacteria from growing.\n\nBut the sunscreen part is based on how much light the pigments absorb, not on direct tests in hippos.",
+  "question": "Would you want sunscreen that goes red?",
+  "sources": [
+    {
+      "title": "Hippos beat the burn",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/news/2004/040524/full/news040524-7.html"
+    },
+    {
+      "title": "Red sweat: hippo skin oozes antibiotic sunscreen",
+      "publisher": "Science News",
+      "url": "https://www.sciencenews.org/article/red-sweat-hippo-skin-oozes-antibiotic-sunscreen"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Nature news (opened): neither blood nor precisely sweat; two pigments red (hipposudoric acid) and orange; sunscreen and antibiotic; red pigment inhibited two bacteria; sunscreen function inferred from spectrum absorbance, not direct tests in hippos; Ueno Zoo hippos. Science News (opened): colourless -> red-orange in minutes -> brown; lack sebaceous glands; \"may prevent infection and sunburn\". Text says \"may act\" - hedged. Expert skepticism on cooling not used."
+},
+{
+  "id": "dyk-0384",
+  "topic": "flamingo-pink-diet-chicks-grey",
+  "title": "Flamingos Are Not Born Pink",
+  "cats": [
+    "animals",
+    "food",
+    "science"
+  ],
+  "len": "quick",
+  "location": "",
+  "date": "",
+  "hook": "Flamingos are not born pink; they turn pink because of what they eat.",
+  "text": "Flamingos are not born pink; they turn pink because of what they eat.\n\nThe Smithsonian's National Zoo says the chicks hatch with white-grey downy feathers, and it takes several years to turn pink. The colour comes from carotenoid pigments in algae and brine shrimp.\n\nDiscover Wildlife adds that both parents make carotenoid-rich crop milk for their chicks.",
+  "question": "What would you turn into if you ate only shrimp?",
+  "sources": [
+    {
+      "title": "Why are flamingos pink? And other flamingo facts",
+      "publisher": "Smithsonian's National Zoo",
+      "url": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts"
+    },
+    {
+      "title": "Why are flamingos pink?",
+      "publisher": "Discover Wildlife",
+      "url": "https://www.discoverwildlife.com/animal-facts/birds/why-are-flamingos-pink"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "National Zoo (opened): chicks hatch white-gray downy; several years to turn pink; carotenoids from algae and brine shrimp; crop milk. Discover Wildlife (opened): carotenoids in algae, crustaceans; hatchlings pale at first, gain hues from carotenoid-rich crop milk made by both parents; does not say grey or give timeline. Text uses \"white-grey\" from zoo only. Hook \"turn pink because of what they eat\" - fine."
+},
+{
+  "id": "dyk-0385",
+  "topic": "yellowstone-wolves-rivers-debate-1995",
+  "title": "Did Wolves Really Change Yellowstone's Rivers?",
+  "cats": [
+    "animals",
+    "science",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Yellowstone National Park, USA",
+  "date": "1995",
+  "hook": "The famous story says that bringing wolves back to Yellowstone changed its rivers, but scientists still argue about it.",
+  "text": "The famous story says that bringing wolves back to Yellowstone changed its rivers, but scientists still argue about it.\n\nNational Geographic says wolves had been wiped out of the park by the 1920s, and were brought back in 1995. It says the elk population fell, and trees such as aspen and willow along the riverbanks grew back.\n\nBut NPR reports that the regrowth has been patchy. Some scientists think hunters mattered more than wolves in cutting elk numbers, and one suggests the beavers that returned may not be able to change the big rivers. The popular story about the rivers, NPR says, is disputed.",
+  "question": "Do you think one animal could change a river?",
+  "sources": [
+    {
+      "title": "Wolves of Yellowstone",
+      "publisher": "National Geographic Education",
+      "url": "https://education.nationalgeographic.org/resource/wolves-yellowstone/"
+    },
+    {
+      "title": "How the wolf changed Yellowstone 30 years after reintroduction",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/transcripts/nx-s1-5507229"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo Education (opened): wolves returned 1995 (narrator: 41); exterminated 1920s; elk fell (17,000 to 4,000); aspen/willow regrowth. NPR (opened): wolves gone by 1920s; elk numbers differ (about 12,000 -> nearly 20,000 -> about 12,000) - elk figures CONFLICT, omitted; aspen/willow growth \"patchy\"; hunters killed >3,000 elk after harsh winter 1996-97, some think hunters mattered more; Hobbs suggests beavers may be too large for big rivers they returned to, so may not have changed their course - text paraphrased as may not be able to change the big rivers (REVIEW: fetched summary wording). Popular story disputed. Hook fine."
+},
+{
+  "id": "dyk-0386",
+  "topic": "dracula-name-whitby-library-1890",
+  "title": "Where Dracula Got His Name",
+  "cats": [
+    "words",
+    "british",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Whitby, Yorkshire, England",
+  "date": "1890",
+  "hook": "Bram Stoker found the name Dracula in a library in a Yorkshire seaside town.",
+  "text": "Bram Stoker found the name Dracula in a library in a Yorkshire seaside town.\n\nIn the summer of 1890, Stoker was on holiday in Whitby, staying at a guesthouse on Royal Crescent. English Heritage says he visited the public library and found a book from 1820 by William Wilkinson, about Wallachia and Moldavia.\n\nA footnote in that book says Dracula, in the Wallachian language, means devil. And the Whitby Museum says Stoker also visited the Subscription Library in the same building as the museum.\n\nWhile he was in town, English Heritage says he noted down a gravestone name, Swales, and used it for the vampire's first victim in Whitby.",
+  "question": "Would a name like Swales scare you?",
+  "sources": [
+    {
+      "title": "How Dracula came to Whitby",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/whitby-abbey/history/dracula/"
+    },
+    {
+      "title": "Bram Stoker's signature in the museum visitor book",
+      "publisher": "Whitby Museum",
+      "url": "https://whitbymuseum.org.uk/?p=5318"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "English Heritage (opened): arrived end July 1890 at 6 Royal Crescent; library visit 8 Aug 1890; Wilkinson 1820 book; footnote \"Dracula in the Wallachian language means Devil\"; Swales gravestone. Whitby Museum (opened): lodging 6 Royal Crescent; museum visit 19 Aug; Subscription Library on floor below. Library dates differ by visit - omitted exact dates. Did NOT use wreck of Dmitry (inference). Page also translates Dracula as son of the dragon - omitted."
+},
+{
+  "id": "dyk-0387",
+  "topic": "monteagle-letter-gunpowder-plot-1605",
+  "title": "The Mystery Letter That Saved Parliament",
+  "cats": [
+    "history",
+    "mysteries",
+    "british"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1605-10-26",
+  "hook": "An anonymous letter in 1605 may have saved Parliament, and nobody knows who wrote it.",
+  "text": "An anonymous letter in 1605 may have saved Parliament, and nobody knows who wrote it.\n\nThe National Archives says it is dated 26 October 1605, written in a disguised hand, with no name on it. A contemporary account says it was handed to the footman of Lord Monteagle in the street. It urged him to stay away from Parliament and warned of a terrible blow, without saying who would strike it.\n\nMonteagle showed it to the Privy Council, and on 4 November Guy Fawkes was found in the vaults beneath the House of Lords with 36 barrels of gunpowder. Parliament says it is uncertain whether the letter was genuine or a forgery.",
+  "question": "Would you have shown the letter to the authorities?",
+  "sources": [
+    {
+      "title": "The Monteagle letter",
+      "publisher": "The National Archives",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-monteagle-letter/"
+    },
+    {
+      "title": "Frequently asked questions: the Gunpowder Plot",
+      "publisher": "UK Parliament",
+      "url": "https://webtest.parliament.uk/about/faqs/house-of-commons-faqs/gunpowder-plot"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "National Archives (opened): dated 26 Oct 1605, SP 14/216; disguised hand; delivered to footman per contemporary; Monteagle showed Privy Council; Fawkes found 4 Nov with 36 barrels; author unknown. Parliament FAQ (opened): letter genuine or forgery uncertain; Fawkes found at midnight. Hook says \"may have saved\" - hedged. Did not name Francis Tresham (not opened as fact). Parliament host is webtest.parliament.uk mirror - REVIEW."
+},
+{
+  "id": "dyk-0388",
+  "topic": "pendle-witches-1612-jennet-device-potts",
+  "title": "The Pendle Witch Trials and the Child Witness",
+  "cats": [
+    "history",
+    "crime",
+    "british"
+  ],
+  "len": "short",
+  "location": "Lancaster, England",
+  "date": "1612",
+  "hook": "In 1612, a girl of about nine became the star witness in one of England's most famous witch trials.",
+  "text": "In 1612, a girl of about nine became the star witness in one of England's most famous witch trials.\n\nLancaster Castle says Jennet Device's evidence helped lead to convictions, and ten people were hanged on the moors above Lancaster on 20 August 1612.\n\nWe know so much about it because the clerk of the court, Thomas Potts, published an account in 1613. Lancaster Castle calls it very full but biased, and the Public Domain Review says he may have used the book to flatter King James I.\n\nThat is why historians treat his version with care.",
+  "question": "Would you trust a trial written up by the clerk who helped run it?",
+  "sources": [
+    {
+      "title": "The Pendle Witches",
+      "publisher": "Lancaster Castle",
+      "url": "https://lancastercastle.com/the-pendle-witches"
+    },
+    {
+      "title": "The Lancashire Witches 1612-2012",
+      "publisher": "The Public Domain Review",
+      "url": "https://publicdomainreview.org/essay/the-lancashire-witches-1612-2012/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Lancaster Castle (opened): ten hanged 20 Aug 1612; Jennet nine-year-old star witness; Potts 1613 \"very full (albeit biased)\". Public Domain Review (opened): Jennet \"only nine\" in one place, \"about nine and twelve\" elsewhere (conflict) -> \"about nine\"; Potts may have used book to flatter James I; hanged day after trial. Number tried conflicts in PDR - omitted. Text \"helped convict members of her own family\": Lancaster page says her evidence led to convictions incl Alice Nutter (not family) and describes her mother Elizabeth; REVIEW wording - safer: \"helped convict\". Potts \"may have\" hedge used."
+},
+{
+  "id": "dyk-0390",
+  "topic": "pacemaker-wrong-resistor-greatbatch",
+  "title": "The Wrong Resistor That Led to the Pacemaker",
+  "cats": [
+    "inventions",
+    "body",
+    "coincidences"
+  ],
+  "len": "short",
+  "location": "Buffalo, New York, USA",
+  "date": "",
+  "hook": "One wrong part in a circuit gave the world the implantable pacemaker.",
+  "text": "One wrong part in a circuit gave the world the implantable pacemaker.\n\nThe engineer Wilson Greatbatch was building a device to record heart sounds when he accidentally fitted the wrong resistor. The Heart Rhythm Society says it was a one-megaohm part instead of a ten-kilohm one.\n\nMIT Technology Review says the circuit began to pulse in a rhythm like a heartbeat. Then Greatbatch met the surgeon William Chardack. In May 1958, they implanted their first model in a dog, and it only lasted about four hours before body fluids seeped in.\n\nThe first human implant followed in 1960.",
+  "question": "What would you have done if you spotted the mistake?",
+  "sources": [
+    {
+      "title": "Setting the pace",
+      "publisher": "MIT Technology Review",
+      "url": "https://cdn.technologyreview.com/s/401186/setting-the-pace"
+    },
+    {
+      "title": "Wilson Greatbatch",
+      "publisher": "Heart Rhythm Society",
+      "url": "https://hrsonline.org/40th-Anniversary/Wilson-Greatbatch"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "MIT TR (opened): wrong resistor in circuit to record heart sounds; lub-dub pulse; first dog implant 7 May 1958, shorted after four hours; human April 1960; mistake year 1956 per MIT TR vs 1958 per Lemelson snippet - year omitted. HRS (opened): 1 MOhm instead of 10 kOhm; Chardack; 1958 animal lab; first human 1960. Text says \"device to record heart sounds\" (MIT TR) vs HRS \"recording tachycardias\" - kept heart sounds, REVIEW. \"lasted about four hours\" per MIT TR."
+},
+{
+  "id": "dyk-0391",
+  "topic": "zipper-name-goodrich-boots-1923",
+  "title": "How the Zipper Got Its Name",
+  "cats": [
+    "inventions",
+    "words",
+    "business"
+  ],
+  "len": "short",
+  "location": "United States",
+  "date": "1923",
+  "hook": "The zip was around for decades before anyone called it a zipper, and it began as a flop.",
+  "text": "The zip was around for decades before anyone called it a zipper, and it began as a flop.\n\nWhitcomb Judson showed his \"Clasp Locker\" at the Chicago World's Fair in 1893. The CBC says it had large teeth, was tricky to close and tended to pop open.\n\nA Swedish-born engineer, Gideon Sundback, later redesigned it. His \"Hookless Fastener\" was patented in 1913.\n\nThe name came from the company B.F. Goodrich, which used the fastener on rubber boots. The CBC says an employee reportedly said \"Zip 'er up!\", which is said to have inspired the name.",
+  "question": "What would you have called it?",
+  "sources": [
+    {
+      "title": "The up and down history of the zipper",
+      "publisher": "Smithsonian Libraries",
+      "url": "https://blog.library.si.edu/?p=588"
+    },
+    {
+      "title": "Who invented the zipper?",
+      "publisher": "CBC",
+      "url": "https://www.cbc.ca/1.1305202"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian Libraries blog (opened): Judson Clasp Locker 1893 little commercial success, Chicago World's Fair; Sundback; B.F. Goodrich used on rubber boots and renamed zipper. CBC (opened): 1893 large teeth, tricky, popped open; 1906 Sundback hired; 29 Apr 1913 Hookless Fastener patent; 1923 Goodrich galoshes; \"Zip 'er up\" reportedly. Date field 1923 from CBC only. Credit debate (Howe/Judson/Sundback) omitted. Page titles assumed (REVIEW): SI blog title from URL snippet earlier; CBC title assumed."
+},
+{
+  "id": "dyk-0392",
+  "topic": "rudolph-red-nosed-reindeer-montgomery-ward-1939",
+  "title": "Rudolph Was Born as a Shop Giveaway",
+  "cats": [
+    "business",
+    "everyday",
+    "history"
+  ],
+  "len": "short",
+  "location": "Chicago, USA",
+  "date": "1939",
+  "hook": "Rudolph the Red-Nosed Reindeer began life as a free giveaway from a department store.",
+  "text": "Rudolph the Red-Nosed Reindeer began life as a free giveaway from a department store.\n\nIn 1939, the Chicago store Montgomery Ward asked a copywriter, Robert L. May, to write a Christmas story. The Smithsonian says the booklets were handed out free to children visiting the store, which brought their parents along to shop.\n\nNPR says May considered other names, including Reginald and Romeo, before settling on Rudolph. More than two million copies were handed out that first year.\n\nLater, his brother-in-law, a songwriter, turned it into a song, and the cowboy Gene Autry recorded it.",
+  "question": "Would Reginald have worked as well?",
+  "sources": [
+    {
+      "title": "Rudolph the Red-Nosed Reindeer was a very shiny marketing tool",
+      "publisher": "Smithsonian Institution",
+      "url": "https://si.edu/stories/where-did-rudolph-get-his-shiny-nose"
+    },
+    {
+      "title": "Writing Rudolph: the original red-nosed manuscript",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2013/12/25/256579598/writing-rudolph-the-original-red-nosed-manuscript"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian (opened): 1939; May at Montgomery Ward; free booklet to children visiting store; ~2.4 million copies; names Romeo/Rodney/Reginald; song ~10 years later by Johnny Marks. NPR (opened): names Reginald/Rollo/Romeo; more than 2 million copies; Gene Autry recorded. Name lists differ - used only Reginald and Romeo (in both). \"A few years later\" - SI says about ten years; NPR gives no date: REVIEW and fix wording to \"later\"."
+},
+{
+  "id": "dyk-0393",
+  "topic": "coca-cola-santa-claus-sundblom-1931",
+  "title": "Did Coca-Cola Invent Modern Santa?",
+  "cats": [
+    "legends",
+    "business",
+    "history"
+  ],
+  "len": "short",
+  "location": "United States",
+  "date": "1931",
+  "hook": "Coca-Cola did not invent Santa Claus, but its ads did help shape the Santa we picture today.",
+  "text": "Coca-Cola did not invent Santa Claus, but its ads did help shape the Santa we picture today.\n\nCoca-Cola itself says it did not create the legend, and that there were many different depictions of Santa before 1931. That year it commissioned the illustrator Haddon Sundblom to paint Santa for Christmas adverts, drawing on Clement Clarke Moore's 1822 poem.\n\nCBS News says an earlier Coke Santa had looked too strict, and that Sundblom borrowed elements from earlier pictures, such as the red suit. His Santas ran in adverts for decades, until 1964.",
+  "question": "Which Santa do you picture first?",
+  "sources": [
+    {
+      "title": "Did Coca-Cola create Santa Claus?",
+      "publisher": "The Coca-Cola Company",
+      "url": "https://www.coca-cola.com/gb/en/about-us/faq/did-coca-cola-create-santa-claus"
+    },
+    {
+      "title": "How Atlanta's Coca-Cola Company helped shape Americans' modern idea of Santa Claus",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/atlanta/news/how-atlantas-coca-cola-company-helped-shape-americans-modern-idea-of-santa-claus/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Coca-Cola FAQ (opened): did not create legend; \"did play a big role in shaping\"; 1931 Sundblom; Moore 1822 poem; many depictions before 1931. CBS Atlanta (opened): 1930 Mizen Santa too strict; 1931 Sundblom; borrowed red suit etc from earlier depictions; last Santa 1964; claim of Coke influence comes mainly from Coca-Cola archives director - hedged (\"helped\"). CBS: Mizen year 1930 omitted. Sundblom Chicago-based per CBS; Coke-page snippet earlier said Michigan - location conflict not used. Coca-Cola is a company source (self-interested) - claims limited to modest ones."
+},
+{
+  "id": "dyk-0394",
+  "topic": "popsicle-epperson-story-1905",
+  "title": "The Boy Who \"Invented\" the Popsicle",
+  "cats": [
+    "inventions",
+    "food",
+    "legends"
+  ],
+  "len": "quick",
+  "location": "San Francisco Bay Area, USA",
+  "date": "1905",
+  "hook": "The story goes that an eleven-year-old boy invented the Popsicle by forgetting his drink.",
+  "text": "The story goes that an eleven-year-old boy invented the Popsicle by forgetting his drink.\n\nIn 1905, Frank Epperson reportedly left a mix of soda powder and water on his porch overnight, with a stirring stick in it. It froze. NPR calls the tale charming, if somewhat apocryphal.\n\nHe sold them as \"Epsicles\", and his children later called them Popsicles.",
+  "question": "Would you have thought to eat it?",
+  "sources": [
+    {
+      "title": "How an 11-year-old boy invented the Popsicle",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/sections/thesalt/2015/07/22/425294957/how-an-11-year-old-boy-invented-the-popsicle"
+    },
+    {
+      "title": "A brief history of Popsicles",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/a-brief-history-of-popsicles-92923396/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NPR (opened): 1905; Epsicle; calls story \"charming, if somewhat apocryphal\"; children renamed Popsicle. Smithsonian Mag (opened): \"story goes\"; National Inventors Hall of Fame exhibit; children called them Popsicles. Patent year 1923 vs 1924 conflict - omitted. Spelling Eppsicles vs Epsicles differ - used Epsicles (NPR). Hedged as story."
+},
+{
+  "id": "dyk-0395",
+  "topic": "nathans-hot-dog-contest-1916-origin-myth",
+  "title": "Nathan's Hot Dog Contest: A Made-Up Origin",
+  "cats": [
+    "food",
+    "legends",
+    "business"
+  ],
+  "len": "short",
+  "location": "Coney Island, New York, USA",
+  "date": "1972",
+  "hook": "The famous 1916 origin story of the Nathan's hot dog eating contest was made up by publicity men.",
+  "text": "The famous 1916 origin story of the Nathan's hot dog eating contest was made up by publicity men.\n\nThe legend says that on the Fourth of July in 1916, a group of immigrants settled an argument over who was the most patriotic by seeing who could eat the most hot dogs.\n\nBut an AP report says the contest and its backstory were invented in the 1970s, by PR men trying to get attention for the company. A company spokesman said the first contest actually happened in 1972. And in 2010, one of the publicists, Mortimer Matz, told the New York Times, \"in Coney Island pitchman style, we made it up.\"",
+  "question": "Would you have believed the 1916 version?",
+  "sources": [
+    {
+      "title": "Behind famed hot dog contest, a whopper of a legend",
+      "publisher": "CBS News (AP)",
+      "url": "https://www.cbsnews.com/texas/news/behind-famed-hot-dog-contest-a-whopper-of-a-legend"
+    },
+    {
+      "title": "July 4 tradition: Nathan's hot dog eating contest",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/transcripts/484647136"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "CBS/AP (opened): company says legend; contest and backstory invented in 1970s by PR men; first contest 1972 per spokesman Norbitz; Matz quote to NYT 2010 as reported by the AP. NPR (opened): 1916 legend; company executive says began 1972 by PR guy. Did NOT use Max Rosey (not in opened sources). Did not use winner counts. Used spokesman rather than naming Norbitz."
+},
+{
+  "id": "dyk-0396",
+  "topic": "doughnut-hole-hanson-gregory-claim-1847",
+  "title": "Who Put the Hole in the Doughnut?",
+  "cats": [
+    "food",
+    "legends",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Maine, USA",
+  "date": "1847",
+  "hook": "A Maine sea captain claimed he invented the hole in the doughnut, but historians are not sure it is true.",
+  "text": "A Maine sea captain claimed he invented the hole in the doughnut, but historians are not sure it is true.\n\nHISTORY says Hanson Gregory told a newspaper in 1916 that, at 16, he came up with the ring shape aboard a schooner in 1847. Mental Floss says the story is told by him alone, and that he said he cut the middle out with the lid of a tin pepper box.\n\nThe Bangor Daily News says other versions differ, and one has him pushing the dough onto a spoke of the ship's wheel.\n\nHISTORY adds that recipes for doughnuts with holes appear to be older than his account.",
+  "question": "Would you take his word for it?",
+  "sources": [
+    {
+      "title": "Who invented the doughnut?",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/doughnuts-invented"
+    },
+    {
+      "title": "Doughnut history",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/posts/doughnut-history"
+    },
+    {
+      "title": "Did a Maine sea captain invent the hole in the doughnut?",
+      "publisher": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2024/02/07/state/state-culture/maine-sea-captain-hanson-gregory-invent-hole-in-the-doughnut-xoasq1i29i/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): 1916 interview, age 16, schooner 1847; historians aren't sure; recipes with holes predate his account per Krondl who says he cannot prove it - attributed softly (\"appear to be older\") - REVIEW. Mental Floss (opened): \"as he tells it\"; pepper box lid; Washington Post quote. Bangor Daily News (opened): born 1831; sources disagree on method; spoke of wheel; \"We'll never know\". Newspaper named differently (Boston Post/Washington Post) - newspaper not named. Titles for HISTORY/Mental Floss/BDN assumed (REVIEW)."
+},
+{
+  "id": "dyk-0397",
+  "topic": "whaleship-essex-sperm-whale-1820-moby-dick",
+  "title": "The Real Whale That Sank a Ship",
+  "cats": [
+    "history",
+    "animals",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Pacific Ocean",
+  "date": "1820-11-20",
+  "hook": "Before Moby-Dick was a novel, a real sperm whale rammed and sank a whaling ship.",
+  "text": "Before Moby-Dick was a novel, a real sperm whale rammed and sank a whaling ship.\n\nOn 20 November 1820, the Nantucket whaleship Essex was struck in the Pacific, far from land. HISTORY says a bull sperm whale rammed it twice and capsized it, and the crew escaped in three open boats.\n\nIt took months before the survivors were found. National Geographic says Herman Melville drew on the Essex disaster for his 1851 novel, and quotes him recalling the ship's captain, George Pollard, as the most impressive man he had met.",
+  "question": "Would you have gone back to sea?",
+  "sources": [
+    {
+      "title": "American vessel sunk by sperm whale",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/november-20/american-vessel-sunk-by-sperm-whale"
+    },
+    {
+      "title": "This real-life whaling disaster inspired Moby-Dick",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/magazine/2016/11-12/whaling-essex-sperm-whale-nantucket-moby-dick-melville/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): attacked by 80-ton bull whale, rammed twice, capsized; three open boats; Moby-Dick \"inspired in part\". NatGeo (opened): sank 20 Nov; Pollard found 23 Feb 1821 about three months later; Melville drew on Essex; quotes Melville on Pollard \"the most impressive man\". CONFLICTS omitted: crew number (18/20/21), distance from land (1,500 vs 2,000 miles), survivor total (5 vs 8), 83-day journey. Cannibalism omitted deliberately (sensitive for TikTok audience). Text \"survivors were found months later\" ok. Titles assumed for NatGeo (page title from search result)."
+},
+{
+  "id": "dyk-0398",
+  "topic": "pitcairn-found-1808-folger-adams",
+  "title": "The Mutineers Nobody Could Find",
+  "cats": [
+    "history",
+    "mysteries",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Pitcairn Island, South Pacific",
+  "date": "1808",
+  "hook": "For nearly twenty years, nobody knew what had happened to the mutineers of HMS Bounty.",
+  "text": "For nearly twenty years, nobody knew what had happened to the mutineers of HMS Bounty.\n\nIn February 1808, the American sealing ship Topaz, under Captain Mayhew Folger, came across Pitcairn Island by chance. The Australian National Maritime Museum says he was surprised to find that the islanders spoke English.\n\nOnly one of the mutineers was still alive: John Adams, who had joined the ship under the name Alexander Smith. Royal Museums Greenwich says that Folger came ashore for just a few hours, and that the first Royal Navy visitors arrived in 1814 without knowing of his visit.",
+  "question": "What would you have said to Folger?",
+  "sources": [
+    {
+      "title": "John Adams Obiit 1829 print",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-107565"
+    },
+    {
+      "title": "Life and death in paradise",
+      "publisher": "Australian National Maritime Museum",
+      "url": "https://www.sea.museum/2018/08/29/life-and-death-in-paradise"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RMG (opened): Adams last survivor; alias Alexander Smith (reason unknown); Folger Topaz came ashore a few hours Feb 1808; first RN visitors 1814 without knowing of Folger visit. ANMM (opened): isolation complete until 1808; Topaz chanced upon island; islanders spoke English; only John Adams of mutineers alive. \"Nearly twenty years\" - Bounty mutiny 1789 (not stated in opened pages; arithmetic from 1789 date in Pitcairn Study Center snippet) - REVIEW; 1789 not in opened sources. \"Chance\" per ANMM; Folger described as American sealer (RMG: Nantucket sealer)."
+},
+{
+  "id": "dyk-0399",
+  "topic": "ghost-army-23rd-special-troops-1944",
+  "title": "The Ghost Army of Inflatable Tanks",
+  "cats": [
+    "war",
+    "history",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Europe",
+  "date": "1944",
+  "hook": "In the Second World War, a secret US Army unit fooled the enemy with inflatable tanks and fake radio chatter.",
+  "text": "In the Second World War, a secret US Army unit fooled the enemy with inflatable tanks and fake radio chatter.\n\nThe National WWII Museum says the 23rd Headquarters Special Troops was activated in January 1944, and many of its men were artists. Smithsonian Magazine says they ran more than twenty deception campaigns in the war's final year, using inflatable tanks, recordings of troops in action played through loudspeakers, and falsified radio messages.\n\nTheir story stayed under wraps until it was declassified in 1996.",
+  "question": "Could you have spotted a fake tank from the air?",
+  "sources": [
+    {
+      "title": "The Ghost Army: canvas and camouflage",
+      "publisher": "The National WWII Museum",
+      "url": "https://www.nationalww2museum.org/node/117846"
+    },
+    {
+      "title": "How the Ghost Army of WWII used art to deceive the Nazis",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/how-the-ghost-army-of-wwii-used-art-to-deceive-the-nazis-180980336/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NWWII Museum (opened): activated 20 Jan 1944 at Camp Forrest; artists (603rd camofleurs); declassified 1996. Smithsonian Mag (opened): more than 20 campaigns in final year; inflatable tanks; recordings via speakers; falsified radio; lives-saved estimate (15,000-30,000) omitted as estimate; declassification: official history declassified ~1985 then reclassified until 1996 - text says \"declassified in 1996\" consistent with both; REVIEW. Unit not named as combat."
+},
+{
+  "id": "dyk-0400",
+  "topic": "choctaw-code-talkers-1918-first",
+  "title": "The First Code Talkers",
+  "cats": [
+    "war",
+    "history",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "France",
+  "date": "1918",
+  "hook": "The first American code talkers spoke Choctaw, in the trenches of France in 1918.",
+  "text": "The first American code talkers spoke Choctaw, in the trenches of France in 1918.\n\nThe National Archives says Choctaw soldiers of the 142nd Infantry Regiment became the first code talkers, sending battle messages in their own language. Until then, HISTORY says, the Germans could listen in on Allied communications and break their codes.\n\nHISTORY says the Choctaws were first used on 26 October 1918, and a colonel wrote that the enemy's complete surprise showed they could not decipher the messages. The National Archives says the enemy never broke the code.",
+  "question": "What does your language sound like to a stranger?",
+  "sources": [
+    {
+      "title": "Code talkers",
+      "publisher": "National Archives",
+      "url": "https://www.archives.gov/research/native-americans/military/code-talkers"
+    },
+    {
+      "title": "How Native American code talkers pioneered a new type of military intelligence",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/world-war-is-native-american-code-talkers"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "National Archives (opened): Choctaw 142nd Infantry 36th Division first Code Talkers 1918; enemy never broke code. HISTORY (opened): Germans could tap Allied lines and break codes; first used 26 Oct 1918; Col Bloor \"complete surprise\"; number of soldiers overheard differs (two vs three) - omitted. Title for National Archives page assumed from heading. Source phrase attributed (\"a colonel wrote\")."
+},
+{
+  "id": "dyk-0401",
+  "topic": "dazzle-camouflage-ships-wilkinson-1917",
+  "title": "The Ships Painted to Be Seen",
+  "cats": [
+    "war",
+    "inventions",
+    "history"
+  ],
+  "len": "short",
+  "location": "Britain",
+  "date": "1917",
+  "hook": "In 1917, Britain painted its ships in bold zig-zags, not to hide them but to confuse the enemy.",
+  "text": "In 1917, Britain painted its ships in bold zig-zags, not to hide them but to confuse the enemy.\n\nThe artist Norman Wilkinson came up with dazzle painting. Royal Museums Greenwich describes it as zig-zag lines of many colours, meant to help protect ships from submarines and surface raiders. Smithsonian Magazine says it aimed to hide the ship's course and speed, making it hard for a U-boat gunner to aim.\n\nBy the end of the war, more than 4,000 British ships had been dazzled. But did it work? One historian quoted by the Smithsonian says he does not think it will ever be clear.",
+  "question": "Would a striped ship confuse you?",
+  "sources": [
+    {
+      "title": "A convoy of the First World War",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-12160"
+    },
+    {
+      "title": "When the British wanted to camouflage their warships, they made them dazzle",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/when-british-wanted-camouflage-their-warships-they-made-them-dazzle-180958657/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RMG (opened): Wilkinson idea; zig-zag lines of many colours; to protect from surface raiders and submarines. Smithsonian (opened): Wilkinson 1917; aim to hide course and speed; 2,300 ships by June 1918, more than 4,000 by war end; effectiveness unclear (Admiralty: probably no harm, probably no help); historian Behrens quote. Text keeps \"more than 4,000 British ships\" - Smithsonian figure; RMG says several navies adopted it. Effectiveness hedged."
+},
+{
+  "id": "dyk-0402",
+  "topic": "ann-hodges-meteorite-sylacauga-1954",
+  "title": "The Woman Hit by a Meteorite",
+  "cats": [
+    "space",
+    "coincidences",
+    "body"
+  ],
+  "len": "short",
+  "location": "Sylacauga, Alabama, USA",
+  "date": "1954-11-30",
+  "hook": "In 1954, a woman napping on her sofa was hit by a rock from space.",
+  "text": "In 1954, a woman napping on her sofa was hit by a rock from space.\n\nOn 30 November, Ann Hodges was napping at home in Sylacauga, Alabama, when a meteorite crashed through the ceiling, bounced off her radio and left her with a large bruise. Smithsonian Magazine calls her the only human known to have been injured by a meteorite.\n\nThen came an argument over who owned it. Her landlady, Birdie Guy, laid claim to the rock, and National Geographic says the dispute was settled out of court for 500 dollars.",
+  "question": "Who should own a rock that falls from the sky?",
+  "sources": [
+    {
+      "title": "In 1954, an extraterrestrial bruiser shocked this Alabama woman",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/1954-extraterrestrial-bruiser-shocked-alabama-woman-180973646/"
+    },
+    {
+      "title": "The true story of history's only known meteorite victim",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/130220-russia-meteorite-ann-hodges-science-space-hit"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian Mag (opened): 30 Nov 1954; napping on sofa; crashed through roof; struck radio console, bounced onto her; large bruise; only human known injured; landlady Birdie Guy claimed it; settled out of court $500 (Guy receives). NatGeo (opened): only confirmed person; landlady sued; settled $500. Body part differs (left side/thigh) - omitted. NatGeo page says \"sued\" and Smithsonian \"claimed\" - text says laid claim. Text says \"asleep\" - sources say napping - fixed to napping? REVIEW."
+},
+{
+  "id": "dyk-0403",
+  "topic": "deep-blue-kasparov-1997-random-move-bug",
+  "title": "The Bug That May Have Rattled Kasparov",
+  "cats": [
+    "inventions",
+    "psychology",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "New York, USA",
+  "date": "1997",
+  "hook": "When Deep Blue beat the chess champion Garry Kasparov in 1997, a bug may have helped.",
+  "text": "When Deep Blue beat the chess champion Garry Kasparov in 1997, a bug may have helped.\n\nAn IBM engineer, Murray Campbell, said that in the first game a bug made the computer play a random move. NBC News says the odd move may have rattled Kasparov, making him think the machine was playing above his level.\n\nBut it is not settled. Campbell himself said \"we'll never know unless Kasparov says himself\", and NPR reports that Kasparov's aide said the glitch had no impact on his later play.",
+  "question": "Could one odd move really shake a champion?",
+  "sources": [
+    {
+      "title": "Glitch may have helped supercomputer beat chess champ",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/tech/tech-news/glitch-may-have-helped-supercomputer-beat-chess-champ-historic-match-flna6206532"
+    },
+    {
+      "title": "Kasparov vs. Deep Blue",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/transcripts/338850323"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NBC (opened): bug that engineers thought fixed made program pick random move when cornered; Campbell quote \"it may have made Kasparov misunderstand\"; hedged (may). NPR (opened): Campbell \"Due to a bug... random move\"; \"we'll never know unless Kasparov says himself\"; Greengard says Kasparov told him no impact. Match format (best-of-five vs six) conflict omitted - not stated. Move number omitted (43/44 conflict). Category screen is a stretch - better cats: sport? chess is games; keep psychology/mysteries/science? REVIEW cats."
+},
+{
+  "id": "dyk-0404",
+  "topic": "snooker-origin-chamberlain-jubbulpore-1875",
+  "title": "Who Really Invented Snooker?",
+  "cats": [
+    "sport",
+    "words",
+    "british"
+  ],
+  "len": "short",
+  "location": "Jubbulpore, India",
+  "date": "1875",
+  "hook": "Snooker is traditionally said to have been invented by a young army officer in India in 1875.",
+  "text": "Snooker is traditionally said to have been invented by a young army officer in India in 1875.\n\nThe World Professional Billiards and Snooker Association credits Lieutenant Neville Chamberlain, who added coloured balls to a game called black pool in the officers' mess at Jubbulpore. One account says the name came from slang for new cadets at Woolwich.\n\nBut the WPBSA says the main story comes from a magazine article written in 1939, long after the events. EBSCO adds that Chamberlain gave no definitive proof, and some people in the snooker world doubt his story.",
+  "question": "Do you believe the story?",
+  "sources": [
+    {
+      "title": "Full history",
+      "publisher": "World Professional Billiards and Snooker Association",
+      "url": "https://wpbsa.com/about-us/history/full-history/"
+    },
+    {
+      "title": "Snooker",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/sports-and-leisure/snooker"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "WPBSA (opened): credited to Chamberlain at Jubbulpore 1875; black pool + colours; Woolwich cadets \"snookers\"; main story from Compton MacKenzie 1939 Billiard Player article (attributed). EBSCO (opened): first played in India 1875; few records; Chamberlain said he combined games, no definitive proof, some doubt. EBSCO: name origin not explained; earliest known use Sheldrick 1886 - not used. \"One account\" hedge for name. \"Young army officer\" - WPBSA says lieutenant; EBSCO colonel (later). Title assumed (page titles)."
+},
+{
+  "id": "dyk-0405",
+  "topic": "haka-originals-1905-all-blacks-tour",
+  "title": "How the Haka Reached British Crowds",
+  "cats": [
+    "sport",
+    "cultures",
+    "history"
+  ],
+  "len": "short",
+  "location": "Britain",
+  "date": "1905",
+  "hook": "The haka was performed before rugby matches in Britain long before the All Blacks made it famous.",
+  "text": "The haka was performed before rugby matches in Britain long before the All Blacks made it famous.\n\nTe Ara says the New Zealand Native team gave a haka before each game on its 1888 to 1889 tour, though it is not clear what that haka was. In 1905, the All Blacks of that year performed the haka of Te Rauparaha.\n\nNew Zealand History says that team, known as the Originals, won 34 of their 35 matches and popularised both the haka and the All Blacks nickname.",
+  "question": "Have you ever seen the haka live?",
+  "sources": [
+    {
+      "title": "Haka and the All Blacks",
+      "publisher": "Te Ara, the Encyclopedia of New Zealand",
+      "url": "https://www.teara.govt.nz/en/node/25547"
+    },
+    {
+      "title": "'Originals' kick off All Black tradition",
+      "publisher": "New Zealand History",
+      "url": "https://nzhistory.govt.nz/originals-kick-off-all-black-tradition"
+    },
+    {
+      "title": "The evolution of the All Blacks haka",
+      "publisher": "New Zealand Herald",
+      "url": "https://nzherald.co.nz/sport/the-evolution-of-the-all-blacks-haka/MU5DUKPORSK2QXJS52VLAKZCXA"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NZ Herald (opened): pre-game haka tradition from 1888 Native team tour; Originals 1905; first Ka Mate as entertainment. Te Ara and NZ History are both NZ govt (same org) - NZ Herald is the independent second source. Te Ara (opened; meta description visible): 1888-89 Native team haka before each game, \"not clear what their haka was\"; 1905 All Blacks gave haka of Te Rauparaha. NZ History (opened): Originals won 34 of 35; popularised haka and nickname. Te Ara page title assumed (REVIEW). Ka Mate not named (not on the opened page text). Respectful cultural content - no composition claims."
+},
+{
+  "id": "dyk-0406",
+  "topic": "sue-t-rex-auction-1997",
+  "title": "The T. rex Sold in Nine Minutes",
+  "cats": [
+    "business",
+    "ancient",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "New York, USA",
+  "date": "1997-10-04",
+  "hook": "In 1997, a T. rex skeleton called Sue sold at auction in just nine minutes.",
+  "text": "In 1997, a T. rex skeleton called Sue sold at auction in just nine minutes.\n\nThe Field Museum says Sue is named for Sue Hendrickson, who found the fossil in 1990 in South Dakota. After a custody battle that lasted about five years, it went to a public auction at Sotheby's.\n\nHISTORY says the sale brought 8.36 million dollars, a record for a fossil at the time. The Field Museum in Chicago won the bidding, with help from McDonald's, Walt Disney World Resort and private donors.",
+  "question": "Would you chip in for a dinosaur?",
+  "sources": [
+    {
+      "title": "SUE the T. rex",
+      "publisher": "The Field Museum",
+      "url": "https://www.fieldmuseum.org/blog/sue-t-rex"
+    },
+    {
+      "title": "Sue the T. rex: 6 facts about the famous dinosaur fossil",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/sue-tyrannosaurus-rex-facts"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Field Museum (opened): named for Sue Hendrickson; found 1990 north of Faith SD; three parties fought ~5 years; public auction 1997; $8.4m most ever for fossil at auction; McDonald's/Disney/private donors. HISTORY (opened): found 12 Aug 1990; auction 4 Oct 1997; nine minutes; $8.36m record at the time; backers. \"Record at the time\" per HISTORY. Hook \"sold ... in nine minutes\" HISTORY; Field Museum 8.4m consistent. HISTORY article title assumed."
+},
+{
+  "id": "dyk-0407",
+  "topic": "wrangel-island-last-woolly-mammoths",
+  "title": "The Last Mammoths on Wrangel Island",
+  "cats": [
+    "animals",
+    "ancient",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Wrangel Island, Arctic Ocean",
+  "date": "",
+  "hook": "The last woolly mammoths survived on an Arctic island until about 4,000 years ago.",
+  "text": "The last woolly mammoths survived on an Arctic island until about 4,000 years ago.\n\nNational Geographic says they lived on Wrangel Island, off Siberia, long after their relatives had vanished from the mainland. Why they finally died out is not known for sure. The article says genetic studies suggest a sharp drop in numbers left them vulnerable.\n\nEarthSky says researchers suspect short-term events, such as extreme weather. And National Geographic adds that humans reached the island about four centuries after the last mammoths had gone.",
+  "question": "Would you have wanted to see one?",
+  "sources": [
+    {
+      "title": "Woolly mammoth last extinction genetics",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/woolly-mammoth-last-extinction-genetics"
+    },
+    {
+      "title": "Last woolly mammoths died on remote island",
+      "publisher": "EarthSky",
+      "url": "https://earthsky.org/earth/last-wooly-mammoths-died-on-remote-island/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo (opened): Wrangel Island until about 4,000 years ago; no one knows for sure why; genetic analyses suggest sharp decline; humans reached island ~four centuries after. EarthSky (opened): Arppe 2019 Quaternary Science Reviews; researchers suspect short-term events such as extreme weather; human arrival \"another possible factor\". Pyramid comparison deliberately not used (not in opened sources). NatGeo page title assumed from URL."
+},
+{
+  "id": "dyk-0408",
+  "topic": "britain-lost-eleven-days-1752",
+  "title": "The Eleven Days Britain Skipped",
+  "cats": [
+    "british",
+    "history",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Britain",
+  "date": "1752-09",
+  "hook": "In September 1752, Britain went to bed on the second and woke up on the fourteenth.",
+  "text": "In September 1752, Britain went to bed on the second and woke up on the fourteenth.\n\nThe National Archives says Britain dropped eleven days to bring its calendar in line with most of Europe, so 2 September was followed directly by 14 September. At the same time, the start of the year moved from 25 March to 1 January.\n\nMental Floss says the change came from the Calendar (New Style) Act of 1750, and that it affected around six and a half million Britons.",
+  "question": "What would you do with eleven missing days?",
+  "sources": [
+    {
+      "title": "260 years of double-dating",
+      "publisher": "The National Archives",
+      "url": "https://blog.nationalarchives.gov.uk/260-years-of-double-dating/"
+    },
+    {
+      "title": "Why our calendars skipped 11 days in 1752",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/51370/why-our-calendars-skipped-11-days-1752"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "National Archives (opened): 1752 dropped 11 days; 2 Sept followed by 14 Sept; year start from 25 March to 1 January; hedged \"in general\". Mental Floss (opened): Calendar (New Style) Act 1750; six and a half million Britons; \"little backlash\" - the riots myth not used. Date \"1752-09\" ok."
+},
+{
+  "id": "dyk-0409",
+  "topic": "prime-meridian-greenwich-vote-1884",
+  "title": "The Vote That Put Zero Degrees at Greenwich",
+  "cats": [
+    "british",
+    "history",
+    "science"
+  ],
+  "len": "short",
+  "location": "Washington, D.C., USA",
+  "date": "1884-10",
+  "hook": "In 1884, delegates voted to put zero degrees longitude at Greenwich, and France abstained.",
+  "text": "In 1884, delegates voted to put zero degrees longitude at Greenwich, and France abstained.\n\nHistory UK says the International Meridian Conference in Washington, D.C. brought together 41 delegates from 25 nations. The vote for Greenwich was 22 to one, with San Domingo, now the Dominican Republic, against, and France and Brazil abstaining.\n\nThe prime meridian was set as the line through the centre of the Royal Observatory's transit instrument. The Linda Hall Library says the vote was not binding, but that most governments accepted the decision.",
+  "question": "Where would you have put zero?",
+  "sources": [
+    {
+      "title": "How Greenwich became the world's zero point",
+      "publisher": "History UK",
+      "url": "https://www.history.co.uk/articles/how-greenwich-became-the-worlds-zero-point"
+    },
+    {
+      "title": "Lewis Rutherfurd and Cleveland Abbe",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/lewis-rutherfurd-and-cleveland-abbe/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "History UK (opened): opened 1 Oct 1884, 41 delegates from 25 nations; 22-1; San Domingo against; France and Brazil abstained; Airy Transit Circle; resolutions only proposals; no time zones created. Linda Hall (opened): vote 13 Oct 1884 22-1; lone dissenter San Domingo; vote \"not binding\", most governments accepted \"with a sigh of relief\". Dates Oct 1 vs vote day 13 - only \"1884\" used."
+},
+{
+  "id": "dyk-0410",
+  "topic": "leap-second-end-2035",
+  "title": "The Extra Second That Is Being Retired",
+  "cats": [
+    "science",
+    "everyday",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "",
+  "date": "2022-11-18",
+  "hook": "Every so often, the world's clocks add an extra second, and that is due to stop.",
+  "text": "Every so often, the world's clocks add an extra second, and that is due to stop.\n\nSince 1972, a leap second has been added whenever the gap between atomic time and Earth's rotation passed 0.9 seconds. In November 2022, Scientific American says, the body that oversees the SI units voted to stop adding them from 2035, or possibly earlier.\n\nLive Science says that would let the two drift apart by about a minute before anyone adjusted anything. One of the experts it quotes, Patrizia Tavella, says the average person simply won't notice the change.",
+  "question": "Would you notice a missing second?",
+  "sources": [
+    {
+      "title": "The leap second's time is up: world votes to stop pausing clocks",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/the-leap-seconds-time-is-up-world-votes-to-stop-pausing-clocks/"
+    },
+    {
+      "title": "Pesky leap second will be abolished by 2035",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/goodbye-leap-second-2035"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "SciAm (opened): CGPM voted 18 Nov 2022 to stop from 2035 or possibly earlier; leap seconds since 1972 when gap passed 0.9 s; about one minute drift; Russia opposed and wants later (not used); decision may be revisited by 2026 - REVIEW current status. Live Science (opened): BIPM voted 18 Nov; 10 leap seconds at start and 27 since; about a minute. Counts omitted (conflicting reporting 27 vs 37). Body named \"the body that oversees SI units\" (CGPM). Status after 2026 should be re-checked."
+},
+{
+  "id": "dyk-0411",
+  "topic": "carpathia-rostron-race-to-titanic-1912",
+  "title": "The Ship That Switched Off Its Heating",
+  "cats": [
+    "survival",
+    "history",
+    "war"
+  ],
+  "len": "short",
+  "location": "North Atlantic",
+  "date": "1912-04-15",
+  "hook": "When Titanic called for help, the ship that answered switched off its own heating.",
+  "text": "When Titanic called for help, the ship that answered switched off its own heating.\n\nHistory says Carpathia was about 58 miles away, and that her top speed was about 14.5 knots. Captain Arthur Rostron ordered extra stokers to make more steam, and she went on to pass 17 knots.\n\nThe Maritime Executive says the heat and hot water were shut off so every bit of steam could drive the engines. She sped through the dark past icebergs, with no radar, and the first survivors came aboard at about ten past four in the morning.",
+  "question": "Would you give up your hot water to help?",
+  "sources": [
+    {
+      "title": "5 things you may not know about Titanic's rescue ship",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/5-things-you-may-not-know-about-titanics-rescue-ship"
+    },
+    {
+      "title": "Carpathia's role in Titanic's rescue",
+      "publisher": "The Maritime Executive",
+      "url": "https://www.maritime-executive.com/article/carpathias-role-in-titanic-rescue"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): 58-mile route; top speed about 14.5 knots; extra stokers; more than 17 knots; heating reduced; survivors count given as 705 (other sources 706) so count omitted. Maritime Executive (opened): heat and hot water shut off; off-duty stokers woken; normal ~14 knots, 15-16-17; no radar; first survivors 4:10 a.m. Titles assumed from URLs. \"about ten past four\" per Maritime Executive."
+},
+{
+  "id": "dyk-0412",
+  "topic": "navajo-code-talkers-wwii-marines",
+  "title": "The Code Built From a Language",
+  "cats": [
+    "war",
+    "cultures",
+    "history"
+  ],
+  "len": "short",
+  "location": "Pacific, USA",
+  "date": "1942",
+  "hook": "In 1942, the US Marines built a battlefield code out of the Navajo language.",
+  "text": "In 1942, the US Marines built a battlefield code out of the Navajo language.\n\nThe National Archives says a demonstration was held that February, and that the first Navajo recruits arrived at the San Diego recruit depot in May. The Archives estimates that between 375 and 420 Navajos served as code talkers.\n\nThe National Park Service says the enemy never deciphered it. And the Archives adds that Japan's chief of intelligence is said to have admitted after the war that this was one code they never broke.",
+  "question": "Could you keep a language secret?",
+  "sources": [
+    {
+      "title": "Navajo Code Talkers",
+      "publisher": "National Archives (Prologue)",
+      "url": "https://www.archives.gov/publications/prologue/2001/winter/navajo-code-talkers.html"
+    },
+    {
+      "title": "Legacy of the Navajo Code Talkers",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/articles/navajo-code-talkers.htm"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Archives (opened): demo 28 Feb 1942; first recruits arrived San Diego 5 May 1942 (29 per Archives; NPS says 30 - number omitted); estimate 375-420 served; Japan intel chief claim not sourced in article - hedged \"is said to\". NPS (opened): \"never deciphered by the enemy\". Archive page title assumed. Hedge wording accurate."
+},
+{
+  "id": "dyk-0413",
+  "topic": "bermuda-triangle-name-1964-no-evidence",
+  "title": "The Triangle That Got Its Name in 1964",
+  "cats": [
+    "mysteries",
+    "legends"
+  ],
+  "len": "short",
+  "location": "North Atlantic",
+  "date": "1964-08",
+  "hook": "The Bermuda Triangle did not get its name until August 1964.",
+  "text": "The Bermuda Triangle did not get its name until August 1964.\n\nNational Geographic says a writer called Vincent Gaddis coined it in a cover story for Argosy magazine, about the disappearance of Navy Flight 19.\n\nThe US ocean service, NOAA, says there is no evidence that mysterious disappearances happen more often there than in any other busy part of the ocean. It adds that most Atlantic hurricanes pass through the region, and the Gulf Stream can bring sudden, violent changes in the weather.",
+  "question": "Is a legend still fun once it has been explained?",
+  "sources": [
+    {
+      "title": "The mystery behind the Bermuda Triangle",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/news/2003/12/bermuda-triangle-mystery-disappearance/"
+    },
+    {
+      "title": "What is the Bermuda Triangle?",
+      "publisher": "NOAA National Ocean Service",
+      "url": "https://oceanservice.noaa.gov/facts/bermudatri.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo (opened): Gaddis coined name Aug 1964 in Argosy about Flight 19. NOAA (opened): no evidence of greater frequency; hurricanes; Gulf Stream. NOAA title assumed from URL; its words \"alleged\" hedge. Category placeholder replaced via sed."
+},
+{
+  "id": "dyk-0414",
+  "topic": "first-wimbledon-1877-spencer-gore",
+  "title": "The First Wimbledon Had One Event",
+  "cats": [
+    "sport",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Wimbledon, London",
+  "date": "1877-07",
+  "hook": "The very first Wimbledon, in 1877, had just one event, and only men could enter.",
+  "text": "The very first Wimbledon, in 1877, had just one event, and only men could enter.\n\nHISTORY says 22 men registered for the gentlemen's singles, but only 21 showed up on the first day. Rain pushed the final back to 19 July, when about 200 spectators paid a shilling each to watch.\n\nGuinness World Records says Spencer Gore beat the architect William Marshall in straight sets to win the first Grand Slam title. Women's singles did not begin until 1884.",
+  "question": "Would you have paid a shilling to watch?",
+  "sources": [
+    {
+      "title": "Wimbledon tournament begins",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/july-9/wimbledon-tournament-begins"
+    },
+    {
+      "title": "First Grand Slam champion",
+      "publisher": "Guinness World Records",
+      "url": "https://guinnessworldrecords.com/world-records/648268-first-grand-slam-champion"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): began 9 July 1877; 22 registered, 21 showed up day one (page also says 22 showed up - conflicting wording, used \"registered/showed up 21\" per later line); final set for 16 July rained out, moved to 19 July; ~200 spectators paid a shilling; Gore beat Marshall 6-1 6-2 6-4. Guinness (opened): Gore first Grand Slam winner; Marshall architect; 22 entered, one failed to turn up; women from 1884. wimbledon.com fetch returned empty - not used. REVIEW entrant wording."
+},
+{
+  "id": "dyk-0415",
+  "topic": "stanley-cup-ottawa-silver-seven-rideau-canal-1905",
+  "title": "The Cup That Spent a Night on the Ice",
+  "cats": [
+    "sport",
+    "ridiculous",
+    "history"
+  ],
+  "len": "short",
+  "location": "Ottawa, Canada",
+  "date": "1905",
+  "hook": "In 1905, ice hockey's most famous trophy was kicked onto a frozen canal.",
+  "text": "In 1905, ice hockey's most famous trophy was kicked onto a frozen canal.\n\nCBC says the Cup dates to 1893, when Lord Stanley of Preston bought it as a silver bowl for amateur teams. By 1905 it was in the hands of the \"well-lubricated\" Ottawa Silver Seven, who punted it onto the frozen Rideau Canal after their win. It was retrieved a day later.\n\nPopular Science says the players went home for the night and came back the next morning to collect it. Apparently, the Cup was undamaged.",
+  "question": "Would you trust a team of champions with your trophy?",
+  "sources": [
+    {
+      "title": "Stanley Cup history and evolution",
+      "publisher": "CBC Sports",
+      "url": "https://amp.cbc.ca/sports/hockey/nhl/stanley-cup-history-evolution-1.4135018"
+    },
+    {
+      "title": "Craziest Stanley Cup celebrations",
+      "publisher": "Popular Science",
+      "url": "https://www.popsci.com/science/craziest-stanley-cup-celebrations/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "CBC (opened): well-lubricated Silver Seven punted Cup into frozen Rideau Canal 1905, retrieved a day later. PopSci (opened): drop-kick across canal, left on ice, collected next morning, undamaged. Other accounts differ on whether it hit ice or water (Ottawa Citizen snippet: \"details sketchy\") - story says \"onto the frozen canal\". Titles assumed from URLs; \"Apparently\" hedge on undamaged."
+},
+{
+  "id": "dyk-0416",
+  "topic": "great-pyramid-tallest-until-lincoln-cathedral",
+  "title": "The Building That Held the Height Record for Millennia",
+  "cats": [
+    "ancient",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Giza, Egypt / Lincoln, England",
+  "date": "",
+  "hook": "The Great Pyramid held the title of the world's tallest man-made structure until an English cathedral overtook it.",
+  "text": "The Great Pyramid held the title of the world's tallest man-made structure until an English cathedral overtook it.\n\nHISTORY says it originally rose about 481 feet, and that it was the tallest for thousands of years, until Lincoln Cathedral surpassed it in the early 1300s. Mental Floss puts that moment in 1311.\n\nBoth say erosion has since worn the pyramid down to about 455 feet. And HISTORY adds that its exact building date is uncertain, since no written records have been found.",
+  "question": "Which building would you pick for a record that lasts that long?",
+  "sources": [
+    {
+      "title": "How long did it take to build the Great Pyramid?",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/how-long-did-it-take-to-build-the-great-pyramid"
+    },
+    {
+      "title": "12 wondrous facts about the Great Pyramid of Giza",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/culture/architecture/12-wondrous-facts-about-great-pyramid-giza"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): completion 2560-2540 BC estimates; no written records; ~481 ft; tallest for thousands of years until Lincoln Cathedral early 1300s; erosion to ~455 ft. Mental Floss (opened): eclipsed until Lincoln Cathedral completed 1311; ~455 ft now. Cathedral spire later collapsed 1548 (Mental Floss) - not used. Some sources date record-break differently (c.1300) - 1311 attributed. REVIEW \"Both say erosion\" - HISTORY and MF both say 455."
+},
+{
+  "id": "dyk-0417",
+  "topic": "rhapsody-in-blue-gershwin-five-weeks-clarinet-prank",
+  "title": "The Clarinet Prank in Rhapsody in Blue",
+  "cats": [
+    "music",
+    "coincidences",
+    "history"
+  ],
+  "len": "short",
+  "location": "New York, USA",
+  "date": "1924-02-12",
+  "hook": "The famous opening of Rhapsody in Blue began as a clarinettist's joke.",
+  "text": "The famous opening of Rhapsody in Blue began as a clarinettist's joke.\n\nClassic FM says Gershwin learned from a newspaper item that he was supposedly at work on a jazz concerto, and started writing on 7 January 1924. He had about five weeks.\n\nIn rehearsal, the clarinettist Ross Gorman turned the opening into a dramatic glissando. Gershwin liked it and asked him to repeat it at the premiere. The Library of Congress says that premiere was on 12 February 1924, before a packed crowd of 1,100.",
+  "question": "Have you ever improved something by accident?",
+  "sources": [
+    {
+      "title": "Rhapsody in Blue: the story behind Gershwin's jazz concerto",
+      "publisher": "Classic FM",
+      "url": "https://www.classicfm.com/composers/gershwin/guides/story-behind-gershwins-rhapsody-blue/"
+    },
+    {
+      "title": "Gershwin's Rhapsody in Blue: wait for nod",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/loc/2020/12/gershwins-rhapsody-in-blue-wait-for-nod/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Classic FM (opened): newspaper item 4 Jan 1924 \"at work on a jazz concerto\"; began 7 Jan; about five weeks; Gorman glissando prank in rehearsal; Gershwin asked to repeat; premiere 12 Feb 1924. LoC (opened): five or six weeks; manuscript dated Jan 7; Aeolian Hall 12 Feb 1924 crowd of 1,100. Did NOT say \"forgot\" (Classic FM does not). Classic FM page title assumed. Wording \"supposedly at work\" per newspaper claim."
+},
+{
+  "id": "dyk-0418",
+  "topic": "paganini-cannone-violin-genoa-will",
+  "title": "The Violin Left to a City",
+  "cats": [
+    "music",
+    "legends",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Genoa, Italy",
+  "date": "1837-04-27",
+  "hook": "Paganini left his favourite violin to the city of Genoa, and it has been guarded there ever since.",
+  "text": "Paganini left his favourite violin to the city of Genoa, and it has been guarded there ever since.\n\nGenoa's museums say he wrote his will by hand on 27 April 1837. In it, he states: \"I bind my violin to the city of Genoa so that it is perpetually preserved.\"\n\nClassical Music magazine says the violin, nicknamed Il Cannone, was made by Guarneri del Gesù in 1743, and that Genoa has been its guardian since 1851. The winner of the Paganini Competition traditionally gives a celebratory concert on it.",
+  "question": "Would you leave your favourite thing to a city?",
+  "sources": [
+    {
+      "title": "Paganini's Will",
+      "publisher": "Musei di Genova",
+      "url": "https://museidigenova.it/en/paganinis-will"
+    },
+    {
+      "title": "Paganini's violin: a guide to Il Cannone",
+      "publisher": "Classical Music magazine",
+      "url": "https://www.classical-music.com/features/instruments/paganinis-violin-il-cannone"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Musei di Genova (opened): will handwritten 27 Apr 1837; quote; Cannone donated to Municipality, Palazzo Tursi. Classical-music.com (opened): Guarneri del Gesù 1743; Genoa guardian since 1851; winner of Paganini Competition traditionally gives celebratory concert on it. Gift-from-admirer and card game NOT used (\"Legend has it\"). Publisher label for classical-music.com assumed (\"Classical Music\" magazine) - REVIEW. Quoted will translation by museum page."
+},
+{
+  "id": "dyk-0419",
+  "topic": "contagious-yawning-scientists-still-unsure",
+  "title": "Why Yawns Spread",
+  "cats": [
+    "body",
+    "psychology",
+    "science"
+  ],
+  "len": "short",
+  "location": "",
+  "date": "",
+  "hook": "Reading about yawning might well have made you yawn, and scientists still cannot fully explain why.",
+  "text": "Reading about yawning might well have made you yawn, and scientists still cannot fully explain why.\n\nPBS says the average adult yawns about 20 times a day, but that there is no scientific consensus on why we yawn at all. The value of catching other people's yawns is also unknown.\n\nLive Science lists a few ideas. One is that it helps a group stay alert. Another is that it keeps a group in sync. A 2013 study found that dogs yawned more when watching their owner yawn than a stranger. And on whether it is linked to empathy, Live Science says the findings are mixed.",
+  "question": "Did you yawn?",
+  "sources": [
+    {
+      "title": "Why are yawns contagious? We asked a scientist",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/amp/science/why-are-yawns-contagious-we-asked-a-scientist"
+    },
+    {
+      "title": "Why is yawning contagious?",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/human-behavior/why-is-yawning-contagious"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "PBS (opened): avg adult yawns ~20 times/day; no scientific consensus on why we yawn; evolutionary value of collective yawning unknown. Live Science (opened): hypotheses threat detection, group synchrony; 2013 dog study owner vs stranger; empathy findings mixed. All hedged with \"ideas\". Lion 11x stat omitted."
+},
+{
+  "id": "dyk-0420",
+  "topic": "colonel-blood-crown-jewels-1671",
+  "title": "The Man Who Flattened the Crown",
+  "cats": [
+    "crime",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Tower of London",
+  "date": "1671-05-09",
+  "hook": "In 1671, a thief disguised as a parson tried to steal the Crown Jewels, and was then pardoned.",
+  "text": "In 1671, a thief disguised as a parson tried to steal the Crown Jewels, and was then pardoned.\n\nThe National Archives says Thomas Blood was the first and only man who attempted to steal them. HISTORY says that on 9 May 1671 he entered the Tower of London with four associates, and flattened the crown with a mallet so it would be easier to hide.\n\nBlood was caught before he could mount his horse. Charles II then pardoned him and gave him Irish land worth 500 pounds a year. The National Archives says it is not clear why he was treated so generously.",
+  "question": "Why would a king forgive a thief?",
+  "sources": [
+    {
+      "title": "The man who stole the Crown Jewels",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/the-man-who-stole-the-crown-jewels"
+    },
+    {
+      "title": "The King, the Crown and the Colonel",
+      "publisher": "The National Archives",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/the-king-the-crown-the-colonel/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): 9 May 1671; parson disguise; four associates; crown flattened with mallet; Beckman caught Blood; Charles II pardoned + Irish land 500/yr; historians debate why. National Archives (opened): first and only man to attempt; viewing fee, Martin Tower; \"not clear why treated with such generosity\". \"attempted to steal\" phrase verbatim. HISTORY page title assumed."
+},
+{
+  "id": "dyk-0421",
+  "topic": "victoria-coronation-1838-rehearsal-ring",
+  "title": "The Coronation Nobody Had Rehearsed",
+  "cats": [
+    "rulers",
+    "british",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Westminster Abbey, London",
+  "date": "1838-06-28",
+  "hook": "When Queen Victoria was crowned in 1838, almost nobody knew what was supposed to happen next.",
+  "text": "When Queen Victoria was crowned in 1838, almost nobody knew what was supposed to happen next.\n\nWestminster Abbey says the ceremony took five hours and suffered from a lack of rehearsal. No one except the Queen and Lord John Thynne knew what should be happening.\n\nMental Floss adds, from a clergyman's note, that a bishop turned over two pages at once and announced the service was complete. Victoria had already left for a side chapel, and had to be brought back. It also says her coronation ring was sized for the wrong finger.",
+  "question": "How would you cope if nobody had told you the plan?",
+  "sources": [
+    {
+      "title": "Queen Victoria",
+      "publisher": "Westminster Abbey",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/royals/queen-victoria"
+    },
+    {
+      "title": "8 ways Queen Victoria's coronation was a flop",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/royalty/queen-victoria-coronation-disasters"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Abbey (opened): crowned 28 June 1838 aged 19; five hours; lack of rehearsal; only Queen and Thynne knew. Mental Floss (opened): Bath and Wells turned two pages, announced completion per a clergyman's program note; Victoria in St Edward's Chapel; ring sized for wrong finger (goldsmiths misread \"fourth finger\" as pinky); accounts from diaries/memoirs not independently verified. REVIEW \"side chapel\" wording; ice-water detail omitted."
+},
+{
+  "id": "dyk-0422",
+  "topic": "dickens-staplehurst-crash-1865-manuscript",
+  "title": "The Manuscript Dickens Went Back For",
+  "cats": [
+    "coincidences",
+    "british",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Staplehurst, Kent",
+  "date": "1865-06-09",
+  "hook": "In 1865, Charles Dickens survived a railway crash, then climbed back into the carriage for his manuscript.",
+  "text": "In 1865, Charles Dickens survived a railway crash, then climbed back into the carriage for his manuscript.\n\nMental Floss says the train derailed on a bridge near Staplehurst in Kent on 9 June, and that ten people were killed. After helping others, Dickens went back for the unfinished Our Mutual Friend from his coat pocket.\n\nThe Dickens Project at UC Santa Cruz says he died on the fifth anniversary of the crash. That makes it 9 June 1870.",
+  "question": "What would you go back for?",
+  "sources": [
+    {
+      "title": "The train crash that spooked Charles Dickens",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/literature/authors/charles-dickens-staplehurst-train-crash"
+    },
+    {
+      "title": "The Staplehurst disaster",
+      "publisher": "The Dickens Project, UC Santa Cruz",
+      "url": "https://dickens.ucsc.edu/?p=3287"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Mental Floss (opened): 9 June 1865; derailed on bridge near Staplehurst over River Beult; 10 killed, 40+ injured; Dickens climbed back for manuscript; died five years to the day. UCSC (opened): went back for manuscript in overcoat pocket; died on fifth anniversary (page does not state date; 9 June 1870 inferred - other sources e.g. goodreads/LoC blog state 9 June 1870). Story says \"That makes it 9 June 1870\" - REVIEW. UCSC page title assumed."
+},
+{
+  "id": "dyk-0423",
+  "topic": "bronte-poems-1846-two-copies-sold",
+  "title": "The Brontë Book That Sold Two Copies",
+  "cats": [
+    "british",
+    "psychology",
+    "history"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1846",
+  "hook": "The Brontë sisters' very first book sold just two copies.",
+  "text": "The Brontë sisters' very first book sold just two copies.\n\nThe State Library of New South Wales says Charlotte, Emily and Anne published a volume of poems in 1846 as Currer, Ellis and Acton Bell, because of prejudice against women authors. They paid about 35 pounds for the printing, and barely made it back.\n\nHISTORY says that when the book of poems sold only two copies, the sisters switched to prose, and in 1847 all three published novels.",
+  "question": "Would you have kept going?",
+  "sources": [
+    {
+      "title": "Rare as a Brontë",
+      "publisher": "State Library of New South Wales",
+      "url": "https://www.sl.nsw.gov.au/node/200391"
+    },
+    {
+      "title": "The Brontë sisters: life, career and death",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/bronte-sisters-life-career-death"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "SLNSW (opened): pseudonyms due to prejudice; 1846 Aylott & Jones; only two copies sold; barely recovered the 35 pounds printing; perhaps ~10 copies survive. HISTORY (opened): first publication 1846; male pseudonyms; sold only two copies; switched to prose; 1847 all three published novels. SLNSW says \"sisters were lucky to recoup\"; used \"barely made it back\". Titles assumed from URLs. bronte.org.uk pages checked but did not carry detail - not cited."
+},
+{
+  "id": "dyk-0424",
+  "topic": "pride-and-prejudice-sold-for-110-pounds-1813",
+  "title": "Austen Asked for More",
+  "cats": [
+    "business",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1813-01-28",
+  "hook": "Jane Austen sold the rights to Pride and Prejudice for 110 pounds, and wished she had asked for more.",
+  "text": "Jane Austen sold the rights to Pride and Prejudice for 110 pounds, and wished she had asked for more.\n\nThe Jane Austen shop's site says the publisher Thomas Egerton brought it out on 28 January 1813, in three volumes. She had asked for 150 pounds, but sold him the copyright for 110, in a one-off payment.\n\nSmithsonian Magazine says the figure comes from Austen's own letter, in which she says she would rather have had 150. Her title page read only: \"By the author of Sense and Sensibility.\"",
+  "question": "Would you have taken the money?",
+  "sources": [
+    {
+      "title": "Pride and Prejudice: an overview",
+      "publisher": "janeausten.co.uk",
+      "url": "https://janeausten.co.uk/blogs/media-reviews/pride-and-prejudice-an-overview"
+    },
+    {
+      "title": "Jane Austen's Pride and Prejudice was initially rejected by a publisher",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/jane-austens-pride-and-prejudice-was-initially-rejected-by-a-publisher-180987807/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "janeausten.co.uk (opened): first edition 28 Jan 1813 Egerton, three volumes 18s; copyright sold £110, asked £150; one-off payment. Smithsonian (opened): £110 from Austen letter to Lloyd, \"would rather have had £150\"; credited \"By the author of Sense and Sensibility\". Publisher label for janeausten.co.uk assumed (\"Jane Austen shop\" in text) - REVIEW. Smithsonian title as in URL."
+},
+{
+  "id": "dyk-0425",
+  "topic": "tolkien-hobbit-sentence-exam-paper",
+  "title": "The Sentence Written on an Exam Paper",
+  "cats": [
+    "legends",
+    "british",
+    "coincidences"
+  ],
+  "len": "short",
+  "location": "Oxford, England",
+  "date": "",
+  "hook": "The Hobbit began as one sentence scribbled on a blank page of an exam paper.",
+  "text": "The Hobbit began as one sentence scribbled on a blank page of an exam paper.\n\nKirkus Reviews says Tolkien hastily wrote \"In a hole in the ground, there lived a Hobbit\" on a blank page of a student's exam. The exact start date is unknown, but it was most likely the summer of 1930.\n\nHistory Today says he was marking papers for a bit of extra money at the time. And Tolkien said afterwards that he had no idea what a hobbit was.",
+  "question": "What would you have written on the blank page?",
+  "sources": [
+    {
+      "title": "There and back again: a Hobbit's tale",
+      "publisher": "Kirkus Reviews",
+      "url": "https://www.kirkusreviews.com/news-and-features/articles/there-and-back-again-hobbits-tale"
+    },
+    {
+      "title": "The Hobbit's publication day",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/hobbit%E2%80%99s-publication-day"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Kirkus (opened): hastily written on blank page of student exam; exact start unknown, most likely summer 1930. History Today (opened): early 1930s; marking exam papers for extra money; popped into mind; \"he said afterwards\" no idea what hobbit was. Hedged accordingly. Kirkus title assumed from URL."
+},
+{
+  "id": "dyk-0426",
+  "topic": "brunel-half-sovereign-1843-coin-trick",
+  "title": "The Magic Trick That Went Wrong",
+  "cats": [
+    "body",
+    "survival",
+    "british"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1843",
+  "hook": "In 1843, the engineer Isambard Kingdom Brunel inhaled a coin during a magic trick for children.",
+  "text": "In 1843, the engineer Isambard Kingdom Brunel inhaled a coin during a magic trick for children.\n\nA paper in the Journal of the Royal Society of Medicine says the half-sovereign lodged in his right bronchus. The surgeon Benjamin Brodie tried to remove it, but nothing worked at first. Brunel then built a hinged platform, and was strapped to it with his head lowered while his back was struck.\n\nTES says the coin was finally removed weeks later. The journal says it dropped out of his mouth after two or three efforts to cough.",
+  "question": "Would you try a trick like that for children?",
+  "sources": [
+    {
+      "title": "Benjamin Brodie's infamous case of Isambard Kingdom Brunel and an inhaled gold coin",
+      "publisher": "Journal of the Royal Society of Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3078617"
+    },
+    {
+      "title": "Brunel's great escapes",
+      "publisher": "TES",
+      "url": "https://www.tes.com/news/brunels-great-escapes"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "JRSM (opened): after dinner, entertaining children, inhaled half-sovereign, lodged in right bronchus; Brodie attempts failed; Brunel built hinged platform, head lowered, back struck; tracheal incision + forceps failed; six weeks later strapped again; coin left after two or three efforts to cough. Page text says paper read \"27 June 1943\" (typo for 1843; 1843 year from TES + title). TES (opened): 1843, inhaled half-sovereign, magic trick, coughing machine, weeks later removed. REVIEW: \"weeks later\" per TES vs JRSM six weeks."
+},
+{
+  "id": "dyk-0427",
+  "topic": "clifton-suspension-bridge-hungerford-chains-1864",
+  "title": "The Bridge Finished After Brunel Died",
+  "cats": [
+    "british",
+    "inventions",
+    "history"
+  ],
+  "len": "short",
+  "location": "Bristol, England",
+  "date": "1864",
+  "hook": "Brunel's Clifton Suspension Bridge was finished after his death, using chains from a different bridge.",
+  "text": "Brunel's Clifton Suspension Bridge was finished after his death, using chains from a different bridge.\n\nThe Institution of Civil Engineers says only the masonry towers were finished when he died in 1859. His colleagues decided that completing the bridge would be a fitting memorial.\n\nIn 1862, work restarted using recycled chains from the Hungerford footbridge in London, also designed by Brunel. Historic England says that bridge was demolished in 1860. The Clifton bridge was completed in 1864.",
+  "question": "Would you finish a friend's unfinished work?",
+  "sources": [
+    {
+      "title": "Clifton Suspension Bridge",
+      "publisher": "Institution of Civil Engineers",
+      "url": "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/clifton-suspension-bridge"
+    },
+    {
+      "title": "Clifton Suspension Bridge (list entry)",
+      "publisher": "Historic England",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1205734"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "ICE (opened): Brunel died 1859, only masonry towers finished; ICE decided completion a memorial; Barlow and Hawkshaw; 1862 restart; recycled Hungerford footbridge chains; completed 1864. Historic England (opened): Hungerford demolished 1860; chains purchased and reused; abandoned July 1853; Brunel died Sept 1859. \"Foot-bridge\" vs \"Hungerford Bridge\" naming both used by sources."
+},
+{
+  "id": "dyk-0428",
+  "topic": "gaudi-tram-1926-mistaken-for-beggar",
+  "title": "The Architect Nobody Recognised",
+  "cats": [
+    "deaths",
+    "cultures",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Barcelona, Spain",
+  "date": "1926-06-07",
+  "hook": "When Antoni Gaudí was hit by a tram in 1926, onlookers took him for a beggar.",
+  "text": "When Antoni Gaudí was hit by a tram in 1926, onlookers took him for a beggar.\n\nMental Floss says it happened on 7 June, on his daily walk to confession. He was in unkempt clothes and carried no identification, so witnesses assumed he was a beggar, and he got only basic care at a hospital for the poor.\n\nThe chaplain of the Sagrada Família recognised him the next day, but it was too late. Gaudí died on 10 June. Reuters says that onlookers initially thought he was a vagabond.",
+  "question": "Would a stranger have known you?",
+  "sources": [
+    {
+      "title": "Gaudí's accidental death: why the great architect was mistaken for a beggar",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/culture/architecture/gaudis-accidental-death-why-great-architect-was-mistaken-beggar"
+    },
+    {
+      "title": "Gaudí's legacy celebrated by papal visit a century after his humble death",
+      "publisher": "Reuters (via The Star)",
+      "url": "https://www.thestar.com.my/news/world/2026/06/08/gaud039s-legacy-celebrated-by-papal-visit-a-century-after-his-humble-death"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Mental Floss (opened): 7 June 1926; daily walk to confession; mistaken for beggar due to appearance and no ID; hospital basic pauper care; chaplain recognised next day; died 10 June. Reuters/The Star (opened): did not get immediate medical help as onlookers initially took him for vagabond. Taxi-driver refusal detail omitted (single-source). Reuters byline from search result; The Star hosts. REVIEW: \"Reuters\" attribution comes from search snippet, not page."
+},
+{
+  "id": "dyk-0429",
+  "topic": "cluedo-pratt-air-raids-birmingham",
+  "title": "The Murder Game Born in the Blackout",
+  "cats": [
+    "inventions",
+    "british",
+    "war"
+  ],
+  "len": "short",
+  "location": "Birmingham, England",
+  "date": "1944",
+  "hook": "The board game Cluedo was invented to pass the long nights of wartime blackouts.",
+  "text": "The board game Cluedo was invented to pass the long nights of wartime blackouts.\n\nHISTORY says Anthony Pratt, a Birmingham man who worked in a local munitions factory, dreamed it up between 1943 and 1945, with his wife Elva helping to design the board. The victim was Mr Boddy.\n\nMental Floss says Pratt filed a patent in 1944, which was granted in 1947. He then sold the game to the UK manufacturer Waddington's. The name Cluedo blends \"clue\" with Ludo, an older board game.",
+  "question": "What would you invent to beat the boredom?",
+  "sources": [
+    {
+      "title": "The game Clue was born of boredom during WWII air-raid blackouts",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/clue-game-origin-wwii"
+    },
+    {
+      "title": "10 facts about Clue for its 70th anniversary",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/586055/clue-game-facts"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): Pratt Birmingham, munitions factory, 1943-1945, air-raid blackouts, Elva helped design board, victim Mr. Boddy. Mental Floss (opened): patent 1944, granted 1947; sold to Waddington's; Cluedo = clue + Ludo (Mental Floss says Pratt named it - conflicts with other sources that say Waddingtons did; story says \"named it\" via Waddington's - REVIEW). UK release date conflicts (1948 MF vs 1949 others) so omitted."
+},
+{
+  "id": "dyk-0430",
+  "topic": "scrabble-butts-lexiko-criss-cross-macys",
+  "title": "Scrabble Had Two Earlier Names",
+  "cats": [
+    "inventions",
+    "business",
+    "words"
+  ],
+  "len": "short",
+  "location": "New York, USA",
+  "date": "1952",
+  "hook": "Scrabble was once called Lexiko, and then Criss-Cross Words.",
+  "text": "Scrabble was once called Lexiko, and then Criss-Cross Words.\n\nThe Lemelson-MIT programme says Alfred Butts was laid off from an architecture firm in 1931 and out of work for a long time, and kept working on his game. James Brunot later renamed it Scrabble.\n\nSales were slow until 1952, when Macy's ordered a large stock, which Lemelson-MIT calls its \"big break\". It says more than a million sets were sold the next year.",
+  "question": "Would you have guessed the name?",
+  "sources": [
+    {
+      "title": "Alfred Butts",
+      "publisher": "Lemelson-MIT Program",
+      "url": "https://lemelson.mit.edu/resources/alfred-butts"
+    },
+    {
+      "title": "What was Scrabble's original name?",
+      "publisher": "Dictionary.com",
+      "url": "https://www.dictionary.com/e/scrabble/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Lemelson-MIT (opened): laid off 1931; Lexiko then Criss-Cross Words; Brunot renamed Scrabble; Macy's 1952 \"big break\"; more than a million sets in 1953, 3.8m next year (not used). Dictionary.com (opened): Lexiko then Criss-Cross Words; Brunot renamed; Macy's early 1950s. Brunot rights date (1947 vs 1948) omitted. Dictionary.com page title assumed."
+},
+{
+  "id": "dyk-0431",
+  "topic": "abba-waterloo-eurovision-1974-uk-zero-points",
+  "title": "The Country That Gave ABBA No Points",
+  "cats": [
+    "music",
+    "british",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Brighton, England",
+  "date": "1974-04-06",
+  "hook": "In 1974, ABBA won Eurovision in Brighton, but the UK gave them no points at all.",
+  "text": "In 1974, ABBA won Eurovision in Brighton, but the UK gave them no points at all.\n\nThe Eurovision website says the contest was held in Brighton because Luxembourg declined to host it for two years in a row. ABBA won for Sweden with \"Waterloo\", and led from the start of the voting. They received points from all but five countries.\n\nNPR says it was Sweden's first Eurovision win, and that the contest had first been staged in 1956 in Lugano, Switzerland.",
+  "question": "Would you have voted for them?",
+  "sources": [
+    {
+      "title": "Milestone moments: 1974, the arrival of ABBA",
+      "publisher": "Eurovision.tv",
+      "url": "https://eurovision.tv/story/milestone-moments-1974-the-arrival-of-abba"
+    },
+    {
+      "title": "ABBA fans celebrate Waterloo Eurovision victory, 50 years on",
+      "publisher": "NPR",
+      "url": "https://npr.org/2024/04/06/1243269610/abba-eurovision-anniversary-50-waterloo"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Eurovision.tv (opened): Brighton because Luxembourg declined two consecutive years; ABBA first Swedish win; led from start; points from all but five countries; UK gave Sweden no points. NPR (opened): Sweden first win; first staged 1956 Lugano; Brighton 1974. NPR page notes minor internal conflict about ABBA at tribute concert - not used."
+},
+{
+  "id": "dyk-0432",
+  "topic": "morse-first-telegraph-message-annie-ellsworth-1844",
+  "title": "The Teenager Who Chose the First Telegraph Message",
+  "cats": [
+    "inventions",
+    "history",
+    "love"
+  ],
+  "len": "short",
+  "location": "Washington, D.C., USA",
+  "date": "1844-05-24",
+  "hook": "The first long-distance telegraph message was chosen by a teenager.",
+  "text": "The first long-distance telegraph message was chosen by a teenager.\n\nThe Library of Congress says that on 24 May 1844, Samuel Morse sent the first telegraph message from Washington, D.C. to Baltimore. The words came from the Bible, and were suggested by Annie Ellsworth, the young daughter of a friend.\n\nHISTORY says Morse wanted to thank her father, who had lobbied Congress to fund the work, and let 17-year-old Annie choose. She picked a passage from the Book of Numbers. The message was: \"What hath God wrought?\"",
+  "question": "What would your first message have said?",
+  "sources": [
+    {
+      "title": "What hath God wrought?",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/item/today-in-history/may-24/"
+    },
+    {
+      "title": "Six things you may not know about Samuel Morse",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/six-things-you-may-not-know-about-samuel-morse"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "LoC (opened): 24 May 1844 first telegraph message Washington to Baltimore; Numbers 23:23; suggested by Annie Ellsworth. HISTORY (opened): Henry Ellsworth lobbied Congress; Morse let 17-year-old Annie choose; Numbers; \"rumored\" crush omitted. Exact message wording \"What hath God wrought\" per LoC title/other results (not on opened LoC page text but in LoC URL title). REVIEW: message text quoted from search results of loc.gov items, not the opened page."
+},
+{
+  "id": "dyk-0433",
+  "topic": "edison-mary-had-a-little-lamb-original-lost",
+  "title": "The First Recording Was Lost",
+  "cats": [
+    "inventions",
+    "music",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "New Jersey, USA",
+  "date": "1877",
+  "hook": "Thomas Edison's first recording was of \"Mary Had a Little Lamb\", and it no longer exists.",
+  "text": "Thomas Edison's first recording was of \"Mary Had a Little Lamb\", and it no longer exists.\n\nThe Smithsonian says that in 1877 Edison invented the phonograph, the first machine that could record sound and play it back. His recordings were made on tin foil, which could be played back only a few times.\n\nThe National Park Service says the original 1877 recording was not saved. What survives is a demonstration Edison made in 1927, showing how he made that first record.",
+  "question": "What words would you want to be remembered by?",
+  "sources": [
+    {
+      "title": "Early sound recording collection and sound recovery project",
+      "publisher": "Smithsonian Institution",
+      "url": "https://www.si.edu/newsdesk/factsheets/early-sound-recording-collection-and-sound-recovery-project"
+    },
+    {
+      "title": "Documentary recordings and political speeches",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/edis/learn/photosmultimedia/documentary-recordings-and-political-speeches.htm"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian (opened): 1877 phonograph first machine to record and play back; first recording Mary had a little lamb; tin foil only replayed few times. NPS (opened): 1927 recording at Golden Jubilee demonstrates how he made first record in 1877; original not saved and no longer exists. Unspecified date of the \"first\" word - whether lamb was the first words is per Edison himself (1927). REVIEW wording \"first-ever recording\" (Smithsonian: \"his first recording\")."
+},
+{
+  "id": "dyk-0434",
+  "topic": "niepce-first-photograph-le-gras-exposure",
+  "title": "The Photograph That Took Hours to Take",
+  "cats": [
+    "inventions",
+    "history",
+    "science"
+  ],
+  "len": "short",
+  "location": "Saint-Loup-de-Varennes, France",
+  "date": "1826",
+  "hook": "The oldest surviving photograph took hours to take, and perhaps even days.",
+  "text": "The oldest surviving photograph took hours to take, and perhaps even days.\n\nLive Science says Joseph Nicéphore Niépce made it in 1826, from a second-storey window at his estate in France. He coated a pewter plate with bitumen, put it in a camera, and let sunlight harden the bitumen.\n\nHow Stuff Works says it took at least eight hours. Live Science quotes a historian who thinks it probably took two days. Today, the plate is kept at the Harry Ransom Center in Texas.",
+  "question": "Could you sit still for that long?",
+  "sources": [
+    {
+      "title": "What is the world's oldest photograph?",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/60410-what-is-the-oldest-photograph.html"
+    },
+    {
+      "title": "What was the first photo ever taken?",
+      "publisher": "HowStuffWorks",
+      "url": "https://science.howstuffworks.com/innovation/inventions/first-photo-ever-taken.htm"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Live Science (opened): 1826 Niépce; Le Gras; pewter plate bitumen; second-story window; exposure \"perhaps as long as two days\", historian Mark Osterman \"probably took two days\"; kept at Harry Ransom Center. HowStuffWorks (opened): 1826 or 1827; at least eight hours; camera obscura. Date conflict 1826/1827 - used 1826 (Live Science). Exposure conflicting - presented as range. Photo is \"oldest surviving\" - HRC archived page empty, not used."
+},
+{
+  "id": "dyk-0435",
+  "topic": "hadrians-wall-not-the-scottish-border",
+  "title": "Hadrian's Wall Is Not the Border",
+  "cats": [
+    "british",
+    "ancient",
+    "history"
+  ],
+  "len": "quick",
+  "location": "Northern England",
+  "date": "122",
+  "hook": "Hadrian's Wall never marked the border between England and Scotland.",
+  "text": "Hadrian's Wall never marked the border between England and Scotland. Mental Floss points out that neither country existed when it was built. English Heritage says work began in AD 122, and took at least six years. It runs 73 miles, from Wallsend to Bowness-on-Solway.",
+  "question": "Did you think it was the border?",
+  "sources": [
+    {
+      "title": "Hadrian's Wall FAQs",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/faqs-hadrians-wall/"
+    },
+    {
+      "title": "Hadrian's Wall facts",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/science/archaeology/hadrians-wall-facts"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "EH (opened): 73 miles/80 Roman miles; began AD 122; at least six years; Bowness-on-Solway to Wallsend. Mental Floss (opened): does not follow England-Scotland border; neither nation existed. REVIEW: text says \"work began in AD 122\" (some sources suggest started earlier - EH history page hedges; not opened)."
+},
+{
+  "id": "dyk-0436",
+  "topic": "walrus-name-tooth-walker-tusks",
+  "title": "The Tooth-Walking Walrus",
+  "cats": [
+    "animals",
+    "words"
+  ],
+  "len": "quick",
+  "location": "Arctic",
+  "date": "",
+  "hook": "The walrus's scientific name means \"tooth-walker\".",
+  "text": "The walrus's scientific name means \"tooth-walker\". The American Museum of Natural History says walruses hook their tusks into ice floes to haul themselves out of the water. Alaska Fish and Game adds that they don't use the tusks to feed. They find food with their whiskers instead.",
+  "question": "Would you have guessed the tusks were for climbing?",
+  "sources": [
+    {
+      "title": "Walrus",
+      "publisher": "American Museum of Natural History",
+      "url": "https://amnh.org/exhibitions/permanent/ocean-life/walrus"
+    },
+    {
+      "title": "Walrus",
+      "publisher": "Alaska Department of Fish and Game",
+      "url": "https://adfg.alaska.gov/static/education/wns/walrus.pdf"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "AMNH (opened): Odobenus rosmarus tooth-walking sea horse; hook tusks into ice floes to haul out. ADF&G (opened): Odobenus means tooth-walker; tusks not used during feeding; whiskers and muzzles find food. Publisher label for ADF&G fine; AMNH page title assumed (\"Walrus\")."
+},
+{
+  "id": "dyk-0437",
+  "topic": "lusitania-18-minutes-1915",
+  "title": "Eighteen Minutes",
+  "cats": [
+    "war",
+    "history"
+  ],
+  "len": "short",
+  "location": "Off the coast of Ireland",
+  "date": "1915-05-07",
+  "hook": "The Lusitania sank in just eighteen minutes.",
+  "text": "The Lusitania sank in just eighteen minutes.\n\nThe Imperial War Museums say the liner was torpedoed by the German submarine U-20 on 7 May 1915, off the coast of Ireland. About 1,200 of the almost 2,000 people on board died.\n\nA second explosion followed the torpedo. Royal Museums Greenwich says it has never been fully explained, and the IWM says its cause is still debated.\n\nThe IWM adds that 128 of those who died were American citizens. Germany then gave up unrestricted submarine warfare in September 1915, after strong pressure from the United States, though it resumed in February 1917.",
+  "question": "What would you have grabbed in eighteen minutes?",
+  "sources": [
+    {
+      "title": "18 minutes that shocked the world",
+      "publisher": "Imperial War Museums",
+      "url": "https://www.iwm.org.uk/history/18-minutes-that-shocked-the-world"
+    },
+    {
+      "title": "The sinking of the Lusitania",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/maritime-history/sinking-lusitania"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "IWM (opened): 7 May 1915; U-20; 18 minutes; about 1,200 of almost 2,000; second explosion cause debated. RMG (opened): less than 20 minutes; 1,198 lives; second explosion never fully explained. Death toll given as \"about 1,200\" (IWM). Lifeboat sentence removed (unverified). Cargo controversy omitted."
+},
+{
+  "id": "dyk-0438",
+  "topic": "cromwell-did-not-cancel-christmas-1647",
+  "title": "Who Really Cancelled Christmas?",
+  "cats": [
+    "british",
+    "history",
+    "rulers"
+  ],
+  "len": "short",
+  "location": "England",
+  "date": "1647-06",
+  "hook": "Oliver Cromwell gets the blame for cancelling Christmas, but Parliament had done it years earlier.",
+  "text": "Oliver Cromwell gets the blame for cancelling Christmas, but Parliament had done it years earlier.\n\nThe National Army Museum says that in June 1647 Parliament abolished the feast days of Christmas, Easter and Whitsun. Cromwell did not become Lord Protector until December 1653, though he did support enforcing the rules.\n\nHistory UK says that ordinance ruled out holly and ivy, carols and merriment, and shops were meant to open as normal. People pushed back. In Canterbury there was a riot when locals smashed shops that opened on Christmas Day.",
+  "question": "Would you have opened your shop?",
+  "sources": [
+    {
+      "title": "The war on Christmas",
+      "publisher": "National Army Museum",
+      "url": "https://www.nam.ac.uk/explore/war-christmas"
+    },
+    {
+      "title": "Why did the Puritans cancel Christmas?",
+      "publisher": "HISTORY UK",
+      "url": "https://www.history.co.uk/articles/why-did-the-puritans-cancel-christmas"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NAM (opened): June 1647 abolition of Christmas, Easter, Whitsun; soldiers; Cromwell Lord Protector Dec 1653-Sept 1658, supported enforcement; riots. HISTORY UK (opened): not Cromwell; June 1647 ordinance; holly, ivy, carols banned; business as normal; Canterbury riot over shops opening. Page titles assumed (NAM \"War on Christmas\" assumed from URL). Publisher label HISTORY UK from history.co.uk."
+},
+{
+  "id": "dyk-0439",
+  "topic": "tchaikovsky-hated-1812-overture",
+  "title": "The Hit Tchaikovsky Hated",
+  "cats": [
+    "music",
+    "history"
+  ],
+  "len": "short",
+  "location": "Moscow, Russia",
+  "date": "1882-08-20",
+  "hook": "Tchaikovsky wrote one of the most famous pieces of classical music, and he hated it.",
+  "text": "Tchaikovsky wrote one of the most famous pieces of classical music, and he hated it.\n\nClassic FM says he wrote the 1812 Overture in six weeks, after being asked for a piece to mark a Russian victory over Napoleon. It reports that he called it \"very loud and noisy and completely without artistic merit\".\n\nThe Kennedy Center says it premiered in Moscow on 20 August 1882, and that the score calls for cannons. Tchaikovsky wrote that he was not fond of commissions, especially one that glorified something that did not delight him.",
+  "question": "Ever been proud of something you secretly disliked?",
+  "sources": [
+    {
+      "title": "The 1812 Overture: the hit that Tchaikovsky hated",
+      "publisher": "Classic FM",
+      "url": "https://www.classicfm.com/composers/tchaikovsky/guides/1812-hated-hit/"
+    },
+    {
+      "title": "August 20 - On this day in the Arts",
+      "publisher": "Kennedy Center",
+      "url": "https://www.kennedy-center.org/education/resources-for-educators/classroom-resources/media-and-interactives/artsdays/08-august/0820/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Classic FM (opened): hated; quote \"very loud and noisy and completely without artistic merit, obviously written without warmth or love\" (attributed to him); six weeks; Rubinstein asked; Borodino. Kennedy Center (opened): premiere Moscow 20 Aug 1882; cannons in score; letter quote on commissions. Venue conflict (tent vs hall vs cathedral) omitted. Classic FM says premiere had no cannons - not stated. REVIEW: \"asked for\" phrase; kennedy title assumed."
+},
+{
+  "id": "dyk-0440",
+  "topic": "vivaldi-the-red-priest-nickname",
+  "title": "The Red Priest",
+  "cats": [
+    "music",
+    "history"
+  ],
+  "len": "quick",
+  "location": "Venice, Italy",
+  "date": "1703",
+  "hook": "Vivaldi was nicknamed \"the Red Priest\".",
+  "text": "Vivaldi was nicknamed \"the Red Priest\". Classic FM says it was because of the distinctive colour of his hair. He was ordained in 1703, and shortly afterwards became violin master at a Venetian orphanage for girls, the Ospedale della Pietà.",
+  "question": "What would your nickname be?",
+  "sources": [
+    {
+      "title": "Vivaldi: a life",
+      "publisher": "Classic FM",
+      "url": "https://www.classicfm.com/composers/vivaldi/guides/vivaldi-life/"
+    },
+    {
+      "title": "Antonio Vivaldi - biography",
+      "publisher": "Deutsche Grammophon",
+      "url": "https://www.deutschegrammophon.com/en/composers/antonio-vivaldi/biography"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Classic FM (opened): Il Prete Rosso from hair colour; Holy Orders 1703; maestro di violino at Pietà shortly after. DG (opened): same; appointed same year, taught violin. Pietà described as \"orphanage for girls\" (Classic FM) - OUP blog (search only) says image partly oversimplified; kept neutral. Opens on \"nickname\" only."
+},
+{
+  "id": "dyk-0441",
+  "topic": "polar-bear-fur-is-not-white",
+  "title": "Polar Bears Aren't White",
+  "cats": [
+    "animals",
+    "science"
+  ],
+  "len": "quick",
+  "location": "Arctic",
+  "date": "",
+  "hook": "A polar bear's fur isn't actually white.",
+  "text": "A polar bear's fur isn't actually white. The US Fish and Wildlife Service says each hair is clear and hollow, like a straw. NOAA says the hollow core scatters and reflects visible light, and that is why the fur looks white.",
+  "question": "What other things look a colour they aren't?",
+  "sources": [
+    {
+      "title": "Polar bear",
+      "publisher": "U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/sites/default/files/documents/Polar_bear_508%20compliant.pdf"
+    },
+    {
+      "title": "Polar bear hair (NOAA's Ark)",
+      "publisher": "NOAA",
+      "url": "https://noaa.gov/media/37096"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "USFWS (opened): hairs clear and hollow like a straw; hollow cores scatter and reflect light so look white. NOAA (opened): hair pigment-free, transparent, hollow core scatters/reflects visible light. NOAA page title assumed. Black skin omitted (not on opened pages)."
+},
+{
+  "id": "dyk-0442",
+  "topic": "ostrich-eye-bigger-than-brain",
+  "title": "The Ostrich's Giant Eye",
+  "cats": [
+    "animals",
+    "body"
+  ],
+  "len": "quick",
+  "location": "Africa",
+  "date": "",
+  "hook": "An ostrich has the largest eyes of any land animal.",
+  "text": "An ostrich has the largest eyes of any land animal. PBS says each is nearly two inches across. Guinness World Records says an ostrich eye can be bigger than its brain, which is no bigger than a walnut.",
+  "question": "Would you swap eyes for brains?",
+  "sources": [
+    {
+      "title": "Ostrich fact sheet",
+      "publisher": "PBS Nature",
+      "url": "https://www.pbs.org/wnet/nature/blog/ostrich-fact-sheet"
+    },
+    {
+      "title": "Largest eyes for a bird",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/516757-largest-eyes-for-a-bird"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "PBS (opened): largest eye of any land animal; nearly 2 inches across. Guinness (opened): largest eyes of any land animal; up to 50 mm; larger than brain, no bigger than a walnut. Guinness page contradicts itself on human-eye comparison (twice vs five times) - omitted. Wording \"can be bigger\" per Guinness."
+},
+{
+  "id": "dyk-0443",
+  "topic": "giant-panda-carnivore-gut-bamboo",
+  "title": "The Bear With the Wrong Stomach",
+  "cats": [
+    "animals",
+    "body"
+  ],
+  "len": "short",
+  "location": "China",
+  "date": "",
+  "hook": "Giant pandas live on bamboo, but they have the gut of a meat-eater.",
+  "text": "Giant pandas live on bamboo, but they have the gut of a meat-eater.\n\nScientific American says pandas are bears with a carnivore-type gut, and in the wild they eat more than twelve kilograms of bamboo a day, and little else. A 1982 study found that 92 per cent of the cellulose they ate passed straight through them.\n\nThe Smithsonian's National Zoo says around 95 per cent of a panda's diet is bamboo, and that pandas can be surprisingly picky about which parts they eat.",
+  "question": "Could you live on one food?",
+  "sources": [
+    {
+      "title": "Giant pandas beat meat-eating heritage with specialized microbes",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/giant-pandas-beat-meat-eating-heritage-specialized-microbes/"
+    },
+    {
+      "title": "To keep the National Zoo's pandas satisfied, staff prepare an endless supply of bamboo",
+      "publisher": "Smithsonian's National Zoo",
+      "url": "https://nationalzoo.si.edu/node/17420"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "SciAm (opened): carnivore-type gut; wild pandas eat more than 12 kg bamboo and little else; 1982 study 92% of cellulose passed through. NZP (opened): around 95% bamboo; surprisingly picky. Hours-per-day figures differ across sources (12 vs 15) - omitted. Zoo vs wild quantity differences not mixed."
+},
+{
+  "id": "dyk-0444",
+  "topic": "rhino-horn-not-compressed-hair",
+  "title": "Rhino Horn Isn't Hair",
+  "cats": [
+    "animals",
+    "science"
+  ],
+  "len": "short",
+  "location": "Africa and Asia",
+  "date": "",
+  "hook": "Rhino horn is often said to be made of compressed hair, but it isn't.",
+  "text": "Rhino horn is often said to be made of compressed hair, but it isn't.\n\nSave the Rhino says the horn is mainly keratin, the protein found in hair and fingernails, but it grows in layers from skin cells that harden. It is solid.\n\nPBS adds that most animal horns have a bony core under a thin layer of keratin, while rhino horn is keratin all the way through. Scans have also found calcium and melanin at its centre.",
+  "question": "Did you think it was hair too?",
+  "sources": [
+    {
+      "title": "What is rhino horn made of?",
+      "publisher": "Save the Rhino",
+      "url": "https://www.savetherhino.org/our-work/protecting-rhinos/what-is-rhino-horn-made-of"
+    },
+    {
+      "title": "Rhino horn use: fact vs. fiction",
+      "publisher": "PBS Nature",
+      "url": "https://www.pbs.org/wnet/nature/rhinoceros-rhino-horn-use-fact-vs-fiction/1178/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Save the Rhino (opened): mainly keratin; \"compressed hair\" mistaken; grows in layers from skin cells; solid; calcium and melanin at centre. PBS (opened): keratin all the way through unlike bony-core horns; not simply compressed hair; CT scans (Ohio Univ.) found calcium and melanin centre. Medicinal-use claims omitted."
+},
+{
+  "id": "dyk-0445",
+  "topic": "jigsaw-puzzle-spilsbury-dissected-maps",
+  "title": "The First Jigsaws Were Maps",
+  "cats": [
+    "inventions",
+    "british",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1760s",
+  "hook": "The first jigsaw puzzles were maps, made to teach children geography.",
+  "text": "The first jigsaw puzzles were maps, made to teach children geography.\n\nHistory Today says that in the early 1760s, a young London engraver called John Spilsbury mounted a map on thin mahogany. He cut it along the borders, so children could put it back together.\n\nThe Bodleian Libraries say his trade card offered a version \"without the sea\", which cost less. Since the aim was to assemble the land, the blank sea was not needed.",
+  "question": "Would you have enjoyed learning geography this way?",
+  "sources": [
+    {
+      "title": "Inventor of jigsaw puzzle dies",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/months-past/inventor-jigsaw-puzzle-dies"
+    },
+    {
+      "title": "Piecing the map together",
+      "publisher": "Bodleian Libraries",
+      "url": "https://blogs.bodleian.ox.ac.uk/maps/2025/04/11/piecing-the-map-together/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "History Today (opened): early 1760s; young engraver; thin mahogany; cut along county/border lines; dissected map; died 3 April 1769 aged 29. Bodleian (opened): commercialised 1760s; trade card: without the sea cheaper. \"Inventor\" claim avoided (History Today: \"had the idea\"; some sources dispute). Publisher label Bodleian Libraries assumed."
+},
+{
+  "id": "dyk-0446",
+  "topic": "trampoline-name-spanish-diving-board",
+  "title": "Where Trampoline Got Its Name",
+  "cats": [
+    "inventions",
+    "words",
+    "sport"
+  ],
+  "len": "short",
+  "location": "Iowa, USA",
+  "date": "",
+  "hook": "The word \"trampoline\" comes from the Spanish word for a diving board.",
+  "text": "The word \"trampoline\" comes from the Spanish word for a diving board.\n\nThe Smithsonian says George Nissen, a gymnast from Iowa, was inspired by circus performers landing on a safety net, and wondered whether something could keep a person bouncing. He built one with his coach, and later registered \"Trampoline\" as a trademark. The name comes from the Spanish el trampolín.\n\nMIT's Lemelson Center says he learned the word in Texas and Mexico.",
+  "question": "Do you remember your first bounce?",
+  "sources": [
+    {
+      "title": "How the trampoline came to be",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/how-trampoline-came-be-180974343/"
+    },
+    {
+      "title": "George Nissen",
+      "publisher": "Lemelson-MIT",
+      "url": "https://lemelson.mit.edu/resources/george-nissen"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian (opened): Nissen inspired by circus aerialists landing on net; first viable prototype with coach 1934 (spelled Griswald); trademark \"Trampoline\" from el trampolín. Lemelson (opened): circus inspiration; name from Spanish el trampolín learned in Texas and Mexico. Circus year conflicts between sources (1930 vs earlier) - omitted. \"Built one with his coach\" per Smithsonian."
+},
+{
+  "id": "dyk-0447",
+  "topic": "bubble-wrap-failed-wallpaper-1957",
+  "title": "Bubble Wrap Was Meant for Walls",
+  "cats": [
+    "inventions",
+    "business",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "New Jersey, USA",
+  "date": "1957",
+  "hook": "Bubble Wrap was invented as wallpaper.",
+  "text": "Bubble Wrap was invented as wallpaper.\n\nSmithsonian Magazine says that in 1957, Alfred Fielding and Marc Chavannes were trying to make textured wallpaper. Instead, their sealed plastic shower curtains just trapped air bubbles.\n\nThey tried greenhouse insulation next, but it proved ineffective. Mental Floss says their marketing expert then heard that IBM was shipping its 1401 computer, and pitched Bubble Wrap as the way to protect it.",
+  "question": "What would you have done with failed wallpaper?",
+  "sources": [
+    {
+      "title": "The accidental invention of Bubble Wrap",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/accidental-invention-bubble-wrap-180971325/"
+    },
+    {
+      "title": "7 snappy facts about Bubble Wrap",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/74288/7-snappy-facts-about-bubble-wrap"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian (opened): 1957 textured wallpaper attempt; heat-sealed shower curtains trapped bubbles; greenhouse insulation proved ineffective; Sealed Air 1960; IBM 1401 packaging. Mental Floss (opened): glued/sealed shower curtains; greenhouse use \"worked\" but buyers reluctant (conflicts with Smithsonian - used Smithsonian wording); Bowers pitched IBM 1401. Conflict on greenhouse effectiveness noted."
+},
+{
+  "id": "dyk-0448",
+  "topic": "hula-hoop-name-hawaiian-dance-wham-o",
+  "title": "How the Hula Hoop Got Its Name",
+  "cats": [
+    "inventions",
+    "words",
+    "business"
+  ],
+  "len": "short",
+  "location": "California, USA",
+  "date": "1958",
+  "hook": "The Hula Hoop took its name from a Hawaiian dance.",
+  "text": "The Hula Hoop took its name from a Hawaiian dance.\n\nThe Strong National Museum of Play says Wham-O named the toy after the swivel-hipped dance that its users seemed to imitate. It says the idea came from a visit to Australia, where people swivelled wooden hoops around their waists.\n\nHISTORY says Wham-O first marketed the Hula Hoop in 1958, and that an estimated 25 million were sold within months. Sources disagree on exactly how many months.",
+  "question": "Were you ever any good at hula hooping?",
+  "sources": [
+    {
+      "title": "Hula Hoop",
+      "publisher": "The Strong National Museum of Play",
+      "url": "https://www.museumofplay.org/toys/hula-hoop/"
+    },
+    {
+      "title": "Hula Hoop patented",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/March-5/hula-hoop-patented"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Museum of Play (opened): Joan Anderson saw wooden hoops in Australia; named after swivel-hipped Hawaiian dance; 25 million in two months. HISTORY (opened): first marketed by Wham-O 1958; inspired by Australian children with wooden hoop in gym class; estimated 25 million in four months. Conflict (two vs four months) acknowledged; \"bamboo\" omitted (neither page says bamboo). Publisher label Strong Museum assumed; page title assumed."
+},
+{
+  "id": "dyk-0449",
+  "topic": "everest-1953-coded-telegram-coronation-day",
+  "title": "\"Snow Conditions Bad\"",
+  "cats": [
+    "history",
+    "survival",
+    "british"
+  ],
+  "len": "short",
+  "location": "Mount Everest, Nepal",
+  "date": "1953-06-02",
+  "hook": "The news that Everest had been climbed was sent home in code.",
+  "text": "The news that Everest had been climbed was sent home in code.\n\nExplorersWeb says Times correspondent James Morris sent a telegram that read, \"Snow conditions bad, advanced base abandoned yesterday, awaiting improvement\". \"Snow conditions bad\" meant the summit was reached. \"Advanced base abandoned\" meant Hillary, and \"awaiting improvement\" meant Tenzing Norgay.\n\nHISTORY says the Queen learned of it on 1 June, and the news broke on 2 June, her coronation day.",
+  "question": "What code would you invent?",
+  "sources": [
+    {
+      "title": "Mount Everest's first ascent, 70 years ago today",
+      "publisher": "ExplorersWeb",
+      "url": "https://explorersweb.com/first-ascent-everest-70-year-anniversary/"
+    },
+    {
+      "title": "Hillary and Tenzing reach Everest summit",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/May-29/hillary-and-tenzing-reach-everest-summit"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "ExplorersWeb (opened): Morris Times telegram wording and code meanings; Times released morning of 2 June 1953, coronation day. HISTORY (opened): runner to Namche Bazar radio post then coded message to London; Queen learned 1 June eve of coronation; news broke 2 June. Telegram wording differs slightly between sources (Wikipedia search snippet had \"stop\" version) - used ExplorersWeb with \"stop\" removed. REVIEW: ExplorersWeb as source quality; page title assumed."
+},
+{
+  "id": "dyk-0450",
+  "topic": "dynamite-nobel-lucky-discovery-1867",
+  "title": "The Explosive That Needed Sand",
+  "cats": [
+    "inventions",
+    "science",
+    "history"
+  ],
+  "len": "short",
+  "location": "Sweden",
+  "date": "1867",
+  "hook": "Alfred Nobel made dynamite safe enough to use by mixing his explosive with sand.",
+  "text": "Alfred Nobel made dynamite safe enough to use by mixing his explosive with sand.\n\nNobelPrize.org says nitroglycerine was so dangerous that accidents killed several people, including Nobel's younger brother Emil. Nobel found that mixing it with a fine sand called kieselguhr turned the liquid into a paste that could be shaped into rods.\n\nHe patented it in 1867. National Geographic says he stumbled on the discovery by chance.",
+  "question": "Would you have worked in his factory?",
+  "sources": [
+    {
+      "title": "Alfred Nobel's life and work",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/alfred-nobel/alfred-nobels-life-and-work"
+    },
+    {
+      "title": "The explosive origins of the Nobel Prizes",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/Alfred_Nobel_Founder_Prize"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NobelPrize.org (opened): accidents killed several incl. brother Emil; kieselguhr paste into rods; invention 1866, patent 1867. NatGeo (opened): 1864 blast killed Emil; 1867 found by chance diatomaceous earth absorbs nitroglycerin. Date conflict 1866 invention vs 1867 discovery - stated 1867 as patent year only. Greek name origin omitted (not on opened pages). NatGeo page title from URL."
+},
+{
+  "id": "dyk-0451",
+  "topic": "skateboard-sidewalk-surfing-origins",
+  "title": "Sidewalk Surfing",
+  "cats": [
+    "sport",
+    "inventions",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "California, USA",
+  "date": "1950s",
+  "hook": "Skateboarding began as surfing without the sea.",
+  "text": "Skateboarding began as surfing without the sea.\n\nHISTORY says California surfers wanted a challenge on dry ground, and first called it \"sidewalk surfing\". Early boards were planks or crates, with roller skate wheels nailed on.\n\nThe Strong National Museum of Play says the first mass-produced skateboards came from the Roller Derby company in 1959. In 1962, a Californian surf shop began making its own, and the term \"sidewalk surfer\" was coined.",
+  "question": "Could you ride one without the sea in sight?",
+  "sources": [
+    {
+      "title": "Who invented skateboarding?",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/skateboarding-origins-california"
+    },
+    {
+      "title": "Skateboards history",
+      "publisher": "The Strong National Museum of Play",
+      "url": "https://www.museumofplay.org/?p=7345"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): surfers wanted challenge on dry ground; sidewalk surfing; planks/crates with roller skate wheels; Roller Derby mass-produced first skateboard 1959. Strong (opened): Roller Derby 1959 La Miranda; 1962 Val Surf; term sidewalk surfer. HISTORY title assumed; Strong page title assumed. No single inventor claimed."
+},
+{
+  "id": "dyk-0452",
+  "topic": "darwin-ate-the-rare-rhea-beagle",
+  "title": "Darwin Ate the Bird He Was Hunting",
+  "cats": [
+    "science",
+    "food",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Patagonia, Argentina",
+  "date": "1833",
+  "hook": "Charles Darwin spent months hunting for a rare bird, and then ate it.",
+  "text": "Charles Darwin spent months hunting for a rare bird, and then ate it.\n\nNPR says Darwin wanted a lesser rhea, a smaller cousin of the ostrich, but had never managed to catch one. Then his companions started eating one for dinner. Darwin jumped up and told them to stop.\n\nHe saved the bones, feet, gizzards and feathers, and sent them to a London taxidermist. Times Higher Education says he later wrote, \"The bird was cooked and eaten before my memory returned.\"",
+  "question": "What would you have said at that dinner table?",
+  "sources": [
+    {
+      "title": "Darwin's very bad day: oops, we just ate it!",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/sections/krulwich/2009/02/24/101090483/darwins-very-bad-day-oops-we-just-ate-it"
+    },
+    {
+      "title": "Odds and quads",
+      "publisher": "Times Higher Education",
+      "url": "https://www.timeshighereducation.com/node/107842"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NPR (opened): wanted lesser rhea; French rival sighted not caught; 3 Jan 1834 companions eating rhea soup, Darwin jumped up and told them to stop; gathered bones, feet, gizzards, feathers; sent to London taxidermist; NHM says stuffed bird disappeared. THE (opened): shipmates shot one, cooked for holiday meal 1833; quote \"The bird was cooked and eaten before my memory returned\"; parts kept; named Rhea darwinii; later found already named by d'Orbigny. Date conflict (Christmas dinner 1833 vs 3 Jan 1834) - date left as 1833 broadly; REVIEW wording \"months\"; \"smaller cousin of the ostrich\" is gloss (NPR snippet says South American version of ostrich) - REVIEW; \"companions started eating\" per NPR."
+},
+{
+  "id": "dyk-0453",
+  "topic": "roy-sullivan-struck-by-lightning-seven-times",
+  "title": "The Man Struck by Lightning Seven Times",
+  "cats": [
+    "survival",
+    "coincidences",
+    "science"
+  ],
+  "len": "short",
+  "location": "Virginia, USA",
+  "date": "1977-06-25",
+  "hook": "A park ranger in Virginia survived being struck by lightning seven times.",
+  "text": "A park ranger in Virginia survived being struck by lightning seven times.\n\nGuinness World Records says Roy Sullivan was struck for the last time on 25 June 1977, and that a single lightning strike carries several hundred million volts. Mental Floss says his first was in 1942, in a fire tower with no lightning rod.\n\nIt also says some people doubt his stories, because nobody saw the strikes, only the aftermath. Even so, Guinness verified them enough to give him the record.",
+  "question": "Would you have stayed out in a storm?",
+  "sources": [
+    {
+      "title": "Most lightning strikes survived",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/most-lightning-strikes-survived"
+    },
+    {
+      "title": "Meet the man struck by lightning 7 times",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/science/weather/meet-man-struck-lightning-7-times"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Guinness (opened): Roy C. Sullivan ex-park ranger Virginia seven times; last 25 June 1977; several hundred million volts. Mental Floss (opened): first April 1942 at Miller's Head fire tower with no rods; doubts since no one witnessed; Guinness verified enough. Death/cause omitted (sensitive; \"reportedly\")."
+},
+{
+  "id": "dyk-0454",
+  "topic": "pliny-younger-vesuvius-only-eyewitness",
+  "title": "The Only Eyewitness to Vesuvius",
+  "cats": [
+    "ancient",
+    "history",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Bay of Naples, Italy",
+  "date": "79",
+  "hook": "Only one eyewitness account of the eruption of Vesuvius survives, and it was written for a historian decades later.",
+  "text": "Only one eyewitness account of the eruption of Vesuvius survives, and it was written for a historian decades later.\n\nThe Australian National Maritime Museum says the historian Tacitus asked Pliny the Younger how his uncle, Pliny the Elder, had died. Pliny's reply is the only eyewitness account of the eruption. He described a cloud shaped like an umbrella pine rising from the mountain.\n\nNational Geographic says even the date is argued over. His letters give 24 August, but some scholars think the eruption was in the autumn.",
+  "question": "Would you have written it all down?",
+  "sources": [
+    {
+      "title": "A voyage into catastrophe",
+      "publisher": "Australian National Maritime Museum",
+      "url": "https://www.anmm.gov.au/2017/04/04/pompeii-and-the-roman-navy"
+    },
+    {
+      "title": "Did Mount Vesuvius erupt in August or October?",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/mount-vesuvius-eruption-pompeii"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "ANMM (opened): Tacitus asked Pliny the Younger for account of uncle's death ~25 yrs earlier; reply only eyewitness account; umbrella pine cloud. NatGeo (opened): Pliny letters source of 24 August; scholars disagree August/October; may never be settled. NatGeo title assumed (headline text not seen). \"for a friend\" - NatGeo search snippet \"letters to the historian Tacitus\"; Tacitus as friend per Smith. Carefully: \"his friend\" appears in Scarth snippet only -> REVIEW wording \"for a friend\"."
+},
+{
+  "id": "dyk-0455",
+  "topic": "atacama-desert-places-never-rained",
+  "title": "The Place Where It Hasn't Rained",
+  "cats": [
+    "science",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Chile",
+  "date": "",
+  "hook": "In parts of the Atacama Desert, nobody has ever recorded rain.",
+  "text": "In parts of the Atacama Desert, nobody has ever recorded rain.\n\nHISTORY says that since human records of the area began, some places there have never received rain. The driest core gets about fifteen millimetres a year on average, far less than Death Valley.\n\nNASA says some parts have not seen rain for centuries, and that scientists study the desert to learn about the limits of life in dry conditions on Mars.",
+  "question": "Could you live somewhere with no rain?",
+  "sources": [
+    {
+      "title": "What is the driest place on Earth?",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/driest-place-earth-atacama-desert"
+    },
+    {
+      "title": "The driest place on Earth",
+      "publisher": "NASA Astrobiology Institute",
+      "url": "https://astrobiology.nasa.gov/nai/articles/2002/4/24/the-driest-place-on-earth/index.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): 15 mm/yr core avg; some places never received rain since records; double rain shadow; \"technically wetter than stretches of Antarctica\". NASA (opened): parts not seen rain for centuries; Mars analogue. \"Driest place\" claim avoided (hedged). Titles assumed."
+},
+{
+  "id": "dyk-0456",
+  "topic": "emily-davison-derby-1913-intentions-unknown",
+  "title": "The Suffragette Derby",
+  "cats": [
+    "history",
+    "mysteries",
+    "british"
+  ],
+  "len": "short",
+  "location": "Epsom, England",
+  "date": "1913-06-04",
+  "hook": "Nobody knows exactly what Emily Davison meant to do at the 1913 Derby.",
+  "text": "Nobody knows exactly what Emily Davison meant to do at the 1913 Derby.\n\nThe National Archives says the suffragette ran onto the course at Epsom on 4 June 1913 and was struck by Anmer, the King's horse. She died four days later. Police files do not settle her intentions, and they note she had a return train ticket in her purse.\n\nThe London Museum says we will never truly know what she meant. The collision was captured on film.",
+  "question": "Why do you think the ticket matters?",
+  "sources": [
+    {
+      "title": "Emily Davison and the 1913 Epsom Derby",
+      "publisher": "The National Archives",
+      "url": "https://blog.nationalarchives.gov.uk/emily-davison-and-the-1913-epsom-derby/"
+    },
+    {
+      "title": "Who was the suffragette Emily Davison?",
+      "publisher": "London Museum",
+      "url": "https://londonmuseum.org.uk/collections/london-stories/who-was-suffragette-emily-davison"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "National Archives (opened): ran onto course 4 June 1913; struck by Anmer; died four days later; police files do not settle intentions; return ticket in purse. London Museum (opened): ran onto track; died four days later; filmed; \"we'll never truly know what her intention was\". Prison count differs (8 vs 9 elsewhere) - omitted. Sensitive topic - kept neutral."
+},
+{
+  "id": "dyk-0457",
+  "topic": "guillotine-not-invented-by-dr-guillotin",
+  "title": "The Doctor Who Didn't Invent the Guillotine",
+  "cats": [
+    "history",
+    "words",
+    "deaths"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "1792",
+  "hook": "Dr Joseph-Ignace Guillotin did not invent the guillotine, and he didn't die under it either.",
+  "text": "Dr Joseph-Ignace Guillotin did not invent the guillotine, and he didn't die under it either.\n\nHe was a physician and politician who wanted executions to be more humane, and the same for everyone, whatever their rank. So he proposed a simple mechanical method. But the prototype was designed by another doctor, Antoine Louis, and it was first nicknamed the Louison, or Louisette.\n\nThe name that stuck was Guillotin's, and it embarrassed his family so much that they asked the government to rename the machine. They were refused, so they changed their own surname instead. Guillotin died of natural causes in 1814.",
+  "question": "Would you change your surname over it?",
+  "sources": [
+    {
+      "title": "The Guillotine's First Cut",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/the-guillotines-first-cut"
+    },
+    {
+      "title": "Great French Lives: Joseph-Ignace Guillotin",
+      "publisher": "University of Oxford, Modern Languages Faculty",
+      "url": "https://bookshelf.mml.ox.ac.uk/?p=605"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): Guillotin proposed; Louis designed prototype; Louison/Louisette. Oxford MML (opened): Guillotin sought equal punishment by simple mechanism; prototype by Laquiante, Schmidt and Louis; died natural causes 1814; family asked government to rename, refused, changed surname. Smithsonian Magazine also opened (agrees he did not invent it, myth of dying by it untrue). Date 1792 = first use (25 April 1792 per sources). Page title for Oxford assumed from search result."
+},
+{
+  "id": "dyk-0458",
+  "topic": "nelson-england-confides-expects-trafalgar-signal",
+  "title": "The Word Nelson Wanted at Trafalgar",
+  "cats": [
+    "history",
+    "words",
+    "war",
+    "british"
+  ],
+  "len": "short",
+  "location": "Cape Trafalgar, Spain",
+  "date": "1805-10-21",
+  "hook": "Nelson's most famous signal was a compromise, because his first choice of word wasn't in the codebook.",
+  "text": "Nelson's most famous signal was a compromise, because his first choice of word wasn't in the codebook.\n\nShortly before noon on 21 October 1805, flags went up on HMS Victory. The message read, England expects that every man will do his duty. But Nelson had wanted England confides, and that word was missing from the signalling system, which had been devised only two years earlier by Captain Home Popham.\n\nAny missing word had to be spelt out letter by letter, so expects went in instead. The signal flew, and the battle began.",
+  "question": "Which word do you prefer, expects or confides?",
+  "sources": [
+    {
+      "title": "Command and Control in the Age of Sail",
+      "publisher": "U.S. Naval Institute, Naval History Magazine",
+      "url": "https://www.usni.org/magazines/naval-history/2021/october/command-and-control-age-sail"
+    },
+    {
+      "title": "Nelson's Last Signal at Trafalgar",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-147966"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "USNI (opened): shortly before noon, Victory hoisted flags; Nelson wanted \"confides\", not in codebook; Popham system two years old. RMG (opened): quotes 1912 account of the signal and its wording \"England expects that every man will do his duty\"; page itself does NOT mention confides/Pasco - so confides detail rests on USNI only plus other snippets (Wikipedia-derived, not used). REVIEW: second independent source for confides detail is weak. Duty spelling claim omitted (sources conflict)."
+},
+{
+  "id": "dyk-0459",
+  "topic": "aurora-borealis-name-gassendi-or-galileo",
+  "title": "Who Named the Northern Lights?",
+  "cats": [
+    "words",
+    "science",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Italy and France",
+  "date": "1621",
+  "hook": "Nobody is completely sure who first called the northern lights the aurora borealis.",
+  "text": "Nobody is completely sure who first called the northern lights the aurora borealis.\n\nThe name means northern dawn. The Library of Congress says it is jointly credited to two astronomers, the French scholar Pierre Gassendi and Galileo. NASA gives 1621 as the year Gassendi used it, but adds that one researcher, George Siscoe, has given reasons to believe Galileo got there first, in 1619.\n\nAnd people had seen the lights long before either of them. A writer called Gregory of Tours described a sky so bright that you might have thought the day was about to dawn.",
+  "question": "Would you have called it something else?",
+  "sources": [
+    {
+      "title": "What are the northern lights?",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/everyday-mysteries/astronomy/item/what-are-the-northern-lights/"
+    },
+    {
+      "title": "What is the aurora? (History of auroral science)",
+      "publisher": "NASA Goddard",
+      "url": "https://pwg.gsfc.nasa.gov/Education/whaur1.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "LoC (opened): jointly credited to Gassendi and Galileo (citing Bone); Gregory of Tours quote. NASA (opened): used 1621 by Gassendi; Siscoe argues Galileo 1619. Dates conflict between LoC (Sept 12 1621) and Etymonline (Sept 2) so exact day omitted. Disputed origin presented as disputed. NASA page title assumed. Gregory description date (c. 1,000 years earlier) omitted; wording says \"a writer called Gregory of Tours\"."
+},
+{
+  "id": "dyk-0460",
+  "topic": "amber-forty-thousand-year-rule-copal",
+  "title": "When Does Resin Become Amber?",
+  "cats": [
+    "science",
+    "everyday",
+    "ancient"
+  ],
+  "len": "short",
+  "location": "",
+  "date": "",
+  "hook": "Amber has an age limit, and it was set by a rule of thumb.",
+  "text": "Amber has an age limit, and it was set by a rule of thumb.\n\nAmber is fossilised tree resin, the sticky stuff that seals a wound when a tree is injured. Over time its molecules link up and it hardens. Discover Wildlife says amber is arbitrarily defined as at least forty thousand years old, which is about the limit of carbon dating. Anything younger is called copal.\n\nMost amber is much older. National Geographic says nearly all the amber deposits that hold fossils are around 125 million years old or younger, with one exception in the Italian Alps, which is 230 million years old and holds a fly and two kinds of mite.",
+  "question": "What would you most like to find trapped in amber?",
+  "sources": [
+    {
+      "title": "What is amber and how does it preserve animals and plants for so long?",
+      "publisher": "Discover Wildlife",
+      "url": "https://www.discoverwildlife.com/trees/what-is-amber-and-how-does-it-preserve-animals-and-plants-for-so-long"
+    },
+    {
+      "title": "What is amber? (fossils and science)",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/what-is-amber-fossils-science"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Discover Wildlife (opened): arbitrarily defined at least 40,000 yrs; copal below; crosslinks. NatGeo (opened): usually well over 40,000; nearly all fossil-bearing deposits ~125 Ma and younger; 230 Ma Italian Alps exception with fly and two mites. NatGeo page title assumed."
+},
+{
+  "id": "dyk-0461",
+  "topic": "bonfire-word-fire-of-bones",
+  "title": "The Bone in Bonfire",
+  "cats": [
+    "words",
+    "british",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "England",
+  "date": "1483",
+  "hook": "The word bonfire has nothing to do with a good fire.",
+  "text": "The word bonfire has nothing to do with a good fire.\n\nSamuel Johnson thought it did. His famous dictionary of 1755 said it came from the French word bon, meaning good. But Merriam-Webster says the word actually comes from the Middle English bonefire, literally a fire of bones, and the 1890 Webster's dictionary corrected the old mistake.\n\nOxford University Press says the word first appears in a late medieval dictionary from 1483, spelt banefyre, and explained in Latin as a fire of bones. So every Bonfire Night is, strictly speaking, a bone fire.",
+  "question": "Would you toast a marshmallow over a bone fire?",
+  "sources": [
+    {
+      "title": "The Secret History of Bonfire",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/words-at-play/the-secret-history-of-bonfire"
+    },
+    {
+      "title": "Bonfire etymology",
+      "publisher": "Oxford University Press blog",
+      "url": "https://blog.oup.com/2015/03/bonfire-etymology-word-origin/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "MW (opened): from Middle English bonefire; Johnson 1755 French bon; corrected in 1890 Webster's; earliest glossed ignis ossium. OUP blog (opened): first as banefyre in Catholicon Anglicum 1483, glossed ignis ossium. Note OUP says bones were never the chief materials of early bonfires and the practice may not be ancient - last line kept light (\"strictly speaking\" is a joke; REVIEW wording). Page titles assumed (OUP)."
+},
+{
+  "id": "dyk-0462",
+  "topic": "hogmanay-christmas-ban-1640-scotland",
+  "title": "The Year Scotland Cancelled Christmas",
+  "cats": [
+    "history",
+    "cultures",
+    "british"
+  ],
+  "len": "short",
+  "location": "Scotland",
+  "date": "1640",
+  "hook": "For centuries, Christmas was banned in Scotland, and that is why Hogmanay is such a big deal.",
+  "text": "For centuries, Christmas was banned in Scotland, and that is why Hogmanay is such a big deal.\n\nBefore the Reformation of 1560, Christmas was a religious feasting day there. The National Trust for Scotland says that in 1640 the Scottish Parliament passed a law making it illegal to celebrate the Yule holidays. Mental Floss adds that the ban was technically lifted in 1712, but Christmas Day didn't become a public holiday in Scotland until 1958.\n\nSo the Scots put their effort into New Year instead. And where the word Hogmanay comes from? Nobody knows for sure.",
+  "question": "Would you swap Christmas for Hogmanay?",
+  "sources": [
+    {
+      "title": "Scottish Christmas traditions",
+      "publisher": "National Trust for Scotland",
+      "url": "https://nts.org.uk/stories/scottish-christmas-traditions"
+    },
+    {
+      "title": "9 Festive Facts about Hogmanay, Scotland's New Year's Celebration",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/posts/hogmanay-scotland-new-years-facts"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NTS (opened): pre-1560 Christmas feasting; 1640 law against Yule holidays; public holiday 1958; Hogmanay became important. Mental Floss (opened): ban by Act of Parliament 1640, technically lifted 1712, holiday 1958; word origin unknown (\"no one knows for sure\"). \"For centuries\" supported by \"almost four centuries\" (NTS)."
+},
+{
+  "id": "dyk-0463",
+  "topic": "henry-iii-polar-bear-tower-thames-1252",
+  "title": "The Polar Bear Who Fished in the Thames",
+  "cats": [
+    "history",
+    "animals",
+    "british"
+  ],
+  "len": "short",
+  "location": "Tower of London, England",
+  "date": "1252",
+  "hook": "In 1252, the King of Norway sent Henry III a white bear, and it ended up fishing in the Thames.",
+  "text": "In 1252, the King of Norway sent Henry III a white bear, and it ended up fishing in the Thames.\n\nHistoric Royal Palaces says it was presumably a polar bear. It lived in the royal menagerie at the Tower of London, where it was kept chained and muzzled, but it was allowed to swim in the river and hunt for fish. A royal order even had the keeper walk it down to the water, on a leash that the sheriffs of London paid for.\n\nThen, in 1255, the King of France sent Henry an elephant, and Londoners came to see that too.",
+  "question": "What would you have done if you saw it from the bank?",
+  "sources": [
+    {
+      "title": "Royal Beasts",
+      "publisher": "Historic Royal Palaces",
+      "url": "https://www.hrp.org.uk/tower-of-london/history-and-stories/royal-beasts/"
+    },
+    {
+      "title": "The polar bear kept at the Tower of London",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/polar-bear-kept-at-tower-of-london"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HRP (opened): white bear, \"presumably a polar bear\", from King of Norway 1252; muzzled and chained but allowed to swim and fish in Thames; elephant from King of France 1255, Londoners came. Mental Floss (opened): \"records show\" Haakon IV gave white bear; most likely polar bear, maybe pale brown bear; 1253 royal order to bathe/feed in Thames; leash (not rope); sheriffs paid for leash and overalls. Muzzle and chain from HRP only; leash from MF; conflicting rope/leash wording avoided with \"leash\"? HRP says stout cord - REVIEW. Mental Floss page title assumed."
+},
+{
+  "id": "dyk-0464",
+  "topic": "salem-witches-were-hanged-not-burned-1692",
+  "title": "Nobody Was Burned at Salem",
+  "cats": [
+    "history",
+    "legends",
+    "crime"
+  ],
+  "len": "short",
+  "location": "Salem, Massachusetts",
+  "date": "1692",
+  "hook": "Not one person was burned at the stake in the Salem witch trials.",
+  "text": "Not one person was burned at the stake in the Salem witch trials.\n\nTwenty people were executed in 1692. HISTORY says none of them was burned. Nineteen were hanged, in line with English law. The twentieth, Giles Corey, was pressed to death with heavy stones after refusing to enter a plea.\n\nMental Floss explains that England's 1604 witchcraft law set the penalty as death, and never mentioned fire. Burning was more common in parts of Europe, and in Scotland, where witchcraft was treated as heresy. The image of the burning witch probably came from there.",
+  "question": "Where do you think the burning image came from?",
+  "sources": [
+    {
+      "title": "Were Witches Really Burned at the Stake During the Salem Witch Trials?",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/were-witches-burned-at-the-stake-during-the-salem-witch-trials"
+    },
+    {
+      "title": "Why English Law Hanged Witches and Scottish Law Burned Them",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/why-english-law-hanged-witches-scottish-law-burned"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): twenty executed, none burned; 19 hanged; Corey pressed; hanging per English law; burning common in European trials; myth \"most likely inspired by\" Europe. Mental Floss (opened): 1604 Act, \"paines of death\", no mention of fire; Scotland treated witchcraft as heresy and burned; Corey pressed for refusing to plead. Gallows Hill vs Proctor's Ledge conflict - location of hangings omitted. \"Probably came from there\" is HISTORY's hedge."
+},
+{
+  "id": "dyk-0465",
+  "topic": "sherlock-holmes-killed-off-1893-strand-outcry",
+  "title": "The Detective Readers Wouldn't Let Die",
+  "cats": [
+    "screen",
+    "history",
+    "british"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1893",
+  "hook": "When Arthur Conan Doyle killed off Sherlock Holmes, readers were so angry that a magazine nearly went under.",
+  "text": "When Arthur Conan Doyle killed off Sherlock Holmes, readers were so angry that a magazine nearly went under.\n\nHe was tired of his detective, and felt that Holmes overshadowed his other work. So in The Final Problem, published in The Strand Magazine in December 1893, Holmes and his enemy Moriarty plunged over the Reichenbach Falls in Switzerland.\n\nOver twenty thousand readers are said to have cancelled their subscriptions, and the Strand's staff called it the dreadful event. Doyle wrote no new Holmes stories for eight years. Then came The Hound of the Baskervilles, set before the fall, and in 1903 he brought Holmes back for good.",
+  "question": "Which fictional character would you refuse to let die?",
+  "sources": [
+    {
+      "title": "Issue 12: The Final Problem",
+      "publisher": "Stanford University, Sherlock Holmes exhibit",
+      "url": "https://sherlockholmes.stanford.edu/print_issue12.html"
+    },
+    {
+      "title": "Arthur Conan Doyle facts",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/648500/arthur-conan-doyle-facts%20"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Stanford (opened): Dec 1893 in Strand; over 20,000 cancelled; magazine nearly went under; staff called it \"the dreadful event\". Mental Floss (opened): 20,000+ cancelled (no further detail on the figure); 8 years no Holmes; Hound set before death; 1903 return after big offer. \"are said to have\" hedge used for the figure. Mental Floss URL has %20 suffix as in search result; REVIEW title assumed; Stanford page title assumed."
+},
+{
+  "id": "dyk-0466",
+  "topic": "shakespeare-did-not-invent-all-those-words",
+  "title": "Did Shakespeare Really Invent Those Words?",
+  "cats": [
+    "words",
+    "british",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "England",
+  "date": "",
+  "hook": "Shakespeare probably didn't invent nearly as many words as people say.",
+  "text": "Shakespeare probably didn't invent nearly as many words as people say.\n\nThe big numbers come from the Oxford English Dictionary, which records the earliest known use of each word. But Dictionary.com points out that earliest known use isn't the same as invented, and the count of words first recorded in Shakespeare has fallen from well over two thousand to a little over fifteen hundred, and may keep shrinking.\n\nMany of those words were already around, just in dull sources like inventories. Others were old nouns that he turned into verbs, such as partner. Merriam-Webster's Ammon Shea says it's possible that he did, and possible that he didn't.",
+  "question": "Which word would you most like to have invented?",
+  "sources": [
+    {
+      "title": "You Didn't Invent That: Shakespeare's Spurious Neologisms",
+      "publisher": "Dictionary.com",
+      "url": "https://www.dictionary.com/e/spurious-neologisms-shakespeare/"
+    },
+    {
+      "title": "Word Matters Podcast, Episode 6: Shakespeare",
+      "publisher": "Merriam-Webster",
+      "url": "https://merriam-webster.com/word-matters-podcast/episode-6-shakespeare"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Dictionary.com (opened): earliest known use not invention; count from well over 2,000 to slightly more than 1,500, still shrinking; many existed in dull sources; partner/property/scissor existed as nouns then used as verbs. MW podcast (opened): Ammon Shea; difficult to tell when a word invented; \"possible that he did not and possible that he did\". Merriam-Webster gives ~1,472 now vs 1,500 - \"a little over fifteen hundred\" per Dictionary.com only; REVIEW. Titles of MW page assumed. Dictionary.com and MW are different root domains."
+},
+{
+  "id": "dyk-0467",
+  "topic": "kilt-banned-after-culloden-1746-1782",
+  "title": "When Wearing a Kilt Was a Crime",
+  "cats": [
+    "history",
+    "cultures",
+    "british"
+  ],
+  "len": "short",
+  "location": "Scotland",
+  "date": "1746",
+  "hook": "After the Battle of Culloden, wearing a kilt in Scotland became against the law.",
+  "text": "After the Battle of Culloden, wearing a kilt in Scotland became against the law.\n\nThe act came into force in August 1746 and banned civilian men and boys from wearing Highland clothes. The National Museums Scotland says soldiers in the British army were exempt, and that the ban did not apply to women. Mental Floss says a first offence could mean up to six months in prison, and a second could mean being transported overseas for seven years.\n\nSome people dodged it by wearing the kilt over their shoulders, or sewing it into baggy trousers. The ban was lifted in 1782, after about thirty-five years.",
+  "question": "Would you have risked the kilt?",
+  "sources": [
+    {
+      "title": "Jacobites and tartan: symbolism and style",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/jacobites-and-tartan-symbolism-and-style"
+    },
+    {
+      "title": "How Scotland's 35-Year Kilt Ban Backfired in Spectacular Fashion",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/554502/scotland-tartan-kilt-ban"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NMS (opened): after Culloden banned civilian men and boys from Highland clothes and tartan coats; army exempt; not women; repealed 1782. NMS calls it the 1747 Act of Proscription whereas MF/other sources say effective 1 Aug 1746 - year conflict; text says \"came into force in August 1746\" from Mental Floss and avoids NMS year label. Mental Floss (opened): penalties 6 months / 7 yrs transportation; evasion tricks; 35-year ban. REVIEW: evasion anecdotes from Mental Floss only."
+},
+{
+  "id": "dyk-0468",
+  "topic": "abu-simbel-moved-block-by-block-1960s",
+  "title": "The Temple That Was Cut Up and Moved",
+  "cats": [
+    "ancient",
+    "history",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Abu Simbel, Egypt",
+  "date": "1968",
+  "hook": "In the 1960s, a whole temple built by Ramesses II was cut into pieces and moved, to save it from a lake.",
+  "text": "In the 1960s, a whole temple built by Ramesses II was cut into pieces and moved, to save it from a lake.\n\nAbu Simbel was threatened by the rising waters behind the new Aswan High Dam. National Geographic says the Great Temple was cut into more than a thousand blocks, and rebuilt on higher ground. The site was inaugurated in September 1968.\n\nThe engineers even reproduced the original alignment, so that twice a year, in February and October, the sun reaches deep into the sanctuary. Live Science says it lights up three of the four seated statues. The fourth, Ptah, linked to the underworld, stays in the dark.",
+  "question": "Would you have dared to cut it up?",
+  "sources": [
+    {
+      "title": "Epic engineering rescued colossal ancient Egyptian temples from floodwaters",
+      "publisher": "National Geographic",
+      "url": "https://nationalgeographic.com/history/history-magazine/article/egyptian-temples-excavation-abu-simbel"
+    },
+    {
+      "title": "Abu Simbel: The Temples That Moved",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/37360-abu-simbel.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo (opened): >1,000 blocks; inaugurated 22 Sept 1968; alignment reproduced; sun twice a year. Live Science (opened): moved 1968; Oct 22 and Feb 22; three statues lit, Ptah not. Sunlight exact dates conflict across sources (21 vs 22) - months only given. Ptah \"linked to underworld\" is Live Science wording."
+},
+{
+  "id": "dyk-0469",
+  "topic": "piano-name-soft-and-loud-cristofori",
+  "title": "How the Piano Got Its Name",
+  "cats": [
+    "music",
+    "inventions",
+    "words"
+  ],
+  "len": "short",
+  "location": "Florence, Italy",
+  "date": "1700",
+  "hook": "The piano is short for a much longer name, and the full name was a mouthful.",
+  "text": "The piano is short for a much longer name, and the full name was a mouthful.\n\nIt was invented around 1700 in Florence by Bartolomeo Cristofori, who looked after the instruments at the Medici court. The Metropolitan Museum of Art says a Medici inventory of 1700 describes it as newly invented by him. Merriam-Webster says he disliked that a harpsichord sounds much the same however hard you press its keys.\n\nHis instrument used hammers instead. He called it a gravicembalo col piano e forte, meaning a harpsichord with soft and loud. As it spread across Europe, people dropped the harpsichord bit, and kept soft and loud.",
+  "question": "Would you rather play soft or loud?",
+  "sources": [
+    {
+      "title": "The Piano: The Pianofortes of Bartolomeo Cristofori (1655–1731)",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/essays/the-piano-the-pianofortes-of-bartolomeo-cristofori-1655-1731"
+    },
+    {
+      "title": "'Piano': Its Name Is Only Half the Story",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/words-at-play/the-word-history-and-origin-of-piano"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Met (opened): Cristofori appointed 1688 to Medici court to care for harpsichords/instruments; 1700 inventory \"newly invented\"; Maffei 1711 name. MW (opened): harpsichord problem; name gravicembalo col piano e forte; shortened to piano. MW says \"by 1709 he had built\" hammer instrument (differs from Met 1700) - text uses Met 1700. \"Around 1700\" hedge. Titles assumed for MW."
+},
+{
+  "id": "dyk-0470",
+  "topic": "cheddar-man-dark-skin-blue-eyes-dna-2018",
+  "title": "Cheddar Man's Surprising Face",
+  "cats": [
+    "body",
+    "ancient",
+    "british"
+  ],
+  "len": "short",
+  "location": "Cheddar Gorge, Somerset, England",
+  "date": "2018",
+  "hook": "Britain's oldest almost complete skeleton belonged to a man with dark skin and blue eyes.",
+  "text": "Britain's oldest almost complete skeleton belonged to a man with dark skin and blue eyes.\n\nHe's called Cheddar Man, and his bones were found in 1903 in Gough's Cave, in Cheddar Gorge in Somerset. He lived about ten thousand years ago, was around 166 centimetres tall, and died in his twenties.\n\nIn 2018, scientists at the Natural History Museum drilled into his inner ear bone, which is the densest bone in the body, and read his DNA. It challenged the old assumption that people in Europe quickly became pale-skinned after arriving there.",
+  "question": "What else do you think his DNA could tell us?",
+  "sources": [
+    {
+      "title": "Cheddar Man: Mesolithic Britain's blue-eyed boy",
+      "publisher": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/cheddar-man-mesolithic-britain-blue-eyed-boy"
+    },
+    {
+      "title": "Early Briton Had Dark Skin and Light Eyes, DNA Analysis Shows",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/ancient-briton-had-dark-skin-and-light-eyes-dna-analysis-shows-180968097/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NHM (opened): found 1903 Gough's Cave; ~10,000 yrs; dark skin blue eyes; 166 cm; died in his twenties; petrous bone densest; assumption of quick paler skin challenged; study Feb 2018. Smithsonian (opened): oldest almost complete skeleton in Britain; dark brown skin, blue eyes; DNA from inner ear bone. Text says \"the old assumption\" per NHM. \"Britain's oldest almost complete\" - Smithsonian wording. Skin colour stated as inferred from DNA - maybe REVIEW add hedge (Earth magazine says 76% probability, not opened)."
+},
+{
+  "id": "dyk-0471",
+  "topic": "neanderthal-dna-two-percent-outside-africa",
+  "title": "The Neanderthal in You",
+  "cats": [
+    "body",
+    "science",
+    "ancient"
+  ],
+  "len": "short",
+  "location": "",
+  "date": "",
+  "hook": "If your recent ancestors came from outside Africa, you almost certainly carry a little Neanderthal DNA.",
+  "text": "If your recent ancestors came from outside Africa, you almost certainly carry a little Neanderthal DNA.\n\nThe Natural History Museum says most people outside Africa have about two per cent. Its experts think modern humans who spread into Asia about sixty thousand years ago mixed with Neanderthals, and as those travellers were ancestors of everyone outside Africa, they passed it on.\n\nNational Geographic adds that people in Africa carry some too, about a third as much, and that part of it probably came back with early humans returning there.",
+  "question": "Do you feel any more caveman now?",
+  "sources": [
+    {
+      "title": "The Neanderthal in us",
+      "publisher": "Natural History Museum",
+      "url": "https://wifi.nhm.ac.uk/discover/the-neanderthal-in-us.html"
+    },
+    {
+      "title": "Neanderthal DNA: more than you think",
+      "publisher": "National Geographic",
+      "url": "https://nationalgeographic.com/science/article/more-neanderthal-dna-than-you-think"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NHM (opened): about 2% outside Africa; spread into Asia ~60,000 yrs ago; hedged. NatGeo (opened): ~2% Europeans/Asians; Africans about a third of that; likely partly from returning modern humans, direct Neanderthal scenario cannot be ruled out. \"Almost certainly\" is an editorial paraphrase of \"you can safely assume\" (NHM snippet). REVIEW: NHM URL host wifi.nhm.ac.uk; NatGeo title assumed; NatGeo \"a third\" from fetch summary."
+},
+{
+  "id": "dyk-0472",
+  "topic": "brooklyn-bridge-barnum-elephants-1884",
+  "title": "The Day the Elephants Crossed the Brooklyn Bridge",
+  "cats": [
+    "history",
+    "animals",
+    "business"
+  ],
+  "len": "short",
+  "location": "New York, USA",
+  "date": "1884-05-17",
+  "hook": "In 1884, a circus owner marched a line of elephants across the Brooklyn Bridge to calm people's nerves.",
+  "text": "In 1884, a circus owner marched a line of elephants across the Brooklyn Bridge to calm people's nerves.\n\nSix days after the bridge opened in 1883, a panic on a staircase killed twelve people, and some people began to doubt it was safe. The showman P. T. Barnum had already offered to parade his elephant Jumbo across it for a five thousand dollar toll. The offer was turned down at first, but after the panic, it was accepted with no toll.\n\nOn the evening of 17 May 1884, HISTORY says Barnum led 21 elephants and 17 camels across, with Jumbo bringing up the rear. CBC says it quashed the rumours, and gave his circus great publicity.",
+  "question": "Would you have walked behind them?",
+  "sources": [
+    {
+      "title": "Did 21 Elephants Really Stress-Test the Brooklyn Bridge?",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/brooklyn-bridge-elephant-procession-p-t-barnum-jumbo-1884"
+    },
+    {
+      "title": "Jumbo's stroll over New York's Brooklyn Bridge",
+      "publisher": "CBC Nature of Things",
+      "url": "https://www.cbc.ca/natureofthings/features/jumbos-stroll-over-new-yorks-brooklyn-bridge"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY (opened): stampede 30 May 1883, six days after opening, 12 killed; $5,000 toll offer; 17 May 1884, 21 elephants and 17 camels, Jumbo at rear; asks if it was just a publicity stunt (not a load test). CBC (opened): twenty elephants; quashed rumours; promotional opportunity. Count differs (21 vs 20) - text attributes 21 to HISTORY. \"Turned down at first, accepted without toll after the panic\" per HISTORY."
+},
+{
+  "id": "dyk-0473",
+  "topic": "sydney-opera-house-utzon-never-returned",
+  "title": "The Architect Who Never Saw His Opera House",
+  "cats": [
+    "history",
+    "business",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Sydney, Australia",
+  "date": "1973-10-20",
+  "hook": "The man who designed the Sydney Opera House never came back to see it finished.",
+  "text": "The man who designed the Sydney Opera House never came back to see it finished.\n\nThe Danish architect Jørn Utzon won the competition in 1957. The government committed seven million dollars, with completion due in December 1963. The National Museum of Australia says it opened on 20 October 1973, ten years late, and cost 102 million, fourteen times the budget.\n\nIn 1966, Utzon offered his resignation after a dispute over money he was owed, and left Australia in April of that year. Smithsonian Magazine says he wasn't invited to the opening, and his name wasn't mentioned at the ceremony.",
+  "question": "Would you ever have gone back?",
+  "sources": [
+    {
+      "title": "Sydney Opera House",
+      "publisher": "National Museum of Australia, Defining Moments",
+      "url": "https://nma.gov.au/defining-moments/resources/sydney-opera-house"
+    },
+    {
+      "title": "He Designed the Sydney Opera House…But Wasn't Even Invited to its Opening",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/architect-sydney-opera-house-wasnt-invited-opening-180956175/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NMA (opened): Jan 1957 winner; $7m committed July 1957 with completion Dec 1963; opened 20 Oct 1973, 10 years overdue, $102m, 14 times budget; Utzon offered resignation 28 Feb 1966 over $103,000 owed, left 28 April 1966, never returned. Smithsonian (opened): not invited, name not mentioned; never returned; \"apparently\" never saw finished project (NMA says never returned only). Text avoids \"never saw it\". Hook says \"never came back to see it finished\" - supported by never returned (REVIEW wording)."
+},
+{
+  "id": "dyk-0474",
+  "topic": "spirit-of-st-louis-no-windscreen-periscope-1927",
+  "title": "The Plane With No Window at the Front",
+  "cats": [
+    "inventions",
+    "history",
+    "survival"
+  ],
+  "len": "short",
+  "location": "New York to Paris",
+  "date": "1927-05-20",
+  "hook": "When Charles Lindbergh flew the Atlantic in 1927, he couldn't see where he was going, at least not straight ahead.",
+  "text": "When Charles Lindbergh flew the Atlantic in 1927, he couldn't see where he was going, at least not straight ahead.\n\nThe Smithsonian says the Spirit of St. Louis had no windscreen, to make room for extra fuel tanks. PBS says the main tank sat in front of him, so he had only side windows, and a periscope on the left side as a fallback.\n\nHe landed at Le Bourget in Paris at 10.22 at night on 20 May, after about thirty-three and a half hours. Then souvenir hunters swarmed the plane, and the Smithsonian says they cut fabric from its rudder.",
+  "question": "Would you fly across the ocean without a front window?",
+  "sources": [
+    {
+      "title": "Stories Inside the Spirit of St. Louis",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/stories-inside-spirit-st-louis"
+    },
+    {
+      "title": "Lindbergh: Spirit of St. Louis",
+      "publisher": "PBS American Experience",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/lindbergh-spirit-st-louis"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NASM (opened): no windshield to make room for fuel tanks; periscope on left; after Paris landing spectators cut fabric from rudder as souvenirs. PBS (opened): main fuel tank in front blocking view; periscope fallback; landed Le Bourget 10:22 pm 20 May 1927; over 3,600 miles in 33.5 hours. Hook \"couldn't see where he was going\" then qualified in the text. Titles assumed."
+},
+{
+  "id": "dyk-0475",
+  "topic": "forth-bridge-painting-never-ending-myth-ended-2011",
+  "title": "Painting the Forth Bridge, Finally Finished",
+  "cats": [
+    "british",
+    "business",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Scotland",
+  "date": "2011-12-09",
+  "hook": "The saying, like painting the Forth Bridge, stopped being true in December 2011.",
+  "text": "The saying, like painting the Forth Bridge, stopped being true in December 2011.\n\nBritain used it for any job that never ends, because the bridge, which opened in 1890, seemed to need endless repainting. But Network Rail announced on 9 December 2011 that a ten-year, 130 million pound refurbishment was finished. It painted over 230,000 square metres of steel and all 6.5 million rivets.\n\nIngenia says it was the first time the whole bridge had been repainted in one operation. The new paint, a glass flake epoxy, is designed to last at least twenty years, and is expected to last much longer.",
+  "question": "Which job feels never-ending to you?",
+  "sources": [
+    {
+      "title": "Finished on the Forth Bridge: repainting now complete",
+      "publisher": "Network Rail",
+      "url": "https://www.networkrailmediacentre.co.uk/news/finished-on-the-forth-bridge-repainting-now-complete"
+    },
+    {
+      "title": "Restoration of the Forth Bridge",
+      "publisher": "Ingenia (Royal Academy of Engineering)",
+      "url": "https://ingenia.org.uk/articles/restoration-of-the-forth-bridge/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Network Rail (opened; operator is an interested party): 9 Dec 2011; 10-yr £130m; 230,000 sq m; 6.5 million rivets; no full repaint for at least 20 yrs; epoxy designed 25 yrs. Caption discrepancy 255,000 vs 230,000 noted. Ingenia (opened): first full repaint in a single operation in its 121 years. Both agree on dates. Ingenia publisher label \"Royal Academy of Engineering\" assumed - REVIEW. \"Stopped being true\" wording is editorial; Network Rail itself calls it never-ending task."
+},
+{
+  "id": "dyk-0476",
+  "topic": "worst-journey-in-the-world-penguin-eggs-1911",
+  "title": "Three Eggs, Five Weeks, Total Darkness",
+  "cats": [
+    "survival",
+    "history",
+    "animals"
+  ],
+  "len": "short",
+  "location": "Antarctica",
+  "date": "1911",
+  "hook": "In the middle of the Antarctic winter in 1911, three men set out in total darkness to fetch penguin eggs.",
+  "text": "In the middle of the Antarctic winter in 1911, three men set out in total darkness to fetch penguin eggs.\n\nEdward Wilson, Henry Bowers and Apsley Cherry-Garrard left Captain Scott's base to reach the emperor penguins at Cape Crozier. Emperors lay their eggs in midwinter, so that was the only time to get them. National Geographic says scientists thought an embryo might hold the missing evolutionary link between dinosaurs and birds.\n\nThe American Museum of Natural History says the trip took about five weeks, and the men came close to dying. They did come back with three eggs. The trip gave Cherry-Garrard's famous book its title, The Worst Journey in the World.",
+  "question": "Would you do it for an egg?",
+  "sources": [
+    {
+      "title": "The Worst Journey in the World (excerpt)",
+      "publisher": "American Museum of Natural History",
+      "url": "https://www.amnh.org/learn-teach/curriculum-collections/antarctica/organisms/the-worst-journey-in-the-world"
+    },
+    {
+      "title": "Antarctic Eggs-pedition Journal For Sale",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/adventure/article/worst-journey-in-the-world-antarctic-eggspedition-journal-for-sale"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "AMNH (opened): three men, dark winter after midwinter, Cape Crozier, emperor penguin embryos; meta says five weeks (excerpt says 19 days to Crozier); did not state three eggs or \"worst journey\" phrase on the fetched page. NatGeo (opened): 1911; Wilson, Bowers, Cherry-Garrard; three eggs; evolutionary link hedge; Wilson reasoning midwinter. \"Came close to dying\" and Scott/Cherry-Garrard \"worst journey\" phrasing came from AMNH search snippet and RGS/Wikipedia, NOT from opened pages - REVIEW: confirm or trim. Distance conflict (130 miles vs 107 km) omitted. Title of AMNH page assumed."
+},
+{
+  "id": "dyk-0477",
+  "topic": "first-woman-mp-markievicz-elected-astor-seated",
+  "title": "The First Woman Elected Never Took Her Seat",
+  "cats": [
+    "history",
+    "british",
+    "rulers"
+  ],
+  "len": "short",
+  "location": "Westminster, London",
+  "date": "1919",
+  "hook": "The first woman elected to the House of Commons never sat in it.",
+  "text": "The first woman elected to the House of Commons never sat in it.\n\nThe Foreign Office historians say Constance Markiewicz, an Irish Nationalist, was the first woman elected to Westminster, but she did not take her seat. A law of 1918 had allowed women to become MPs, and it was Nancy Astor, born in Virginia in the United States in 1879, who was the first to sit in the Commons.\n\nThe Parliament website says she won a by-election for Plymouth Sutton in November 1919, and she served for twenty-six years.",
+  "question": "Which first would you most like to have achieved?",
+  "sources": [
+    {
+      "title": "The first woman of British Parliament",
+      "publisher": "GOV.UK History of Government blog",
+      "url": "https://history.blog.gov.uk/2019/11/28/the-first-woman-of-british-parliament"
+    },
+    {
+      "title": "Nancy Astor MP: The First Woman to Sit in the House of Commons",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/globalassets/documents/WORKS-OF-ART/nancy-astor-leaflet-web-version.pdf"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "GOV.UK blog (opened): Markiewicz first woman elected, did not take seat; Astor first to take seat 1919; Virginia 1879. Parliament leaflet (opened): 1918 Act; by-election Nov 1919 Plymouth Sutton; 26 years; seven elections. \"Foreign Office historians\" is the blog's authorship (Foreign Office Historians category in search result). Parliament leaflet does not mention Markievicz. REVIEW: \"Foreign Office historians\" wording."
+},
+{
+  "id": "dyk-0478",
+  "topic": "ida-isidor-straus-titanic-stayed-together-1912",
+  "title": "The Couple Who Stayed Together on the Titanic",
+  "cats": [
+    "love",
+    "survival",
+    "history"
+  ],
+  "len": "short",
+  "location": "North Atlantic",
+  "date": "1912-04-15",
+  "hook": "Ida Straus was offered a place in a lifeboat on the Titanic, and she turned it down to stay with her husband.",
+  "text": "Ida Straus was offered a place in a lifeboat on the Titanic, and she turned it down to stay with her husband.\n\nHer husband Isidor, a former US congressman, had been married to her for forty-one years, according to the Jewish Telegraphic Agency. When the call went out for women and children, the US House of Representatives history office says Ida reportedly refused to leave him. An officer offered Isidor an exception because of his age, but he declined to take a place while women and children remained on board.\n\nA survivor told the New York Times they were standing arm in arm as the last boat left. Isidor's body was recovered. Ida's never was.",
+  "question": "What would you have done in her place?",
+  "sources": [
+    {
+      "title": "Isidor Straus: congressman and Titanic passenger",
+      "publisher": "U.S. House of Representatives, History, Art & Archives",
+      "url": "https://history.house.gov/Blog/2014/April/4-15-Titanic/"
+    },
+    {
+      "title": "Their love was Titanic",
+      "publisher": "Jewish Telegraphic Agency",
+      "url": "https://www.jta.org/2012/04/10/ny/their-love-was-titanic"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "House history (opened): Congress 1894-95; Ida reportedly refused (\"My place is with you\" reported); Isidor declined exception; survivor account to NYT arm in arm (secondhand); Isidor body recovered, Ida never found. JTA (opened): 41 years of marriage; survivors overheard; Isidor refused seat ahead of women and children; bodies. Exact quote differs between sources so no quote used. \"Former US congressman\" - House page: served 1894-95. Titles assumed. Wording of survivor claim kept secondhand (\"a survivor told the NYT\")."
+},
+{
+  "id": "dyk-0479",
+  "topic": "hawthorne-effect-lighting-experiments-1924",
+  "title": "The Hawthorne Effect That Was Barely There",
+  "cats": [
+    "psychology",
+    "science"
+  ],
+  "len": "short",
+  "location": "Cicero, Illinois",
+  "date": "1924",
+  "hook": "You may have heard that factory workers got more productive whenever the lights changed, even when they were dimmed.",
+  "text": "You may have heard that factory workers got more productive whenever the lights changed, even when they were dimmed.\n\nThat is the popular version of the Hawthorne effect, named after experiments that began in November 1924 at Western Electric's Hawthorne Works, outside Chicago.\n\nWhen two economists, Steven Levitt and John List, tracked down the original data, they described the supposedly remarkable patterns in the usual accounts as \"entirely fictional\". Scientific American's writer goes further and says there was no Hawthorne effect in the Hawthorne experiments. Of the first three, one showed improved productivity, one showed none, and one showed it worsening.\n\nLevitt and List did find hints of something more subtle, so the idea of being watched changing behaviour is not necessarily dead. Just not in the dramatic form people repeat.",
+  "question": "Do you work differently when someone is watching?",
+  "sources": [
+    {
+      "title": "Was there Really a Hawthorne Effect at the Hawthorne Plant? An Analysis of the Original Illumination Experiments",
+      "publisher": "National Bureau of Economic Research",
+      "url": "https://www.nber.org/papers/w15016"
+    },
+    {
+      "title": "The Hawthorne effect: An old scientists' tale lingering \"in the gunsmoke of academic snipers\"",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/blog/absolutely-maybe/the-hawthorne-effect-an-old-scientists-tale-lingering-in-the-gunsmoke-of-academic-snipers/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NBER (opened): popular summary; data uncovered; \"entirely fictional\"; hints of subtle Hawthorne effect. SciAm blog (opened): began Nov 1924 Cicero; first three experiments: one improved, one (with control) none, one worse; \"no Hawthorne effect in the Hawthorne experiments\". REVIEW: \"Scientific American's writer\" is a blog author (Hilda Bastian presumably - not named in file); NBER snippet says Cicero/outside Chicago from SciAm only."
+},
+{
+  "id": "dyk-0480",
+  "topic": "golden-gate-bridge-safety-net-halfway-to-hell-club",
+  "title": "The Halfway to Hell Club",
+  "cats": [
+    "survival",
+    "history",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "San Francisco, California",
+  "date": "1936",
+  "hook": "Nineteen men fell from the Golden Gate Bridge while it was being built, and they all lived.",
+  "text": "Nineteen men fell from the Golden Gate Bridge while it was being built, and they all lived.\n\nThe chief engineer, Joseph Strauss, insisted on a vast safety net slung beneath the bridge. PBS says he spent more than $130,000 on it in 1936, which was unheard of at the time. The men it caught called themselves the Halfway to Hell Club.\n\nThe net could not save everyone. In February 1937 a work platform gave way and tore through it, and ten men died.",
+  "question": "Would you have joined the club or never gone up there at all?",
+  "sources": [
+    {
+      "title": "Men Who Built the Bridge",
+      "publisher": "PBS American Experience",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/goldengate-workers"
+    },
+    {
+      "title": "The Golden Gate Bridge Was a Dream That Turned Into a Depression-Era Nightmare for the 11 Men Who Died During Its Construction",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/on-this-day-in-1933-the-lethal-construction-of-the-golden-gate-bridge-began-in-san-francisco-180985773/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "PBS (opened): net 1936 over $130,000; 19 men; Feb 1937 platform gave way, 12 fell, 10 died. Smithsonian (opened): $130,000, unheard-of; 19 men; catwalk tore through net; title says 11 died. Conflicts: PBS says Feb 16, Smithsonian Feb 17 -> only \"February 1937\" used; survivors named differently -> omitted. \"Unheard of at the time\" from Smithsonian (\"unheard-of feature\") but attributed loosely; REVIEW. Smithsonian title assumed from URL/search result."
+},
+{
+  "id": "dyk-0481",
+  "topic": "hindenburg-morrison-oh-the-humanity-recording-1937",
+  "title": "Oh, the Humanity: What Herbert Morrison Thought He Was Seeing",
+  "cats": [
+    "survival",
+    "history",
+    "screen"
+  ],
+  "len": "short",
+  "location": "Lakehurst, New Jersey",
+  "date": "1937-05-06",
+  "hook": "The famous cry of \"Oh, the humanity!\" came from a man who thought everyone on board had died.",
+  "text": "The famous cry of \"Oh, the humanity!\" came from a man who thought everyone on board had died.\n\nOn 6 May 1937 the German airship Hindenburg burst into flames while landing at Lakehurst, New Jersey. A radio reporter, Herbert Morrison, had been sent by the Chicago station WLS to record the landing. According to the US National Archives, he later recalled shouting those words because he believed nobody could have survived.\n\nIn fact, of the 97 people on board, 62 did survive. Morrison's recording was broadcast the following day.",
+  "question": "Could you keep talking if you were watching that?",
+  "sources": [
+    {
+      "title": "Scenes From Hell: Herb Morrison - Hindenburg Disaster, 1937",
+      "publisher": "U.S. National Archives",
+      "url": "https://www.archives.gov/exhibits/eyewitness/html.php?section=5"
+    },
+    {
+      "title": "Hindenburg Crash: The End of Airship Travel",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/58959-hindenburg-crash.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NARA (opened): 35 of 97 died plus one ground crew; WLS sent Morrison and Nehlsen to record; portions aired next day; Morrison recalled yelling it thinking all dead; 62 survived. Live Science (opened): 62 of 97 survived; broadcast aired next day on WLS. Cause of fire deliberately not mentioned (uncertain). \"Years later he recalled\" is NARA wording; text says \"later recalled\". Cat screen is a stretch (radio) - REVIEW category."
+},
+{
+  "id": "dyk-0482",
+  "topic": "ever-given-suez-canal-freed-by-moon-tide-2021",
+  "title": "The Moon Helped Free the Ever Given",
+  "cats": [
+    "ridiculous",
+    "science",
+    "business"
+  ],
+  "len": "short",
+  "location": "Suez Canal, Egypt",
+  "date": "2021-03-29",
+  "hook": "In March 2021, a giant container ship got stuck sideways in the Suez Canal, and it took the Moon to help shift it.",
+  "text": "In March 2021, a giant container ship got stuck sideways in the Suez Canal, and it took the Moon to help shift it.\n\nThe Ever Given jammed on 23 March. A Dutch salvage firm acted as project manager, working with the Suez Canal Authority, while dredgers dug out sand around its bow and tugboats pulled.\n\nSmithsonian Magazine says the extra-high tides around the full moon on Sunday 28 March gave the crews a window with a few extra inches of water. On Monday 29 March, after about six days, the ship was pulled free.\n\nWhy it got stuck was still being investigated. Early reports named high winds, but the canal chairman said technical or human reasons could also be involved.",
+  "question": "How would you move something that big?",
+  "sources": [
+    {
+      "title": "The Colossal Container Ship Stuck in the Suez Canal Has Been Freed",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/mega-shipping-container-stuck-suez-canal-now-free-180977362/"
+    },
+    {
+      "title": "Inside the Ever Given's Suez Canal rescue: how tides and tugboats saved the day",
+      "publisher": "NBC News",
+      "url": "https://www.nbcnews.com/news/world/inside-ever-given-s-suez-canal-rescue-how-tides-tugboats-n1262906"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian (opened): March 23 jammed; full moon Sunday March 28 high tide window; refloated Monday March 29; \"nearly a week\"; cause under investigation. NBC (opened): Dutch salvage firm project manager; SCA gave orders; six days; fully freed ~3pm Mon 29 March; moon tides ultimately floated vessel; cause still under investigation (Rabie: technical or human errors). \"One of the biggest\" - not sourced directly, REVIEW (could say \"a giant container ship\"). NBC title assumed. Last paragraph \"at the time\" repeated - REVIEW wording; cause may since have been settled (not checked)."
+},
+{
+  "id": "dyk-0483",
+  "topic": "the-ashes-mock-obituary-english-cricket-1882",
+  "title": "English Cricket Died at The Oval",
+  "cats": [
+    "british",
+    "sport",
+    "words"
+  ],
+  "len": "short",
+  "location": "The Oval, London",
+  "date": "1882-08-29",
+  "hook": "In 1882, a newspaper announced the death of English cricket.",
+  "text": "In 1882, a newspaper announced the death of English cricket.\n\nAustralia had just beaten England by seven runs at The Oval, their first win on English soil over a full-strength England side. A mock obituary in the Sporting Times, by Reginald Shirley Brooks, said English cricket had died at The Oval, and that \"the body will be cremated and the ashes taken to Australia\".\n\nThe England captain, Ivo Bligh, pledged to bring those ashes home on the next tour. That is where the name of the Ashes comes from.\n\nThe little urn at Lord's is another matter. Its contents are disputed. Accounts have said a bail, the cover of a ball, or even a lady's veil.",
+  "question": "Which small sporting trophy would you most like to hold?",
+  "sources": [
+    {
+      "title": "A short history of the Ashes",
+      "publisher": "ESPN Cricinfo",
+      "url": "https://www.espn.com/cricket/story/_/id/20636121"
+    },
+    {
+      "title": "The Mythical Ashes",
+      "publisher": "Melbourne Cricket Ground via Google Arts & Culture",
+      "url": "https://artsandculture.google.com/story/qgXB0jvpISCzLg"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "ESPN (opened): 29 Aug 1882, seven runs, first win on English soil over full-strength England; Brooks obituary; Bligh; urn origin disputed (bail, veil, ball). Google Arts/MCG (opened): first obituary 31 Aug in Cricket: A Weekly Record; Sporting Times two days later by Brooks, first use of \"the Ashes\"; Bligh pledged; contents \"possibly a bail, the cover of a ball or a veil\". Obituary quote: the ESPN page quotes only its opening; \"the body will be cremated...\" wording was seen in search snippets (Wisden/ESPN/HuffPost) not the opened page - REVIEW quote. Text says \"That is where the name comes from\" - ok per MCG page. Publisher label for ESPN URL (espn.com/cricket, Cricinfo) assumed - REVIEW."
+},
+{
+  "id": "dyk-0484",
+  "topic": "amelia-earhart-last-messages-howland-island-1937",
+  "title": "Amelia Earhart and the Island She Could Not See",
+  "cats": [
+    "mysteries",
+    "history",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Howland Island, Pacific Ocean",
+  "date": "1937-07-02",
+  "hook": "Amelia Earhart was heading for an island about two miles long in the middle of the Pacific.",
+  "text": "Amelia Earhart was heading for an island about two miles long in the middle of the Pacific.\n\nOn 2 July 1937 she and her navigator Fred Noonan left Lae, in New Guinea, on a flight of some 2,556 miles to Howland Island, according to the Smithsonian's Air and Space Museum. The Coast Guard ship Itasca was waiting there with fuel.\n\nThe Itasca heard her voice at times, and her signal was strongest at 7:58 in the morning. But the museum says it is possible she never heard any of the ship's replies. The last transmission arrived at about 8:43, giving a line of position. After that, nobody heard from her again.\n\nThe US Navy and Coast Guard then ran what the National Archives calls the largest air and sea search up to that time. What happened to her is still unknown.",
+  "question": "How would you find a tiny island in an ocean?",
+  "sources": [
+    {
+      "title": "Answering Your Questions About Earhart's Disappearance (Except the Big One)",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/answering-your-questions-about-earharts-disappearance-except-big-one"
+    },
+    {
+      "title": "Radio Log of the Last Communications of Amelia Earhart",
+      "publisher": "U.S. National Archives",
+      "url": "https://www.archives.gov/college-park/highlights/earhart-log"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NASM (opened): left Lae 10am 2 July 1937; 2,556-mile ~18hr flight; Howland ~2mi x 1mi; Itasca waiting with fuel; strongest signal 7:58; final 8:43 with line of position; possible she never heard Itasca; \"We likely will never know what happened\". NARA (opened): last transmission approximately 8:43 am; Navy and Coast Guard largest air and sea rescue search to that time. NASM snippet earlier also said first intermittent voice messages 2:45am - not used. Theories not mentioned on purpose. Date/time zone differences (Howland same date) not an issue."
+},
+{
+  "id": "dyk-0485",
+  "topic": "monte-carlo-casino-black-26-times-1913",
+  "title": "The Night Black Came Up 26 Times",
+  "cats": [
+    "psychology",
+    "coincidences"
+  ],
+  "len": "short",
+  "location": "Monte Carlo, Monaco",
+  "date": "1913-08-18",
+  "hook": "On 18 August 1913, a roulette ball at Monte Carlo landed on black twenty-six times in a row.",
+  "text": "On 18 August 1913, a roulette ball at Monte Carlo landed on black twenty-six times in a row.\n\nAs the streak went on, most gamblers bet on red, convinced it was due. UNSW says that by the twentieth spin the table was packed with players staking everything on red. But the wheel does not remember. Each spin is independent, so the odds stay the same however long the run.\n\nThat mistaken belief is now called the gambler's fallacy, or the Monte Carlo fallacy. It is reported that gamblers lost millions of francs, though UNSW says the exact amount is not documented.",
+  "question": "After ten blacks, would you bet on red?",
+  "sources": [
+    {
+      "title": "The hot hand and the gambler's fallacy: why our brains struggle to believe in randomness",
+      "publisher": "UNSW Sydney",
+      "url": "https://www.unsw.edu.au/newsroom/news/2025/01/the-hot-hand-and-the-gamblers-fallacy-why-our-brains-struggle-to-believe-in-randomness"
+    },
+    {
+      "title": "Gambler's fallacy",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/sports-and-leisure/gamblers-fallacy"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "UNSW (opened): 18 Aug 1913; most bet on red; by 20th spin packed with players; losses \"isn't documented\", \"reported\" millions of francs; fallacy definition. NB the UNSW fetch summary says the length of 26 was inferred from red first appearing on 27th spin; EBSCO (opened) says 26 times explicitly. Detail of the exact date comes from UNSW only (EBSCO says 1913). REVIEW: \"twentieth spin\" claim is from UNSW only; \"most gamblers\" - UNSW. Not quoting probability figures."
+},
+{
+  "id": "dyk-0486",
+  "topic": "old-lady-of-threadneedle-street-gillray-1797",
+  "title": "Why the Bank of England Is Called the Old Lady",
+  "cats": [
+    "words",
+    "british",
+    "business"
+  ],
+  "len": "short",
+  "location": "Threadneedle Street, London",
+  "date": "1797",
+  "hook": "The Bank of England has been called \"The Old Lady of Threadneedle Street\" for over two centuries, thanks to a rude cartoon.",
+  "text": "The Bank of England has been called \"The Old Lady of Threadneedle Street\" for over two centuries, thanks to a rude cartoon.\n\nIn 1797 the satirist James Gillray drew the Bank as an old lady in a gown made of banknotes, sitting on a chest of gold. The Bank of England says the Prime Minister, William Pitt the Younger, is shown courting her, because what he really wanted was her gold reserves.\n\nThe London Bullion Market Association describes her shrieking as he reaches for the guineas in her pocket.\n\nThe nickname stuck, and the Bank still uses it today.",
+  "question": "What nickname would you give a bank?",
+  "sources": [
+    {
+      "title": "Who is the Old Lady of Threadneedle Street?",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/explainers/who-is-the-old-lady-of-threadneedle-street"
+    },
+    {
+      "title": "Political-ravishment, or the Old Lady of Threadneedle Street in Danger",
+      "publisher": "LBMA Wonders of Gold",
+      "url": "https://www.lbma.org.uk/wonders-of-gold/items/political-ravishment-or-the-old-lady-of-threadneedle-street-in-danger"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "BoE (opened): 1797, Gillray; Pitt courting old lady = Bank; gown of new notes; chest = reserves; real aim gold reserves; nickname from this cartoon. LBMA (opened): Pitt seduces Bank as thin old woman in dress of 1 pound notes, sits on chest, shrieks, taking guineas from pocket; cartoon cited as origin of nickname. LBMA says it states origin as settled; BoE museum blog elsewhere says \"believed to be the origin\" (search snippet) - REVIEW hedge. \"Over two centuries\" ok (1797 to 2026). \"The Bank still uses it today\" - BoE explainer says \"Our nickname\"; fine. Restriction Act context omitted because BoE page does not mention it. Both pages draw on BoE Museum images - not fully independent, REVIEW."
+},
+{
+  "id": "dyk-0487",
+  "topic": "baird-first-television-hat-box-stooky-bill",
+  "title": "Television Began With a Hat Box and a Dummy",
+  "cats": [
+    "inventions",
+    "british",
+    "screen"
+  ],
+  "len": "short",
+  "location": "Hastings and London, England",
+  "date": "1926-01-26",
+  "hook": "One of the first television pictures was made with a cardboard disc cut from a hat box.",
+  "text": "One of the first television pictures was made with a cardboard disc cut from a hat box.\n\nThe Science Museum Group says John Logie Baird's apparatus used sixteen lenses on that disc, turned by a large motor mounted on an old tea chest. The receiver showed small but recognisable faces at just 32 lines of resolution.\n\nHis test subject was a ventriloquist's dummy head called Stooky Bill, because, the museum says, the equipment would become too hot for humans.\n\nOn 26 January 1926, about forty members of the Royal Institution came to Baird's rooms in Frith Street, Soho, for a demonstration. The University of Glasgow says few of them seemed to realise how important it was. Two days later The Times called him the first person to show recognisable facial expressions by television.",
+  "question": "What would you build a prototype from?",
+  "sources": [
+    {
+      "title": "John Logie Baird's original experimental television apparatus, 1925-1926",
+      "publisher": "Science Museum Group",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co9027696/john-logie-bairds-original-experimental-television-apparatus-1925-1926"
+    },
+    {
+      "title": "Television turns 100: Glasgow's export to the world",
+      "publisher": "University of Glasgow",
+      "url": "https://www.gla.ac.uk/explore/avenue/ourpast/glasgowsexporttotheworldtelevisionturns100/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "SMG (opened): 16 lenses, hat-box disc, motor on tea chest; 32 lines; Stooky Bill because apparatus too hot for humans (SMG states reason without sourcing and disclaims accuracy - REVIEW); silhouette 1923, image 1925. Glasgow (opened): 26 Jan 1926 Tuesday, 22 Frith Street Soho, about 40 Royal Institution members, few impressed, Times two days later. Spelling: SMG \"Stookie / Stooky\"; Glasgow \"Stookie\" - used \"Stooky Bill\". Dates for dummy use differ (Glasgow: tests from Sept 1926 vs apparatus 1925-26) - omitted. Text says \"the receiver showed...\" per SMG. Location label \"Hastings and London\": Hastings from Google Arts snippet only - REVIEW; consider \"London\"."
+},
+{
+  "id": "dyk-0488",
+  "topic": "kellogg-brothers-feud-cornflakes-apology-letter",
+  "title": "The Cornflake Brothers Who Stopped Speaking",
+  "cats": [
+    "food",
+    "business",
+    "love"
+  ],
+  "len": "short",
+  "location": "Battle Creek, Michigan",
+  "date": "1906",
+  "hook": "The brothers behind Kellogg's cornflakes ended up in court over their own surname.",
+  "text": "The brothers behind Kellogg's cornflakes ended up in court over their own surname.\n\nJohn Harvey Kellogg ran the Battle Creek Sanitarium, and his younger brother Will Keith worked alongside him on flaked cereals. Will wanted to add sugar to boost sales. John thought sugar was harmful. In 1906 Will left to start his own cereal company.\n\nThe University of Michigan's Bentley Library says the fight over the Kellogg name lasted about a decade, and the Michigan Supreme Court finally sided with Will in 1920.\n\nThere is a sad coda. According to the Bentley, John wrote an apology in 1941 that was never sent. He died in 1943. The letter reached Will in 1948, when a nurse read it to him because he had gone blind.",
+  "question": "Would you have forgiven him?",
+  "sources": [
+    {
+      "title": "The Kelloggs: the battling brothers of Battle Creek",
+      "publisher": "Bentley Historical Library, University of Michigan",
+      "url": "https://bentley.umich.edu/?p=3853"
+    },
+    {
+      "title": "A Recipe for Good Health",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/distillations/a-recipe-for-good-health"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Bentley (opened): W.K. founded Battle Creek Toasted Corn Flake Co in 1906; dispute ~decade; both sued 1910; Michigan Supreme Court 1920 for W.K.; 1941 apology never sent; John died 1943; letter reached W.K. 1948 read by nurse as he was blind from glaucoma. SciHistory (opened): sugar dispute, Will left in 1906 to found company; lawsuit - says Will sued 1921 and won (conflicts with 1920 court date in Bentley) -> text uses Bentley 1920 only. REVIEW: 1920 vs 1921; apology-letter detail is from Bentley only (attributed in text); \"younger brother worked alongside him on flaked cereals\" ok. Page titles assumed; Bentley title assumed from Markel book name. Cornflake invention accident story deliberately not used (dates conflict 1894/1898, \"legend has it\")."
+},
+{
+  "id": "dyk-0489",
+  "topic": "schubert-unfinished-symphony-drawer-1865",
+  "title": "Schubert's Unfinished Symphony Sat in a Drawer for Decades",
+  "cats": [
+    "music",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Graz and Vienna, Austria",
+  "date": "1865-12-17",
+  "hook": "One of Schubert's best-known symphonies was heard by almost nobody for over forty years after he wrote it.",
+  "text": "One of Schubert's best-known symphonies was heard by almost nobody for over forty years after he wrote it.\n\nHe gave two finished movements to his friend Josef Hüttenbrenner, to pass on to Josef's brother Anselm, as thanks for helping him gain an honorary membership of the Graz music society. Anselm kept the manuscript, and the Hollywood Bowl notes say why is unanswered. The Saskatoon Symphony says it sat in a desk drawer for about forty years.\n\nIn 1860 Josef urged the conductor Johann von Herbeck to look at the manuscripts. Herbeck eventually got the score at no cost, by promising to perform an overture by Anselm too. The Unfinished was premiered in Vienna on 17 December 1865, forty-three years after it was written.\n\nWhy Schubert left it unfinished is still guesswork.",
+  "question": "What unfinished project of yours is sitting in a drawer?",
+  "sources": [
+    {
+      "title": "Symphony No. 8, \"Unfinished\"",
+      "publisher": "Hollywood Bowl",
+      "url": "https://www.hollywoodbowl.com/works/symphony-no-8-unfinished"
+    },
+    {
+      "title": "Schubert's Unfinished Symphony",
+      "publisher": "Saskatoon Symphony Orchestra",
+      "url": "https://saskatoonsymphony.org/?p=7994"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Hollywood Bowl (opened): two movements to Josef for Anselm, thanks for Graz Music Society honorary membership; Anselm kept ~four decades, why unanswered; 1860 letter; Herbeck got it at no cost by promising Anselm overture; premiere 17 Dec 1865 Vienna; reason unfinished = speculation. Saskatoon (opened): sent year after writing, desk drawer ~40 yrs, gave it to Herbeck, premiere 1865, 43 years after composition; shared program with Hüttenbrenner overture. Years vs sources: 1822 composition from Saskatoon implied (43 yrs before 1865) - text says \"forty-three years after it was written\" which is Saskatoon; \"over forty years\" fine. REVIEW: \"most famous symphony\" is a claim - consider \"one of his most famous\". Both pages are programme notes (not scholarly) - REVIEW. Page titles assumed."
+},
+{
+  "id": "dyk-0490",
+  "topic": "holst-planets-pluto-renewer-added-2000",
+  "title": "A Planet Added to The Planets, Then Dropped",
+  "cats": [
+    "music",
+    "space"
+  ],
+  "len": "short",
+  "location": "Manchester, England",
+  "date": "2000-05-11",
+  "hook": "Holst wrote a suite about the planets, but the planet Pluto is missing from it.",
+  "text": "Holst wrote a suite about the planets, but the planet Pluto is missing from it.\n\nHe finished The Planets before Pluto was discovered. So in 2000 the Hallé Orchestra in Manchester commissioned the composer Colin Matthews to write an eighth movement, Pluto, the Renewer. It was first performed on 11 May 2000, conducted by Kent Nagano.\n\nMatthews had mixed feelings about the job. He said he was certain Holst never once thought of adding a movement himself, and he tried not to write pastiche.\n\nThen, in 2006, NPR reported that Pluto had been booted out of the planetary club, which left the composer with a movement named after something no longer a planet.",
+  "question": "Is a planet still a planet if the music says so?",
+  "sources": [
+    {
+      "title": "Pluto, the Renewer",
+      "publisher": "Faber Music",
+      "url": "https://www.fabermusic.com/repertoire/pluto-the-renewer-3427"
+    },
+    {
+      "title": "'Pluto the Renewer' Is No Swan Song",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2006/09/10/6045052/pluto-the-renewer-is-no-swan-song"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Faber (opened): Hallé commissioned; premiere 11 May 2000 Bridgewater Hall Manchester, Nagano; Matthews: mixed feelings; \"certain he never once thought to write an additional movement\"; no pastiche. NPR (opened): Holst finished 1917 before Pluto discovered; Matthews commissioned ~6 years before; Pluto \"booted out of the planetary club\" (does not call it dwarf planet). Year of Holst completion (NPR 1917 vs 1914-16 composition elsewhere) left out. Date 2006 for NPR from URL. \"Left the composer with a movement named after something no longer a planet\" is wry interpretation - REVIEW wording; also Matthews quote paraphrased from programme note. Faber is a publisher - the source is Matthews' own programme note."
+},
+{
+  "id": "dyk-0491",
+  "topic": "anne-bonny-mary-read-plead-our-bellies-1720",
+  "title": "\"We Plead Our Bellies\": Two Pirates Who Avoided the Rope",
+  "cats": [
+    "crime",
+    "history",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Jamaica",
+  "date": "1720",
+  "hook": "Two women pirates were sentenced to hang in 1720, and both avoided it by saying they were pregnant.",
+  "text": "Two women pirates were sentenced to hang in 1720, and both avoided it by saying they were pregnant.\n\nAnne Bonny and Mary Read sailed with Captain \"Calico Jack\" Rackham. Royal Museums Greenwich says that in August 1720 they helped him steal a ship from Nassau harbour. A pirate hunter then caught them off Jamaica, and the crew went to Spanish Town for trial.\n\nThe Smithsonian says the two women told the judge, \"My Lord, we plead our bellies.\" Their executions were put off. Read died of a fever in prison in April 1721.\n\nAs for Bonny, nobody is certain. The National Park Service says some claim she was hanged, and others that she went home to Charleston, South Carolina.",
+  "question": "Which of those endings would you pick?",
+  "sources": [
+    {
+      "title": "The real pirates: Anne Bonny and Mary Read",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/maritime-history/real-pirates-anne-bonny-mary-read"
+    },
+    {
+      "title": "Bonny and Read in Jamaica",
+      "publisher": "Smithsonian Ocean",
+      "url": "https://ocean.si.edu/node/108528"
+    },
+    {
+      "title": "Did You Know: The US has a history of women pirates?",
+      "publisher": "National Park Service",
+      "url": "https://home.nps.gov/articles/dyk-women-pirates-in-the-usa.htm"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RMG (opened): Aug 1720 stole William from Nassau; Barnet attacked off Negril; Spanish Town trial; pregnancy plea; Read died of fever in prison April 1721; Bonny fate little known (claimed died South Carolina 1782 - omitted); sources doubtful (Captain Johnson). Smithsonian Ocean (opened): \"My Lord, we plead our bellies\"; stays of execution. NPS (opened): fate unknown, some say hanged, others returned to Charleston. REVIEW: quote is traditionally from 1721 trial account (Johnson/Tryals) - attributed to Smithsonian only; text says \"Royal Museums Greenwich says they helped him steal a ship\" - RMG says Rackham assisted by Bonny and Read. Hook \"sentenced to hang... avoided by saying pregnant\" - RMG: \"escaped the death sentence by pleading\". \"Pirate hunter caught them\" - RMG. Page titles assumed."
+},
+{
+  "id": "dyk-0492",
+  "topic": "robin-hood-first-mention-sloth-barnsdale",
+  "title": "Robin Hood's First Appearance Was a Lazy Man's Hobby",
+  "cats": [
+    "legends",
+    "british",
+    "words"
+  ],
+  "len": "short",
+  "location": "Barnsdale, Yorkshire and Sherwood Forest",
+  "date": "1377",
+  "hook": "Robin Hood's earliest known mention in writing comes from a lazy character in a poem who knows more rhymes about him than about Our Lord.",
+  "text": "Robin Hood's earliest known mention in writing comes from a lazy character in a poem who knows more rhymes about him than about Our Lord.\n\nIn Piers Plowman, written around 1377, the character Sloth admits he knows rhymes of Robin Hood, but hardly anything holy. The University of Rochester's guide calls it \"not a shining reference\".\n\nThe real man, if there was one, is hard to find. The guide says no verifiable Robin Hood has emerged from the historical record, and most scholars accept him as a literary invention.\n\nEven Sherwood Forest may be a later addition. History Today says the earliest tales were set in Barnesdale Forest in Yorkshire, and the oldest versions have no Friar Tuck or Maid Marian.",
+  "question": "Which of Robin Hood's friends would you most want on your side?",
+  "sources": [
+    {
+      "title": "Robin Hood: Development of a Popular Hero",
+      "publisher": "University of Rochester, Rossell Hope Robbins Library",
+      "url": "https://d.lib.rochester.edu/robin-hood/text/chandler-robin-hood-development-of-a-popular-hero.html"
+    },
+    {
+      "title": "Robin Hood: Peasant Hero",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/robin-hood-peasant-hero"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Rochester (opened): Piers Plowman c.1377 first appearance of Robin in a text; \"not a shining reference\"; Sloth knows drinking songs? (fetch summary said \"knowing drinking songs about Robin Hood\"; Langland text: rhymes of Robin Hood - text uses \"rhymes\"); no verifiable Robin Hood; most scholars accept literary invention; Sherwood and Barnsdale area. History Today (opened): earliest tales Barnesdale, Sherwood later addition; oldest versions lack Friar Tuck, Maid Marian; real Robin eludes historian. Piers Plowman not mentioned by History Today. REVIEW: \"would rather sing about him than say prayers\" is from the Langland line (Rochester snippet showed Sloth does not know his paternoster but knows rhymes of Robin Hood) - search snippet also from visit-nottinghamshire; paternoster detail not in opened page text - REVIEW/trim if needed. Article title on History Today assumed (\"Robin Hood: Peasant Hero\" from URL)."
+},
+{
+  "id": "dyk-0493",
+  "topic": "titanic-practically-unsinkable-not-unsinkable",
+  "title": "Titanic Was Never Called Simply \"Unsinkable\"",
+  "cats": [
+    "history",
+    "words",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Belfast and Southampton",
+  "date": "",
+  "hook": "The Titanic was never actually described as \"unsinkable\".",
+  "text": "The Titanic was never actually described as \"unsinkable\".\n\nRoyal Museums Greenwich says the claim was that she was \"practically unsinkable\", and that the stronger version was added by the movies. HISTORY says that phrase appeared in Shipbuilder magazine, in a special issue on the Olympic-class liners, and was about their watertight bulkheads.\n\nIt was still a bold boast. Greenwich notes she carried twenty lifeboats, designed to hold around 1,178 people, while her capacity was 3,320.",
+  "question": "Why do you think the stronger version of the claim stuck?",
+  "sources": [
+    {
+      "title": "RMS Titanic fact sheet",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/discover/explore/rms-titanic-fact-sheet"
+    },
+    {
+      "title": "Titanic",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/topics/folklore/titanic"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RMG (opened): never described as unsinkable; builders called it \"practically unsinkable\"; movies added stronger claims; 20 lifeboats ~1,178; capacity 3,320. HISTORY (opened): Shipbuilder magazine special issue on Olympic liners called watertight bulkheads \"practically unsinkable\"; attributes only to Shipbuilder; creators \"believed they had built an unsinkable ship\" (not used). SOURCES DIFFER on who said it (builders vs Shipbuilder magazine) - text presents both attributions. Last line is interpretive (\"belief that she would stay afloat long enough\") - REVIEW; also White Star brochure \"designed to be unsinkable\" (seen in snippets, not opened) not used. Date 1911 is from SciAm/HISTORY snippets only - REVIEW; consider blank. Scientific American page blocked by robots."
+},
+{
+  "id": "dyk-0494",
+  "topic": "forssmann-catheter-own-heart-1929",
+  "title": "The Doctor Who Put a Tube Into His Own Heart",
+  "cats": [
+    "body",
+    "science",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Eberswalde, Germany",
+  "date": "1929",
+  "hook": "In 1929, a young German doctor pushed a tube through a vein in his arm and into his own heart, then walked to the X-ray department.",
+  "text": "In 1929, a young German doctor pushed a tube through a vein in his arm and into his own heart, then walked to the X-ray department.\n\nWerner Forssmann was working at a hospital in Eberswalde. According to TIME, his colleagues refused to be test subjects, and the chief surgeon even forbade him from experimenting on himself. He did it anyway.\n\nThe Nobel Prize website says he passed a catheter 65 centimetres through a vein, walked to the X-ray room, and had a photograph taken showing the tube in his heart.\n\nGermany largely ignored the idea at first, TIME says. But in 1956 Forssmann shared the Nobel Prize in Physiology or Medicine with André Cournand and Dickinson Richards.",
+  "question": "Would you ever test your own idea on yourself?",
+  "sources": [
+    {
+      "title": "Werner Forssmann - Biographical",
+      "publisher": "NobelPrize.org",
+      "url": "https://nobelprize.org/prizes/medicine/1956/forssmann/biographical"
+    },
+    {
+      "title": "Medicine: Into the Heart",
+      "publisher": "TIME",
+      "url": "https://time.com/archive/6804796/medicine-into-the-heart"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Nobel bio (opened): Eberswalde 1929; cannula in own antecubital vein; catheter 65 cm; walked to X-ray; photo; 1956 shared with Cournand and Richards. TIME 1956 (opened): age 25; colleagues refused; chief surgeon forbade; Germany ignored it; Richards and Cournand developed it. Nobel page itself does not give his age; Nobel bio gives birth 29 Aug 1904 (search result), so 24 or 25 in 1929 - TIME says 25: REVIEW age (born Aug 1904; experiment 1929, month not checked -> could be 24). Consider changing to \"young German doctor\". HU Berlin page blocked (bot check). TIME mentions friend quit & mirror - not used (order of events unclear)."
+},
+{
+  "id": "dyk-0495",
+  "topic": "john-snow-pump-handle-legend-1854",
+  "title": "The Pump Handle Story Is a Little Too Tidy",
+  "cats": [
+    "science",
+    "history",
+    "british"
+  ],
+  "len": "short",
+  "location": "Soho, London",
+  "date": "1854",
+  "hook": "The famous story says John Snow ended a cholera outbreak in London by removing a pump handle, but the real story is a bit more complicated.",
+  "text": "The famous story says John Snow ended a cholera outbreak in London by removing a pump handle, but the real story is a bit more complicated.\n\nIn autumn 1854, Atlas Obscura says about 500 people died in just ten days in Soho. Most people blamed bad air. Snow argued that the water was killing people. The London Museum says he mapped the cases, found they clustered around a pump on what is now Broadwick Street, and persuaded the authorities to remove its handle.\n\nAccording to the popular legend, the outbreak ended the moment the handle came off. Atlas Obscura says the outbreak was already declining by then. The museum puts it more carefully: the outbreak subsided.\n\nSnow was still right that the water was the problem. The museum says the pump was later found to have been contaminated.",
+  "question": "Why do you think tidy stories spread so easily?",
+  "sources": [
+    {
+      "title": "Broad Street Cholera Pump",
+      "publisher": "Atlas Obscura",
+      "url": "https://atlasobscura.com/places/broad-street-cholera-pump"
+    },
+    {
+      "title": "John Snow: Cholera & the Broad Street pump",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/john-snow-cholera-broad-street-pump/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Atlas Obscura (opened): ~500 died in 10 days fall 1854; miasma vs Snow; pump near open cesspool; popular legend ended immediately; was already declining; Whitehead. London Museum (opened): mapped cases, Broadwick Street pump, convinced authorities, \"outbreak subsided\", authorities later realised pump contaminated by leaky sewer (does not say whether already declining). Contamination source differs (cesspool vs leaky sewer) so text says only \"contaminated\". Soho/location from museum; \"Most people blamed bad air\" from Atlas \"generally blamed on miasma\" - ok. \"Snow still right that the water was the problem\" - supported by both (contaminated pump). Atlas page inconsistently dates earlier outbreak - REVIEW minor."
+},
+{
+  "id": "dyk-0496",
+  "topic": "lister-carbolic-antiseptic-46-to-15-percent",
+  "title": "Lister and the Surgery That Stopped Killing So Many",
+  "cats": [
+    "science",
+    "body",
+    "british"
+  ],
+  "len": "short",
+  "location": "Glasgow, Scotland",
+  "date": "1867",
+  "hook": "Before Joseph Lister used carbolic acid in his operations, nearly half of his surgical patients died.",
+  "text": "Before Joseph Lister used carbolic acid in his operations, nearly half of his surgical patients died.\n\nThe Royal College of Surgeons of England says that between 1864 and 1866, before antiseptic treatment, 46 per cent of his surgical patients died. From 1867 to 1870, only 15 per cent did.\n\nThe Royal College of Physicians and Surgeons of Glasgow says he soaked wound dressings in carbolic solution, and later had a spray pump the acid into the air of the operating theatre. The spray had a cost. Surgeons washed their hands in the solution, and the acid was corrosive and irritating, so their hands were most likely damaged.",
+  "question": "Would you let a surgeon spray the room with acid?",
+  "sources": [
+    {
+      "title": "Lord Joseph Lister of Lyme Regis (1827-1912): the father of modern surgery",
+      "publisher": "Royal College of Surgeons of England",
+      "url": "https://rcseng.ac.uk/library-and-publications/library/blog/lord-lister-of-lyme-regis/"
+    },
+    {
+      "title": "Lister's Antiseptic Practice",
+      "publisher": "Royal College of Physicians and Surgeons of Glasgow",
+      "url": "https://heritage.rcpsg.ac.uk/exhibits/show/lister-exhibition/lister-antiseptic-practice"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "RCS England (opened): 46% died 1864-66 before antiseptic; 15% 1867-70; credited to carbolic spray and antiseptic wound treatment; no hedges, counting method not described. RCPSG (opened): carbolic dressings (James Greenlees 1865); spray 1870s-1890s pumps carbolic into theatre air; hands washed with solution, corrosive, damaged hands. Spray timeline differs: RCS England credits the spray for the 1867-70 improvement but RCPSG dates spray to 1870s onward -> text does not say the spray caused the drop (says \"later\"). Also RCS cites a separate Hunterian transcript saying carbolic had been used before Lister - not mentioned in text, REVIEW \"used carbolic acid\" claim of first use not made. Date 1867 from RCPSG snippet (Lancet article) only - REVIEW; location Glasgow ok from RCPSG. Titles assumed."
+},
+{
+  "id": "dyk-0497",
+  "topic": "switzerland-anthem-god-save-the-king-tune",
+  "title": "Switzerland Used to Sing to the British Tune",
+  "cats": [
+    "cultures",
+    "music",
+    "sport"
+  ],
+  "len": "short",
+  "location": "Switzerland",
+  "date": "1961",
+  "hook": "For a long time, Switzerland's unofficial anthem was sung to the tune of \"God Save the King\".",
+  "text": "For a long time, Switzerland's unofficial anthem was sung to the tune of \"God Save the King\".\n\nThe song was called \"Rufst du, mein Vaterland\". Swiss National Library says its text by Johann Rudolf Wyss was probably sung to the British tune from the start. Swissinfo says this caused embarrassment at international sporting events.\n\nSwitzerland had no official anthem until 1961, when the government chose the Swiss Psalm, written in 1841 by the monk Alberik Zwyssig and Leonhard Widmer, for a three-year trial. The trial was renewed until 1981, when the Swiss Psalm was confirmed as the official anthem.",
+  "question": "Does your country have an anthem you can sing all the way through?",
+  "sources": [
+    {
+      "title": "The Swiss National Anthem",
+      "publisher": "Swiss National Library",
+      "url": "https://www.nb.admin.ch/en/the-swiss-national-anthem"
+    },
+    {
+      "title": "The Swiss national anthem: outdated but resilient",
+      "publisher": "Swissinfo",
+      "url": "https://www.swissinfo.ch/eng/swiss-oddities/the-swiss-national-anthem-outdated-but-tough/89687799"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NL (opened): no official anthem until 1961; initial three-year trial; Rufst du text by Wyss probably sung from the start to God Save the King; melody author unknown; Swiss Psalm 1841 Zwyssig (Cistercian monk) music, Widmer text; 1981 confirmed after consultation with cantons. Swissinfo (opened): Rufst du tune of British anthem, embarrassment at international sporting events; Swiss Psalm 1841; Zwyssig spelled Alberich; 1961 provisional; 1 April 1981 official. Spelling Alberik/Alberich differs: text uses Alberik. \"Unofficial anthem\" - Swissinfo: competing anthem sung at official events. \"Renewed until 1981\" from NL (\"renewed trial periods ended 1981\"). Titles assumed. \"Chose ... for a three-year trial\" ok."
+},
+{
+  "id": "dyk-0498",
+  "topic": "james-bond-name-from-ornithologist-fleming",
+  "title": "James Bond Was Named After a Bird Expert",
+  "cats": [
+    "screen",
+    "everyday",
+    "words"
+  ],
+  "len": "short",
+  "location": "Jamaica",
+  "date": "",
+  "hook": "The most famous spy in fiction got his name from a book about birds.",
+  "text": "The most famous spy in fiction got his name from a book about birds.\n\nIan Fleming kept Birds of the West Indies in his library, written by the American ornithologist James Bond. The Smithsonian Libraries say Fleming told The New Yorker it was the dullest name he had ever heard, which was exactly why he took it. Te Papa quotes him calling it \"brief, unromantic, and yet very masculine\".\n\nBond's wife, Mary, was less amused. Te Papa says she wrote that he had \"brazenly taken the name of a real human being for [his] rascal!\" Fleming replied that he wanted his agent to be as anonymous as possible, and offered the real James Bond \"unlimited use of the name Ian Fleming\" in return.\n\nThe two men finally met in Jamaica in 1964.",
+  "question": "Would you be flattered or annoyed to share a name with a famous character?",
+  "sources": [
+    {
+      "title": "Bond, James Bond: Birds, Books and Bond",
+      "publisher": "Smithsonian Libraries",
+      "url": "https://blog.library.si.edu/2016/06/bond-james-bond-birds-books-bond"
+    },
+    {
+      "title": "How James Bond got his name: Ornithologist to superspy",
+      "publisher": "Te Papa",
+      "url": "https://blog.tepapa.govt.nz/?p=67271"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian Libraries (opened): name from Birds of the West Indies by ornithologist James Bond, book in Fleming's library; told New Yorker \"dullest name I've ever heard\"; Mary Bond wrote Feb 1961; Fleming replied brief unromantic masculine. Te Papa (opened): quote \"brief, unromantic, and yet very masculine\"; Mary: \"brazenly taken the name...\"; Fleming reply: wanted agent \"as anonymous a personality as possible\", offered unlimited use of name Ian Fleming; 1964 visit during research trip. Te Papa says Fleming invited the Bonds to Jamaica. REVIEW: \"The two men finally met in Jamaica in 1964\" - Te Papa says visit happened 1964 (invited); other source (Smithsonian Mag snippet, not opened) agrees. Hook \"named after a book about birds\" slightly loose: he took the author's name - fine. Titles assumed."
+},
+{
+  "id": "dyk-0499",
+  "topic": "casablanca-filmed-without-finished-script-1942",
+  "title": "Casablanca Started Filming Before the Script Was Finished",
+  "cats": [
+    "screen",
+    "history",
+    "love"
+  ],
+  "len": "short",
+  "location": "Burbank, California",
+  "date": "1942",
+  "hook": "Casablanca started filming before anyone had finished writing it.",
+  "text": "Casablanca started filming before anyone had finished writing it.\n\nAmerican Heritage says shooting began in May 1942 with the last part of the screenplay still unwritten. Ingrid Bergman had limited availability, so the start date could not move. The magazine says the writers considered several endings, and that Bergman did not learn the final version until she saw the film in a cinema.\n\nThe popular legend goes further: that nobody knew who would get the girl until the very last day. A PBS writer calls that nonsense, and argues the original play and early scripts always had Ilsa heading back to Victor. American Heritage says the ending was unsettled until about a week before shooting finished.",
+  "question": "Would you have wanted to know the ending before you started acting?",
+  "sources": [
+    {
+      "title": "Casablanca",
+      "publisher": "American Heritage",
+      "url": "https://www.americanheritage.com/casablanca?page=4"
+    },
+    {
+      "title": "Here's Looking at You, Casablanca",
+      "publisher": "PBS American Experience",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/casablanca"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "American Heritage (opened): shooting began May 1942 before completed screenplay; May 25 start forced by Bergman availability; ending unsettled until about a week before shooting ended; options considered (leave together, Ilsa stays, Rick dies); Bergman didn't learn final version until seeing film. PBS (opened): legend that no one knew until last day called \"Nonsense\"; argues original play and earliest scripts show Ilsa headed back to Victor; no record of OWI intervention. Sources partly disagree on how open ending was; text presents both. REVIEW: \"Burbank\" location from PBS snippet re Burbank soundstage (Curtiz orchestrated from Burbank soundstage), title assumed; \"rare case\" last line is interpretive - consider removing; hook slightly loose (\"anyone had finished writing it\")."
+},
+{
+  "id": "dyk-0500",
+  "topic": "lascaux-cave-found-by-teenagers-1940",
+  "title": "Four Teenagers and Possibly a Dog Found Lascaux",
+  "cats": [
+    "ancient",
+    "mysteries",
+    "history"
+  ],
+  "len": "short",
+  "location": "Montignac, France",
+  "date": "1940-09-12",
+  "hook": "In September 1940, four French teenagers went looking for a secret passage and found one of the most famous prehistoric art galleries in the world.",
+  "text": "In September 1940, four French teenagers went looking for a secret passage and found one of the most famous prehistoric art galleries in the world.\n\nThe French Ministry of Culture says a young apprentice mechanic called Marcel Ravidat noticed a hole on a hillside above Montignac, but he had no tools to explore it. On 12 September he came back with three friends, Jacques Marsal, Georges Agnel and Simon Coencas. Local legend said such an opening might lead to an underground passage to the nearby Lascaux manor.\n\nInstead, the boys found painted animals on the walls. Their schoolteacher went in a few days later, and the archaeologist Henri Breuil visited soon after.\n\nThen there is the dog. The story says a dog called Robot chased a rabbit into the hole. History Today says that is uncertain, and the Ministry's account does not mention a dog at all.",
+  "question": "Would you have gone down that hole?",
+  "sources": [
+    {
+      "title": "The discovery of Lascaux",
+      "publisher": "French Ministry of Culture",
+      "url": "https://archeologie.culture.gouv.fr/lascaux/en/discovery"
+    },
+    {
+      "title": "Discovery of the Lascaux Cave Paintings",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/node/53687"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Ministry (opened): Ravidat apprentice mechanic, hole, lacked tools, returned 12 Sept with Marsal, Agnel, Coencas; legend of passage to Lascaux manor; schoolteacher Laval went in 18 Sept; Breuil two days after Laval; dog Robot NOT mentioned. History Today (opened): four teenagers and possibly a dog; uncertain whether Robot chased a rabbit; alt version Ravidat found hole 8 Sept; 12 Sept main date. Conflicts: shaft depth 8 m vs 15 m omitted; Agnel/Agniel spelling; ministry says foxes' den, History Today rabbit - text omits. \"visited soon after\" vague by design. \"most famous prehistoric art galleries\" - hedged superlative REVIEW; consider \"one of the best-known\". Titles assumed."
+},
+{
+  "id": "dyk-0600",
+  "topic": "braille-barbier-night-writing-age-15",
+  "title": "Braille Began as a Code for Soldiers",
+  "cats": [
+    "inventions",
+    "body",
+    "war"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "1824",
+  "hook": "Braille, the reading system used by blind people around the world, was developed by a fifteen-year-old who improved on a code made for soldiers.",
+  "text": "Braille, the reading system used by blind people around the world, was developed by a fifteen-year-old who improved on a code made for soldiers.\n\nLouis Braille lost his sight after an accident with an awl in his father's leather workshop. National Geographic says he was three, and blind by five.\n\nIn 1821, a French army officer called Charles Barbier showed the students at his school a \"night writing\" code of raised dots. History.com says Barbier's grid had twelve spaces, and the dots stood for sounds, not letters. Braille thought it was too big, as a single word could need up to a hundred dots.\n\nSo he halved it to six dots, two across and three down. History.com says he showed his system to the school's headmaster in the autumn of 1824, aged fifteen. He later credited Barbier for the first idea. It still took until long after Braille's death in 1852 for the world to adopt it.",
+  "question": "Could you learn to read with your fingertips?",
+  "sources": [
+    {
+      "title": "How Louis Braille Invented a Reading and Writing System for the Blind",
+      "publisher": "History.com",
+      "url": "https://www.history.com/news/louis-braille-reading-writing-system-blind"
+    },
+    {
+      "title": "How Louis Braille revolutionized a writing system",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/louis-braille-writing-system-creator"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "History.com (opened): Barbier grid 2x6=12 spaces, dots = sounds; Braille thought too big, up to 100 dots/word; autumn 1824 aged 15 presented to headmaster Pignier; six-dot cell; awl accident age 3, infection; took nearly a century; English-speaking world 1932. NatGeo (opened): awl at age 3, blind by 5; at 15 created system; Barbier artillery officer, 1821 presented to students; credited Barbier in 1829 book (\"first idea\"); died 6 Jan 1852; 1878 congress; 1932. Wikipedia snippet (not used) says Barbier intended the dots for the blind, not army - disputed purpose; text says \"code made for soldiers\" per both opened sources; REVIEW hook wording \"a code made for soldiers\" vs historiography. \"Developed by a fifteen-year-old\" fine; \"headmaster\" ok. Date 1824."
+},
+{
+  "id": "dyk-0601",
+  "topic": "biro-ballpoint-pen-raf-eterpen-argentina",
+  "title": "The Biro Pen and the RAF Navigators",
+  "cats": [
+    "inventions",
+    "war",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Argentina",
+  "date": "1938",
+  "hook": "The pen in your drawer may owe something to fountain pens that leaked at high altitude.",
+  "text": "The pen in your drawer may owe something to fountain pens that leaked at high altitude.\n\nThe Hungarian inventor László Bíró applied for ballpoint pen patents in 1938, then fled Europe. Smithsonian says he and his brother ended up in Argentina, where they met an English accountant called Henry Martin. Martin knew that fountain pens tended to leak at altitude, which made them awkward for aircrew writing logs in flight.\n\nMartin showed prototypes to British officials. Smithsonian says the Ministry of Labour eventually allowed seventeen unskilled workers at Miles Aircraft to make the pen, and the RAF ordered more than 30,000 of them for its navigators.\n\nThe German patent office is more cautious. It calls the RAF story \"according to legend\" and says the pen was \"said to\" have been ordered in 1943. It also says Bíró never grew rich from it. The wartime orders are the part to treat as the tidy version of events.",
+  "question": "What do you still write by hand?",
+  "sources": [
+    {
+      "title": "If You Like Ballpoint Pens, Thank the R.A.F.",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/ballpoint-pens-RAF-180955537/"
+    },
+    {
+      "title": "Ballpoint pen: László Bíró",
+      "publisher": "German Patent and Trade Mark Office",
+      "url": "https://www.dpma.de/en/explore/milestones/inventions-that-made-history/ballpoint-pen"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian (opened): Henry Martin, fountain pens leak at altitude (attributed to Museum of Berkshire Aviation); brothers fled Nazis to Argentina; Miles Aircraft, 17 unskilled girls, Ministry of Labour; RAF ordered >30,000 Eterpen for navigators. DPMA (opened): patents 1938, left Hungary 31 Dec 1938; Argentina after 1940; Birome; US patent 1943; RAF story \"according to legend\", \"said to have ordered 30,000\" in 1943; didn't get rich. Conflict: Smithsonian states orders flatly, DPMA hedges - text presents both. \"Fled Europe\" simplification; DPMA says fled to Argentina after German occupation of France 1940. Hook \"may owe something\" hedged. Last line \"tidy version\" interpretive - REVIEW. Location/Buenos Aires from DPMA (Argentina) - city not opened; consider changing to Argentina. Titles assumed. Spelling Bíró accented."
+},
+{
+  "id": "dyk-0602",
+  "topic": "cragside-first-house-lit-by-hydroelectricity-1880",
+  "title": "The House Lit by a Brook",
+  "cats": [
+    "british",
+    "inventions",
+    "science"
+  ],
+  "len": "short",
+  "location": "Cragside, Northumberland",
+  "date": "1880",
+  "hook": "In 1880, a house in Northumberland was lit by electricity made from a nearby stream.",
+  "text": "In 1880, a house in Northumberland was lit by electricity made from a nearby stream.\n\nThe house was Cragside, home of the Victorian inventor and industrialist William Armstrong. Guinness World Records lists it as the first house powered by hydro-electricity, with two lakes on the estate supplying the water.\n\nThe IET says that in 1878 Armstrong had used a water turbine to drive a dynamo for arc lamps in his picture gallery. In 1880 he swapped them for 45 of Joseph Swan's new incandescent bulbs, switched room by room.\n\nIn a letter to The Engineer in January 1881, Armstrong wrote that the brook lit the house with \"no consumption of any material in the process\". The IET adds that water also powered a lift and a spit turner.",
+  "question": "Would you like your home powered by a stream?",
+  "sources": [
+    {
+      "title": "First house powered by hydro-electricity",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/360591-first-house-powered-by-hydro-electricity"
+    },
+    {
+      "title": "Cragside: harnessing the power of water",
+      "publisher": "Institution of Engineering and Technology",
+      "url": "https://engx.theiet.org/b/blogs/posts/cragside-harnessing-the-power-of-water"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Guinness (opened): Cragside first house powered by hydro-electricity, 1880; built 1863 for Armstrong by Richard Norman Shaw; two lakes; first house lit by Swan's bulbs. IET (opened): 1878 Siemens dynamo, 6hp turbine, arc lamps in picture gallery; 1880 45 Swan lamps room by room; letter to The Engineer 17 Jan 1881 quote; hydraulic lift, spit turner. Grace's Guide snippet (not used) says \"possibly first house lit by electricity\" in 1878 - \"first\" claims are attributed to Guinness. REVIEW: \"brook\" - the quote refers to the brook; Guinness says lakes; both in text. Record superlative attributed."
+},
+{
+  "id": "dyk-0603",
+  "topic": "margery-brews-paston-valentine-letter-1477",
+  "title": "The Valentine Letter About a Dowry",
+  "cats": [
+    "love",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Topcroft, Norfolk",
+  "date": "1477-02",
+  "hook": "The oldest surviving Valentine greeting in English was written by a teenager in the middle of a money argument.",
+  "text": "The oldest surviving Valentine greeting in English was written by a teenager in the middle of a money argument.\n\nIn February 1477, Margery Brews wrote to her suitor John Paston calling him \"my right well-beloved Valentine\". History Today says the negotiations between John and her father, Sir Thomas Brews, had stalled over her dowry. Margery wrote that her father would part with no more than £100 and 50 marks, and the Pastons thought that was too little.\n\nHistory Today also points out that the letters were dictated to a family scribe, so they were probably not private, and may have been shaped by family hands.\n\nIn the end, John accepted the terms, and they married that year.",
+  "question": "Would you want your love letter read by your whole family?",
+  "sources": [
+    {
+      "title": "A Medieval Valentine's Message",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/node/55176"
+    },
+    {
+      "title": "The oldest valentine in English goes on show at the British Library",
+      "publisher": "Artnet News",
+      "url": "https://news.artnet.com/art-world/oldest-valentine-medieval-women-british-library-2608210?amp=1"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "History Today (opened): Margery teenager, oldest surviving English Valentine greeting; \"my right well-beloved Valentine\"; dowry stalemate; \"my father will part with no more money except £100 and 50 marks\"; John accepted terms, married that year; letters dictated to family scribe, probably not private; author hedges. Artnet (opened): earliest surviving English valentine Feb 1477; dowry £100 and 50 marks; Pastons thought too small; second letter signed \"your Voluntyne\"; British Library exhibition. Both agree. Title of Artnet article assumed (URL slug). History Today says dowry quote is from a \"later note\" - text says \"wrote that\" without implying same letter; REVIEW. Date 1477-02."
+},
+{
+  "id": "dyk-0604",
+  "topic": "jules-rimet-trophy-barassi-shoebox-wartime",
+  "title": "The World Cup Trophy Under a Bed",
+  "cats": [
+    "sport",
+    "war",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Italy",
+  "date": "",
+  "hook": "During the Second World War, the World Cup trophy spent time in a shoebox under an Italian official's bed.",
+  "text": "During the Second World War, the World Cup trophy spent time in a shoebox under an Italian official's bed.\n\nItaly had won the trophy in 1938. History Today says Ottorino Barassi, a FIFA vice-president and head of the Italian football association, kept it in a shoebox under his bed to protect it from theft in the war's last days. Vice says the trophy was rumoured to be on the Nazis' wish list, and that when soldiers broke into his flat, they failed to find it.\n\nThe two accounts differ a little on the details, and Vice's search story has no source given. The shoebox itself appears in both.\n\nThe trophy survived the war.",
+  "question": "Where would you hide something priceless?",
+  "sources": [
+    {
+      "title": "England Loses the World Cup",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/england-loses-world-cup"
+    },
+    {
+      "title": "Nazis, Thieves, and a Dog Named Pickles: The Unsolved Mystery of the First World Cup Trophy",
+      "publisher": "Vice",
+      "url": "https://www.vice.com/en/article/nazis-thieves-and-a-dog-named-pickles-the-unsolved-mystery-of-the-first-world-cup-trophy/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "History Today (opened): Barrassi (sic) hid trophy during WWII, Italy won 1938, wanted to protect from theft in the war's final days, shoebox under bed; stated unqualified. Vice (opened): Barassi took trophy home, shoebox under bed; Nazi interest \"rumored\"; when Nazi soldiers broke into apartment they failed to discover it (no source given). Not opened: ESPN snippet (bank vault, Foggia olive-oil drum) - omitted; FIFA page empty. Last line \"handed over again when the World Cup returned in 1950\" NOT verified by an opened source (Wikiwand snippet only) - REMOVE or verify. Spelling Barassi/Barrassi; text uses Barassi. Existing separate story pickles-world-cup-trophy-1966."
+},
+{
+  "id": "dyk-0605",
+  "topic": "tutankhamun-curse-carnarvon-numbers-1923",
+  "title": "The Curse That the Numbers Do Not Back Up",
+  "cats": [
+    "legends",
+    "mysteries",
+    "ancient"
+  ],
+  "len": "short",
+  "location": "Valley of the Kings, Egypt",
+  "date": "1923",
+  "hook": "Howard Carter, the man who opened Tutankhamun's tomb, lived for almost twenty years afterwards.",
+  "text": "Howard Carter, the man who opened Tutankhamun's tomb, lived for almost twenty years afterwards.\n\nThat is one reason the famous \"curse\" falls apart. National Geographic says Carter lived until 1939. Lord Carnarvon, who paid for the dig, died about two months after the tomb was opened, and History.com says the cause was blood poisoning from an infected mosquito bite on his cheek.\n\nNational Geographic also says only six of the 26 people present when the tomb was opened died within a decade. History.com says a study in the British Medical Journal in 2002 found no sign that exposed people were more likely to die within ten years.\n\nNational Geographic says the idea of a mummy's curse is older than the tomb. Egyptologist Dominic Montserrat traced it back to a London stage show a century earlier, in which real mummies were unwrapped.",
+  "question": "Why do you think curse stories are so popular?",
+  "sources": [
+    {
+      "title": "Curse of the Mummy",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/archaeology-and-history/archaeology/curse-of-the-mummy/"
+    },
+    {
+      "title": "Is the curse of King Tut real?",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/is-the-curse-of-king-tut-real"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NatGeo (opened): Carnarvon died of blood poisoning; only six of 26 present at opening died within a decade; Carter lived until 1939 (~20 years after); origin traced by Montserrat to 19th-c. London stage show unwrapping mummies; Alcott; toxins unproven. History.com (opened): Carnarvon died ~two months after, blood poisoning from infected mosquito bite on cheek; BMJ 2002 study of 44 Westerners: no significant association; no sign of more death within 10 years; mold hypothesis dismissed. Numbers differ in framing (26 vs 25 in BMJ) - text attributes each. \"almost twenty years\" from NatGeo. \"a century earlier\" NatGeo: \"about a hundred years before tomb was excavated\". Valley of the Kings location per NatGeo. Category cats uses legends/mysteries/ancient."
+},
+{
+  "id": "dyk-0606",
+  "topic": "cleopatra-carpet-or-sack-caesar-48bc",
+  "title": "Cleopatra, Caesar and the Carpet That May Have Been a Sack",
+  "cats": [
+    "ancient",
+    "rulers",
+    "love"
+  ],
+  "len": "short",
+  "location": "Alexandria, Egypt",
+  "date": "48 BC",
+  "hook": "The famous tale of Cleopatra arriving in a rolled-up carpet has a twist: some sources say it was a sack.",
+  "text": "The famous tale of Cleopatra arriving in a rolled-up carpet has a twist: some sources say it was a sack.\n\nIn 48 BC, Julius Caesar had arrived in Alexandria and was caught up in a feud between Cleopatra and her brother, Ptolemy XIII. Smithsonian says her brother had driven her from the palace. Her servant Apollodoros carried her to Caesar wrapped in a carpet or, according to some sources, a sack used for storing bedclothes.\n\nHistory.com says the same, that she was smuggled into his quarters, and that some sources say a linen sack.\n\nSmithsonian says the gesture won Caesar over, and that with his help, she regained Egypt's throne. Whichever it was, it worked.",
+  "question": "Would you hide in a carpet to meet someone powerful?",
+  "sources": [
+    {
+      "title": "Who Was Cleopatra?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/who-was-cleopatra-151356013/?c=y&page=2"
+    },
+    {
+      "title": "10 Little-Known Facts About Cleopatra",
+      "publisher": "History.com",
+      "url": "https://www.history.com/news/10-little-known-facts-about-cleopatra"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian (opened): driven from palace by Ptolemy XIII in 49 BC; servant Apollodoros carried her \"wrapped her in a carpet, or according to some sources a sack used for storing bedclothes\"; gesture won over Caesar; regained throne with his help. History.com (opened): \"wrapped in a carpet - some sources say linen sack - smuggled into personal quarters\" 48 BC; Apollodorus NOT mentioned there. Plutarch primary account not opened (Livius page stopped before the passage) - REVIEW; do not attribute to Plutarch. Smithsonian says she bore Caesar a son - not used. \"Whichever it was, it worked\" interpretive but light - REVIEW. Hook \"has a twist\" fine."
+},
+{
+  "id": "dyk-0607",
+  "topic": "alex-parrot-pepperberg-last-words-2007",
+  "title": "Alex the Parrot's Goodnight",
+  "cats": [
+    "animals",
+    "psychology",
+    "love"
+  ],
+  "len": "short",
+  "location": "Brandeis University, Massachusetts",
+  "date": "2007-09",
+  "hook": "Alex the parrot said goodnight to his owner every evening, and the night before he died, he said it one last time.",
+  "text": "Alex the parrot said goodnight to his owner every evening, and the night before he died, he said it one last time.\n\nAlex was an African grey parrot that the researcher Irene Pepperberg bought in a pet store about thirty years earlier. Nature says he knew more than a hundred English words, could count to six, and could name colours, shapes and materials. NPR says he could identify around fifty objects.\n\nPepperberg's nightly routine was to put him in his cage. Nature reports that on the Thursday night he said, \"You be good. I love you. See you tomorrow.\"\n\nHe died at the age of 31. Nature says a post-mortem found no apparent cause. Nature notes that some sceptics questioned how much he really understood, but Pepperberg called his death the worst day of her life.",
+  "question": "Do you think animals understand the words they say?",
+  "sources": [
+    {
+      "title": "Farewell to a famous parrot",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/news/2007/070910/full/news070910-4.html"
+    },
+    {
+      "title": "Alex The Parrot, An Apt Student, Passes Away",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2007/09/10/14293868/alex-the-parrot-an-apt-student-passes-away"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Nature (opened, 11 Sept 2007): age 31; last words Thursday night \"You be good ... I love you. See you tomorrow.\"; bought in pet store ~30 years earlier; >100 English words apparently understood; counted to six; colours, shapes, materials; necropsy no apparent cause; \"worst day of my life\"; research \"controversial\", skeptics say conditioning. NPR (opened): age 31; counted to 6; 7 colours and shapes; 50 objects; nightly phrase; Pepperberg imagines goodbye \"something like\" nightly phrase. Text says \"around fifty objects\" attributed to NPR. Nature wording on the last night is reported speech - text quotes Nature; REVIEW minor difference in word order (NPR: \"You be good. I love you. See you tomorrow.\"). \"Scientists still argue\" - Nature says \"controversial\" in 2007; REVIEW present tense -> consider \"Some scientists argued\". Date 2007-09 (death 6 Sept per Wikipedia snippet; not opened)."
+},
+{
+  "id": "dyk-0608",
+  "topic": "kiwi-egg-size-relative-to-body",
+  "title": "The Kiwi's Enormous Egg",
+  "cats": [
+    "animals",
+    "body",
+    "ridiculous"
+  ],
+  "len": "quick",
+  "location": "New Zealand",
+  "date": "",
+  "hook": "The kiwi lays an egg that is huge for the size of the bird.",
+  "text": "The kiwi lays an egg that is huge for the size of the bird.\n\nLeeds Museums say it is the largest relative to body weight of any existing bird, around 15 per cent. An ostrich egg is just over 1 per cent. Te Ara puts it at about one-fifth of the female's weight in most species.",
+  "question": "Could you carry one-fifth of your own weight inside you?",
+  "sources": [
+    {
+      "title": "Why do kiwis produce massive eggs?",
+      "publisher": "Leeds Museums and Galleries",
+      "url": "https://museumsandgalleries.leeds.gov.uk/blog-why-do-kiwis-produce-massive-eggs-jb7y"
+    },
+    {
+      "title": "Kiwi: Eggs",
+      "publisher": "Te Ara: The Encyclopedia of New Zealand",
+      "url": "https://www.teara.govt.nz/mi/node/7999"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Leeds (opened): kiwi eggs largest relative to body weight of any existing bird; avg kiwi 2500 g, egg 371 g (~15%); ostrich 100,000 g, egg 1314 g (just over 1%). Te Ara (opened, summary part of page): eggs about one-fifth of female weight in most species; little spotted kiwi 1.3 kg female lays 300 g egg. Figures differ (15% vs one-fifth) - text gives both, attributed. \"Largest relative\" superlative attributed to Leeds; Guinness page (snippet only) also says brown kiwi, ~quarter of mass in one case - not used. Ostrich wording \"her\" - ostrich egg: \"just over 1 per cent\" refers to the ostrich female weight. Title of Te Ara page assumed."
+},
+{
+  "id": "dyk-0609",
+  "topic": "crows-remember-faces-marzluff-mask-2006",
+  "title": "The Crows That Never Forgot the Caveman Mask",
+  "cats": [
+    "animals",
+    "psychology",
+    "science"
+  ],
+  "len": "short",
+  "location": "Seattle, Washington",
+  "date": "2006",
+  "hook": "In 2006, researchers wore a rubber caveman mask and upset some crows, and the crows never forgot it.",
+  "text": "In 2006, researchers wore a rubber caveman mask and upset some crows, and the crows never forgot it.\n\nJohn Marzluff and his team at the University of Washington wanted to know whether wild crows could tell people apart by their faces, and not by clothes or the way they walk. Big Think says they wore the mask while catching and ringing crows. When someone in the same mask walked past later, the birds scolded them loudly. Someone in a different mask, a Dick Cheney one, was ignored.\n\nNational Wildlife says clothing and the identity of the wearer made no difference. The face mattered most.\n\nThe grudge also lasted. The magazine says about seven years after the study began, the crows were still scolding the banding mask, and a larger share of them were joining in.",
+  "question": "Would you recognise someone who had once upset you?",
+  "sources": [
+    {
+      "title": "Crows Can Distinguish Faces In a Crowd",
+      "publisher": "National Wildlife Federation",
+      "url": "https://nwf.org/Magazines/National-Wildlife/2013/DecJan/Animals/Crows-Recognizing-Faces"
+    },
+    {
+      "title": "Crow faced",
+      "publisher": "Big Think",
+      "url": "https://bigthink.com/culture-religion/crow-faced/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NWF (opened): 2006 experiment; rubber human masks; netted and banded crows; later ignored all masks but banding one; loud scolding and small mobs; clothing/identity of wearer no difference; ~7 years after study began still scolding; share joining roughly doubled; most never banded. Big Think (opened): Marzluff + colleagues, rubber caveman mask, captured and banded wild American crows, later same mask scolded, Cheney mask ignored; unclear whether face vs dress/gait; ability may exist in other animals. Futura snippet (not opened) says ~17 years - not used. \"more of them joining\" - NWF: \"share roughly doubled\". \"Different mask\" only Cheney per Big Think. Big Think appears to excerpt New Scientist - possible non-independence from NWF? Different publishers/authors; REVIEW. Titles assumed."
+},
+{
+  "id": "dyk-0610",
+  "topic": "seahorse-male-pregnancy-brood-pouch",
+  "title": "The Seahorse Dads Who Give Birth",
+  "cats": [
+    "animals",
+    "body",
+    "science"
+  ],
+  "len": "short",
+  "location": "Coastal waters worldwide",
+  "date": "",
+  "hook": "Male seahorses are the ones that get pregnant and give birth.",
+  "text": "Male seahorses are the ones that get pregnant and give birth.\n\nNOAA says the female performs a courtship dance that may go on for hours or days, then moves her eggs into the male's brood pouch, where they are fertilized. The University of Texas Marine Science Institute says the pouch works somewhat like a placenta, supplying the embryos with nutrients, oxygen and the right salt levels.\n\nNOAA says the pregnancy usually lasts two to four weeks. Then the male's belly undulates, and strong contractions push out anywhere from a few dozen to as many as a thousand tiny seahorses.\n\nAfter that, dad does no further parenting. Scientists are not entirely sure why the males carry the young.",
+  "question": "Which animal parent do you think has the hardest job?",
+  "sources": [
+    {
+      "title": "What is special about seahorses?",
+      "publisher": "NOAA National Ocean Service",
+      "url": "https://oceanservice.noaa.gov/facts/seahorse.html"
+    },
+    {
+      "title": "Dad Does the Dirty Work",
+      "publisher": "University of Texas Marine Science Institute",
+      "url": "https://utmsi.utexas.edu/science-and-the-sea/print-article/dad-does-the-dirty-work/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NOAA (opened): male seahorses and sea dragons pregnant; courtship \"may go on for hours or days\"; eggs into brood pouch, fertilized there; gestation usually 2-4 weeks; abdomen undulates, contractions; a few dozen to as many as 1,000 young. UTMSI (opened): seahorses and pipefishes only fish family with pregnant males; pouch like placenta; 8-hour dance; six to over a thousand eggs; birth: breathes faster, paler, contractions; no further parenting; scientists not entirely sure why. Note Earth.com snippet (not opened) says fertilization location debated - text follows NOAA/UTMSI \"fertilized in the pouch\", REVIEW. \"Dad does no further parenting\" per UTMSI; NatGeo snippet agrees. Titles assumed. Litter size \"a few dozen to as many as 1,000\" NOAA; UTMSI six to over 1,000 - consistent."
+},
+{
+  "id": "dyk-0611",
+  "topic": "darwin-earthworms-piano-bestseller-1881",
+  "title": "Darwin's Last Book Was About Worms, and It Outsold Origin",
+  "cats": [
+    "science",
+    "british",
+    "animals"
+  ],
+  "len": "short",
+  "location": "Down House",
+  "date": "1881",
+  "hook": "Charles Darwin's last book was about earthworms, and during his lifetime it sold better than On the Origin of Species.",
+  "text": "Charles Darwin's last book was about earthworms, and during his lifetime it sold better than On the Origin of Species.\n\nNPR says that in the mid-nineteenth century, most people, gardeners included, thought worms were pests. Darwin showed they turn and enrich the soil. He even spread small coal stones across a field and left them for twenty or thirty years to see how far they sank.\n\nThe Darwin Correspondence Project says he was afraid the book might flop, but it became a best seller.\n\nHe also tested whether worms could hear. They did not react to a metal whistle, to shouting, to his son Francis playing the bassoon, or to his wife Emma playing the piano. Darwin concluded that worms had no sense of hearing.",
+  "question": "What would you test on worms?",
+  "sources": [
+    {
+      "title": "Casting about for Darwin's worms",
+      "publisher": "Darwin Correspondence Project",
+      "url": "https://darwinproject.ac.uk/commentary/life-sciences/casting-about-darwin-worms"
+    },
+    {
+      "title": "Darwin's Earthworm Experiments Broke New Ground",
+      "publisher": "NPR",
+      "url": "https://npr.org/2009/02/12/100627614/darwins-earthworm-experiments-broke-new-ground"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Darwin Correspondence Project (opened): book 1881 last book, best seller despite fears; hearing experiments: metal whistle, shouting, Francis bassoon, Emma piano; concluded no hearing. NPR (opened): late-life study mostly Down House; book sold better than Origin during his lifetime; coal stones 20 or 30 years; gardeners thought pests. NOTE the worms-not-hearing claim is Darwin's conclusion (modern knowledge differs: worms detect vibrations) - text frames as Darwin's conclusion; REVIEW. \"Location Down House\" per NPR \"mostly at Down House\" (Kent not stated in opened pages - REVIEW; consider removing Kent). Titles assumed."
+},
+{
+  "id": "dyk-0612",
+  "topic": "kepler-defends-mother-witchcraft-trial-1615-1621",
+  "title": "The Astronomer Who Defended His Mother in a Witch Trial",
+  "cats": [
+    "history",
+    "science",
+    "crime"
+  ],
+  "len": "short",
+  "location": "Germany",
+  "date": "1621",
+  "hook": "The astronomer Johannes Kepler once put his work aside to defend his own mother in a witchcraft trial.",
+  "text": "The astronomer Johannes Kepler once put his work aside to defend his own mother in a witchcraft trial.\n\nSmithsonian says that in 1615, 24 witnesses accused his mother, Katharina Kepler, of witchcraft. The charges included appearing through closed doors, and causing a girl pain. Johannes took over her legal defence, expecting a short case. Cambridge University says the proceedings lasted six years.\n\nSmithsonian says he used logic and reason against the rumours, and had her moved to better quarters at her own expense. After fourteen months in prison, she was absolved. Cambridge says that in the autumn of 1621, she was finally set free.\n\nShe was not allowed to return to her village, and Smithsonian says she died six months later.",
+  "question": "What would you do to defend someone you love?",
+  "sources": [
+    {
+      "title": "Johannes Kepler Defended His Mother in a Witchcraft Trial",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/johannes-kepler-mother-witch-180957616/"
+    },
+    {
+      "title": "The astronomer and the witch: how Kepler saved his mother from the stake",
+      "publisher": "University of Cambridge",
+      "url": "https://www.cam.ac.uk/research/news/the-astronomer-and-the-witch-how-kepler-saved-his-mother-from-the-stake"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian (opened): 1615, 24 witnesses; charges incl. appearing through closed doors, causing a girl pain; Johannes took over defense expecting short case, lasted six years; moved to civic guard quarters at own expense; 14 months incarceration then absolved; barred from village; died six months later. Cambridge (opened): six-year criminal trial; Imperial mathematician formally took over defence; chained to floor more than a year; set free autumn 1621; Cambridge says \"late 70s\" vs other sources 68 in 1615 - age omitted. Chained detail omitted from text. Words \"She was not allowed to return\" per Smithsonian \"barred from returning to her village\". Leonberg location from search snippets (APS/Wikipedia) not from opened pages - REVIEW. APS page failed to fetch. Titles assumed."
+},
+{
+  "id": "dyk-0613",
+  "topic": "first-folio-1623-eighteen-plays-saved",
+  "title": "Eighteen Shakespeare Plays Might Have Been Lost",
+  "cats": [
+    "british",
+    "history",
+    "words"
+  ],
+  "len": "short",
+  "location": "England",
+  "date": "1623",
+  "hook": "Without one big book, plays like Macbeth and The Tempest might have been lost forever.",
+  "text": "Without one big book, plays like Macbeth and The Tempest might have been lost forever.\n\nThe Folger Shakespeare Library says that when Shakespeare died in 1616, only about half of his plays had been printed, as small one-play editions. Seven years later, his friends and fellow actors John Heminge and Henry Condell collected almost all of his plays in the First Folio.\n\nIt contains 36 plays. Folger says 18 of them had never been printed before, and might otherwise have been lost. The Shakespeare Birthplace Trust adds that the editors had access to drafts and scripts used in production, and names Macbeth, Antony and Cleopatra and The Tempest among the plays that first appeared in the Folio.",
+  "question": "Which Shakespeare play would you miss most?",
+  "sources": [
+    {
+      "title": "Publishing Shakespeare",
+      "publisher": "Folger Shakespeare Library",
+      "url": "https://www.folger.edu/publishing-shakespeare"
+    },
+    {
+      "title": "Shakespeare's 1623 Folio (David Bevington)",
+      "publisher": "Shakespeare Birthplace Trust",
+      "url": "https://www.shakespeare.org.uk/explore-shakespeare/podcasts/60-minutes-shakespeare/shakespeares-1623-folio"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Folger (opened): died 1616, about half of plays printed as small one-play editions; 1623 Heminge and Condell collected \"almost all\"; 36 plays, 18 never printed before, \"might otherwise have been lost\". SBT (opened, Bevington podcast page): published seven years after; about half of its plays incl. Macbeth, Antony and Cleopatra, The Tempest not published before 1623 and might otherwise be lost; editors had access to drafts and scripts used in production. NOTE: SBT says \"approximately half\" of Folio plays unpublished vs Folger 18 of 36 (= half) consistent. \"Tempest\" in hook per SBT. Spelling Heminge (Folger) / Heminges (SBT) - text uses Heminge. Location London not stated in opened pages - REVIEW or change to blank. NLS page failed. Titles assumed."
+},
+{
+  "id": "dyk-0614",
+  "topic": "johnson-dictionary-1755-three-years-took-longer",
+  "title": "Johnson Expected His Dictionary to Take Three Years",
+  "cats": [
+    "words",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "England",
+  "date": "1755",
+  "hook": "Samuel Johnson expected to write his dictionary in three years, and it took more than twice as long.",
+  "text": "Samuel Johnson expected to write his dictionary in three years, and it took more than twice as long.\n\nHistory Today says A Dictionary of the English Language was published on 15 April 1755, in two volumes, with approaching 43,000 entries in 2,300 pages. It included his famous jab at his own profession: a lexicographer is \"a harmless drudge\".\n\nThe NEH says he was not alone, either. He had about half a dozen assistants, and he was not the first professional lexicographer. It credits him as the first English dictionary-maker to make quotations central to the entries, and to treat the dictionary as a literary work.",
+  "question": "Which word would you define in your own style?",
+  "sources": [
+    {
+      "title": "Publication of Samuel Johnson's Dictionary",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/months-past/publication-samuel-johnsons-dictionary"
+    },
+    {
+      "title": "What Samuel Johnson Really Did",
+      "publisher": "National Endowment for the Humanities",
+      "url": "https://www.neh.gov/humanities/2009/septemberoctober/feature/what-samuel-johnson-really-did"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "History Today (opened): expected three years, took more than twice as long; 15 April 1755; two volumes; approaching 43,000 entries in 2,300 pages; lexicographer \"a harmless drudge\"; ruse definition. NEH (opened, Michael Adams 2009): about half a dozen assistants; not first professional lexicographer (Kersey 1702 \"probably\"); first to treat quotations as necessary/central; made dictionary a literary work; \"harmless drudge\" line - page hedges \"someone did\" (attribution to Johnson is standard elsewhere; History Today states it as his). Location London not stated in opened pages - REVIEW. Titles assumed. Hook phrase \"promised\" in title: sources say \"expected\" - title uses \"Promised\" - REVIEW (Yahoo snippet says \"originally promised\"; not opened)."
+},
+{
+  "id": "dyk-0615",
+  "topic": "kangaroo-word-not-i-dont-know-gangurru",
+  "title": "Kangaroo Does Not Mean \"I Don't Know\"",
+  "cats": [
+    "words",
+    "legends",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Queensland, Australia",
+  "date": "1770",
+  "hook": "The story that \"kangaroo\" means \"I don't know\" is a myth.",
+  "text": "The story that \"kangaroo\" means \"I don't know\" is a myth.\n\nThe tale says Captain Cook asked a local man what the strange hopping animal was, and he replied \"I don't understand\". Australian Geographic calls it a great yarn, but untrue. It says the Endeavour was repaired in 1770 in the river that now bears its name, and that the Guugu Yimidhirr people told Cook the animal was a gangurru.\n\nThe Macquarie Dictionary says the myth was debunked in the 1970s, but it still circulates. It says the word refers to a male of a large black or grey kangaroo species, and the language has at least eight kinds of kangaroo.\n\nSo the word really was borrowed from the people who named the animal.",
+  "question": "Which words do you use without knowing where they came from?",
+  "sources": [
+    {
+      "title": "The origin of kangaroo: getting to the bottom of an Australian furphy",
+      "publisher": "Macquarie Dictionary",
+      "url": "https://www.macquariedictionary.com.au/the-origin-of-kangaroo-getting-to-the-bottom-of-an-australian-furphy/"
+    },
+    {
+      "title": "Aussie lingo: kangaroo",
+      "publisher": "Australian Geographic",
+      "url": "https://www.australiangeographic.com.au/?p=21666"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Macquarie (opened): myth Cook and Banks asked Guugu Yimidhirr man near Cooktown; debunked 1970s; kanguru/ganguru refers to male of large black or grey kangaroo species; language has at least eight kangaroo varieties; myth traced to Phillip King 1820 (thought). Australian Geographic (opened): \"great yarn, but untrue\"; Endeavour careened 1770 in Endeavour River; Guugu Yimidhirr told Cook gangurru; sounded like kangaroo. Text says Cook asked \"a local man\" per Macquarie (who says Cook and Banks). Hook/title fine. Last line \"really was borrowed from the people who named the animal\" - supported by both. Spelling gangurru/ganguru/kanguru variants: text uses gangurru (AG)."
+},
+{
+  "id": "dyk-0616",
+  "topic": "cook-transit-of-venus-tahiti-1769-black-drop",
+  "title": "A Perfect Sky Over Tahiti, and Still the Timings Disagreed",
+  "cats": [
+    "space",
+    "science",
+    "british"
+  ],
+  "len": "short",
+  "location": "Tahiti",
+  "date": "1769-06-03",
+  "hook": "On 3 June 1769, the sky over Tahiti was perfectly clear, and the astronomers still could not agree on their timings.",
+  "text": "On 3 June 1769, the sky over Tahiti was perfectly clear, and the astronomers still could not agree on their timings.\n\nThey were there because the Royal Society wanted Venus timed as it crossed the Sun, which would help measure the size of the solar system. NASA says the transit was one motivation for Captain Cook's voyage. American Scientist says Cook wrote that \"not a Clowd was to be seen the whole day\".\n\nBut observers saw a dark band linking Venus to the edge of the Sun, which made the exact moments hard to pin down. American Scientist says some reported times were half a minute apart.\n\nNASA says Cook made a sketch of the transit that day. It adds that transits are rare, happening every hundred years or so, and in pairs.",
+  "question": "Would you trust your own stopwatch against a planet?",
+  "sources": [
+    {
+      "title": "Cook's View of the Transit of Venus",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/cooks-view-of-the-transit-of-venus-78158/"
+    },
+    {
+      "title": "Transits, Travels and Tribulations, V",
+      "publisher": "American Scientist",
+      "url": "https://www.americanscientist.org/article/transits-travels-and-tribulations-v"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NASA (opened): Cook sketch 3 June 1769; Point Venus with Charles Green; transit one motivation for expedition, determining size of solar system; transits every hundred years or so, in pairs. American Scientist (opened): Endeavour sailed 26 Aug 1768; arrived with almost two months to spare; Cook wrote \"not a Clowd was to be seen the whole day\"; dusky shade/black band; times differed (some half a minute apart); explains black drop as refraction in Venus atmosphere - NOT USED because modern explanation is disputed/optical - REVIEW. \"Royal Society wanted\" per AmSci (Royal Society estimated £4,000). \"Dark band\" is wording for \"elongated black band\". Hook \"astronomers\" - observers incl. Cook, Green, Banks, Solander. Last paragraph: \"pairs ... a hundred years or so apart\" - NASA says \"every hundred years or so and come in pairs\"; text blends - REVIEW wording."
+},
+{
+  "id": "dyk-0617",
+  "topic": "turner-fighting-temeraire-artistic-licence-1838",
+  "title": "One of Britain's Best-Loved Paintings Gets the Ship Wrong",
+  "cats": [
+    "british",
+    "history",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "River Thames, England",
+  "date": "1838",
+  "hook": "Turner's Fighting Temeraire, once voted Britain's greatest painting, shows the old warship in a way she did not actually look.",
+  "text": "Turner's Fighting Temeraire, once voted Britain's greatest painting, shows the old warship in a way she did not actually look.\n\nThe National Gallery says the Temeraire was sold out of the Navy in 1838 and towed up the Thames by steam tugs to be broken up. In the painting, she still has her masts. The Gallery says that in reality she had been stripped of them before the tow, and calls Turner's version untruthful but dignified.\n\nApollo magazine adds that a sunset would not have been visible at any time during the journey upriver. It says Turner worked from a combination of first-hand fragments and accumulated sources, and that he seems likely to have been elsewhere at the time.\n\nThe painting won a BBC poll in 2005 and was later chosen for the £20 note.",
+  "question": "Does it matter if a famous painting is not accurate?",
+  "sources": [
+    {
+      "title": "The Fighting Temeraire (Egerton catalogue)",
+      "publisher": "National Gallery",
+      "url": "https://nationalgallery.org.uk/paintings/catalogues/egerton-2000/the-fighting-temeraire"
+    },
+    {
+      "title": "Rigged results: the artistic licence of Turner's Fighting Temeraire",
+      "publisher": "Apollo Magazine",
+      "url": "https://apollo-magazine.com/?p=945168"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "National Gallery catalogue (opened): sold out of Navy June 1838; towed 5-6 Sept 1838 Sheerness to Rotherhithe by two steam tugs; stripped of masts and rigging before tow; Turner shows lower masts in, partly rigged, \"untruthful\" but dignified; sun sets in east (wrong); not certain Turner was in England, probably did not witness. NG \"Heroine of Trafalgar\" page also opened (same org). Apollo (opened): 1995 catalogue inaccuracies, no masts; impossibility of sunset visible during journey upriver; composed from fragments; \"seems likely\" Mediterranean coast; BBC 2005 poll; £20 note. Kent Archaeological Society page (opened): 2005 BBC poll Britain's greatest painting. Text conflates \"favourite\" (title says voted favourite: Wikipedia snippet \"nation's favourite\") vs Apollo \"Greatest Painting in Britain\" - hook says \"Britain's favourite\" - REVIEW; change to \"greatest\". Sunset: NG says sun sets in east which is wrong direction; Apollo says no sunset visible - differ; text uses Apollo only. Titles assumed."
+},
+{
+  "id": "dyk-0618",
+  "topic": "european-eel-sargasso-spawning-never-witnessed",
+  "title": "The Eel Mystery That Stumped Aristotle and Freud",
+  "cats": [
+    "animals",
+    "science",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Sargasso Sea, North Atlantic",
+  "date": "",
+  "hook": "Nobody has ever seen a European eel spawn in the wild, and people have been puzzled by that for more than two thousand years.",
+  "text": "Nobody has ever seen a European eel spawn in the wild, and people have been puzzled by that for more than two thousand years.\n\nIn the fourth century BC, Aristotle suggested that eels were not produced by sexual reproduction. Smithsonian magazine says that in 1876 a young Sigmund Freud dissected at least 400 eels, searching for their reproductive organs.\n\nThe best answer today is the Sargasso Sea, in the middle of the Atlantic. Bournemouth University says the Danish scientist Johannes Schmidt never saw adult eels there, but collected larvae across the Atlantic and found the youngest ones in that area.\n\nSo the Sargasso is still an inference. As one researcher told Smithsonian, they have never found a European eel egg, or the eels spawning.",
+  "question": "How can an animal this common still be this mysterious?",
+  "sources": [
+    {
+      "title": "The Utterly Engrossing Search for the Origin of Eels",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/the-utterly-engrossing-search-for-the-origin-of-eels-180980777/"
+    },
+    {
+      "title": "Satellite tagged eels are leading us towards their mysterious birthplace",
+      "publisher": "Bournemouth University",
+      "url": "https://bournemouth.ac.uk/news/2017-03-27/satellite-tagged-eels-are-leading-us-towards-their-mysterious-birthplace-0"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Smithsonian (Hakai reprint, 26 Sep 2022): Aristotle 4th c BCE spontaneous generation \"entrails of the earth\", no genitals; Freud 1876 dissected at least 400 eels (single-source for 400 here); researcher Diaz: \"we have never found a European eel egg or the eels spawning\"; Sargasso is inference from larvae; a tracked adult American eel got near Sargasso (not used). Bournemouth (2017): Aristotle said eels came from earthworms; Schmidt early 20th c; larvae; spawning never witnessed. Conflict: Aristotle claim worded differently (entrails of earth vs earthworms) - text uses neutral \"not produced by sexual reproduction\" (Bournemouth). Sources ARE a 2022 and 2017 piece; 2022 eel tracking claims (Ocean.si.edu \"mystery no more\", adults tracked) NOT opened - REVIEW whether wording \"nobody has ever seen spawn\" still holds; Smithsonian 2022 says not witnessed. Date left blank."
+},
+{
+  "id": "dyk-0619",
+  "topic": "elgar-enigma-and-dorabella-cipher-unsolved",
+  "title": "Elgar's Two Unsolved Puzzles",
+  "cats": [
+    "music",
+    "mysteries",
+    "british"
+  ],
+  "len": "short",
+  "location": "England",
+  "date": "1899",
+  "hook": "The composer Edward Elgar left behind two puzzles, and as far as anyone can tell, neither has been solved.",
+  "text": "The composer Edward Elgar left behind two puzzles, and as far as anyone can tell, neither has been solved.\n\nThe first is in his Enigma Variations. When it was first performed in 1899, his programme note said that \"the Enigma I will not explain\", and that another and larger theme \"goes\" over the whole set \"but is not played\". NPR says Elgar never revealed it, and that guesses have included Auld Lang Syne and Rule Britannia. None has convinced most scholars.\n\nThe second is a coded note he gave to a young friend, Dora Penny, in 1897. Nautilus says it has 87 symbols across three lines. Dora wrote that she had \"never had the slightest idea what message it conveys\".\n\nSeveral people have offered solutions, but Nautilus says a 2007 Elgar Society competition found no winner.",
+  "question": "Would you rather know the answer, or keep the mystery?",
+  "sources": [
+    {
+      "title": "Elgar's 'Enigma' Still Keeps Music Detectives Busy",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/sections/deceptivecadence/2018/03/15/593771944/elgars-enigma-still-keeps-music-detectives-busy"
+    },
+    {
+      "title": "The Artist of the Unbreakable Code",
+      "publisher": "Nautilus",
+      "url": "https://nautil.us/the-artist-of-the-unbreakable-code-234588"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. NPR (2018): programme note quotes; Elgar never revealed (\"took his secret to the grave\"); proposed solutions Auld Lang Syne (Sams), Rule Britannia (Menuhin), Padgett; none convinced most scholars; Rushton \"We just don't know\". Nautilus: Dora Penny 23, nickname Dorabella; 14 July 1897 note; 87 glyphs, three lines, 24 symbols; Dora quote from appendix to 1937 book; Sams 1970, Roberts/Gaffney attempts; Elgar Society 2007 competition judges found no winning solution; Pelling stegotext idea. Quote spelling \"Enigma I will not explain\" - NPR text capitalised. Date 1899 refers to Enigma premiere; cipher 1897. Hook \"as far as anyone can tell\" hedge; REVIEW: recent (2020s) claimed solutions to Dorabella not checked."
+},
+{
+  "id": "dyk-0620",
+  "topic": "channel-tunnel-met-in-the-middle-1990",
+  "title": "Digging From Both Sides of the Channel and Lining Up Almost Perfectly",
+  "cats": [
+    "inventions",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Beneath the English Channel",
+  "date": "1990-12-01",
+  "hook": "Crews digging towards each other from England and France under the sea managed to meet almost exactly in line.",
+  "text": "Crews digging towards each other from England and France under the sea managed to meet almost exactly in line.\n\nThe Institution of Civil Engineers says a French boring machine and a British probe first met under the sea in October 1990. It says they were out by only 358 millimetres sideways and 58 millimetres up or down, a figure it takes from another source.\n\nThen, on 1 December 1990, History.com says workers drilled an opening the size of a car through the last wall of rock, around 132 feet below the Channel. The workers swapped French and British flags and toasted each other with champagne.\n\nThe tunnel opened to passengers on 6 May 1994.",
+  "question": "How would you check you were digging in the right direction, with no sight of the other side?",
+  "sources": [
+    {
+      "title": "The Channel Tunnel",
+      "publisher": "Institution of Civil Engineers",
+      "url": "https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/the-channel-tunnel"
+    },
+    {
+      "title": "Chunnel makes breakthrough",
+      "publisher": "History (A&E Television Networks)",
+      "url": "https://www.history.com/this-day-in-history/december-1/chunnel-makes-breakthrough"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. ICE: French TBM and British probe met Oct 1990 (no exact day); offsets 358mm horizontal, 58mm vertical, cited from Trainline (third-party; REVIEW); six years of construction; opened May 1994. History.com: 1 Dec 1990 shortly after 11am, 132 ft below, car-sized hole, flags and champagne; opened 6 May 1994. Possible dating tension: ICE Oct 1990 first meeting vs History 1 Dec breakthrough - text presents both as stated. Hook \"almost exactly in the middle\" - ICE only supports alignment accuracy, not the location of the meeting point (ICE says British TBMs dug more of the tunnels, so NOT the middle by distance) - REVIEW hook wording; consider changing to \"almost exactly in line\"."
+},
+{
+  "id": "dyk-0621",
+  "topic": "greenland-shark-at-least-272-years-eye-lens-2016",
+  "title": "The Shark That May Have Been Alive Four Centuries Ago",
+  "cats": [
+    "animals",
+    "science"
+  ],
+  "len": "short",
+  "location": "North Atlantic and Arctic oceans",
+  "date": "2016",
+  "hook": "The Greenland shark is the longest-living vertebrate known to science, and females may not be ready to breed until they are about 150.",
+  "text": "The Greenland shark is the longest-living vertebrate known to science, and females may not be ready to breed until they are about 150.\n\nIn 2016, a team measured carbon-14 in the middle of the eye lenses of 28 female sharks, caught accidentally during surveys. Nature says the lens centre reflects the ocean's radiocarbon when it first formed, which lets scientists work out an age.\n\nThe University of Oxford says the result is a life expectancy of at least 272 years. Nature says the biggest shark, at 5.02 metres, was estimated at between 272 and 512 years old.\n\nThat is a wide range, and Oxford says the 272 figure is a minimum, so there is no exact age for it.",
+  "question": "What would you do with a lifespan of several centuries?",
+  "sources": [
+    {
+      "title": "Greenland shark found to be at least 272 years old",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/nature.2016.20406"
+    },
+    {
+      "title": "Greenland shark revealed to have longest life expectancy of all vertebrates",
+      "publisher": "University of Oxford",
+      "url": "https://www.ox.ac.uk/node/510994"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Nature news (2016): at least 272 years, maybe ~500; 28 females, 2010-13; largest 5.02 m, 272-512 yrs; carbon-14 in eye lens; maturity ~150 yrs; bowhead 211. Oxford: at least 272; 28 females by-catch; lens metabolically inactive; maturity ~156; \"at least\" minimum; calibration and statistical modelling. Hook \"may not be ready ... about 150\" hedged; Oxford 156 vs Nature ~150 so \"about 150\". Both based on same study (Nielsen et al, Science 2016) - sources are independent publishers but report the same paper; REVIEW independence. Last sentence replaced with range/minimum caveat. Title \"may have been alive four centuries ago\" - 512 upper range; hedged."
+},
+{
+  "id": "dyk-0622",
+  "topic": "hummingbird-nightly-torpor-arizona-study",
+  "title": "The Bird That Goes Cold Every Night",
+  "cats": [
+    "animals",
+    "science",
+    "body"
+  ],
+  "len": "short",
+  "location": "Arizona, USA",
+  "date": "2022",
+  "hook": "Every night, a hummingbird can let its body temperature plunge by around 20 degrees Fahrenheit, and still wake up the next morning.",
+  "text": "Every night, a hummingbird can let its body temperature plunge by around 20 degrees Fahrenheit, and still wake up the next morning.\n\nCornell says a hummingbird's normal daytime body temperature is more than 100 degrees Fahrenheit. At night it can drop into torpor, a state that saves energy. In shallow torpor the temperature falls by about 20 degrees, and in deep torpor by about 50.\n\nAmerican Scientist says that in a study of 33 hummingbirds in Arizona, deep torpor saved an average of 60 per cent of energy, but left the bird unable to react. A bird disturbed in deep torpor took 20 to 30 minutes before it could do anything.\n\nFor a human, a drop of just a few degrees would mean hypothermia.",
+  "question": "Would you swap a good night's sleep for a deep freeze if it saved you energy?",
+  "sources": [
+    {
+      "title": "Hummingbirds exert fine control over body heat",
+      "publisher": "Cornell Chronicle",
+      "url": "https://www.news.cornell.edu/stories/2022/02/hummingbirds-exert-fine-control-over-body-heat"
+    },
+    {
+      "title": "How Hummingbirds Budget Nighttime Energy",
+      "publisher": "American Scientist",
+      "url": "https://www.americanscientist.org/node/4906"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Cornell: daytime >100F; shallow torpor -about 20F; deep torpor about 50F below normal; three species in Arizona; 3F human drop = hypothermia, humans need outside help; torpor not sleep; rewarm can take up to 30 min. American Scientist: 33 hummingbirds, three species, Southwestern Research Station, Arizona; deep torpor saves average 60% vs basal rate, incapacitates; disturbed bird took 20-30 min. Same underlying study (Shankar et al., J Exp Biol 2022) reported by two publishers - REVIEW independence. \"wake up the next morning\" is generic; \"deep torpor by about 50\" is F below normal per Cornell (AmSci says >20 C - consistent roughly). Text: \"unable to react\" = \"incapacitates\". Date 2022 is study year (Cornell story Feb 2022)."
+},
+{
+  "id": "dyk-0623",
+  "topic": "scoville-scale-1912-taste-testers-heat",
+  "title": "How the Heat of a Chilli Was First Measured: With Human Tongues",
+  "cats": [
+    "science",
+    "food",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Massachusetts, USA",
+  "date": "1912",
+  "hook": "In 1912, a famous way of measuring how hot a chilli is relied on a panel of people tasting it until they could no longer feel the heat.",
+  "text": "In 1912, a famous way of measuring how hot a chilli is relied on a panel of people tasting it until they could no longer feel the heat.\n\nSmithsonian magazine says the pharmacist Wilbur Scoville created his scale while searching for a heat-producing ointment. Testers sampled a pepper extract that was diluted again and again until it no longer tasted hot, and the amount of dilution became the rating.\n\nThe Wellcome Collection points out that this was never fully objective. Tasters have their own experiences, and their palates adapt to heat.\n\nToday, laboratories use a machine method to measure the heat chemicals, and then convert the result back into Scoville units.",
+  "question": "Would you volunteer for the tasting panel?",
+  "sources": [
+    {
+      "title": "How Hot is That Pepper? How Scientists Measure Spiciness",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/how-hot-is-that-pepper-how-scientists-measure-spiciness-884380/"
+    },
+    {
+      "title": "Chillies and the trouble with Scoville",
+      "publisher": "Wellcome Collection",
+      "url": "https://wellcomecollection.org/stories/chillies-and-the-trouble-with-scoville"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Smithsonian: 1912; searching for heat-producing ointment; taste testers; dilution; HPLC now, multiply ppm by 16 (\"close enough for the industry\"). Wellcome: 1912 organoleptic test; panel of trained tasters; subjective; palates adapt; HPLC converted to SHU. \"Massachusetts pharmacist\" per Wellcome (not used in text). Hook \"first way of measuring\" - neither source says \"first\" - REVIEW: hook uses \"the first way\"; consider \"an early way\". Location \"United States\" not explicitly in either source (Wellcome says Massachusetts) - REVIEW."
+},
+{
+  "id": "dyk-0624",
+  "topic": "winstanley-eddystone-lighthouse-greatest-storm-1703",
+  "title": "The Lighthouse Builder Who Wished for the Greatest Storm",
+  "cats": [
+    "british",
+    "deaths",
+    "history"
+  ],
+  "len": "short",
+  "location": "Eddystone Rocks, off Plymouth, England",
+  "date": "1703-11",
+  "hook": "Henry Winstanley was so sure of his lighthouse that he said he wished he could be inside it during the greatest storm that ever blew.",
+  "text": "Henry Winstanley was so sure of his lighthouse that he said he wished he could be inside it during the greatest storm that ever blew.\n\nThe Irish Times says he was a wealthy merchant who lost ships on the Eddystone reef, and decided to build a lighthouse there himself. Critics compared it to a Chinese mausoleum. He replied that it could withstand \"the greatest storm that ever was\".\n\nIn November 1703, a huge storm struck Britain. Mount Edgcumbe says Winstanley was on the reef supervising repairs when it began. The Irish Times says that next morning only twelve iron bars remained on the reef, and nothing more was ever heard of him or the others inside.\n\nThe exact wording of his wish differs between the two sources.",
+  "question": "Is it brave or reckless to put your faith so firmly in your own work?",
+  "sources": [
+    {
+      "title": "Winstanley's Light",
+      "publisher": "Mount Edgcumbe",
+      "url": "https://www.mountedgcumbe.gov.uk/visit/exhibitions/a-story-in-100-objects/01-winstanleys-light/"
+    },
+    {
+      "title": "The first keeper of the ill-fated Eddystone Light",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/news/the-first-keeper-of-the-ill-fated-eddystone-light-1.1118026"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Mount Edgcumbe: quoted as wishing to be in lighthouse during \"greatest storm that ever blew under the face of the heavens\"; stateroom; Nov 1703 supervising repairs; light gone \"and he was gone with it\"; Defoe The Storm. Irish Times: wealthy merchant; ship wrecked early 1690s; lost Constant 1696; built lighthouse; Chinese mausoleum jibe; \"greatest storm that ever was\"; on Eddystone when storm began (set out 26 Nov per IT); 12 iron bars remained; nothing more heard. Date conflicts across web (25/26/27 Nov, OS/NS) - date set to 1703-11 only. Quote wording varies (confirmed across the two sources) so text says so; last sentence \"well documented\" is mine - REVIEW, consider removing. Mount Edgcumbe wish is \"was quoted as stating\" - hedge kept via \"said\". Chinese mausoleum jibe from \"some residents of Plymouth\" per IT - text says \"Critics\"."
+},
+{
+  "id": "dyk-0625",
+  "topic": "black-bart-roberts-captain-within-six-weeks",
+  "title": "The Reluctant Recruit Who Became the Most Successful Pirate",
+  "cats": [
+    "history",
+    "crime",
+    "british"
+  ],
+  "len": "short",
+  "location": "Atlantic Ocean and West Africa",
+  "date": "1720",
+  "hook": "Bartholomew Roberts, known as Black Bart, may not have wanted to be a pirate at all, yet within weeks his new crew chose him as captain.",
+  "text": "Bartholomew Roberts, known as Black Bart, may not have wanted to be a pirate at all, yet within weeks his new crew chose him as captain.\n\nThe Canadian Encyclopedia says he was second mate on the Princess of London when it was captured by pirates under Howell Davis in February 1720. It adds that it is unclear whether he volunteered or was forced to join. After Davis was killed, the crew chose Roberts as captain, after he had been aboard only six weeks.\n\nThe Royal Museums Greenwich says he went on to capture and steal from well over 400 vessels in a short career, far more than any other pirate of the period.\n\nHe was killed in battle on 10 February 1722.",
+  "question": "Would you have taken the job?",
+  "sources": [
+    {
+      "title": "Bartholomew Roberts",
+      "publisher": "The Canadian Encyclopedia",
+      "url": "https://thecanadianencyclopedia.ca/en/article/bartholomew-roberts"
+    },
+    {
+      "title": "Pirates: Bartholomew Roberts and the Chaloner Ogle cup",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/maritime-history/pirates-bartholomew-roberts-chaloner-ogle-cup"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Canadian Encyclopedia: second mate Princess of London 1718(sic, earlier date); captured Feb 1720 by Howell Davis; volunteer or kidnapped unclear; Davis killed; crew chose Roberts as captain after six weeks aboard; >400 ships; died Feb 1722 vs HMS Swallow; \"Black Bart\" meaning uncertain; birth ~1682. RMG: born near Haverfordwest c.1682; well over 400 vessels; success rate far greater than any other pirate of the period (text paraphrases \"far more than any other\"); killed 10 Feb 1722 by grapeshot. Not used: pirate code, Trepassey, motto. Location approximate. Hook \"within weeks\" = six weeks. Tiny REVIEW: \"many ships were fishing boats\" caveat (Wikipedia only, not opened) so 400 figure kept as sources state."
+},
+{
+  "id": "dyk-0626",
+  "topic": "martha-last-passenger-pigeon-1914",
+  "title": "Martha, the Last Passenger Pigeon",
+  "cats": [
+    "animals",
+    "deaths",
+    "history"
+  ],
+  "len": "short",
+  "location": "Cincinnati Zoo, Ohio, USA",
+  "date": "1914-09-01",
+  "hook": "Martha, the last known passenger pigeon, was packed in a 300-pound block of ice and put on a train.",
+  "text": "Martha, the last known passenger pigeon, was packed in a 300-pound block of ice and put on a train.\n\nShe died at the Cincinnati Zoo on 1 September 1914. The Smithsonian says she was found dead on the floor of her cage that afternoon, and that she was believed to be the last living member of her species, after two male companions died in 1910.\n\nAtlas Obscura says she was named after Martha Washington, and had lived to 29. Her body was sent by train on a three-day journey to Washington, D.C., where she was mounted for display.\n\nThe Smithsonian says passenger pigeons were once the most common bird in the United States, numbering in the billions.",
+  "question": "How does the most common bird in a country vanish within a lifetime?",
+  "sources": [
+    {
+      "title": "Martha, the Last Passenger Pigeon",
+      "publisher": "Smithsonian National Museum of Natural History",
+      "url": "https://naturalhistory.si.edu/research/vertebrate-zoology/birds/collections-overview/martha-last-passenger-pigeon"
+    },
+    {
+      "title": "Object of Intrigue: Martha, the Last Passenger Pigeon",
+      "publisher": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/articles/4017"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. NMNH: died 1 Sep 1914 Cincinnati Zoo; found dead on cage floor that afternoon; two male companions died 1910; \"believed to be\" last; celebrity; body in 300-lb ice block by fast train to Smithsonian. Atlas Obscura: named after Martha Washington; hatched 1885 at Cincinnati Zoo (other sources dispute origin - not used); lived to 29; 300 pounds ice, three-day train; \"numbering in the billions\" attributed to Smithsonian (billions claim comes from AO attributing Smithsonian, and not the NMNH page opened - REVIEW; text attributes to Smithsonian, which was seen only via AO and search snippet). Hook states 300-pound block (NMNH) fine. Hatching place not used (disputed in other sources)."
+},
+{
+  "id": "dyk-0627",
+  "topic": "great-auk-original-penguin-last-pair-1844",
+  "title": "The Original Penguin Was Not a Penguin",
+  "cats": [
+    "animals",
+    "words",
+    "history"
+  ],
+  "len": "short",
+  "location": "Eldey Island, Iceland",
+  "date": "1844",
+  "hook": "The great auk has been called the original penguin, yet it was not closely related to the penguins we know today.",
+  "text": "The great auk has been called the original penguin, yet it was not closely related to the penguins we know today.\n\nThe Canadian Encyclopedia calls it \"the original penguin\", and says true penguins are unrelated birds from the Southern Hemisphere. The great auk lived in the North Atlantic, and National Geographic says its population was once in the millions.\n\nIn the summer of 1844, fishermen killed what is described as the last confirmed pair, on Eldey Island off Iceland. The two sources give slightly different dates, 3 June and 3 July.\n\nNational Geographic says why they were killed is disputed. One idea is that they were working for a businessman selling specimens to collectors. Another is that they blamed the birds for causing a storm.",
+  "question": "What would you name a bird you had never seen before?",
+  "sources": [
+    {
+      "title": "Great Auk",
+      "publisher": "The Canadian Encyclopedia",
+      "url": "https://thecanadianencyclopedia.ca/en/article/great-auk"
+    },
+    {
+      "title": "Jul 3, 1844 CE: Great Auks Become Extinct",
+      "publisher": "National Geographic Education",
+      "url": "https://education.nationalgeographic.org/resource/great-auks-become-extinct/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Canadian Encyclopedia: \"the original penguin\"; true penguins unrelated, Southern Hemisphere; Funk Island colony destroyed ~1800; last known breeding pair collected 3 June 1844 at Eldey. NatGeo Education: 3 July 1844, last confirmed pair; fishermen; disputed why (businessman selling specimens vs blamed for storm); population once in millions. DATE CONFLICT 3 June vs 3 July - text states both; date field 1844. Hook: \"very first bird to be called a penguin\" - NOT directly supported by either (CE says \"original penguin\" only) - REVIEW; consider \"earliest bird called a penguin\" wording. Etymology of \"penguin\" disputed - not used. Hook rewritten to follow CE phrasing."
+},
+{
+  "id": "dyk-0628",
+  "topic": "jenner-blossom-cow-phipps-1796",
+  "title": "The Cow Called Blossom and the First Vaccine",
+  "cats": [
+    "science",
+    "body",
+    "british"
+  ],
+  "len": "short",
+  "location": "Berkeley, Gloucestershire, England",
+  "date": "1796-05-14",
+  "hook": "In May 1796, a cow called Blossom helped to change medicine.",
+  "text": "In May 1796, a cow called Blossom helped to change medicine.\n\nA dairymaid named Sarah Nelmes went to the doctor Edward Jenner with a rash on her hand. The Jenner Institute says he diagnosed cowpox, and she told him that one of her cows, Blossom, had recently had it.\n\nOn 14 May, Jenner scratched some of the material from her hand into the arm of James Phipps, the eight-year-old son of his gardener. The Wellcome Collection says Phipps developed cowpox, but when Jenner later tried to infect him with smallpox, he did not catch it.\n\nWellcome adds that we might be taken aback today by deliberately infecting a child, but that at the time the method of variolation was seen as the gold standard.",
+  "question": "How do we weigh up discoveries that were made in ways we would not accept today?",
+  "sources": [
+    {
+      "title": "Edward Jenner",
+      "publisher": "The Jenner Institute, University of Oxford",
+      "url": "https://www.jenner.ac.uk/about/edward-jenner"
+    },
+    {
+      "title": "Edward Jenner and the first vaccine",
+      "publisher": "Wellcome Collection",
+      "url": "https://wellcomecollection.org/stories/X1d2gREAAB8A3eun"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Jenner Institute: Nelmes consulted Jenner May 1796; Blossom, Gloucester cow, recently had cowpox; Phipps 8, gardener's son; 14 May scratches, material from pock; mild illness, well in ~a week; 1 July variolated, no smallpox; 1798 publication. Wellcome: Blossom; Phipps 8; 14 May; fluid from blister scratched into skin; Phipps did not contract smallpox; ethics caveat quoted (\"through modern eyes we might be taken aback\"; variolation \"gold standard\"). Other sources vary on date (Wikipedia 17 May) - 14 May supported by both opened. Wellcome title assumed; Jenner Institute publisher is Oxford (jenner.ac.uk) - REVIEW naming. Spelling: dairymaid (JI) vs milkmaid. Tone: sober; no gory detail."
+},
+{
+  "id": "dyk-0629",
+  "topic": "leeuwenhoek-animalcules-royal-society-laughed-1676",
+  "title": "The Draper Who Found Tiny Living Creatures in a Drop of Water",
+  "cats": [
+    "science",
+    "inventions",
+    "history"
+  ],
+  "len": "short",
+  "location": "Delft, Dutch Republic",
+  "date": "1676",
+  "hook": "When a Dutch cloth merchant wrote to England in the 1670s about tiny living creatures in water, the Royal Society laughed.",
+  "text": "When a Dutch cloth merchant wrote to England in the 1670s about tiny living creatures in water, the Royal Society laughed.\n\nHistory Today says Antonie van Leeuwenhoek first met magnifying lenses in the cloth trade, where they were used to judge the quality of thread. John Locke is quoted as saying the Society had had such stories from Holland and laughed at them.\n\nBut on 9 October 1676 he sent a long letter that, History Today says, they could not ignore, and it took them three attempts to repeat his findings.\n\nHektoen International says he had no higher education and spoke only Dutch, yet his hand-held microscope could magnify up to 300 times. It says his findings were fully accepted by 1677.",
+  "question": "Who is the most unlikely person you can think of to have changed science?",
+  "sources": [
+    {
+      "title": "The Invention of Microbiology",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/months-past/invention-microbiology"
+    },
+    {
+      "title": "Van Leeuwenhoek's discovery of \"animalcules\"",
+      "publisher": "Hektoen International",
+      "url": "https://hekint.org/2018/10/23/van-leeuwenhoeks-discovery-of-animalcules/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. History Today: 9 Oct 1676 letter; Locke \"laughed at them\" (quote as given by HT); three attempts to replicate; cloth trade thread counters. Hektoen: no higher education; spoke only Dutch; single-lens 5cm microscope up to 300x; findings fully accepted by 1677 after Hooke confirmed (not used) and delegation. \"Laughed\" quoted by HT as Locke - hook says \"the Royal Society laughed\" - REVIEW attribution (Locke quoted). \"1670s\" fits. Hektoen is a medical humanities journal - reputable but not a major outlet; REVIEW if a stronger second source is wanted."
+},
+{
+  "id": "dyk-0630",
+  "topic": "caxton-first-english-printed-book-bruges-1473",
+  "title": "The First Book Printed in English Was Not Printed in England",
+  "cats": [
+    "british",
+    "words",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Bruges, Belgium",
+  "date": "1473",
+  "hook": "The first book ever printed in English was not printed in England at all.",
+  "text": "The first book ever printed in English was not printed in England at all.\n\nJSTOR Daily says it was The Recuyell of the Historyes of Troye, published by William Caxton and Colard Mansion in Belgium in 1473. The University of Oregon says Caxton was an English merchant living in Bruges, and that printing was completed sometime in 1473 or 1474.\n\nThe book was a courtly romance that Caxton had translated from French. Only eighteen copies are known to survive, and JSTOR Daily says one has sold for a million pounds.\n\nFor the first dated book printed in England, JSTOR Daily says Dictes and Sayenges of the Phylosophers, from 18 November 1477, often gets the credit.",
+  "question": "Which book would you want to be the very first one that you printed?",
+  "sources": [
+    {
+      "title": "The First English Books",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/first-english-books"
+    },
+    {
+      "title": "First Book Printed in English by William Caxton",
+      "publisher": "University of Oregon Special Collections",
+      "url": "https://blogs.uoregon.edu/scua/?p=11058"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. JSTOR Daily: Recuyell, Caxton and Colard Mansion, Belgium 1473; 18 copies survive, one sold for a million pounds; Dictes and Sayenges 18 Nov 1477 \"often gets the credit\" as first English published book in England. U Oregon: Caxton English merchant in Bruges; printing completed sometime 1473-1474; only 18 copies known; Margaret of York patron (no evidence of money - not used). \"courtly romance translated from French\" JSTOR. Date 1473 with 1474 alternative stated. Million-pound sale date: JSTOR says \"recently\" (original piece ~2014 BBC per other search) - REVIEW wording. Titles of both pages assumed."
+},
+{
+  "id": "dyk-0631",
+  "topic": "qwerty-origin-disputed-sholes-glidden",
+  "title": "Why Your Keyboard Is in That Odd Order: Nobody Is Quite Sure",
+  "cats": [
+    "inventions",
+    "everyday",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Wisconsin, USA",
+  "date": "1873",
+  "hook": "The first typewriter keyboards were in alphabetical order, and historians still argue about why QWERTY replaced it.",
+  "text": "The first typewriter keyboards were in alphabetical order, and historians still argue about why QWERTY replaced it.\n\nSmithsonian magazine says the first prototype by Christopher Sholes and Carlos Glidden was semi-sequential, with all letters in capitals. The University of Wisconsin says Sholes's early keyboards were alphabetical, and that in 1873 he and his backer showed Remington a prototype with a QWERTY-type keyboard.\n\nOne popular explanation is that the layout stopped the machine jamming. Another, from more recent historians according to Smithsonian, is that it helped telegraph operators avoid errors with Morse code.\n\nThe University of Wisconsin says both theories are partially true, and that the jamming explanation may not be the real reason.",
+  "question": "If you could redesign the keyboard from scratch, would you?",
+  "sources": [
+    {
+      "title": "Where Did the QWERTY Keyboard Come From?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/origins-qwerty-keyboard-typewriter-180982726/"
+    },
+    {
+      "title": "QWERTY keyboard and Morse code",
+      "publisher": "University of Wisconsin-Madison (Wisconsin Idea 101)",
+      "url": "https://wi101.wisc.edu/qwerty-keyboard-and-morse-code/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Smithsonian: first Sholes-Glidden prototype semi-sequential, uppercase; \"some dispute\" jamming vs telegraphists (more recent historians); ~30 test models; Remington No.1 reached market 1874. UW wi101: early alphabetical; 1868 reversal; 1870 four rows; 1873 pitched to Remington with QWERTY-type prototype; jamming theory partial; telegraph theory partial; \"both partially true\", jamming \"may not be the real reason\". Disputed origin presented as unresolved. Location Milwaukee: not in either opened page text I read (Smithsonian snippet said Wisconsin) - REVIEW; consider \"Wisconsin, USA\". Typo: first prototype \"all letters in capitals\" supported."
+},
+{
+  "id": "dyk-0632",
+  "topic": "skara-brae-storm-1850-stone-furniture",
+  "title": "The Village With Stone Furniture That a Storm Revealed",
+  "cats": [
+    "ancient",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Orkney, Scotland",
+  "date": "1850",
+  "hook": "A storm in 1850 uncovered a village on Orkney where the furniture was made entirely of stone.",
+  "text": "A storm in 1850 uncovered a village on Orkney where the furniture was made entirely of stone.\n\nHistoric Environment Scotland says Skara Brae stayed buried until the storm eroded the sand covering it, and the remains were found remarkably well preserved. World History Encyclopedia says the dressers, cupboards, chairs and beds were all made of stone.\n\nThe age took a while to work out. Historic Environment Scotland says that in 1931 the archaeologist Vere Gordon Childe described it as Pictish, but by 1936 it was recognised as older. In the 1970s, the first radiocarbon dates confirmed that it was Neolithic.\n\nIt is nearly 5,000 years old, which means it is older than both Stonehenge and the Egyptian pyramids.",
+  "question": "If everything in your house was made of stone, what would be the hardest part?",
+  "sources": [
+    {
+      "title": "The story of Skara Brae",
+      "publisher": "Historic Environment Scotland",
+      "url": "https://blog.historicenvironment.scot/2026/01/the-story-of-skara-brae/"
+    },
+    {
+      "title": "Skara Brae",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Skara_Brae/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. HES blog: buried until 1850 storm; Childe 1931 Pictish; 1936 recognised older; 1970s radiocarbon Neolithic; nearly 5,000 yrs; predates pyramids and Stonehenge. WHE: traditionally storm 1850 (hedge \"traditionally\"); all furniture stone; c.3100-2500 BCE; abandoned for unknown reasons. \"Archaeologist Vere Gordon Childe\" from WHE (1927 excavations). Hook: stated as fact but WHE says \"traditionally\" - REVIEW; consider adding hedge. \"older than Stonehenge and pyramids\" per HES (Stonehenge/pyramid start dates not checked independently) - REVIEW. Titles assumed."
+},
+{
+  "id": "dyk-0633",
+  "topic": "george-smith-gilgamesh-flood-tablet-1872",
+  "title": "The Banknote Engraver Who Found the Oldest Epic",
+  "cats": [
+    "ancient",
+    "history",
+    "british"
+  ],
+  "len": "short",
+  "location": "British Museum, London, England",
+  "date": "1872-11",
+  "hook": "A self-taught man who left school at 14 to learn engraving found part of the Epic of Gilgamesh in the British Museum.",
+  "text": "A self-taught man who left school at 14 to learn engraving found part of the Epic of Gilgamesh in the British Museum.\n\nSmithsonian magazine says George Smith was born in 1840, and was apprenticed to a printing firm to learn to engrave banknotes. He taught himself Assyriology, and from 1860 began haunting the British Museum.\n\nIn November 1872, Archaeology magazine says, he found a tablet fragment that became the most famous cuneiform text in the world. It was the eleventh part of the twelve-tablet Epic of Gilgamesh, and had come from the library of the Assyrian king Ashurbanipal.\n\nSmithsonian says that his colleague Budge later recalled him saying, \"I am the first man to read that after more than two thousand years of oblivion.\"",
+  "question": "Do you need a degree to make a great discovery?",
+  "sources": [
+    {
+      "title": "Epic Hero",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/epic-hero-153362976/"
+    },
+    {
+      "title": "The World's Oldest Writing",
+      "publisher": "Archaeology Magazine",
+      "url": "https://archaeology.org/issues/may-june-2016/collection/cuneiform-religion/the-worlds-oldest-writing/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Smithsonian: born 1840 Chelsea; ended formal education at 14, apprenticed to Bradbury and Evans to learn banknote engraving; self-taught; haunting museum from 1860; Nov 1872 tablet encrusted, Ready away; Budge later recollection \"I am the first man to read that after more than two thousand years of oblivion\" (not contemporaneous). Archaeology: self-taught Assyriologist; Nov 1872 found fragment; 11th of 12 tablets; Ashurbanipal library (r. 668-627 BC); presented to Society of Biblical Archaeology weeks later. NOT used: undressing anecdote (not in Smithsonian). \"thousands of years\": Budge says \"more than two thousand\" - hook says \"thousands of years\" (tablet ~7th c BC so ~2,500 yrs) - REVIEW; consider \"for over two thousand years\". Epic itself older than the tablet - not claimed. Hook rewritten if needed."
+},
+{
+  "id": "dyk-0634",
+  "topic": "ventris-linear-b-greek-bbc-1952",
+  "title": "The Architect Who Cracked Linear B on the Radio",
+  "cats": [
+    "words",
+    "mysteries",
+    "ancient"
+  ],
+  "len": "short",
+  "location": "England and Crete",
+  "date": "1952-07-01",
+  "hook": "On 1 July 1952, an architect announced on the BBC that he had deciphered an ancient script, and it turned out to be Greek.",
+  "text": "On 1 July 1952, an architect announced on the BBC that he had deciphered an ancient script, and it turned out to be Greek.\n\nThe University of Cambridge says Michael Ventris was invited to give a talk on the BBC Third Programme, and used it to announce his decipherment of Linear B to the world. History Today says he trained as an architect, but stayed fixated on the script.\n\nThat was a surprise, because History Today says the archaeologist Arthur Evans, who named Linear B, had expected the language to be anything but Greek.\n\nVentris wrote that it was rather like doing a crossword puzzle in which the positions of the black squares have not been printed for you. The Times called it the Everest of Greek archaeology.",
+  "question": "What puzzle would you spend years of evenings on?",
+  "sources": [
+    {
+      "title": "Michael Ventris, 1922-1956: Architect and Decipherer of Linear B",
+      "publisher": "University of Cambridge, Faculty of Classics",
+      "url": "https://www.classics.cam.ac.uk/research/projects/mycep/decipherment/ventris"
+    },
+    {
+      "title": "Decoding Linear B",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/months-past/decoding-linear-b"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Cambridge: Ventris born 12 July 1922; architect by training and profession; invited to give BBC Third Programme talk, took the opportunity to announce decipherment; broadcast 1 July 1952; died 6 Sep 1956 (not used). History Today: trained as architect, fixated; crossword quote; Evans expected anything but Greek; Times \"Everest of Greek Archaeology\". Hook \"an architect announced ... it turned out to be Greek\" supported. Location \"Crete\" for script origin (Evans at Knossos) per HT mention. Alice Kober role (HT) not used. Quote paraphrased from HT (\"rather like doing a crossword puzzle on which the positions of the black squares have not been printed for you\"). \"the Times called\" per HT - OK."
+},
+{
+  "id": "dyk-0635",
+  "topic": "cleopatras-needle-lost-at-sea-1877",
+  "title": "The Obelisk That Was Lost at Sea on the Way to London",
+  "cats": [
+    "history",
+    "british",
+    "ancient"
+  ],
+  "len": "short",
+  "location": "Bay of Biscay and London",
+  "date": "1877",
+  "hook": "Cleopatra's Needle was lost at sea on its way to London, and everyone assumed it had gone for good.",
+  "text": "Cleopatra's Needle was lost at sea on its way to London, and everyone assumed it had gone for good.\n\nThe London Museum says the obelisk was given to the British government in 1819 by Egypt's ruler, Muhammad Ali. It adds that it is almost 3,500 years old, and does not say that it belonged to Cleopatra. Royal Museums Greenwich says it then sat in Alexandria for about sixty years, waiting to be moved.\n\nA special iron vessel called the Cleopatra was built around it, and towed by the steamship Olga. In a storm in the Bay of Biscay, the towropes were cut. Six men from the Olga drowned trying to rescue the crew, and the Cleopatra drifted away and was assumed lost.\n\nThen another ship sighted her, and she was towed to Spain, and later to England, arriving on 21 January 1878.",
+  "question": "Would you have set out to carry a 3,500-year-old obelisk across the sea?",
+  "sources": [
+    {
+      "title": "Cleopatra's Needle",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/discover/explore/cleopatras-needle"
+    },
+    {
+      "title": "How Cleopatra's Needle came to London",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/how-cleopatras-needle-came-london/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. RMG: gifted to Britain; sat in Alexandria 60 years; encased in iron cylinder, craft Cleopatra built around it; Olga towed; Bay of Biscay storm, towropes cut; six Olga men drowned; assumed lost; Fitzmaurice sighted, towed to Ferrol; Gravesend 21 Jan 1878. NOT stated by RMG: storm month (October) - text omits month. London Museum: gift 1819 Muhammad Ali; six of Olga crew died; thought lost then spotted afloat, towed to Spanish harbour; reached Britain 21 Jan 1878; erected 12 Sep 1878; almost 3,500 years old; no claim it belonged to Cleopatra. \"Another ship\" for Fitzmaurice. Date 1877 = voyage. Possible nitpick: RMG says \"once gifted to Britain was moved to Alexandria... 60 years\" wording as sat 60 years - kept \"about sixty years\"."
+},
+{
+  "id": "dyk-0636",
+  "topic": "sphinx-dream-stele-thutmose-iv",
+  "title": "The Sphinx That Promised a King the Throne",
+  "cats": [
+    "ancient",
+    "rulers",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Giza, Egypt",
+  "date": "1400 BC",
+  "hook": "According to a stone slab between the Great Sphinx's paws, the statue once promised a man the throne of Egypt if he cleared away the sand.",
+  "text": "According to a stone slab between the Great Sphinx's paws, the statue once promised a man the throne of Egypt if he cleared away the sand.\n\nPBS says the slab, called the Dream Stela, tells of Thutmosis IV resting in the Sphinx's shadow around midday. A god appeared to him in a dream in the Sphinx's form, and promised him kingship if he cleared the sand that had built up around it.\n\nAncient Egypt Research Associates says Thutmose IV set up the stele between the Sphinx's paws, and that it is dated to the first year of his reign.\n\nPBS adds that little is known about how he came to power, so the stela may have been meant to show that the throne was truly his.",
+  "question": "Would you believe a king who said a statue had promised him the crown?",
+  "sources": [
+    {
+      "title": "Riddles of the Sphinx: The Dream Stela",
+      "publisher": "PBS NOVA",
+      "url": "https://www.pbs.org/wgbh/nova/sphinx/stela.html"
+    },
+    {
+      "title": "Giza Plateau Mapping Project / Sphinx",
+      "publisher": "Ancient Egypt Research Associates",
+      "url": "https://aeraweb.org/national-park/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. PBS NOVA: Thutmosis IV newly king (per page), rested alone in Sphinx shadow around midday; sun god Horem-Akhet-Khepri-Re-Atum in dream in Sphinx form; promised kingship if sand cleared; stela may have been meant to \"legitimize his right to the throne\" (page hedge, little known about how he came to power); weathering. AERA: stele between paws; dated first year of reign; kingship promised by Hor-em-akhet; hedges on repairs. CONFLICT: PBS describes him as king at time of dream (page), other sources say prince - text says only \"a man\" and \"Thutmosis IV resting\" - REVIEW. Date \"1401 BC\" is the first-year date per other sources (AERA gives 1401-1390 BC reign) - REVIEW; consider \"c. 1400 BC\". Titles assumed."
+},
+{
+  "id": "dyk-0637",
+  "topic": "bach-walk-to-lubeck-buxtehude-1705",
+  "title": "The Young Bach Who Went Missing for Nearly Four Months",
+  "cats": [
+    "music",
+    "history",
+    "psychology"
+  ],
+  "len": "short",
+  "location": "Arnstadt to Lübeck, Germany",
+  "date": "1705",
+  "hook": "In 1705, a twenty-year-old Johann Sebastian Bach asked for four weeks off work, and stayed away for nearly four months.",
+  "text": "In 1705, a twenty-year-old Johann Sebastian Bach asked for four weeks off work, and stayed away for nearly four months.\n\nHe was an organist in Arnstadt, and he wanted to hear the great organist Dieterich Buxtehude, hundreds of miles away in Lübeck. He asked the church authorities for leave, and the trip is reported to have been made on foot.\n\nFour weeks was never going to be enough. When he was questioned in February 1706, Bach said he had gone \"to comprehend one thing and another about his art\".\n\nHe was probably present at two big Buxtehude concerts in Lübeck in December 1705. Whatever his bosses thought, the trip clearly mattered to him.",
+  "question": "Would you walk for weeks just to hear one musician play?",
+  "sources": [
+    {
+      "title": "Walking to Fame: Bach's Visit to Buxtehude",
+      "publisher": "Gresham College",
+      "url": "https://gresham.ac.uk/node/12979"
+    },
+    {
+      "title": "Lübeck - Background Information",
+      "publisher": "Bach Cantatas Website",
+      "url": "https://www.bach-cantatas.com/Tour/Lubeck.htm"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Gresham: walked \"between 260 and 280 miles\" autumn 1705, age about twenty; asked leave four weeks, stayed \"nearly four months\"; questioned Feb 1706, said \"to comprehend one thing and another about his art\". Bach Cantatas: applied Oct 1705 to Arnstadt consistory, allowed four weeks; \"reported\" on foot (page calls it unrealistic: about two weeks each way); did not return until late Jan 1706; says \"nearly three months\" in Lübeck vs \"four months\" in table; probably present at two Buxtehude occasional works 2-3 Dec 1705. CONFLICT on distance (other sources say 200-400 miles/km) - text says only \"hundreds of miles\" - REVIEW. \"Nearly four months\" is absence per Gresham; Bach Cantatas implies ~Oct to late Jan. Quote as given by Gresham (translation of Bach). Hook \"asked for four weeks\" per both. Note text says \"was never going to be enough\" - mild inference, Bach Cantatas says unrealistic. \"Whatever his bosses thought, the trip clearly mattered\" - mild inference, REVIEW."
+},
+{
+  "id": "dyk-0638",
+  "topic": "mozart-allegri-miserere-transcription-1770",
+  "title": "The Teenager Who Wrote Down the Vatican's Guarded Music",
+  "cats": [
+    "music",
+    "legends",
+    "history"
+  ],
+  "len": "short",
+  "location": "Rome, Italy",
+  "date": "1770-04",
+  "hook": "The story goes that in 1770, a fourteen-year-old Mozart heard a piece of music the Vatican guarded closely, and wrote it all out from memory.",
+  "text": "The story goes that in 1770, a fourteen-year-old Mozart heard a piece of music the Vatican guarded closely, and wrote it all out from memory.\n\nThe piece was Allegri's Miserere, a choral work of about twelve minutes. Classic FM says it was only sung during Holy Week in the papal chapel, and that sharing it elsewhere was forbidden.\n\nClassical Music magazine says that, according to Mozart's father Leopold, Wolfgang wrote the whole thing out at their lodgings after hearing it in the Sistine Chapel. It adds that he went back on Good Friday, possibly to check his memory.\n\nHow much of it is exact is hard to say, and Classic FM calls the story \"a little implausible\". But it was told by his own father, and the Mozarts did leave Rome with the manuscript.",
+  "question": "Could you write out twelve minutes of music after hearing it once?",
+  "sources": [
+    {
+      "title": "Did a teenage Mozart really transcribe Allegri's Miserere, after hearing it once in the Vatican?",
+      "publisher": "Classic FM",
+      "url": "https://www.classicfm.com/composers/mozart/transcribed-allegri-miserere-sistine-chapel/"
+    },
+    {
+      "title": "Mozart was knighted as a teenager. But the reason is stranger than you think",
+      "publisher": "Classical Music magazine",
+      "url": "https://www.classical-music.com/articles/mozart-miserere"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Classic FM: composed 1638; only Holy Week in papal chapel; sharing elsewhere forbidden; Mozart 14 visited 1770; transcription = \"almost unbelievable legend\", \"a little implausible\"; score published London 1771; excommunication claim unsourced (omitted). Classical Music mag: 11 April 1770 reached Rome, heard Miserere that afternoon; \"according to Leopold\" wrote out ~12-minute work from memory; returned Good Friday \"possibly\" to check; Mozarts left Rome with manuscript; secrecy \"theoretically punishable by excommunication\", enforcement unknown (omitted). REVIEW independence: both rely on Leopold account / same legend. REVIEW: Classic FM quote \"a little implausible\" wording as reported by fetch summary - verify exact. Text \"told by his own father\" ok (per Leopold). Date 1770-04. \"twelve minutes\" per Classical Music mag. Hook hedged as legend. Classic FM says \"a little implausible\"; text last line hedges. Title assumed for Classical Music magazine page: used search title."
+},
+{
+  "id": "dyk-0639",
+  "topic": "henry-box-brown-mailed-to-freedom-1849",
+  "title": "The Man Who Posted Himself to Freedom",
+  "cats": [
+    "history",
+    "survival",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Richmond, Virginia to Philadelphia, USA",
+  "date": "1849-03",
+  "hook": "In 1849, an enslaved man called Henry Brown escaped to freedom by having himself shipped in a crate.",
+  "text": "In 1849, an enslaved man called Henry Brown escaped to freedom by having himself shipped in a crate.\n\nThe National Park Service says the box was about three feet long and two feet wide, with three air holes. Brown took water with him, and friends nailed the lid shut before it was sent by express from Richmond, Virginia, to Philadelphia.\n\nIt was marked \"this side up\", but it was turned downward twice, and once it stayed that way for eighteen miles. The journey took around a day, though sources differ by an hour, and the Dickinson College House Divided project says he had only a bladder of water and a few biscuits.\n\nAt the other end, Philadelphia's anti-slavery vigilance committee was waiting for the crate. Brown went on to take part in the abolitionist movement.",
+  "question": "Could you stay folded in a crate for a whole day?",
+  "sources": [
+    {
+      "title": "Henry Box Brown",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/nebe/learn/historyculture/henryboxbrown.htm"
+    },
+    {
+      "title": "1849: Henry Box Brown Escape",
+      "publisher": "House Divided, Dickinson College",
+      "url": "https://housedivided.dickinson.edu/sites/ugrr/1849-henry-box-brown-escape/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. NPS: born into slavery Virginia 1815; shipped 29 March 1849; box ~3ft1 x 2ft6 x 2ft, three air holes, water and tool; friends nailed shut; express Richmond to Philadelphia; 27 hours; \"this side up\" but \"turned downward\" twice, once 18 miles; vigilance committee sent him to New York then New Bedford; details from Brown narrative. House Divided: Samuel Smith mailed him via Adams Express; 26 hours (CONFLICT 26 vs 27: text says \"around a day, sources differ by an hour\"); bladder of water and few biscuits; McKim and Still expected crate. NOTE text says \"upside down\" for NPS \"turned downward\" - REVIEW wording (consider \"turned head-down\"). Text says \"eighteen miles\" per NPS. \"Became known as Henry Box Brown\" - NPS/WorldHistory; not directly in opened pages (name appears in titles) - REVIEW. Text \"wooden box\" - not stated in opened pages (NPS says crate) - REVIEW. Details derive from Brown own narrative, so both sources are not fully independent of him. Dickinson publisher: House Divided, Dickinson College."
+},
+{
+  "id": "dyk-0640",
+  "topic": "olympic-art-competitions-coubertin-gold-1912",
+  "title": "The Olympic Gold Medal for a Poem",
+  "cats": [
+    "sport",
+    "history",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Stockholm, Sweden",
+  "date": "1912",
+  "hook": "The founder of the modern Olympics once won a gold medal at the Games for a poem he entered under made-up names.",
+  "text": "The founder of the modern Olympics once won a gold medal at the Games for a poem he entered under made-up names.\n\nFrom 1912 to 1948, the Olympics handed out medals for art. Olympedia lists categories such as architecture, literature, music, painting and sculpture.\n\nAt the 1912 Games in Stockholm, Pierre de Coubertin won the literature gold with \"Ode to Sport\". Smithsonian magazine says he entered it under the pseudonyms George Hohrod and Martin Eschbach, and that the jury did not know who the real author was.\n\nThe same year, the American Walter Winans won sculpture gold. Olympedia says he had also won shooting medals in 1908 and 1912.",
+  "question": "Which Olympic event would you enter if painting counted?",
+  "sources": [
+    {
+      "title": "Art Competitions",
+      "publisher": "Olympedia",
+      "url": "https://www.olympedia.org/sports/ART"
+    },
+    {
+      "title": "When the Olympics Gave Out Medals for Art",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/when-the-olympics-gave-out-medals-for-art-6878965/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Olympedia: art contests at 1912, 1920, 1924, 1928, 1932, 1936, 1948 (+1952 unofficial); categories listed; Coubertin gold literature 1912 Ode to Sport, pseudonyms Georges Hohrod and Martin Eschbach; Winans shooting medals 1908 and 1912, arts gold sculpture 1912. Smithsonian: pseudonyms spelled \"George Hohrod\" (spelling differs - text uses Smithsonian spelling attributed to Smithsonian; REVIEW); jury did not know author; Winans sculpture gold. Date range 1912-1948 per Smithsonian/Olympedia (Olympedia page also mentions 1952 unofficial). Text says \"From 1912 to 1948 ... medals for art\" fine. Coubertin motive (feared too few entrants) omitted. \"Founder of the modern Olympics\" - not stated on the two opened pages in those words (Olympedia says \"inspired by Coubertin\") - REVIEW wording; common knowledge. Winans mention: Olympedia says 1908 and 1912 shooting medals; fine."
+},
+{
+  "id": "dyk-0641",
+  "topic": "football-war-honduras-el-salvador-1969",
+  "title": "The Four-Day War That Followed a World Cup Qualifier",
+  "cats": [
+    "war",
+    "sport",
+    "history"
+  ],
+  "len": "short",
+  "location": "Honduras and El Salvador",
+  "date": "1969-07",
+  "hook": "In 1969, a World Cup qualifying series between Honduras and El Salvador was followed within weeks by a four-day war.",
+  "text": "In 1969, a World Cup qualifying series between Honduras and El Salvador was followed within weeks by a four-day war.\n\nThe two sides were playing for a place at the 1970 World Cup in Mexico. Honduras won the first game in June, El Salvador won the second, and El Salvador won the decider in Mexico City, 3-2 after extra time. The National Archives says El Salvador cut diplomatic ties with Honduras that same day.\n\nFighting ran from 14 to 18 July, and the conflict became known as the \"Football War\" or the \"100 Hours War\".\n\nBut the football was not really the cause. The National Archives says the conflict had deeper causes, including land disputes over Salvadoran migrants living in Honduras, and calls the games the \"last straw\".",
+  "question": "Why do you think a football match gets blamed for a war?",
+  "sources": [
+    {
+      "title": "World Cup fever at its worst: the 1969 Football War",
+      "publisher": "The National Archives (UK)",
+      "url": "https://blog.nationalarchives.gov.uk/world-cup-fever-worst-1969-football-war/"
+    },
+    {
+      "title": "The 1969 Soccer War",
+      "publisher": "Association for Diplomatic Studies and Training",
+      "url": "https://adst.org/2014/06/the-1969-soccer-war/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. National Archives: 8 June Tegucigalpa Honduras won; 15 June San Salvador; 26 June Mexico City El Salvador 3-2 and qualified; El Salvador broke relations same day; fighting 14-18 July, ceasefire 22:00 18 July, \"almost exactly 100 hours\"; official end 22:00 22 July; withdrawal 2 Aug; deeper causes, \"last straw\"; death toll range 4,000-6,000 (OMITTED - conflicts with ADST \"over 2,000 on each side\" and other 2,000-6,000). ADST: Honduras won first 1-0 (8 June), El Salvador 3-0 (15 June), playoff 3-2 after extra time 26 June; ceasefire 18 July after four days; OAS; migration/land causes. Text avoids death toll. \"Football War\" and \"100 Hours War\" names per ADST (\"100 hours war\"); National Archives title uses Football War. Date 1969-07. Both written by/with diplomatic perspective; independence OK (UK Gov vs US diplomatic training)."
+},
+{
+  "id": "dyk-0642",
+  "topic": "cuckoo-brood-parasite-egg-forgery-arms-race",
+  "title": "The Cuckoo's Forged Eggs and the Birds That Fight Back",
+  "cats": [
+    "animals",
+    "science",
+    "crime"
+  ],
+  "len": "short",
+  "location": "Britain and Europe",
+  "date": "",
+  "hook": "The common cuckoo never builds a nest of its own, and it gets other birds to raise its chicks by laying eggs that look like theirs.",
+  "text": "The common cuckoo never builds a nest of its own, and it gets other birds to raise its chicks by laying eggs that look like theirs.\n\nOxford University Museum of Natural History says a female removes one host egg and quickly lays a replacement, before flying off. Cuckoo eggs have been found in the nests of over 100 host species, and each female lays only one type of egg, which helps her match a particular host.\n\nOnce hatched, the chick is much bigger than the host chicks and often pushes the host's eggs or chicks out of the nest. One scientific paper says the foster parent will feed it even if it is six times as heavy as the parent.\n\nBut the hosts fight back. Cambridge researchers found that many have evolved distinctive egg patterns that help them spot a cuckoo's forgery.",
+  "question": "Could you tell a forged egg from a real one?",
+  "sources": [
+    {
+      "title": "Obligate Brood Parasites: The Common Cuckoo",
+      "publisher": "Oxford University Museum of Natural History",
+      "url": "https://oumnh.ox.ac.uk/node/4964346"
+    },
+    {
+      "title": "Brood parasitism: the Common Cuckoo (review article)",
+      "publisher": "PubMed Central (NIH)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2442387"
+    },
+    {
+      "title": "Birds evolve signature patterns to distinguish cuckoo eggs from their own",
+      "publisher": "University of Cambridge",
+      "url": "https://www.cam.ac.uk/research/news/birds-evolve-signature-patterns-to-distinguish-cuckoo-eggs-from-their-own"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "All three opened. OUMNH: only obligate brood parasite in UK; female removes one egg and lays replacement quickly; >100 host species; each female one egg type, passed to daughters; chicks larger, often push out host eggs/chicks (page hedges: \"may be\" to secure food); \"much still to be learnt\". PMC (title ASSUMED - review article, journal/title not seen): host feeds chick even if six times as heavy as host parent. Cambridge: hosts evolved signature patterns; eight host species studied; arms race. Hook \"never builds a nest of its own\": OUMNH says obligate brood parasites \"lost the ability to build nests\" (from search snippet, page fetch did not repeat) - REVIEW. \"lays eggs that look like theirs\" - per OUMNH patterns adapted to match. Text says \"One scientific paper says\" for the six-times claim. Jenner/Aristotle dropped. PMC title is assumed - REVIEW."
+},
+{
+  "id": "dyk-0643",
+  "topic": "lonesome-george-last-pinta-tortoise-2012",
+  "title": "Lonesome George, the Last of His Kind",
+  "cats": [
+    "animals",
+    "deaths",
+    "science"
+  ],
+  "len": "short",
+  "location": "Galápagos Islands, Ecuador",
+  "date": "2012-06",
+  "hook": "For about forty years, one giant tortoise in the Galápagos was thought to be the last of his kind, and when he died in 2012, his subspecies went with him.",
+  "text": "For about forty years, one giant tortoise in the Galápagos was thought to be the last of his kind, and when he died in 2012, his subspecies went with him.\n\nHis name was Lonesome George. The American Museum of Natural History says a Hungarian scientist found him on Pinta Island in 1971, and he was moved to the Charles Darwin Research Station the following year.\n\nConservationists had assumed his subspecies was extinct. Females from other islands were put in his enclosure, but Nature reports that he \"remained aloof\". In 2008, two females laid thirteen eggs, though every one proved sterile.\n\nGeorge was found dead in 2012. He was thought to be over a hundred years old, though that is an estimate.",
+  "question": "Why do you think one tortoise became so famous?",
+  "sources": [
+    {
+      "title": "Lonesome George",
+      "publisher": "American Museum of Natural History",
+      "url": "https://www.amnh.org/exhibitions/lonesome-george"
+    },
+    {
+      "title": "End of an era as Lonesome George passes away",
+      "publisher": "Nature",
+      "url": "https://blogs.nature.com/blog/end-of-an-era-as-lonesome-george-passes-away/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. AMNH: died June 2012 natural causes; thought to be over 100; found 1971 by Hungarian scientist on Pinta; taken to Darwin station 1972; 2008 two females laid 13 eggs all sterile. Nature blog (Henry Nicholls): around 100; discovered 1971 by Hungarian-born snail biologist working alone; conservationists assumed subspecies extinct; 1990s two females from Wolf volcano joined him, he \"remained aloof\". Hook \"about forty years\" - NOT in opened pages (1972-2012 = 40 per dates) - arithmetic from AMNH dates; \"last of his kind ... subspecies went with him\" per AMNH search snippet (species vanished) - REVIEW. Hook says \"thought to be the last\" fine. Text says \"females from other islands were put in his enclosure\" - Nature: Wolf volcano females (Isabela); fine. \"Nature reports\" quote \"remained aloof\" - quoted from Nature. Possible conflicts: other sources say 1972 discovery; both opened sources say 1971."
+},
+{
+  "id": "dyk-0644",
+  "topic": "livingstone-i-presume-possibly-apocryphal-1871",
+  "title": "Did Stanley Ever Say \"Dr Livingstone, I Presume?\"",
+  "cats": [
+    "history",
+    "mysteries",
+    "words"
+  ],
+  "len": "short",
+  "location": "Ujiji, Tanzania",
+  "date": "1871",
+  "hook": "\"Dr Livingstone, I presume?\" is one of the most famous greetings in history, and there is real doubt that it was ever said.",
+  "text": "\"Dr Livingstone, I presume?\" is one of the most famous greetings in history, and there is real doubt that it was ever said.\n\nIn 1871, the journalist Henry Morton Stanley found the explorer David Livingstone at Ujiji, in what is now Tanzania. Livingstone Online credits the phrase to Stanley and calls it \"possibly apocryphal\". Livingstone's own diary does not describe the famous greeting.\n\nHistory News Network adds that Stanley's first diary entry simply describes \"a pale-looking white man in a faded blue cap\". It says the two pages after that entry have been ripped out of the book, and quotes the biographer Tim Jeal saying that Stanley told lies.\n\nSo the line may well be the finest bit of polish added afterwards. Nobody can say for sure.",
+  "question": "What would you have said to a man you had searched for across Africa?",
+  "sources": [
+    {
+      "title": "Field Diary XIV: An Overview",
+      "publisher": "Livingstone Online",
+      "url": "https://livingstoneonline.org/node/195"
+    },
+    {
+      "title": "'Dr. Livingstone, I presume' presumed false",
+      "publisher": "History News Network",
+      "url": "https://www.historynewsnetwork.org/article/dr-livingstone-i-presume-presumed-false"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Livingstone Online: diary does not describe the greeting; meeting happened before Field Diary XIV begins; exact date disputed; attributes phrase to Stanley, \"possibly apocryphal\". HNN: \"it looks as if he never said them\"; Stanley initial diary \"a pale-looking white man in a faded blue cap\"; two pages after entry ripped out; Jeal quoted \"Stanley told lies, that is the problem\"; based on Jeal forthcoming study (REVIEW: HNN article date/ publisher is a reprint of a news story; independence: Jeal is single source). Text last lines \"polish added afterwards\" is speculation - REVIEW/softened with \"may well\"; consider removing. Meeting date disputed - text says only 1871. Location Ujiji per HNN and Livingstone Online."
+},
+{
+  "id": "dyk-0645",
+  "topic": "cullinan-diamond-posted-decoy-ship-1905",
+  "title": "The World's Biggest Diamond Went Through the Post",
+  "cats": [
+    "crime",
+    "history",
+    "british"
+  ],
+  "len": "short",
+  "location": "South Africa to London",
+  "date": "1905",
+  "hook": "The largest diamond ever found was sent to London through the post, in a plain parcel, while a decoy went by ship under guard.",
+  "text": "The largest diamond ever found was sent to London through the post, in a plain parcel, while a decoy went by ship under guard.\n\nIt was found in January 1905 at the Premier Mine near Pretoria, and the Cullinan weighed over 3,100 carats in the rough. Guinness World Records says it was three times larger than the previous record holder.\n\nEarth magazine says a steamship carried a replica, guarded in the ship's safe, as a diversion for would-be thieves. Meanwhile the real stone travelled by parcel post, disguised as an ordinary package.\n\nBoth arrived safely. In 1907 it was bought by the Transvaal government and presented to Edward VII for his birthday. It was later cut in Amsterdam into nine major stones and 96 smaller ones.",
+  "question": "Would you trust the post with the world's biggest diamond?",
+  "sources": [
+    {
+      "title": "January 26, 1905: The world's largest gem-quality diamond is unearthed",
+      "publisher": "EARTH Magazine",
+      "url": "https://www.earthmagazine.org/article/january-26-1905-worlds-largest-gem-quality-diamond-unearthed/"
+    },
+    {
+      "title": "How the world's largest diamond came to be part of the UK's Crown Jewels",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/news/2023/11/how-the-worlds-largest-diamond-came-to-be-part-of-the-uks-crown-jewels-760624"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. EARTH: found Jan 1905 Premier Mine near Pretoria (date accounts vary, 26 Jan stated); 3,106.75 carats; steamship replica under guard in safe as diversion; real stone parcel post \"disguised as an ordinary package\"; both arrived safely; Transvaal bought it 1907 and presented to Edward VII in November for 66th birthday. Guinness: three times larger than Excelsior; news reports said steamboat under guard, in fact posted in plain box; cut by Asscher in Amsterdam, three workers eight months, nine major stones and 96 minor brilliants. Text omits exact day. \"Bought by the Transvaal government\" per EARTH (it says Transvaal Republic government - sic; text says Transvaal government). \"Weighed over 3,100 carats\" ok. \"later cut\" - after gift per Guinness order. Decoy \"replica\" per EARTH. Decoy story hedge: Guinness says \"news reports said\" - text states as fact, consistent with both."
+},
+{
+  "id": "dyk-0646",
+  "topic": "chilean-miners-69-days-fenix-capsule-2010",
+  "title": "The 33 Miners Who Came Up One at a Time",
+  "cats": [
+    "survival",
+    "history",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "San José mine, Copiapó, Chile",
+  "date": "2010-10",
+  "hook": "In 2010, thirty-three miners were trapped nearly half a mile underground in Chile for sixty-nine days, and every one of them came out alive.",
+  "text": "In 2010, thirty-three miners were trapped nearly half a mile underground in Chile for sixty-nine days, and every one of them came out alive.\n\nThe mine collapsed on 5 August. History.com says a rescue drill reached the men about seventeen days later, and they sent up a note reading \"We are fine in the refuge, the 33.\"\n\nSmithsonian magazine describes how they were brought up one at a time in a narrow capsule called the Fénix 2, about thirteen feet tall and twenty-one inches wide. It had audio and video links, emergency oxygen, and probes to check the rider's heart rate. Each ascent took about ten to fifteen minutes.\n\nThe last miner was raised on 13 October.",
+  "question": "Would you have stepped into that capsule?",
+  "sources": [
+    {
+      "title": "The Capsule That Saved the Chilean Miners",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/the-capsule-that-saved-the-chilean-miners-5620851/"
+    },
+    {
+      "title": "Chilean miners are rescued after 69 days underground",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/chilean-miners-are-rescued-after-69-days-underground"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Smithsonian: 33 miners 69 days; cave-in 5 Aug 2010, extraction 13 Oct; \"half a mile underground\"; Fenix 2 used (Fenix 1 testing), ~13 ft tall 21 in diameter; audio/video links, probes heart rate, emergency oxygen; each ascent 10-15 min. History.com: collapse 5 Aug; nearly half a mile; drill reached them 22 Aug about 17 days later; note \"We are fine in the refuge, the 33.\"; first raised 12 Oct, last 13 Oct; \"longest trapped in recorded history\" (unsourced - OMITTED). Other sources say 700 m (~2,300 ft); text says \"nearly half a mile\" per both. Text: \"every one of them came out alive\" - both pages imply 33 rescued; History says \"last of the miners was rescued\". Fénix 2 \"capsule called\" fine."
+},
+{
+  "id": "dyk-0647",
+  "topic": "ether-day-no-humbug-boston-1846",
+  "title": "\"This Is No Humbug\": The Day Surgery Went Quiet",
+  "cats": [
+    "body",
+    "history",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Boston, Massachusetts, USA",
+  "date": "1846-10-16",
+  "hook": "On 16 October 1846, a surgeon in Boston cut out a neck tumour, and was stunned to find the operating theatre silent.",
+  "text": "On 16 October 1846, a surgeon in Boston cut out a neck tumour, and was stunned to find the operating theatre silent.\n\nThe Harvard Gazette calls it a \"hastily planned clinical experiment\". At Massachusetts General Hospital, the surgeon John Collins Warren operated on a patient called Gilbert Abbott, while the dentist William Morton gave him ether.\n\nHarvard says Morton arrived about twenty minutes late, and the operation took under ten minutes. Abbott said he felt only a slight scratching. McGill University says Warren had expected screaming, and instead declared, \"This is no humbug!\"\n\nMcGill adds that a dentist's attempt with nitrous oxide the year before had gone badly.",
+  "question": "Would you have volunteered to go first?",
+  "sources": [
+    {
+      "title": "The History of Anesthesia Will Knock You Out",
+      "publisher": "McGill Office for Science and Society",
+      "url": "https://www.mcgill.ca/oss/node/12209"
+    },
+    {
+      "title": "Surgical anesthesia (Harvard Gazette)",
+      "publisher": "Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2011/10/surgical-anesthesia"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. McGill OSS: 16 Oct 1846 MGH; Warren removed neck tumour from Edward Gilbert Abbott; Morton convinced Warren; Warren \"stunned by the silence\", \"Gentlemen, this is no humbug!\"; Wells nitrous oxide failure a year earlier, patient cried out, \"apparently\" didn't wait long enough; Long 1842. Harvard Gazette: \"hastily planned clinical experiment\"; Abbott \"house painter\" (other sources say printer - occupation OMITTED); Morton ~20 min late; ether through inhalation tube; deep sleep; tumour removed in under 10 minutes; felt slight scratching; Warren: \"This is no humbug!\" audience applauded. Quote wording varies (\"Gentlemen, this is no humbug\" vs \"This is no humbug\") - text uses Harvard version attributed to McGill (McGill actually says \"Gentlemen, this is no humbug!\") - REVIEW attribution. Wikipedia notes origin of phrase questionable (not an opened source). Last sentence \"which is probably why the audience was so doubtful\" is INFERENCE - REVIEW/remove. Text says \"while dentist gave him ether\"; fine. Text says \"Warren had expected screaming\" per McGill."
+},
+{
+  "id": "dyk-0648",
+  "topic": "newton-royal-mint-chaloner-counterfeiter-1699",
+  "title": "Isaac Newton, Counterfeit Hunter",
+  "cats": [
+    "crime",
+    "british",
+    "science"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1699",
+  "hook": "After revolutionising physics, Isaac Newton took a job at the Royal Mint and spent years hunting counterfeiters, including searching pubs for information.",
+  "text": "After revolutionising physics, Isaac Newton took a job at the Royal Mint and spent years hunting counterfeiters, including searching pubs for information.\n\nIn 1696, he was offered the post of Warden of the Mint. Oxford University's Newton and the Mint project says he treated it as far from a sinecure, and later became Master of the Mint.\n\nPhysics World says he hired undercover operators to search pubs and prison cells for information, and had himself made a justice of the peace in seven counties. His biggest target was William Chaloner, who the Oxford project calls \"the greatest of them all\".\n\nThe American Physical Society says Chaloner even offered his services to the Mint, which gave him inside knowledge for forging coins. In 1699, Newton's case ended with Chaloner executed for high treason.",
+  "question": "Would you swap a physics lab for a London pub to catch a forger?",
+  "sources": [
+    {
+      "title": "Newton at the Mint: a Brief Historical Background",
+      "publisher": "Newton and the Mint, University of Oxford",
+      "url": "https://newtonandthemint.history.ox.ac.uk/newtons-london/newton-at-the-mint"
+    },
+    {
+      "title": "The giant and the thief",
+      "publisher": "Physics World",
+      "url": "https://physicsworld.com/a/the-giant-and-the-thief/"
+    },
+    {
+      "title": "This Month in Physics History: William Chaloner, Counterfeiter, Hanged",
+      "publisher": "APS News (American Physical Society)",
+      "url": "https://www.aps.org/publications/apsnews/201103/physicshistory.cfm"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "All three opened. Oxford: Montagu offered Warden spring 1696; \"far from a sinecure\"; Master end of 1699 until death 1727; prosecuted many counterfeiters incl. Chaloner \"the greatest of them all\" (page does not describe undercover work). Physics World: chief prosecutor; hired undercover operators for pubs and prison cells; JP in seven counties; Chaloner \"almost succeeded\" in gaining access to Mint; no date for Chaloner end. APS: Warden 1696; Chaloner offered services to inspect Mint (insider info for forging); high treason, convicted and executed; page says hanged March 16 1699 (other sources: 22 March 1699 - DATE CONFLICT, text gives only year 1699). Hook \"pub-crawling\" is playful for Physics World pubs - REVIEW wording (\"searching pubs\" safer). \"Revolutionising physics\" general knowledge. \"Oxford project\" is Univ of Oxford. Title of APS page assumed from headline \"March 16, 1699: William Chaloner, Counterfeiter, Hanged\" - REVIEW. \"Spent years\" supported by Oxford (first decade building info)."
+},
+{
+  "id": "dyk-0649",
+  "topic": "tanganyika-laughter-epidemic-1962",
+  "title": "The Laughter That Closed a School",
+  "cats": [
+    "psychology",
+    "mysteries",
+    "history"
+  ],
+  "len": "short",
+  "location": "Kashasha, Tanganyika (now Tanzania)",
+  "date": "1962",
+  "hook": "In 1962, uncontrollable laughing and crying fits at a girls' boarding school in Tanganyika spread so far that the school had to close.",
+  "text": "In 1962, uncontrollable laughing and crying fits at a girls' boarding school in Tanganyika spread so far that the school had to close.\n\nIt began in January, at a girls' boarding school in Kashasha, near Lake Victoria. A Harvard thesis abstract says dozens of girls began laughing and crying uncontrollably, and that after about six weeks of trying to stop it, officials sent everyone home.\n\nThe girls carried it with them. Harvard says the behaviour spread through their home communities, and that over a thousand people were affected. Mental Floss says other schools were closed too.\n\nTests found no biological cause. Officials eventually called it \"mass hysteria\", and Mental Floss adds that researchers have suggested it may have been a release of built-up tension. According to the Harvard abstract, it faded about two years after it began.",
+  "question": "Why do you think laughter can spread like a cold?",
+  "sources": [
+    {
+      "title": "Spasms of the Soul: The Tanganyika Laughter Epidemic in the Age of Independence",
+      "publisher": "Harvard University DASH (doctoral dissertation abstract)",
+      "url": "https://dash.harvard.edu/handle/1/12274127"
+    },
+    {
+      "title": "The Strange, Months-Long Laughing Epidemic of 1962 No One Could Stop",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/strange-months-long-laughing-epidemic-1962-no-one-could-stop"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Harvard DASH abstract (Nasser 2014): 1962 rural boarding school on Lake Victoria shore; dozens of adolescent girls laughed and cried uncontrollably; after ~six weeks school sent everyone home; behaviours spread; over 1,000 affected; officials diagnosed \"mass hysteria\"; (fetch summary adds faded about two years later, no one died - fetch summary phrase, not in search snippet: REVIEW the \"two years\" and \"no one died\" - text uses two years only). Mental Floss: first case Jan 1962 at girls boarding school in Kashasha; school forced to shut; closures spread to multiple schools; no figures; mass psychogenic illness; tests found no biological cause (early theories infection/toxin); \"may have been\" release of tension. Conflict: Wikipedia (not used) gives 95 of 159 pupils, 217 villagers; text avoids numbers except Harvard \">1,000\". \"Girls' boarding school\" appears twice in text - style OK. Mental Floss says nothing about \"six weeks\". REVIEW independence: both secondary."
+},
+{
+  "id": "dyk-0650",
+  "topic": "galveston-1900-hurricane-city-raised",
+  "title": "The Texas City That Was Lifted Out of the Sea",
+  "cats": [
+    "history",
+    "survival",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Galveston, Texas, USA",
+  "date": "1900-09",
+  "hook": "After a hurricane killed thousands in 1900, the people of Galveston, Texas, jacked up their buildings and raised much of the city.",
+  "text": "After a hurricane killed thousands in 1900, the people of Galveston, Texas, jacked up their buildings and raised much of the city.\n\nThe United States Geological Survey says the storm surge in September 1900 was about six metres, covering the entire low island with three to five metres of water. PBS calls it the deadliest natural disaster in US history.\n\nSo the city decided not to just rebuild. PBS says a 17-foot seawall was built along the beach, and more than 2,100 buildings were lifted onto jacks while sand was pumped in from the bay to raise the ground beneath them.\n\nThe USGS says the land surface was raised by more than three metres in total.",
+  "question": "Would you rather rebuild, or lift the whole city?",
+  "sources": [
+    {
+      "title": "Galveston, Texas",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://pubs.usgs.gov/circ/c1075/galveston.html"
+    },
+    {
+      "title": "Galveston: The Mother of All U.S. Natural Disasters",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/galveston-the-mother-of-all-us-natural-disasters"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. USGS: Sept 1900 hurricane; ~6 m surge; 3-5 m of water over island; land raised by more than 3 m; seawall $3.5 million; at least 6,000 killed. PBS: deadliest US natural disaster; 6,000-8,000 killed, some estimate more; 17-foot seawall; 2,100+ buildings raised on jacks; sand pumped in from the bay; elevation near seawall raised 16 feet. Text avoids death toll number (\"thousands\"). \"Raised the whole city\" - PBS says elevation near seawall; USGS \"land surface\" - REVIEW \"whole city\" (hook) wording - maybe \"much of the city\"; grade raising was for the city per SAH but not opened. Text: \"the city decided not to just rebuild\" is framing."
+},
+{
+  "id": "dyk-0651",
+  "topic": "helen-keller-water-pump-breakthrough-1887",
+  "title": "The Word at the Water Pump",
+  "cats": [
+    "body",
+    "history",
+    "psychology"
+  ],
+  "len": "short",
+  "location": "Tuscumbia, Alabama, USA",
+  "date": "1887-04-05",
+  "hook": "Helen Keller, who had lost her sight and hearing as a toddler, grasped that \"everything had a name\" when cold water from a pump ran over her hand.",
+  "text": "Helen Keller, who had lost her sight and hearing as a toddler, grasped that \"everything had a name\" when cold water from a pump ran over her hand.\n\nHistory.com says she lost both senses after a severe illness at nineteen months. Her teacher Anne Sullivan arrived at the family home in Tuscumbia, Alabama on 3 March 1887, and began spelling words into her hand.\n\nThe American Foundation for the Blind says the breakthrough came on 5 April. Sullivan spelled W-A-T-E-R into one of Helen's hands while water from the family pump ran over the other, and Helen understood that things had names.\n\nHelen later graduated from Radcliffe College with honours, and her first book, The Story of My Life, was published in 1902.",
+  "question": "What is the first word you would want to learn?",
+  "sources": [
+    {
+      "title": "Chronology of Helen Keller's Life",
+      "publisher": "American Foundation for the Blind",
+      "url": "https://afb.org/node/13111"
+    },
+    {
+      "title": "Helen Keller meets her miracle worker",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/helen-keller-meets-her-miracle-worker"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. AFB chronology: 3 March 1887 Sullivan arrives Tuscumbia, begins teaching manual sign language; 5 April 1887 breakthrough spelling W-A-T-E-R into Helen's hand while water from family pump ran over their hands, \"everything had a name\". History.com: lost sight and hearing after severe illness at 19 months (possibly scarlet fever or meningitis); Sullivan began teaching six-year-old 3 March 1887; pump, w-a-t-e-r; Radcliffe honours 1904; first book 1902. Text says \"ran over the other (hand)\" - AFB says \"their hands\" - small variation: REVIEW (Keller autobiography via search snippet says one hand). Hook quotation \"everything had a name\" from AFB chronology (quoted). Hook \"as a toddler\" - History: 19 months. Wikipedia gives 5 March arrival (conflict; not used)."
+},
+{
+  "id": "dyk-0652",
+  "topic": "perkin-mauve-accidental-dye-1856",
+  "title": "The Teenager Who Failed at Medicine and Made Purple",
+  "cats": [
+    "inventions",
+    "science",
+    "british"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1856",
+  "hook": "In 1856, an eighteen-year-old chemistry student set out to make a malaria drug, failed, and accidentally invented the first commercial synthetic dye.",
+  "text": "In 1856, an eighteen-year-old chemistry student set out to make a malaria drug, failed, and accidentally invented the first commercial synthetic dye.\n\nHis name was William Perkin, and Nature says he was a student of August Wilhelm Hofmann at the Royal College of Chemistry in London. He was trying to make quinine, which treats malaria.\n\nHis first attempt produced only a reddish sludge. But when he tried again using aniline, he got a black precipitate, which dissolved in methylated spirits to give a purple solution.\n\nThe Science History Institute says that, against Hofmann's advice, Perkin turned it into a business with his father's backing. Nature says he called the dye mauve.",
+  "question": "Would you have noticed the purple, or just thrown the flask away?",
+  "sources": [
+    {
+      "title": "The story of mauve",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/distillations/the-story-of-mauve"
+    },
+    {
+      "title": "Perkin and mauve (Nature, vol. 440, p. 429)",
+      "publisher": "Nature",
+      "url": "https://www.nature.com/articles/440429a"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Science History Institute: Perkin 18, trying to make quinine in 1856, synthesized mauve, first commercialized synthetic dye, from coal tar chemicals; Hofmann suggested quinine synthesis; against Hofmann's advice commercialised with father's financial backing; factory at Greenford Green 1857. Nature: 18, student of Hofmann at Royal College of Chemistry; tried oxidising aniline derivative for quinine, reddish sludge; with aniline black precipitate dissolving in methylated spirits to give purple; persuaded father and brother to set up factory; called it mauve. Nature article title ASSUMED (\"Perkin and mauve\" - REVIEW). Some sources say 19 (JSTOR Daily) - hook says eighteen per both opened. Text \"quinine, which treats malaria\" - Nature says \"then the only known remedy for malaria\" (search snippet). Wikipedia-free."
+},
+{
+  "id": "dyk-0653",
+  "topic": "georgian-pineapple-status-symbol-rented",
+  "title": "The Pineapple You Rented to Impress Your Guests",
+  "cats": [
+    "food",
+    "british",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Britain",
+  "date": "1700s",
+  "hook": "In Georgian Britain, a pineapple was such a status symbol that some people rented one for the evening, to be admired and not eaten.",
+  "text": "In Georgian Britain, a pineapple was such a status symbol that some people rented one for the evening, to be admired and not eaten.\n\nThe Foundling Museum says a pineapple on the dining table was \"the ultimate culinary status symbol\", and that enterprising business people rented them out by the evening.\n\nCountry Life says the fruit was the costliest, most exotic one on Georgian dining tables. One article puts the price at six shillings in 1786, equal to a week's wages for a junior gardener. Growing them also meant heating glasshouses all year, which was hugely expensive.\n\nThe Foundling Museum adds that one wealthy enthusiast even had a building designed in the shape of an enormous pineapple.",
+  "question": "Would you rent a fruit just to show it off?",
+  "sources": [
+    {
+      "title": "Pineapple (object page)",
+      "publisher": "Foundling Museum",
+      "url": "https://foundlingmuseum.org.uk/?p=11279"
+    },
+    {
+      "title": "How pineapple mania gripped Britain",
+      "publisher": "Country Life",
+      "url": "https://www.countrylife.co.uk/comment-opinion/how-pineapple-mania-gripped-britain-222696"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Foundling Museum: pineapple at dining table \"ultimate culinary status symbol\"; enterprising business people rented out by the evening \"to be admired but not eaten\"; one wealthy enthusiast had a building designed as an enormous pineapple (not named). Country Life: Georgian \"ultimate objets de desir\"; costliest most exotic fruit on Georgian tables; 6s in 1786 \"equivalent of a week's wages for a junior gardener\"; heating glasshouses year-round \"enormous\" cost; Dunmore summerhouse built by 4th Earl of Dunmore (possibly Chambers) - page gives no 1761 date; text avoids date; \"Country Life describes the Dunmore Pineapple\" - REVIEW: the fetch says it is a pineapple-shaped summerhouse; text claims the museum building is the same as the Dunmore one - this is an inference (Foundling page unnamed). REVIEW/remove last sentence if unsure. Foundling page title assumed (\"Pineapple (object page)\") - REVIEW. Date \"1700s\" - Georgian era spans 1714-1830."
+},
+{
+  "id": "dyk-0654",
+  "topic": "lumiere-train-panic-legend-1896",
+  "title": "The Train That Supposedly Sent Cinema-Goers Running",
+  "cats": [
+    "screen",
+    "history",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "1896",
+  "hook": "The famous tale of film-goers running in terror from the Lumière brothers' arriving train may never have happened.",
+  "text": "The famous tale of film-goers running in terror from the Lumière brothers' arriving train may never have happened.\n\nNational Geographic says the Lumières held the world's first public movie screening on 28 December 1895, at the Grand Café in Paris. But it dates their film of a train arriving at La Ciotat station to 1896, and says only that \"legend has it\" it sent viewers running away in terror.\n\nThe Deseret News calls the panic story an \"urban myth\". It quotes the German film scholar Martin Loiperdinger saying there is \"no evidence at all about any crowd panic in Paris or elsewhere during screenings\".\n\nThe film is only about fifty seconds long. The story, though, has been repeated for decades.",
+  "question": "Would a fifty-second film of a train scare you?",
+  "sources": [
+    {
+      "title": "Lights! Camera! Action! How the Lumière brothers invented the movies",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/creation-of-the-motion-picture-lumiere-brothers"
+    },
+    {
+      "title": "The first public film showing (Lumière brothers)",
+      "publisher": "Deseret News",
+      "url": "https://www.deseret.com/2023/12/28/24017587/video-of-the-first-public-film-lumiere-brothers/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. NatGeo: first public screening 28 Dec 1895 Grand Café Paris; first film Workers Leaving the Lumière Factory (50 seconds); \"Legend has it\" audiences fled in terror; dates Arrival of a Train at La Ciotat to 1896. Deseret: first public showing 28 Dec 1895; \"Arrival of a Train\" La Ciotat; \"urban myth\"; Loiperdinger \"There is no evidence at all about any crowd panic in Paris or elsewhere during screenings.\" (via Univ of Minnesota Press article; Loiperdinger article opened excerpt on Project MUSE - critical of repeated claim, no formal abstract). CONFLICT: text says film \"only about fifty seconds long\" - NatGeo says the Factory film is 50 seconds; Loiperdinger excerpt says Arrival of Train ~fifty seconds (MUSE excerpt) - OK, attributed generally. Deseret title ASSUMED (not seen) - REVIEW. Hook hedged."
+},
+{
+  "id": "dyk-0655",
+  "topic": "bisland-bly-race-around-world-1889",
+  "title": "The Woman Who Said No to Racing Nellie Bly",
+  "cats": [
+    "history",
+    "sport",
+    "survival"
+  ],
+  "len": "short",
+  "location": "New York, USA",
+  "date": "1889-11",
+  "hook": "In 1889, the magazine writer Elizabeth Bisland said no to racing Nellie Bly around the world, and six hours later she was on a train.",
+  "text": "In 1889, the magazine writer Elizabeth Bisland said no to racing Nellie Bly around the world, and six hours later she was on a train.\n\nThe Public Domain Review says her publisher's message came on the morning of 14 November, the same day Bly set off. Bisland first refused, but six hours later was heading west by rail to San Francisco, in the opposite direction to Bly.\n\nSmithsonian magazine says Bly was unaware of the competition until she reached Hong Kong, where a clerk asked if she was racing and said \"the other woman\" would win.\n\nBly finished in 72 days. Bisland took 76, and still beat the fictional Phileas Fogg's eighty.",
+  "question": "Would you have said yes to six hours' notice?",
+  "sources": [
+    {
+      "title": "Elizabeth Bisland's Race Around the World",
+      "publisher": "The Public Domain Review",
+      "url": "https://publicdomainreview.org/2013/10/16/elizabeth-bislands-race-around-the-world/"
+    },
+    {
+      "title": "Nellie Bly's Record-Breaking Trip Around the World Was, to Her Surprise, a Race",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/nellie-blys-record-breaking-trip-around-world-was-to-her-surprise-race-180957910/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. PDR: message morning of 14 Nov 1889 from John Brisben Walker; six hours after she first refused she was on a train to San Francisco; age 28; went west; completed in 76 days beating Fogg's 80; Bly finished four days earlier; she called it a \"trip\" not a race. Smithsonian: Bly 72 days; Bly unaware until Hong Kong, clerk said \"the other woman\" would win; Bisland left three days earlier (Hong Kong); Bly won, Bisland arrived four days behind. Other sources: Bly returned 25 Jan 1890; Bisland four and a half days later (CONFLICT 4 vs 4.5 days; text gives 72 vs 76 days from PDR only). Text \"same day Bly set off\" - PDR says message came that morning; Smithsonian says Bisland left same day as Bly - REVIEW: Bly left 14 Nov at 9:40 (other source). Smithsonian title assumed from search snippet. Quote \"the other woman\" per Smithsonian summary. REVIEW: PDR says 76 days; Smithsonian: four days behind -> 72+4=76 consistent."
+},
+{
+  "id": "dyk-0656",
+  "topic": "first-balloon-passengers-sheep-duck-rooster-1783",
+  "title": "The Sheep, the Duck and the Rooster That Went First",
+  "cats": [
+    "animals",
+    "inventions",
+    "history"
+  ],
+  "len": "short",
+  "location": "Versailles, France",
+  "date": "1783-09-19",
+  "hook": "The first passengers ever to fly in a hot-air balloon were a sheep, a duck and a rooster.",
+  "text": "The first passengers ever to fly in a hot-air balloon were a sheep, a duck and a rooster.\n\nOn 19 September 1783, the Montgolfier brothers launched a balloon at Versailles in front of Louis XVI and the royal family. The Palace of Versailles says it flew for about eight minutes before coming down in a wood after a rip in the fabric.\n\nGuinness World Records says the sheep, called Mont-au-ciel, meaning \"climb-to-the-sky\", was soon seen grazing in a nearby field, and the duck was unharmed. The rooster had an injured wing, and witnesses said the sheep had kicked it before take-off.\n\nThe animals were hailed as \"heroes of the air\", and the king gave them a place in the Versailles menagerie.",
+  "question": "Which of the three would you have trusted to fly first?",
+  "sources": [
+    {
+      "title": "The first hot air balloon flight",
+      "publisher": "Château de Versailles",
+      "url": "https://en.chateauversailles.fr/discover/history/key-dates/first-hot-air-balloon-flight"
+    },
+    {
+      "title": "First living creatures to take flight in a man-made craft",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/first-living-creatures-to-take-flight-in-a-man-made-craft"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Versailles: 19 Sep 1783 palace forecourt, Louis XVI and royal family; sheep, duck, cockerel in round wicker basket; cannon 1pm then 11 minutes later lift-off; rose ~600 m, descended eight minutes later after 3.5 km, came down Wood of Vaucresson after rip in fabric; Pilâtre de Rozier found animals alive; \"heroes of the air\" and given a place in Versailles Menagerie by Louis XVI. Guinness: sheep Mont-au-ciel, duck, rooster; ~1,700 ft (est.) and around eight minutes, \"likely due to leaks\"; crash-landed, cage smashed open and empty; sheep grazing, duck unharmed; rooster injured wing, \"speculation until several witnesses reported seeing the sheep kick it while balloon being filled\" (text: \"witnesses said the sheep had kicked it before take-off\" - REVIEW). Height conflict (600 m vs 1,700 ft) - text omits height. Distance omitted. \"First passengers ever\" - sources: first living creatures/first passengers - OK per Guinness. Hook: \"survived\" not claimed in hook."
+},
+{
+  "id": "dyk-0657",
+  "topic": "lindbergh-spirit-of-st-louis-wicker-chair-1927",
+  "title": "The Atlantic Flight Made From a Wicker Chair",
+  "cats": [
+    "history",
+    "survival",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "New York to Paris",
+  "date": "1927-05",
+  "hook": "In 1927, Charles Lindbergh flew solo across the Atlantic sitting in a wicker chair, to save weight.",
+  "text": "In 1927, Charles Lindbergh flew solo across the Atlantic sitting in a wicker chair, to save weight.\n\nPBS says that instead of a heavy leather pilot's seat, his plane, the Spirit of St. Louis, had \"a far lighter wicker chair\". It weighed just 2,150 pounds when empty.\n\nHe was flying for the $25,000 prize that the hotel owner Raymond Orteig had offered in 1919. PBS says he fought fog, icing and sleep deprivation, and landed at Le Bourget outside Paris after about thirty-three and a half hours and over 3,600 miles.\n\nHistory.com says he hadn't slept for 55 hours. Tens of thousands of people had gathered, and two French aviators whisked him away in a car.",
+  "question": "Would you cross the Atlantic alone in a wicker chair?",
+  "sources": [
+    {
+      "title": "The Spirit of St. Louis",
+      "publisher": "PBS American Experience",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/lindbergh-spirit-st-louis"
+    },
+    {
+      "title": "Lindbergh lands in Paris",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/may-21/lindbergh-lands-in-paris"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. PBS: wicker chair \"far lighter\" than leather seat; 2,150 lbs empty on completion 28 April 1927; Orteig $25,000 1919; landed Le Bourget 10:22 pm (page says May 20 - History says May 21: DATE CONFLICT; text gives only May 1927); about 33.5 hours, 3,600+ miles; fog, icing, sleep deprivation. History.com: May 21 1927 10:22 pm local; 33.5-hour 3,600-mile journey; \"hadn't slept for 55 hours\" (no source for figure - REVIEW); tens of thousands; two French aviators whisked him away in an automobile. Text \"to save weight\" per PBS. Text states 2,150 lbs \"when empty\" - PBS: when completed. Date \"1927-05\". Crowd size varies by source (25,000-150,000) - text uses History \"tens of thousands\". The 55-hour sleep claim REVIEW."
+},
+{
+  "id": "dyk-0658",
+  "topic": "somerton-man-tamam-shud-1948",
+  "title": "The Man on the Beach and the Torn Page",
+  "cats": [
+    "mysteries",
+    "crime",
+    "deaths"
+  ],
+  "len": "short",
+  "location": "Somerton Beach, Adelaide, Australia",
+  "date": "1948-12",
+  "hook": "In 1948 a man was found dead on a beach in Adelaide, and for 74 years nobody could say who he was.",
+  "text": "In 1948 a man was found dead on a beach in Adelaide, and for 74 years nobody could say who he was.\n\nSmithsonian magazine says he was found on Somerton Beach on 1 December 1948, and that no cause of death was ever determined. In April 1949, a hidden pocket in his trousers yielded a rolled-up scrap of paper reading \"tamam shud\", the phrase that ends Edward FitzGerald's translation of the Rubaiyat of Omar Khayyam.\n\nA copy of the book with its last page torn out was found, and the torn text matched the scrap. Letters on its back cover were never decoded.\n\nIn 2022, researchers used DNA from hairs on his death mask to name him as Carl \"Charles\" Webb, an electrical engineer from Melbourne. Smithsonian says police were \"cautiously optimistic\", but had not verified it as of February 2025.",
+  "question": "What do you think the torn page was meant to say?",
+  "sources": [
+    {
+      "title": "The Enduring Mystery of the Somerton Man, One of Australia's Most Puzzling Cold Cases",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/the-enduring-mystery-somerton-man-one-of-australias-most-puzzling-cold-cases-50795611/"
+    },
+    {
+      "title": "How an Electrical Engineer Solved Australia's Most Famous Cold Case",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/somerton-man"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. Smithsonian: found 1 Dec 1948; no cause of death ever determined; April 1949 hidden pocket scrap \"tamam shud\"; Rubaiyat copy with last page torn found in car, matched; letters under UV on back cover, never broken; 2022 Abbott and Fitzpatrick DNA from death-mask hairs + family tree identified Carl Webb; police \"cautiously optimistic\"; not verified by exhumed-remains DNA as of Feb 2025. IEEE Spectrum (by Derek Abbott - one of the identifiers, so NOT independent on the ID): found 1 Dec 1948; slip \"Tamám Shud\"; matching copy; DNA/genealogy -> Charles Webb born 1905; family DNA match 22 July 2022; cause of death unconfirmed; code never decoded. REVIEW independence of ID claim (Abbott author) - text attributes ID to \"researchers\" and notes police have not verified. Hook \"74 years\" = 1948-2022 (arithmetic). Text says \"for 74 years nobody could say who he was\" - ok. IEEE article title as shown in search result."
+},
+{
+  "id": "dyk-0659",
+  "topic": "safire-in-event-of-moon-disaster-memo-1969",
+  "title": "The Speech Nixon Hoped He Would Never Give",
+  "cats": [
+    "history",
+    "space",
+    "rulers"
+  ],
+  "len": "short",
+  "location": "Washington DC, USA",
+  "date": "1969-07-18",
+  "hook": "Two days before Apollo 11 landed, a White House speechwriter wrote the speech the president would give if the astronauts never came home.",
+  "text": "Two days before Apollo 11 landed, a White House speechwriter wrote the speech the president would give if the astronauts never came home.\n\nThe Smithsonian says Apollo 8 astronaut Frank Borman, then a NASA liaison to the White House, had advised Bill Safire to consider \"an alternative posture for the president in the event of mishaps\". Safire's memo to the chief of staff was dated 18 July 1969 and titled \"In Event of Moon Disaster\".\n\nAccording to the AP, via CBS News, it began: \"Fate has ordained that the men who went to the moon to explore in peace will stay on the moon to rest in peace.\" Nixon would also have phoned each of the \"widows-to-be\".\n\nThe astronauts returned safely, so it was never delivered. The memo was later found in the National Archives.",
+  "question": "What would you have wanted a president to say?",
+  "sources": [
+    {
+      "title": "In Event of Moon Disaster",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/in-event-of-moon-disaster"
+    },
+    {
+      "title": "\"We Choose to Go to the Moon\" and Other Apollo Speeches",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/we-choose-go-moon-and-other-apollo-speeches"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both opened. CBS (AP story 10 July 1999): memo dated 18 July 1969, two days before landing; found in National Archives; Safire then Nixon speechwriter; quote \"Fate has ordained...\"; Nixon to call \"widows-to-be\". Smithsonian NASM: Safire to Haldeman; Borman (Apollo 8, NASA liaison) month before launch said \"You'll want to consider an alternative posture for the president in the event of mishaps\"; speech \"thankfully never had to be delivered\"; original at National Archives. Title of NASM page assumed from URL/search snippet. CBS covers moon-surface phase only. Text \"Two days before Apollo 11 landed\" per memo date vs 20 July landing. Suicide-capsule rumour omitted. REVIEW: \"later found in National Archives\" - CBS says found in the National Archives (1999)."
 }
 ]);

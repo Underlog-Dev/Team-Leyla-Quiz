@@ -6,7 +6,7 @@ global.DYK = { add: l => all.push(...l) };
 files.forEach(f => { try { eval(fs.readFileSync(path.join(__dirname, f), 'utf8')); } catch (e) { errs.push(f + ': cannot load - ' + e.message); } });
 const catIds = D.CATS.map(c => c.id), ids = {}, topics = {};
 const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return null; } };
-const rootDom = h => { if (!h) return h; const p = h.split('.'); const n = (/^(co|org|ac|gov)\.uk$/.test(p.slice(-2).join('.'))) ? 3 : 2; return p.slice(-n).join('.'); };
+const rootDom = h => { if (!h) return h; const p = h.split('.'); const n = (/^(co|org|ac|gov)\.uk$|^(com|org|gov|edu|net)\.(au|nz)$/.test(p.slice(-2).join('.'))) ? 3 : 2; return p.slice(-n).join('.'); };
 all.forEach(s => {
   const w = n => errs.push((s.id || '?') + ': ' + n);
   ['id', 'title', 'cats', 'len', 'text', 'hook', 'question', 'sources', 'verified', 'status', 'topic', 'notes'].forEach(k => { if (!s[k] || (Array.isArray(s[k]) && !s[k].length)) w('missing ' + k); });
