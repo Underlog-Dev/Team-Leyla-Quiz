@@ -25424,5 +25424,69 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "Both opened. Legislation.gov.uk: Act dated 10 Feb 1972 (c.2); possession formally taken 18 Sep 1955 under Royal Warrant 14 Sep 1955 addressed to Captain of HMS Vidal; incorporated into Scotland (Western Isles; District of Harris NOT on page). Royal Marines History: 18 Sep 1955 annexed; party Lt-Cdr Desmond Scott RN, Sgt Brian Peel RM, Cpl AA Fraser RM, James Fisher civilian naturalist and former Royal Marine; winched by helicopter from HMS Vidal; brass plaque on Hall's Ledge, Union Flag; plaque signed Capt R H Connell; Peel experienced rock climber. \"four men\" = four names listed. Royal Marines History is a hobby site - REVIEW weak second source. Page title assumed from URL. Admiralty announcement 21 Sep omitted. \"Last land grab\" in title: unsupported superlative (\"last territorial expansion of the British Empire\" appeared only in unopened snippet) - REVIEW: retitle. Page title of Act is its short title."
+},
+{
+  "id": "dyk-0935",
+  "topic": "pied-piper-hamelin-1284-real-event",
+  "title": "The Pied Piper Might Be a True Story",
+  "cats": [
+    "legends",
+    "history",
+    "mysteries",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Hamelin, Germany",
+  "date": "1284",
+  "hook": "The Pied Piper of Hamelin may be based on a true story, and the rats were probably added later.",
+  "text": "The Pied Piper of Hamelin may be based on a true story, and the rats were probably added later.\n\nScholars generally believe the legend grew from a real event. The tale says that on 26 June 1284, a man with a pipe led 130 children out of the German town of Hamelin. The earliest evidence is a stained glass window, put up in the town church around 1300. It was destroyed in the 17th century, but it had been written about and copied by then.\n\nHere's the odd bit. The early texts say nothing about rats. They turn up in the 16th century, along with the unpaid piper taking his revenge. As for what happened to the children, there are plenty of theories, from plague to a crusade to a move eastwards. Nobody knows for sure.",
+  "question": "What do the earliest accounts of the Pied Piper leave out?",
+  "sources": [
+    {
+      "title": "The mystery of the Pied Piper",
+      "publisher": "Cambridge University Library Language Collections blog",
+      "url": "https://languagecollections-blog.lib.cam.ac.uk/2024/03/19/the-mystery-of-the-pied-piper/"
+    },
+    {
+      "title": "The Enduring Legacy of the Pied Piper of Hamelin",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/enduring-legacy-pied-piper-hamelin"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 26 June 1284 as the traditional date, 130 children, window c.1300 destroyed in 17th C, early texts no rats, rats added later (Mental Floss says 16th C). Theories hedged. Left out: Black Death detail, music ban, eyewitness account."
+},
+{
+  "id": "dyk-0936",
+  "topic": "king-alfred-burnt-loaves-not-cakes",
+  "title": "Alfred Burned Loaves, Not Cakes",
+  "cats": [
+    "history",
+    "legends",
+    "british",
+    "rulers"
+  ],
+  "len": "short",
+  "location": "Athelney, Somerset",
+  "date": "",
+  "hook": "King Alfred's famous burnt cakes were originally loaves, and a Viking hero was blamed for burning some too.",
+  "text": "King Alfred's famous burnt cakes were originally loaves, and a Viking hero was blamed for burning some too.\n\nThe story goes that Alfred, on the run from Viking armies, took refuge at Athelney in Somerset. A swineherd's wife left him to watch her loaves, he got distracted, and they burned. She told him off, not realising he was the king.\n\nProfessor McTurk of the University of Leeds says the change to \"cakes\" is a much more recent development. He adds that the Viking hero Ragnar Hairybreeks is also said to have burned loaves, so the tale may be propaganda from the Danelaw period.\n\nHistory Hit says the story first appears at least a century after Alfred's reign, so it probably never happened.",
+  "question": "What did Alfred supposedly burn before it became cakes?",
+  "sources": [
+    {
+      "title": "Who says King Alfred burned the cakes?",
+      "publisher": "University of Leeds (via EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/817591"
+    },
+    {
+      "title": "10 Things You Might Not Know About King Alfred the Great",
+      "publisher": "History Hit",
+      "url": "https://www.historyhit.com/things-you-might-not-know-about-king-alfred-the-great/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Leeds release 9 Mar 2007 (McTurk, first name not given). History Hit: at least a century after. Left out: earliest source (Life of St Neot) because not stated in opened pages. REVIEW: \"probably never happened\" is History Hit wording softened."
 }
 ]);
