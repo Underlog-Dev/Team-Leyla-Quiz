@@ -164,5 +164,165 @@ DYK.add([
   "verified": "2026-12-28",
   "status": "verified",
   "notes": "Both: Godalming, autumn 1726, claimed to give birth to rabbits, doctors fooled and court involved, taken to London, confessed under threat of painful examination, Bridewell, sent home, widely ridiculed, doctors' reputations damaged. Left out: which royal surgeon, rabbit rate, lodging, accomplice details, later life (single source or conflicting)."
+},
+{
+  "id": "dyk-0569",
+  "topic": "blackbeard-last-stand-ocracoke-1718",
+  "title": "Blackbeard's Last Battle",
+  "cats": [
+    "crime",
+    "history"
+  ],
+  "len": "short",
+  "location": "Ocracoke, North Carolina",
+  "date": "1718",
+  "hook": "On 22 November 1718, the pirate Blackbeard met his end off Ocracoke in the Outer Banks.",
+  "text": "On 22 November 1718, the pirate Blackbeard met his end off Ocracoke in the Outer Banks.\n\nLieutenant Robert Maynard of the Royal Navy led the attack in two small vessels, but both ran aground. Blackbeard's cannon fire hit them hard. Maynard then hid men below deck, and when the pirates boarded, they burst up and the fight turned into a brutal hand-to-hand struggle.\n\nBlackbeard reportedly died with about five gunshot wounds and some twenty cuts and stabs, though that figure was an estimate. His head was taken back to Virginia and displayed as a warning to other pirates.",
+  "question": "Would you have hidden below deck and waited for the signal?",
+  "sources": [
+    {
+      "title": "Blackbeard (Edward Teach)",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/caha/learn/historyculture/blackbeard-edward-teach.htm"
+    },
+    {
+      "title": "How Blackbeard Lost His Head in a Bloody, Sword-Swinging Battle",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/blackbeard-pirate-killed"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: 22 Nov 1718, Ocracoke, Lt Robert Maynard, two vessels aground, cannon fire, men hidden below deck, hand-to-hand fight, roughly five shot and twenty cut wounds (an estimate), head taken to Virginia. Left out: exact fate/place of head display (pages differ), cause of death, length of fight, headless swimming legend (called later legend), crew sizes."
+},
+{
+  "id": "dyk-0570",
+  "topic": "van-meegeren-fake-vermeer-goering",
+  "title": "The Forger Who Painted His Way Out of a Death Sentence",
+  "cats": [
+    "crime",
+    "history"
+  ],
+  "len": "short",
+  "location": "Netherlands",
+  "date": "1940s",
+  "hook": "After the Second World War, a Dutch artist faced a possible death sentence, and his defence was that he was a forger.",
+  "text": "After the Second World War, a Dutch artist faced a possible death sentence, and his defence was that he was a forger.\n\nHan van Meegeren had spent the 1930s and 1940s creating fake paintings in the style of Vermeer. One of them ended up in the collection of the Nazi leader Hermann Goering. When it was traced back to van Meegeren, he was accused of a collaboration offence that carried the death penalty.\n\nTo prove the fakes were his, he painted another in front of witnesses, using antique-style methods to make the paint look old. It worked. He was treated as a forger rather than a traitor, and died in 1947.",
+  "question": "Would you confess to a crime to avoid a worse one?",
+  "sources": [
+    {
+      "title": "Han van Meegeren (1889-1947) - Copies, Fakes, & Forgeries",
+      "publisher": "Colby College",
+      "url": "https://web.colby.edu/copiesfakesforgeries/?p=236"
+    },
+    {
+      "title": "The Death Penalty for Forgery?",
+      "publisher": "King's College London",
+      "url": "https://www.kcl.ac.uk/research/the-death-penalty-for-forgery"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: Dutch, 1889-1947, forged Vermeer-style works 1930s-40s, a fake reached Goering, charged with offence carrying death penalty, painted another forgery to prove it, used aged-looking techniques. Left out: where/when the proof painting was made (pages differ), sentence, exact death date, whether he sold directly to Goering."
+},
+{
+  "id": "dyk-0571",
+  "topic": "gardner-museum-heist-1990",
+  "title": "The Empty Frames",
+  "cats": [
+    "crime",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Boston, Massachusetts",
+  "date": "1990",
+  "hook": "On 18 March 1990, two men posing as police officers walked into a Boston museum and walked out with thirteen works of art.",
+  "text": "On 18 March 1990, two men posing as police officers walked into a Boston museum and walked out with thirteen works of art.\n\nThe Isabella Stewart Gardner Museum says the guards were handcuffed and tied up in the basement, and the thieves left about 81 minutes after arriving. The FBI describes it as the largest property crime in the world, with the art worth over half a billion dollars.\n\nNone of the stolen works have been returned. The museum offers a ten million dollar reward, and empty frames still hang where the paintings used to be, as a sign of hope that they will come home one day.",
+  "question": "Would you have believed two police officers knocking at that hour?",
+  "sources": [
+    {
+      "title": "Stolen Museum Artwork",
+      "publisher": "FBI",
+      "url": "https://www.fbi.gov/wanted/seeking-info/stolen-museum-artwork"
+    },
+    {
+      "title": "The Theft",
+      "publisher": "Isabella Stewart Gardner Museum",
+      "url": "https://www.gardnermuseum.org/about/theft-story"
+    },
+    {
+      "title": "History's Biggest Art Heist",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/historys-biggest-art-heist-remains-unsolved"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Agreed: 18 March 1990, 13 works, unsolved, $10 million reward by museum, over $500 million value (FBI, HISTORY), empty frames remain (museum). 81 minutes and guards tied in basement: museum page. Left out: number of empty frames, finial reward, statute of limitations, 2013 FBI statement."
+},
+{
+  "id": "dyk-0572",
+  "topic": "burke-and-hare-edinburgh-1828",
+  "title": "The Murders That Fed the Anatomists",
+  "cats": [
+    "crime",
+    "british"
+  ],
+  "len": "short",
+  "location": "Edinburgh",
+  "date": "1827-1829",
+  "hook": "In 1828, two men in Edinburgh were found to have been murdering people and selling the bodies to a surgeon.",
+  "text": "In 1828, two men in Edinburgh were found to have been murdering people and selling the bodies to a surgeon.\n\nWilliam Burke and William Hare supplied the anatomist Dr Robert Knox, at a time when medical schools were desperately short of bodies to teach from. When the crimes came to light, Hare turned King's Evidence and walked free.\n\nBurke was hanged on 28 January 1829, and his body was then dissected. His skeleton is still kept at the University of Edinburgh's Anatomical Museum. Knox was never charged, but his reputation was ruined.",
+  "question": "Does it surprise you that one of the pair simply walked free?",
+  "sources": [
+    {
+      "title": "Burke and Hare",
+      "publisher": "University of Edinburgh",
+      "url": "https://medicine-vet-medicine.ed.ac.uk/about/history/burke-and-hare"
+    },
+    {
+      "title": "From crime to collection: Burke and Hare at the Library",
+      "publisher": "National Library of Scotland",
+      "url": "https://www.nls.uk/collections/stories/scottish-history/burke-and-hare-at-the-library/"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: murders in Edinburgh 1827-28, bodies sold to Dr Robert Knox, Hare turned King's Evidence, Burke hanged 28 Jan 1829 and dissected, skeleton at Edinburgh's Anatomical Museum, Knox never charged and reputation ruined. Left out: victim count (16 vs 14+), arrest date, 'publicly dissected' (not stated), Knox effigy (single source)."
+},
+{
+  "id": "dyk-0573",
+  "topic": "washington-death-december-1799",
+  "title": "George Washington's Last Days",
+  "cats": [
+    "deaths",
+    "history"
+  ],
+  "len": "short",
+  "location": "Mount Vernon, Virginia",
+  "date": "1799",
+  "hook": "George Washington died at Mount Vernon on 14 December 1799, just two days after a day spent out in cold, wet weather.",
+  "text": "George Washington died at Mount Vernon on 14 December 1799, just two days after a day spent out in cold, wet weather.\n\nBy the night of the 13th he had a sore throat, and he woke in the early hours with a fever and difficulty breathing. At his own request he was bled before the doctors arrived, and they then bled him repeatedly, taking a very large share of his blood. Bleeding was a common treatment at the time.\n\nWashington had asked not to be placed in the family vault straight away. Accounts say his body waited three days.",
+  "question": "What would you have wanted done differently?",
+  "sources": [
+    {
+      "title": "The Death of George Washington",
+      "publisher": "George Washington's Mount Vernon",
+      "url": "https://www.mountvernon.org/digital-encyclopedia/article/the-death-of-george-washington"
+    },
+    {
+      "title": "The mysterious death of George Washington",
+      "publisher": "National Constitution Center",
+      "url": "https://constitutioncenter.org/blog/the-mysterious-death-of-george-washington"
+    },
+    {
+      "title": "Every Necessary Care and Attention: George Washington and Medicine",
+      "publisher": "U.S. National Library of Medicine",
+      "url": "https://www.nlm.nih.gov/exhibition/georgewashington/exhibition5.html"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Agreed: died 14 Dec 1799 at Mount Vernon, ill after cold wet weather on 12 Dec, repeated bleeding incl. at his request, burial not rushed (Mount Vernon + Constitution Center: three days). Left out: number of bleedings, blood quantity (pages differ), overseer name, time of death, fear of premature burial as motive (single source), remedies (single source)."
 }
 ]);
