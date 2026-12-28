@@ -207,5 +207,276 @@ DYK.add([
   "verified": "2026-12-28",
   "status": "verified",
   "notes": "Both: near Mantua, Neolithic, young man and woman, face to face. Ages, exact date (5,500 yrs vs 5000-4000 BC), discovery year and grave goods conflict or are single-source so left out. \"Lifted as a single block\" is Archaeology only; \"media nickname\" Archaeology; \"Romeo and Juliet\" Ministry. Decay explanation of embrace is Ministry (canvas decomposition), hedged as \"may be partly\"."
+},
+{
+  "id": "dyk-0644",
+  "topic": "human-body-glows-visible-light-2009",
+  "title": "You Glow, But You Cannot See It",
+  "cats": [
+    "body",
+    "science"
+  ],
+  "len": "short",
+  "location": "Japan",
+  "date": "2009",
+  "hook": "Your body gives off a faint glow of visible light, and it is about a thousand times too weak for your eyes to see.",
+  "text": "Your body gives off a faint glow of visible light, and it is about a thousand times too weak for your eyes to see. In 2009 Japanese researchers, led by Masaki Kobayashi, photographed it using an extremely sensitive camera cooled to minus 120 degrees Celsius, in a completely dark room.\n\nThey imaged five healthy young men every three hours over several days. The glow rose and fell with the time of day, peaking at around four in the afternoon, and it was strongest on the face.\n\nThe researchers think it comes from chemical reactions in the body's energy processes that produce free radicals, rather than from body heat.",
+  "question": "Would you believe you are at your brightest at four in the afternoon?",
+  "sources": [
+    {
+      "title": "Photographing the glow of the human body",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/photographing-the-glow-of-the-human-body"
+    },
+    {
+      "title": "Imaging of Ultraweak Spontaneous Photon Emission from Human Body Displaying Diurnal Rhythm (PLoS ONE)",
+      "publisher": "National Library of Medicine (PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2707605/"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both agree on five male volunteers, camera at -120C, 1000x weaker than the eye, peak late afternoon (~4pm), face strongest, free radicals. Body heat dismissal is NatGeo only (the paper found oral temperature did not correlate); phrased as \"rather than body heat\" per NatGeo - REVIEW. Researchers described as Japanese; Okamura omitted. Live Science page failed to load."
+},
+{
+  "id": "dyk-0645",
+  "topic": "tolkien-grave-beren-and-luthien",
+  "title": "Beren and Lúthien on a Gravestone",
+  "cats": [
+    "love",
+    "british"
+  ],
+  "len": "short",
+  "location": "Wolvercote, Oxford, England",
+  "date": "1970s",
+  "hook": "On a shared gravestone in Oxford, J.R.R. Tolkien and his wife Edith have two extra names carved beneath their own.",
+  "text": "On a shared gravestone in Oxford, J.R.R. Tolkien and his wife Edith have two extra names carved beneath their own. Under Edith's is Lúthien, and under his is Beren.\n\nThey are the lovers from Tolkien's legends, a mortal man and an immortal elf who gives up her immortality for him. One account says it was Tolkien himself who decided to have the names added after Edith died. Another says the story was inspired by Edith dancing for him in a grove of hemlocks while he recovered from illness.\n\nThe grave is in Wolvercote Cemetery, and fans still visit it.",
+  "question": "Would you want your love story carved into a gravestone as a legend?",
+  "sources": [
+    {
+      "title": "J.R.R. Tolkien's Grave",
+      "publisher": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/places/jrr-tolkiens-grave"
+    },
+    {
+      "title": "Beren and Lúthien Reflects Tolkien's Real-Life Love Story",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2017/05/31/529749053/beren-and-l-thien-reflects-tolkiens-real-life-love-story"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: the gravestone has Beren and Lúthien beneath the Tolkiens' names, Wolvercote near Oxford. Tolkien deciding to add the names is NPR only; the hemlock dance is Atlas Obscura only; both hedged as \"one account says\". Death years, Roos and 1917 omitted (not both-sourced). \"Fans still visit\" is Atlas Obscura listing. Elf giving up immortality is common knowledge of the legend, not in either source - REVIEW and soften if desired."
+},
+{
+  "id": "dyk-0646",
+  "topic": "heloise-abelard-letters-pere-lachaise",
+  "title": "Héloïse and Abélard: A Love Story in Letters",
+  "cats": [
+    "love",
+    "history"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "12th century",
+  "hook": "In twelfth-century Paris, a famous teacher and his brilliant pupil fell in love, and it ended in one of history's most famous tragedies.",
+  "text": "In twelfth-century Paris, a famous teacher and his brilliant pupil fell in love, and it ended in one of history's most famous tragedies. Héloïse's uncle, Fulbert, was furious. He ordered Abélard to be castrated as punishment.\n\nBoth lovers then entered religious life, but they never stopped writing. Their letters, full of passion and philosophy, have been read for centuries.\n\nThey are said to have promised to be buried together, and today they share a tomb at Père Lachaise cemetery in Paris, where visitors still make wishes at it.",
+  "question": "Would your love letters still be read in nine hundred years?",
+  "sources": [
+    {
+      "title": "Connaissez-vous l'histoire des amants maudits, Héloïse et Abélard ?",
+      "publisher": "Ville de Paris (paris.fr)",
+      "url": "https://www.paris.fr/pages/connaissez-vous-l-histoire-des-amants-maudits-heloise-et-abelard-35076"
+    },
+    {
+      "title": "The Correspondence of Heloise and Abelard",
+      "publisher": "Europeana",
+      "url": "https://www.europeana.eu/pl/blog/the-correspondence-of-heloise-and-abelard-love-friendship-and-philosophy-in-the-middle-ages"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: 12th century Paris, teacher and student, Fulbert had Abélard castrated, both entered religious life, letters, Père Lachaise tomb. Ages conflict (17/18, ten vs ~22 years) - omitted. Marriage/son Astrolabe Europeana only - omitted. \"Promised to be buried together\" and 1817/wishes from Paris.fr only; hedged. Legend of mixed remains not supported by either page - left out. Paris.fr page also frames the 1817 move as a marketing operation."
+},
+{
+  "id": "dyk-0647",
+  "topic": "little-albert-experiment-1920",
+  "title": "Little Albert and the White Rat",
+  "cats": [
+    "psychology"
+  ],
+  "len": "short",
+  "location": "Baltimore, United States",
+  "date": "1919-1920",
+  "hook": "Around 1920, two American psychologists taught a baby to be afraid of a white rat, and the experiment is still argued over a century later.",
+  "text": "Around 1920, two American psychologists taught a baby to be afraid of a white rat, and the experiment is still argued over a century later. John B. Watson and his assistant Rosalie Rayner worked with a baby boy known as Albert B., pairing the rat with a loud noise.\n\nSoon the child showed fear of the rat alone, and the fear spread to other furry objects. But the study was never completed, and Albert left before any attempt to remove the fear.\n\nToday it is criticised for its tiny sample and weak methods, and for questionable ethics. Researchers have also tried to work out who the child really was, though that remains unproven.",
+  "question": "Should a study like this ever be allowed today?",
+  "sources": [
+    {
+      "title": "Looking back: Finding Little Albert",
+      "publisher": "The Psychologist (British Psychological Society)",
+      "url": "https://bps.org.uk/psychologist/looking-back-finding-little-albert"
+    },
+    {
+      "title": "Little Albert Study",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/psychology/little-albert-study"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: Watson and Rayner, Albert B., white rat, fear generalised to furry objects, around 1920 (BPS winter 1919/20, EBSCO 1920). Loud noise detail EBSCO only; BPS says deconditioning never done and gives ethics criticism; EBSCO gives methodological criticism. Baby age and identity (Douglas Merritte, disputed, BPS author has a stake) left out. Baltimore location from Johns Hopkins (BPS) - REVIEW."
+},
+{
+  "id": "dyk-0648",
+  "topic": "ten-percent-brain-myth-william-james",
+  "title": "You Do Not Use Only Ten Percent of Your Brain",
+  "cats": [
+    "body",
+    "psychology",
+    "science"
+  ],
+  "len": "short",
+  "location": "United States",
+  "date": "1907 onwards",
+  "hook": "The idea that we only use ten percent of our brains is a myth, and nobody can say for sure where it started.",
+  "text": "The idea that we only use ten percent of our brains is a myth, and nobody can say for sure where it started. One candidate is the American psychologist William James, who wrote in 1907 that we use only a small part of our possible mental and physical resources. That is not the same as ten percent of the brain.\n\nAlbert Einstein is often credited with the claim too, but no such quote has been documented.\n\nIn reality, the brain is active throughout the day, and even during sleep. It makes up a small share of body weight yet uses about 20 percent of the body's energy.",
+  "question": "Have you ever believed this one, or seen a film that did?",
+  "sources": [
+    {
+      "title": "Do People Only Use 10 Percent of Their Brains?",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/"
+    },
+    {
+      "title": "Do we use only 10 percent of our brain?",
+      "publisher": "McGovern Institute, MIT",
+      "url": "https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: false, William James quote, brain uses ~20% of energy, active all day. 1907 and Einstein quote undocumented from MIT; SciAm says Einstein supposedly. Body-weight percentage conflicts (2% vs 3%) - left out. SciAm page has no date; \"no one knows origin\" from SciAm."
+},
+{
+  "id": "dyk-0649",
+  "topic": "lopburi-monkey-buffet-festival",
+  "title": "The Monkey Banquet of Lopburi",
+  "cats": [
+    "cultures",
+    "animals"
+  ],
+  "len": "short",
+  "location": "Lopburi, Thailand",
+  "date": "Last Sunday of November",
+  "hook": "Every November in the Thai city of Lopburi, the monkeys sit down to a banquet.",
+  "text": "Every November in the Thai city of Lopburi, the monkeys sit down to a banquet. On the last Sunday of the month, towers of fruit, including watermelon, pineapple and durian, are laid out for the local macaques, among the ruins of the Phra Prang Sam Yot temple.\n\nLocals believe the monkeys bring good luck and fortune to the area, and respect for monkeys is linked to the story of the monkey king Hanuman and his army, who helped in a great battle in Hindu tradition.\n\nOne of the sources notes that visitors and tourists are part of why the monkeys are valued too.",
+  "question": "What would you put on the menu for a monkey banquet?",
+  "sources": [
+    {
+      "title": "Monkey Buffet Festival",
+      "publisher": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/foods/monkey-buffet-festival"
+    },
+    {
+      "title": "The Monkey Festival Bringing Good Fortune to Thailand",
+      "publisher": "Culture Trip",
+      "url": "https://theculturetrip.com/asia/thailand/lop-buri/articles/the-monkey-festival-bringing-good-fortune-to-thailand"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: last Sunday of November, fruit incl. pineapple/watermelon/durian, monkeys bring good luck, Phra Prang Sam Yot, Hanuman. Temple age conflicts (13th vs 11th C) and founding year/founder not in either - omitted. Tourism remark Culture Trip only. \"In Hindu tradition\" from Atlas (Rama epic)."
+},
+{
+  "id": "dyk-0650",
+  "topic": "la-tomatina-bunol-1945",
+  "title": "La Tomatina: A Food Fight That Began With a Parade",
+  "cats": [
+    "cultures",
+    "ridiculous",
+    "food"
+  ],
+  "len": "short",
+  "location": "Buñol, Spain",
+  "date": "1945",
+  "hook": "The world-famous tomato fight in the Spanish town of Buñol is said to have started by accident.",
+  "text": "The world-famous tomato fight in the Spanish town of Buñol is said to have started by accident. Most accounts say it began on the last Wednesday of August 1945, during a parade of giants and big heads, when a scuffle broke out and someone grabbed tomatoes from a nearby vegetable stall to throw. The police broke it up.\n\nThe next year, young people came back with tomatoes of their own. Later the authorities tried to ban it. In 1957 locals held a mock funeral for the tomato in protest, and by 1959 the fight was allowed as an official festival.\n\nIt is still held on the last Wednesday of August.",
+  "question": "Would you join in, or watch from a balcony?",
+  "sources": [
+    {
+      "title": "La Tomatina: How a Spanish Town Throws the World's Biggest Food Fight",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/tomatina-festival-spain-biggest-food-fight-tomatoes"
+    },
+    {
+      "title": "La Tomatina comenzó con una pelea cerca de un puesto de verduras",
+      "publisher": "Público",
+      "url": "https://www.publico.es/sociedad/tomatina-comenzo-pelea-cerca-puesto-verduras.amp.html"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: last Wednesday of August 1945, parade fight, tomatoes from a stall, police, repeat in following year, 1957 tomato funeral, legal by 1959, held last Wednesday of August. \"Most accounts\" hedges the origin (HISTORY says exact origins unconfirmed). Tonnage and ticket caps left out (different years). Whether the ban came under Franco omitted (Público does not name him)."
+},
+{
+  "id": "dyk-0651",
+  "topic": "dunce-word-duns-scotus",
+  "title": "The Genius Who Became a Dunce",
+  "cats": [
+    "words"
+  ],
+  "len": "short",
+  "location": "Scotland and England",
+  "date": "13th-16th centuries",
+  "hook": "The word dunce comes from the name of one of the cleverest thinkers of the Middle Ages.",
+  "text": "The word dunce comes from the name of one of the cleverest thinkers of the Middle Ages. John Duns Scotus was a Scottish scholar of philosophy and theology, thought to have been born around 1265 at Duns in the Scottish Borders.\n\nHis followers, the Scotists, were hugely influential in the universities until the Reformation. But when Renaissance humanists turned against medieval theology, they mocked his followers as hair-splitting pedants.\n\nThe insult stuck and slid downhill, until by the 1570s a dunce meant any dull-witted student, which is a harsh fate for a man who was later honoured by the Catholic Church.",
+  "question": "Can you think of another clever person whose name became an insult?",
+  "sources": [
+    {
+      "title": "dunce",
+      "publisher": "Online Etymology Dictionary",
+      "url": "https://www.etymonline.com/word/dunce"
+    },
+    {
+      "title": "In a Word: The Dunce Who Shaped Catholic Theology",
+      "publisher": "The Saturday Evening Post",
+      "url": "https://www.saturdayeveningpost.com/2019/01/in-a-word-the-dunce-who-shaped-catholic-theology/"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: Duns Scotus, born around 1265 at Duns, followers mocked at Renaissance/Reformation, word weakened to dull student. 1570s date from Etymonline only. Beatified 1993 (Post) - phrased \"later honoured by the Catholic Church\". Dunce-cap date conflicts (1792 vs 1840) - omitted. \"Scottish Borders\" for Berwickshire is a modern gloss."
+},
+{
+  "id": "dyk-0652",
+  "topic": "bubble-wrap-wallpaper-1957",
+  "title": "Bubble Wrap Was Meant to Be Wallpaper",
+  "cats": [
+    "inventions",
+    "everyday",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "New Jersey, United States",
+  "date": "1957",
+  "hook": "Bubble Wrap was invented in 1957 as a wallpaper, and the idea flopped.",
+  "text": "Bubble Wrap was invented in 1957 as a wallpaper, and the idea flopped. Two men, an American engineer Alfred Fielding and a Swiss chemist Marc Chavannes, were trying to make a textured wall covering that would appeal to the Beat generation.\n\nNobody wanted bumpy wallpaper. Success only came after they started selling it as packaging material, and the company they founded, Sealed Air, went on to make it a household name.\n\nIt is a classic case of an invention that found its fortune by accident, doing a job nobody had planned for it.",
+  "question": "Would you have had Bubble Wrap on your living room wall?",
+  "sources": [
+    {
+      "title": "The Accidental Invention of Bubble Wrap",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/accidental-invention-bubble-wrap-180971325/"
+    },
+    {
+      "title": "The Original Purpose of Bubble Wrap",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/original-purpose-bubble-wrap"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: 1957, Fielding and Chavannes, textured wallpaper for the Beat generation. Packaging success later and Sealed Air from Smithsonian (founded 1960); Mental Floss mentions a trademark. \"Engineer\" for Fielding and \"New Jersey\" are Mental Floss/common; \"engineer\" not stated by either - REVIEW. \"Nobody wanted it\" is a gloss on Smithsonian (it only says success came with packaging). Greenhouse insulation (Smithsonian only) and IBM left out."
 }
 ]);
