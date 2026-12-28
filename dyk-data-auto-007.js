@@ -183,5 +183,190 @@ DYK.add([
   "verified": "2026-12-28",
   "status": "verified",
   "notes": "Agreed (with Rock Hall essay as third check): 1967 Liberty ad in NME, Taupin sent lyrics, John responded, Williams linked them, Taupin lyricist/John composer, signed to Dick James Music. First collaboration Lady Samantha (Songwriters Hall). Left out: \"never met\" claim and 17 June date (eltonjohn.com only), ages, song count. Rock Hall says neither audition led anywhere, so the ad is not said to have paired them directly."
+},
+{
+  "id": "dyk-0618",
+  "topic": "nero-fiddled-while-rome-burned-myth-64",
+  "title": "Did Nero Really Fiddle While Rome Burned?",
+  "cats": [
+    "rulers",
+    "history",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Rome, Italy",
+  "date": "July AD 64",
+  "hook": "Nero did not fiddle while Rome burned, for the very good reason that the fiddle had not been invented.",
+  "text": "Nero did not fiddle while Rome burned, for the very good reason that the fiddle had not been invented.\n\nBowed instruments did not exist in ancient Rome. If Nero played anything, it would have been a cithara, a wooden, stringed instrument rather like a lyre.\n\nThe great fire broke out in July AD 64, and both sources say Nero was away at Antium, now Anzio, when it started. The historian Tacitus reports a rumour that Nero was blamed for the fire, and that he in turn blamed the Christians. Stories of him performing while the city burned come from writers hostile to him, so the famous picture is more legend than record.",
+  "question": "Which other famous “fact” about history do you think might be a myth?",
+  "sources": [
+    {
+      "title": "Did Nero Really Fiddle While Rome Burned?",
+      "publisher": "HISTORY (A&E Television Networks)",
+      "url": "https://www.history.com/news/did-nero-really-fiddle-while-rome-burned"
+    },
+    {
+      "title": "Did Nero Fiddle While Rome Burned?",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/did-nero-fiddle-while-rome-burned"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: fire July AD 64; Nero at Antium; no fiddles/bowed instruments in Rome; cithara; Tacitus rumour of blame and Christians. Left out: six days, 70 percent destroyed, Troy-singing (single-source each), relief measures. Hostile-writers point from Live Science (Drake) only, phrased gently."
+},
+{
+  "id": "dyk-0619",
+  "topic": "charles-i-extra-shirt-execution-1649",
+  "title": "The King Who Asked for an Extra Shirt",
+  "cats": [
+    "rulers",
+    "history",
+    "british"
+  ],
+  "len": "short",
+  "location": "Whitehall, London, England",
+  "date": "30 January 1649",
+  "hook": "On the morning of his execution, King Charles I made a request about his clothes because he was worried about the cold.",
+  "text": "On the morning of his execution, King Charles I made a request about his clothes because he was worried about the cold.\n\nIt was a bitterly cold Tuesday, 30 January 1649. Charles asked for an extra shirt to wear so that he would not shiver. He did not want the watching crowd to mistake shaking from cold for trembling with fear.\n\nA memoir by his attendant Thomas Herbert, published in 1678, records him saying the season was so sharp that it might make him shake. The execution took place outside the Banqueting House in Whitehall. People often say he wore two shirts, but the sources only say an extra or thicker one.",
+  "question": "What would you have wanted to wear on the hardest day of your life?",
+  "sources": [
+    {
+      "title": "The execution of Charles I",
+      "publisher": "Historic Royal Palaces",
+      "url": "https://www.hrp.org.uk/banqueting-house/history-and-stories/the-execution-of-charles-i/"
+    },
+    {
+      "title": "Relics of King Charles I’s execution",
+      "publisher": "London Museum",
+      "url": "https://londonmuseum.org.uk/collections/london-stories/relics-king-charles-is-execution"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: cold morning of 30 Jan 1649, asked for extra/thicker shirt so as not to shiver and appear afraid, executed outside Banqueting House. Herbert 1678 memoir via London Museum. \"Two shirts\" is a simplification; neither source says he wore exactly two."
+},
+{
+  "id": "dyk-0620",
+  "topic": "lady-jane-grey-nine-days-queen-1553",
+  "title": "The Teenage Queen of Nine Days",
+  "cats": [
+    "rulers",
+    "history",
+    "british"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "July 1553",
+  "hook": "Lady Jane Grey was queen of England for only about nine days.",
+  "text": "Lady Jane Grey was queen of England for only about nine days.\n\nWhen the young Edward VI lay dying in 1553, a plan was drawn up to keep his Catholic half-sister Mary from the throne. It was driven by John Dudley, Duke of Northumberland, and it put Jane, a teenage cousin, in her place.\n\nHer reign ended on 19 July 1553, when Mary Tudor was recognised as queen. Jane was imprisoned in the Tower of London and executed on 12 February 1554, while still a teenager. Smithsonian Magazine points out that the later picture of her as a helpless pawn is a myth: she was a strong-minded scholar who stood by her beliefs.",
+  "question": "Would you have wanted the crown if it came with that kind of danger?",
+  "sources": [
+    {
+      "title": "Lady Jane Grey",
+      "publisher": "Historic Royal Palaces",
+      "url": "https://www.hrp.org.uk/tower-of-london/history-and-stories/lady-jane-grey/"
+    },
+    {
+      "title": "The Tragic Story of England’s Nine-Day Queen",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/tragic-story-englands-nine-day-queen-180964042/"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: about nine days, ending 19 July 1553 with Mary recognised; Edward VI succession plan driven by Northumberland; Tower; executed 12 Feb 1554 as a teenager. Left out: exact age (16 vs 17), whether Jane died with or after Guildford, \"shortest reign\" claim (HRP only)."
+},
+{
+  "id": "dyk-0621",
+  "topic": "alexander-iii-scotland-death-1286",
+  "title": "The King Who Rode Off Into the Night",
+  "cats": [
+    "rulers",
+    "deaths",
+    "history"
+  ],
+  "len": "short",
+  "location": "Kinghorn, Fife, Scotland",
+  "date": "1286",
+  "hook": "In 1286, a stormy night ride to see his new wife ended the life of King Alexander III of Scotland.",
+  "text": "In 1286, a stormy night ride to see his new wife ended the life of King Alexander III of Scotland.\n\nAlexander was riding to Kinghorn in Fife, where his new bride Yolande, daughter of the Count of Dreux, was waiting. According to a medieval chronicle, he set out after a feast despite a storm and warnings from his nobles. In the darkness, he and his guides lost the road, and he fell from his horse. The Royal Family website says he fell near a cliff at Kinghorn.\n\nThe details come from a chronicle, so treat them as reported rather than proven.",
+  "question": "Would you have turned back that night?",
+  "sources": [
+    {
+      "title": "Alexander III (r. 1249-1286)",
+      "publisher": "The Royal Family (royal.uk)",
+      "url": "https://www.royal.uk/alexander-iii-r-1249-1286"
+    },
+    {
+      "title": "1286 - Alexander III dies",
+      "publisher": "National Library of Scotland",
+      "url": "https://digital.nls.uk/scotlandspages/timeline/1286.html"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: died 1286 after falling from his horse riding to Kinghorn to see his new bride Yolande. NLS (Lanercost chronicle) only: feast, storm, darkness, lost guides. royal.uk only: cliff near Kinghorn. Left out: exact date, ferryman warning. Removed unsupported heir line."
+},
+{
+  "id": "dyk-0622",
+  "topic": "james-ii-scotland-cannon-roxburgh-1460",
+  "title": "The King Killed by His Own Cannon",
+  "cats": [
+    "rulers",
+    "deaths",
+    "war"
+  ],
+  "len": "short",
+  "location": "Roxburgh Castle, Scotland",
+  "date": "August 1460",
+  "hook": "King James II of Scotland was killed when one of his own cannon exploded.",
+  "text": "King James II of Scotland was killed when one of his own cannon exploded.\n\nIn August 1460 he was besieging Roxburgh Castle, which the English had held for a very long time. He was standing near one of his guns when it blew up and killed him. He was just 29.\n\nHistory Today says he may have ordered the gun fired as a salute to the arrival of his queen, Mary, though that is uncertain. A chronicler writing roughly a century later said the blast broke his thigh. The siege went on, and the castle fell a few days afterwards.",
+  "question": "Do you think new technology is always safe to stand next to?",
+  "sources": [
+    {
+      "title": "James II of Scots killed at Roxburgh",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/james-ii-scots-killed-roxburgh"
+    },
+    {
+      "title": "James II (r. 1437-1460)",
+      "publisher": "The Royal Family (royal.uk)",
+      "url": "https://www.royal.uk/james-ii-r-1437-1460"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: died August 1460 at siege of Roxburgh Castle, near one of his cannon when it exploded, aged 29. History Today only: saluting Queen Mary (hedged), thigh detail from later chronicler (Pitscottie), castle fell days later. Left out: \"instantly\" (royal.uk only, conflicts), burial. Removed unsupported artillery-fascination claim."
+},
+{
+  "id": "dyk-0623",
+  "topic": "puyi-last-emperor-gardener-china",
+  "title": "From Emperor of China to Gardener",
+  "cats": [
+    "rulers",
+    "history"
+  ],
+  "len": "short",
+  "location": "Beijing, China",
+  "date": "1967",
+  "hook": "Puyi became emperor of China when he was a toddler and ended up working as a gardener.",
+  "text": "Puyi became emperor of China when he was a toddler and ended up working as a gardener.\n\nHe was chosen as emperor at about the age of two by the dying Empress Dowager Cixi, and he became the last emperor of China. Decades later he was living under the communist government.\n\nThe South China Morning Post says he was pardoned in 1959 and then worked at the Beijing Botanical Garden, where a photo from 1960 shows him tending flowers. History.co.uk adds that he also worked as a guide at the Forbidden City, where he had once been emperor. He died in 1967 at the age of 61.",
+  "question": "What do you think it felt like to walk back into a palace as a tourist guide?",
+  "sources": [
+    {
+      "title": "The Last Emperor",
+      "publisher": "History (history.co.uk)",
+      "url": "https://www.history.co.uk/article/the-last-emperor"
+    },
+    {
+      "title": "Remembering China’s last emperor, Puyi, 50 years after his death",
+      "publisher": "South China Morning Post",
+      "url": "https://www.scmp.com/magazines/style/people-events/article/2115727/remembering-chinas-last-emperor-puyi-50-years-after"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: emperor aged about two, chosen by Cixi; worked as gardener at Beijing Botanical Garden; died 1967. SCMP: pardon 1959, 1960 photo. history.co.uk: guide at Forbidden City, died aged 61. Left out: 1908 enthronement year not stated by either page (date field is general), the \"what it felt like\" is a question only. Date field set to death year only."
 }
 ]);
