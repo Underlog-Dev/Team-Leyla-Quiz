@@ -368,5 +368,189 @@ DYK.add([
   "verified": "2026-12-28",
   "status": "verified",
   "notes": "Both: emperor aged about two, chosen by Cixi; worked as gardener at Beijing Botanical Garden; died 1967. SCMP: pardon 1959, 1960 photo. history.co.uk: guide at Forbidden City, died aged 61. Left out: 1908 enthronement year not stated by either page (date field is general), the \"what it felt like\" is a question only. Date field set to death year only."
+},
+{
+  "id": "dyk-0624",
+  "topic": "popsicle-frank-epperson-1905",
+  "title": "The Eleven-Year-Old Who Invented the Popsicle",
+  "cats": [
+    "inventions",
+    "food",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "California, United States",
+  "date": "1905",
+  "hook": "The Popsicle was reportedly invented by accident by an eleven-year-old boy who left his drink outside overnight.",
+  "text": "The Popsicle was reportedly invented by accident by an eleven-year-old boy who left his drink outside overnight.\n\nAccording to the story, Frank Epperson mixed powdered soda with water in 1905 and left it out with the stirring stick still in it. By morning it had frozen solid, and the stick made a handy handle.\n\nHe first called his creation the “Epsicle”, and his own children later renamed it the Popsicle. Details of the tale vary between accounts, including where in California it happened, so it rests largely on Epperson’s own telling. It remains a lovely example of an accident turning into a sweet treat.",
+  "question": "What flavour would you have wanted to find in your cup that morning?",
+  "sources": [
+    {
+      "title": "Frozen History: The Story of the Popsicle",
+      "publisher": "HISTORY (A&E Television Networks)",
+      "url": "https://www.history.com/news/frozen-history-the-story-of-the-popsicle"
+    },
+    {
+      "title": "Frank Epperson",
+      "publisher": "Lemelson-MIT Program",
+      "url": "https://lemelson.mit.edu/resources/frank-epperson"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both (plus NPR as a third): age 11, 1905, powdered soda and water left outside overnight with stick, frozen, first called Epsicle, children renamed it Popsicle. Left out: patent year (1923 vs 1924 conflict), place (Oakland vs San Francisco), prices, sale to Joe Lowe."
+},
+{
+  "id": "dyk-0625",
+  "topic": "hawaiian-pizza-sam-panopoulos-1962",
+  "title": "The Hawaiian Pizza That Came From Ontario",
+  "cats": [
+    "food",
+    "british",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Chatham, Ontario, Canada",
+  "date": "1962",
+  "hook": "Hawaiian pizza has nothing to do with Hawaii; it is credited to a Greek-born restaurant owner in Ontario, Canada.",
+  "text": "Hawaiian pizza has nothing to do with Hawaii; it is credited to a Greek-born restaurant owner in Ontario, Canada.\n\nSam Panopoulos ran the Satellite restaurant in Chatham, Ontario, with his brothers. He is said to have added pineapple to a pizza in 1962, liking the mix of sweet and savoury. The name “Hawaiian” is said to come from the brand of canned pineapple he used, not from the islands.\n\nOther people have made rival claims, so it is safest to say it is credited to him. Sam died in 2017.",
+  "question": "Pineapple on pizza: delicious or a crime?",
+  "sources": [
+    {
+      "title": "Sam Panopolous",
+      "publisher": "The Canadian Encyclopedia (Historica Canada)",
+      "url": "https://thecanadianencyclopedia.ca/en/article/sam-panopolous"
+    },
+    {
+      "title": "Sam Panopoulos, Canadian inventor of Hawaiian pizza, dies at 82",
+      "publisher": "CBC News",
+      "url": "https://www.cbc.ca/1.4155044"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: Panopoulos, Satellite restaurant in Chatham, Ontario, pineapple and ham, 1962, sweet-and-savoury idea. Name from canned pineapple brand: Canadian Encyclopedia and Canada's History. Rival claims noted by Canadian Encyclopedia. Left out: pineapple brand name, birth/death details beyond year, age at death."
+},
+{
+  "id": "dyk-0626",
+  "topic": "tomato-poisonous-reputation-europe",
+  "title": "When Europe Thought Tomatoes Were Dangerous",
+  "cats": [
+    "food",
+    "history",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Europe",
+  "date": "16th century onwards",
+  "hook": "For a long time, many Europeans and early Americans treated the tomato with suspicion.",
+  "text": "For a long time, many Europeans and early Americans treated the tomato with suspicion.\n\nIn 1544 the Italian botanist Pietro Andrea Mattioli grouped the tomato with nightshades and mandrakes, plants with a poisonous reputation. In 1597 the English herbalist John Gerard described the plant as having a rank and stinking smell.\n\nOne popular explanation says rich people got sick from eating tomatoes off pewter plates, because the acid drew out lead. Smithsonian Magazine calls that theory doubtful, and the leaves and stalk are the toxic parts, not the fruit. The tale of a man eating a basket of tomatoes on a courthouse step to prove them safe is also a legend with no record behind it.",
+  "question": "Could you imagine a world where nobody dared put ketchup on their chips?",
+  "sources": [
+    {
+      "title": "Why the Tomato Was Feared in Europe for More Than 200 Years",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/why-the-tomato-was-feared-in-europe-for-more-than-200-years-863735/"
+    },
+    {
+      "title": "Sinful. Poisonous. Stinky? How tomatoes overcame their wicked reputation",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/tomato-history-salem-new-jersey"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: Mattioli 1544 nightshade link; Gerard 1597 \"rank and stinking\"; pewter/lead idea mentioned; colonial suspicion. Pewter explanation hedged (NatGeo states it, Smithsonian doubts it). Courthouse-steps tale is a legend per NatGeo (no record). Leaves/stalk toxic: Smithsonian only, stated lightly. Left out: colonial first-reference dates (conflict)."
+},
+{
+  "id": "dyk-0627",
+  "topic": "napoleon-iii-aluminium-cutlery-anecdote",
+  "title": "The Emperor Who Served Dinner on Aluminium",
+  "cats": [
+    "rulers",
+    "business",
+    "science"
+  ],
+  "len": "short",
+  "location": "France",
+  "date": "19th century",
+  "hook": "Today aluminium wraps your sandwiches, but in the nineteenth century it was treated as a precious metal.",
+  "text": "Today aluminium wraps your sandwiches, but in the nineteenth century it was treated as a precious metal.\n\nIt was extremely hard to extract, so for a time it was valued more highly than gold. The Science Museum Group describes it as an expensive curiosity used in jewellery. Napoleon III backed research into it, hoping to use it for lightweight armour and weapons.\n\nA famous story says he gave his most honoured guests aluminium cutlery. NPR calls that an often-repeated story, and the Science History Institute notes it has no cited source, so it may be a popular anecdote rather than a documented banquet. What is clear is how rare aluminium once was.",
+  "question": "What everyday material do you think might one day become precious again?",
+  "sources": [
+    {
+      "title": "Aluminum: Common Metal, Uncommon Past",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/stories/magazine/aluminum-common-metal-uncommon-past/"
+    },
+    {
+      "title": "Aluminum’s strange journey from precious metal to beer can",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2019/12/05/785099705/aluminums-strange-journey-from-precious-metal-to-beer-can"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: Napoleon III funded aluminium research for lightweight armour/weapons; aluminium once prized above gold; honoured guests got aluminium utensils (story, hedged). Science Museum Group (third page): precious metal, expensive curiosity, jewellery. Left out: dates, plates, what lesser guests got (silver vs gold conflict), prices (Science History says price was near silver by 1859, so the more-than-gold claim is hedged to \"for a time\")."
+},
+{
+  "id": "dyk-0628",
+  "topic": "steamboat-willie-premiere-1928",
+  "title": "Mickey Mouse Goes Public",
+  "cats": [
+    "screen",
+    "history"
+  ],
+  "len": "short",
+  "location": "New York, United States",
+  "date": "18 November 1928",
+  "hook": "Mickey Mouse made his public debut at a New York cinema on 18 November 1928.",
+  "text": "Mickey Mouse made his public debut at a New York cinema on 18 November 1928.\n\nThe cartoon was Steamboat Willie, and it premiered at the Colony Theatre in New York. Disney sources describe it as the first cartoon with synchronised sound, and that date is celebrated as Mickey’s birthday.\n\nIt was not actually the first Mickey cartoon made. Two silent ones, Plane Crazy and The Gallopin’ Gaucho, had been made earlier in 1928, but Steamboat Willie was the one the public saw first. The Disney fan club D23 says Walt Disney supplied Mickey’s squeaks himself.",
+  "question": "Do you know what Mickey’s very first sounds were?",
+  "sources": [
+    {
+      "title": "Steamboat Willie (film)",
+      "publisher": "D23, the Official Disney Fan Club",
+      "url": "https://d23.com/a-to-z/steamboat-willie/"
+    },
+    {
+      "title": "Nov. 18, 1928",
+      "publisher": "TIME",
+      "url": "https://content.time.com/time/specials/packages/article/0,28804,1977881_1977883_1978080,00.html"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Premiere 18 Nov 1928 at Colony Theater: TIME, D23, EBSCO, Library of Congress essay. First synchronised-sound cartoon: D23 and Disney Company page (hedged \"Disney sources describe it as\"). Earlier silent Mickey cartoons: Library of Congress essay and EBSCO. Voice: D23 (and softly EBSCO) only, attributed."
+},
+{
+  "id": "dyk-0629",
+  "topic": "lassie-played-by-male-dogs-pal",
+  "title": "Lassie Was a Girl, But the Dogs Were Boys",
+  "cats": [
+    "screen",
+    "animals"
+  ],
+  "len": "short",
+  "location": "Hollywood, United States",
+  "date": "1940s",
+  "hook": "Lassie is a female character, but the dogs who played her have all been male.",
+  "text": "Lassie is a female character, but the dogs who played her have all been male.\n\nIn the first film, Lassie Come Home, the filmmakers wanted a female dog. According to Turner Classic Movies, a male stunt dog called Pal performed so well that he won the starring role, and the studio publicity team kept it quiet that “she” was a he. The original female dog was replaced because she was shedding heavily.\n\nCountry Life says all nine dogs who played Lassie in the MGM films and the TV series were male, and Pal’s descendants carried on the role. It is a lovely bit of movie magic.",
+  "question": "Would you have spotted the difference on screen?",
+  "sources": [
+    {
+      "title": "Lassie Come Home",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/31294/lassie-come-home"
+    },
+    {
+      "title": "Rough collies: everything you need to know",
+      "publisher": "Country Life",
+      "url": "https://www.countrylife.co.uk/out-and-about/dogs/rough-collies-268007"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "TCM: female dog wanted, male stunt dog Pal cast, publicity kept secret, original female replaced for heavy shedding. Country Life: nine male dogs. NPR: \"played by male dogs\". Encyclopedia.com: Pal male collie, descendants played role. Left out: year 1943 (not on TCM page as fetched), any reason about size or coat (unsupported)."
 }
 ]);
