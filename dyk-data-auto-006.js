@@ -449,5 +449,155 @@ DYK.add([
   "verified": "2026-12-28",
   "status": "verified",
   "notes": "Both: on-stage proposal in London, Ontario, February 1968; about 7,000 audience (NBC attributes to johnnycash.com, Biography repeats); June accepted. Biography.com says earlier proposals reportedly failed (\"reportedly\"). Quotes are later recollections (NBC) so left out. Left out: exact date, song, wedding date/place (NBC single)."
+},
+{
+  "id": "dyk-0602",
+  "topic": "schumann-clara-wieck-court-battle-1840",
+  "title": "The Father Who Took Schumann to Court",
+  "cats": [
+    "love",
+    "music"
+  ],
+  "len": "short",
+  "location": "Leipzig, Germany",
+  "date": "1840",
+  "hook": "Clara Wieck's father fought her marriage to Robert Schumann so hard that the couple had to go to court to win it.",
+  "text": "Clara Wieck's father fought her marriage to Robert Schumann so hard that the couple had to go to court to win it.\n\nFriedrich Wieck opposed the match and made accusations against Robert, attacking his money, his character and his health, including claims about drinking. Robert filed suit in July 1839. Wieck refused to attend the court's reconciliation hearing.\n\nThe court ruled in the couple's favour, and they married on 12 September 1840, the day before Clara's 21st birthday.\n\nWhether the law would have forced Wieck's hand in the end is another question, but the pair were not willing to wait to find out.",
+  "question": "Would you fight a court case for love?",
+  "sources": [
+    {
+      "title": "Clara and Robert Schumann",
+      "publisher": "Berliner Philharmoniker",
+      "url": "https://www.berliner-philharmoniker.de/en/stories/clara-and-robert-schumann"
+    },
+    {
+      "title": "Composers in the Court Room: Schumann versus Wieck",
+      "publisher": "Interlude",
+      "url": "https://interlude.hk/composers-in-the-court-room-robert-schumann-versus-friedrich-wieck/"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: Wieck opposed and made accusations incl. drinking; suit filed July 1839 (Interlude 16 July); Wieck skipped reconciliation hearing; court favoured couple; married 12 Sept 1840, day before Clara turned 21 (Interlude + Encyclopedia.com). Left out: exact ruling date (sources differ), church, 1837 engagement, Interlude framing about one more day of waiting."
+},
+{
+  "id": "dyk-0603",
+  "topic": "kahlo-rivera-married-twice-1929-1940",
+  "title": "Married, Divorced, Married Again",
+  "cats": [
+    "love",
+    "history"
+  ],
+  "len": "quick",
+  "location": "San Francisco, California",
+  "date": "1929-1940",
+  "hook": "Frida Kahlo and Diego Rivera married in 1929, divorced in 1939, and then married each other again.",
+  "text": "Frida Kahlo and Diego Rivera married in 1929, divorced in 1939, and then married each other again.\n\nThe second wedding took place in San Francisco in December 1940, on Rivera's birthday. They did it twice, to each other.",
+  "question": "Would you marry the same person twice?",
+  "sources": [
+    {
+      "title": "Frida and Diego",
+      "publisher": "Google Arts & Culture",
+      "url": "https://artsandculture.google.com/story/ygWxUtETc0ZEKA"
+    },
+    {
+      "title": "The life and times of Frida Kahlo and Diego Rivera",
+      "publisher": "Art Gallery of NSW",
+      "url": "https://www.artgallery.nsw.gov.au/artboards/frida-kahlo-diego-rivera/?p=1"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: married 1929, divorced 1939, remarried 1940 in San Francisco (Google Arts & Culture + Mental Floss), remarriage on 8 Dec 1940 = Rivera's birthday (AGNSW \"54th birthday\"; Google gives 8 December). Left out: reasons for divorce (framings differ), conditions of remarriage, wedding day 1929."
+},
+{
+  "id": "dyk-0604",
+  "topic": "zachary-taylor-death-1850-exhumation-1991",
+  "title": "The President Who Was Dug Up to Check for Murder",
+  "cats": [
+    "deaths",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Washington DC and Louisville, Kentucky",
+  "date": "1850 and 1991",
+  "hook": "More than 140 years after President Zachary Taylor died, his body was dug up to test whether he had been poisoned.",
+  "text": "More than 140 years after President Zachary Taylor died, his body was dug up to test whether he had been poisoned.\n\nTaylor fell ill after a hot Fourth of July event in 1850, reportedly after eating cherries and milk, and died days later. The official cause was given as cholera morbus, an old term for severe stomach illness, and rumours of poison soon followed.\n\nIn 1991 his remains were exhumed at Louisville, Kentucky, so the theory could be tested. The results found no evidence of poisoning.\n\nThe cherries and milk are part of the traditional account rather than a proven cause, and what really killed him is still a matter of informed guesswork.",
+  "question": "Would you want your body tested after you died?",
+  "sources": [
+    {
+      "title": "Grave Sightings: Zachary Taylor",
+      "publisher": "Mental Floss",
+      "url": "https://mentalfloss.com/article/60224/grave-sightings-zachary-taylor"
+    },
+    {
+      "title": "Post-Mortem Publicity",
+      "publisher": "American Heritage",
+      "url": "https://americanheritage.com/post-mortem-publicity"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: illness after hot 4 July 1850 event with cherries and milk; died days later; official cause cholera morbus/gastroenteritis; exhumed 1991 at Louisville; tests found no evidence of poisoning. Pages differ on whether trace arsenic found, so only \"no evidence of poisoning\". Left out: cholera as true cause (Mental Floss \"probable\" only), names of coroner/author, death date."
+},
+{
+  "id": "dyk-0605",
+  "topic": "pope-john-xxi-viterbo-room-collapse-1277",
+  "title": "The Pope Killed by a New Room",
+  "cats": [
+    "deaths",
+    "history"
+  ],
+  "len": "short",
+  "location": "Viterbo, Italy",
+  "date": "1277",
+  "hook": "A pope's reign ended in 1277 when part of a freshly added room at his palace in Viterbo came down on him.",
+  "text": "A pope's reign ended in 1277 when part of a freshly added room at his palace in Viterbo came down on him.\n\nPope John XXI had a new room built onto the papal palace at Viterbo, a city north of Rome. The new room collapsed on him. He was badly hurt and died of his injuries, around six days later, according to older accounts. The date usually given for his death is 20 May 1277.\n\nSources disagree on details, such as whether the room was a study or a bedroom, and exactly what fell, so it is best to say simply that part of the new room came down.\n\nHistory.com adds that there may not have been foul play: hasty building is the likelier culprit.",
+  "question": "Would you move into a brand new room before the plaster had dried?",
+  "sources": [
+    {
+      "title": "10 Grisly Papal Deaths",
+      "publisher": "History.com",
+      "url": "https://www.history.com/news/10-grisly-papal-deaths"
+    },
+    {
+      "title": "Pope John XXI",
+      "publisher": "Catholic Encyclopedia (New Advent)",
+      "url": "https://www.newadvent.org/cathen/08429c.htm"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: died at Viterbo 20 May 1277; room newly added to papal palace; collapse killed him. Six days (New Advent; Hektoen agrees roughly a week); room type (study vs bedroom) and ceiling vs room differ, so vague. \"No foul play\" claim is History.com, attributed."
+},
+{
+  "id": "dyk-0606",
+  "topic": "roman-vomitorium-myth-entrance-passage",
+  "title": "The Vomitorium Was Not What You Think",
+  "cats": [
+    "ancient",
+    "words"
+  ],
+  "len": "short",
+  "location": "Ancient Rome",
+  "date": "Roman era",
+  "hook": "A Roman vomitorium was not a room where feasters went to be sick so they could eat more.",
+  "text": "A Roman vomitorium was not a room where feasters went to be sick so they could eat more.\n\nThe word really meant a passage or entrance in a theatre, amphitheatre or stadium, through which crowds poured in and out quickly. The idea is that the crowd was \"spewed out\" at the end of the show.\n\nThe Roman writer Macrobius used the word for such passages around the late 4th century. The party-room meaning only crept in much later, and the Oxford English Dictionary is said to cite a 1923 novel, Antic Hay by Aldous Huxley, for it.\n\nThat does not mean no Roman ever threw up at a feast: writers like Seneca joked about it. There was just no special room for it.",
+  "question": "What other Roman fact do you suspect is a myth?",
+  "sources": [
+    {
+      "title": "Vomitoriums: Fact or Fiction?",
+      "publisher": "History.com",
+      "url": "https://www.history.com/news/vomitoriums-fact-or-fiction"
+    },
+    {
+      "title": "Purging the Myth of the Vomitorium",
+      "publisher": "Scientific American",
+      "url": "https://scientificamerican.com/article/purging-the-myth-of-the-vomitorium"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: passage/exit in theatre or stadium for crowds; not a purging room; Macrobius used the word (late 4th c. per History.com); Huxley 1923 Antic Hay (History.com says OED cites; SciAm less specific, hedged \"said to\"); Seneca joke (SciAm). Left out: Colosseum entrance numbers, Mumford, myth start date (sources differ). Mental Floss also supports."
 }
 ]);
