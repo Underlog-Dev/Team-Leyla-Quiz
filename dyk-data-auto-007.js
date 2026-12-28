@@ -742,5 +742,36 @@ DYK.add([
   "verified": "2026-12-28",
   "status": "verified",
   "notes": "Both: 1929 catheter via own arm vein into heart, X-ray, shared 1956 Nobel, basis for heart studies. Boss ban: Nobel only. \"Circus stunt\": TIME only. Left out: quote, colleague who started insertion, nurse, prize money. Removed first names; TIME gives surnames only."
+},
+{
+  "id": "dyk-0636",
+  "topic": "colonel-blood-crown-jewels-1671",
+  "title": "The Man Who Tried to Steal the Crown Jewels and Was Pardoned",
+  "cats": [
+    "crime",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Tower of London, England",
+  "date": "1671",
+  "hook": "In 1671, a man named Colonel Thomas Blood tried to steal the Crown Jewels from the Tower of London, was caught, and was then pardoned.",
+  "text": "In 1671, a man named Colonel Thomas Blood tried to steal the Crown Jewels from the Tower of London, was caught, and was then pardoned.\n\nBlood befriended the jewel keeper and used a ploy involving a supposed marriage between his “nephew” and the keeper’s daughter to gain access. His son was also involved in the plot. The scheme failed and Blood was caught.\n\nThen came the surprise. King Charles II reportedly pardoned him, and Blood received rewards, with the sources mentioning a pension or Irish land. Why is a mystery. Perhaps the king was amused, or perhaps Blood was an agent or spy. Blood died in 1680.",
+  "question": "Why do you think a king would reward someone who tried to steal his crown?",
+  "sources": [
+    {
+      "title": "The Man Who Stole the Crown Jewels",
+      "publisher": "HISTORY (A&E Television Networks)",
+      "url": "https://www.history.com/articles/the-man-who-stole-the-crown-jewels"
+    },
+    {
+      "title": "The King, the Crown and the Colonel",
+      "publisher": "The National Archives (UK)",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/the-king-the-crown-the-colonel/"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: 1671, Tower of London, befriended jewel keeper, nephew-marriage ploy, son involved, caught, pardoned by Charles II with rewards (pension per National Archives, Irish land per History), motive uncertain, Blood died 1680. Left out: exact date, what was taken, violence, accomplice names (History only)."
 }
 ]);
