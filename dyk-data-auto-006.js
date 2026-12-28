@@ -149,5 +149,155 @@ DYK.add([
   "verified": "2026-12-28",
   "status": "verified",
   "notes": "Both: no evidence she said it; French line is about brioche; Rousseau told a similar story in Confessions about a \"great princess\" while she was a child; pinned on her around 1789. Left out: exact Rousseau year (sources differ), earlier queens blamed, pate-crust version, pamphlet absence (single)."
+},
+{
+  "id": "dyk-0592",
+  "topic": "napoleon-height-french-inches-gillray-myth",
+  "title": "Napoleon Was Not Actually Short",
+  "cats": [
+    "rulers",
+    "history"
+  ],
+  "len": "short",
+  "location": "France and Britain",
+  "date": "1800s",
+  "hook": "Napoleon is the world's most famous short man, and he was not especially short at all.",
+  "text": "Napoleon is the world's most famous short man, and he was not especially short at all.\n\nHis height was about 5 ft 6 in in English measurements. French records, however, gave it as roughly 5 ft 2, and the trick is in the units: the French inch was longer than the English one, so the same man looks smaller on paper if you read the numbers carelessly.\n\nBritish cartoonists did the rest. James Gillray's caricatures, such as the 1803 \"Little Boney\", drew him as a tiny, tantrum-throwing figure, and the image stuck for more than two centuries.\n\nAccounts differ on exactly how he compared with other Frenchmen, but he was certainly not the pocket-sized emperor of the cartoons.",
+  "question": "Which other famous person has a reputation that came from a cartoon?",
+  "sources": [
+    {
+      "title": "Was Napoleon even short?",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/napoleon-complex-height-discrimination-men-history"
+    },
+    {
+      "title": "Napoleon complex short",
+      "publisher": "History.com",
+      "url": "https://www.history.com/news/napoleon-complex-short"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: about 5 ft 6 in English measure; French record about 5 ft 2; French inch longer; Gillray caricatures (Little Boney 1803). Left out: exact comparison with average Frenchman (sources differ: average vs a little above), autopsy, valet names, quote about Gillray (single)."
+},
+{
+  "id": "dyk-0593",
+  "topic": "caligula-incitatus-horse-consul-claim",
+  "title": "Did Caligula Really Make His Horse a Consul?",
+  "cats": [
+    "rulers",
+    "ancient"
+  ],
+  "len": "short",
+  "location": "Rome",
+  "date": "AD 37-41",
+  "hook": "Caligula is famous for supposedly making his horse a consul, but even the ancient writers do not quite say that.",
+  "text": "Caligula is famous for supposedly making his horse a consul, but even the ancient writers do not quite say that.\n\nThe main sources are Suetonius and Cassius Dio, who wrote well after Caligula's reign. Suetonius describes the horse, Incitatus, living in a marble stall with an ivory manger, and Dio describes lavish feeding. Both say Caligula planned or promised to make the horse a consul. Neither says he actually did.\n\nModern historians doubt the whole story. Some read it as a savage joke aimed at the Senate, others as hostile reporting from writers who disliked him, rather than proof of madness.\n\nSo the horse in the Senate is best treated as a rumour with a very long life.",
+  "question": "Do you think it was a joke, an insult to the senators, or just gossip?",
+  "sources": [
+    {
+      "title": "Did Caligula Really Make His Horse a Consul?",
+      "publisher": "History.com",
+      "url": "https://www.history.com/news/did-caligula-really-make-his-horse-a-consul"
+    },
+    {
+      "title": "Did Caligula Make His Horse a Roman Consul?",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/misconceptions/did-caligula-make-horse-roman-consul"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: sources Suetonius and Dio written later; marble stall and ivory manger (Suetonius); ancient writers say only planned/promised consulship; historians doubt and read it as mockery of senators or hostile reporting. Left out: gold in feed (oats/barley differ), dinner invitations, house and collar, named modern historians."
+},
+{
+  "id": "dyk-0594",
+  "topic": "stanford-prison-experiment-1971-criticism",
+  "title": "The Prison Study That Fell Apart",
+  "cats": [
+    "psychology",
+    "history"
+  ],
+  "len": "short",
+  "location": "Stanford University, California",
+  "date": "1971",
+  "hook": "The Stanford prison experiment is one of the most famous studies in psychology, and one of the most doubted.",
+  "text": "The Stanford prison experiment is one of the most famous studies in psychology, and one of the most doubted.\n\nIn the summer of 1971, Philip Zimbardo and his team set up a mock prison in a university basement. Young men were randomly assigned, by coin toss, to be guards or prisoners. The guards turned abusive, some prisoners broke down, and the study was stopped early.\n\nFor decades it was taught as proof that ordinary people slide into cruelty when given a role. But archive recordings later showed that the experimenters had pushed the guards to be tough. Critics argue this means the guards were partly following instructions rather than simply turning cruel on their own. Zimbardo has denied directing brutality.\n\nIt remains a gripping story, but a shaky piece of evidence.",
+  "question": "Would you trust a result more if the experimenters had stayed out of it?",
+  "sources": [
+    {
+      "title": "Stanford prison experiment",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/stanford-prison-experiment"
+    },
+    {
+      "title": "Rethinking the Infamous Stanford Prison Experiment",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/blog/observations/rethinking-the-infamous-stanford-prison-experiment/"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: Zimbardo, Stanford, summer 1971; coin-toss assignment; basement mock prison; guards abusive, prisoners broke down; stopped early; recordings show experimenters pushed guards; classic role story doubted. Scientific American piece is an opinion piece by critics, so attributed (\"critics argue\"). Left out: day count (sources differ in framing), pay, participant numbers, ethics details."
+},
+{
+  "id": "dyk-0595",
+  "topic": "marshmallow-test-mischel-replication-2018",
+  "title": "The Marshmallow Test Is Less Magic Than You Think",
+  "cats": [
+    "psychology",
+    "science"
+  ],
+  "len": "short",
+  "location": "Stanford University, California",
+  "date": "1960s-2018",
+  "hook": "You may have heard that children who could resist one marshmallow went on to do better in life, but later research has complicated that story.",
+  "text": "You may have heard that children who could resist one marshmallow went on to do better in life, but later research has complicated that story.\n\nIn Walter Mischel's original tests, preschoolers were offered one treat straight away or two if they could wait. Follow-up work linked longer waiting with better outcomes later on, and the idea took off.\n\nThen, in 2018, researchers Watts, Duncan and Quan repeated a version of it with about 900 children, a bigger and more varied group than the original. They found the link to later success was small, and mostly vanished once family background and the children's early environment were taken into account.\n\nSome scientists point out that it was not an exact copy of the original, so the honest summary is: waiting is not the whole secret to success.",
+  "question": "Would you have waited for the second marshmallow?",
+  "sources": [
+    {
+      "title": "A New Approach to the Marshmallow Test Yields Complicated Findings",
+      "publisher": "Association for Psychological Science",
+      "url": "https://www.psychologicalscience.org/publications/observer/obsonline/a-new-approach-to-the-marshmallow-test-yields-complex-findings.html"
+    },
+    {
+      "title": "New study disavows marshmallow test's predictive powers",
+      "publisher": "UCLA Anderson Review",
+      "url": "https://anderson-review.ucla.edu/new-study-disavows-marshmallow-tests-predictive-powers/"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: original one-now-or-two-later choice; follow-ups linked waiting to later outcomes; 2018 Psychological Science study by Watts, Duncan and Quan, about 900 children; link small and mostly gone after controlling for background. Left out: wait length (sources differ in detail), \"not a true replication\" criticism softened as \"not an exact copy\" (UCLA only), original sample details."
+},
+{
+  "id": "dyk-0596",
+  "topic": "chopin-heart-warsaw-holy-cross-church",
+  "title": "The Composer Whose Heart Went Home",
+  "cats": [
+    "music",
+    "deaths"
+  ],
+  "len": "short",
+  "location": "Paris and Warsaw",
+  "date": "1849",
+  "hook": "Frédéric Chopin died in Paris in 1849, but his heart is buried in Warsaw.",
+  "text": "Frédéric Chopin died in Paris in 1849, but his heart is buried in Warsaw.\n\nChopin wanted his heart returned to his native Poland, and it was smuggled home. Today it rests in a pillar of the Holy Cross Church in Warsaw.\n\nIn April 2014, a small group of 13 people was allowed to inspect it in a secret, night-time examination. Over a thousand photographs were taken, but no tissue samples, so the exact cause of the composer's death is still not settled.\n\nIt is one of the oddest afterlives in music history: a body in France, a heart in Poland, and a mystery still hanging over both.",
+  "question": "If you could leave one part of yourself in your hometown, what would it be?",
+  "sources": [
+    {
+      "title": "Chopin's Heart Exhumed for a Top Secret Check-Up",
+      "publisher": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/articles/3230"
+    },
+    {
+      "title": "Uncovering the Heart of Chopin, Literally",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/sections/deceptivecadence/2014/11/17/364756853/uncovering-the-heart-of-chopin-literally"
+    }
+  ],
+  "verified": "2026-12-28",
+  "status": "verified",
+  "notes": "Both: died Paris 1849; wanted heart returned to Poland; smuggled home; kept in pillar of Holy Cross Church Warsaw; secret April 2014 inspection, 13 people, 1,000+ photos, no samples taken. Left out: who smuggled it (Atlas Obscura only), cognac, Nazi seizure, wax."
 }
 ]);
