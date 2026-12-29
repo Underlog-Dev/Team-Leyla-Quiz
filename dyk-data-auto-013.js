@@ -509,5 +509,155 @@ DYK.add([
   "verified": "2026-12-29",
   "status": "verified",
   "notes": "Both: nobles admired plum first, cherry replaced it in Heian (794-1185), Edo-period spread to commoners, Asukayama planted by a Tokugawa shogun. Tree numbers conflict (hundreds vs over 1,200) and shogun naming (A only) left out."
+},
+{
+  "id": "dyk-0764",
+  "topic": "amen-break-winstons-coleman-no-royalties",
+  "title": "The Six-Second Drum Solo Behind Thousands of Songs",
+  "cats": [
+    "music",
+    "business"
+  ],
+  "len": "short",
+  "location": "Washington, D.C., USA",
+  "date": "1960s onwards",
+  "hook": "One of the most sampled drum solos in music history, the Amen break, never earned its drummer a penny in royalties.",
+  "text": "One of the most sampled drum solos in music history, the Amen break, never earned its drummer a penny in royalties. It comes from \"Amen, Brother\" by The Winstons, played by drummer Gregory C. Coleman, who died in 2006. Mixmag describes it as only about six seconds long, yet it has been sampled in hip hop, jungle, drum and bass and techno. NPR says it appears in at least 2,000 songs. Neither Coleman nor the band received royalties. In 2015 a crowdfunding campaign raised money for the band's leader, Richard L. Spencer.",
+  "question": "Should the person who played a sampled sound get paid?",
+  "sources": [
+    {
+      "title": "Amen break (transcript)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/transcripts/542087087"
+    },
+    {
+      "title": "Amen break arranger finally receives royalties",
+      "publisher": "Mixmag",
+      "url": "https://mixmag.net/read/amen-break-arranger-finally-receives-royalties-news"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: Amen, Brother by The Winstons, drummer G.C. Coleman died 2006, no royalties for Coleman/band, 2015 crowdfunding for Spencer. Six seconds: Mixmag only; 2,000 songs: NPR only (both attributed). Fundraising total conflicts ($26k vs 24k pounds) left out; release year unsupported, left out."
+},
+{
+  "id": "dyk-0765",
+  "topic": "abba-waterloo-eurovision-brighton-1974",
+  "title": "ABBA at Eurovision 1974",
+  "cats": [
+    "music",
+    "british"
+  ],
+  "len": "short",
+  "location": "Brighton, England",
+  "date": "6 April 1974",
+  "hook": "On 6 April 1974, ABBA won the Eurovision Song Contest in Brighton with \"Waterloo\".",
+  "text": "On 6 April 1974, ABBA won the Eurovision Song Contest in Brighton with \"Waterloo\". The contest was held at the Brighton Dome in England because the previous winner, Luxembourg, had declined to host, and the BBC stepped in. According to the European Broadcasting Union, it was Sweden's first Eurovision win. The song is still widely regarded as one of the best ever to win the contest.",
+  "question": "Can you name another Eurovision winner who became a global star?",
+  "sources": [
+    {
+      "title": "Milestone moments 1974: the arrival of ABBA",
+      "publisher": "Eurovision.tv (EBU)",
+      "url": "https://eurovision.tv/story/milestone-moments-1974-the-arrival-of-abba"
+    },
+    {
+      "title": "ABBA win Eurovision",
+      "publisher": "RTE Archives",
+      "url": "https://www.rte.ie/archives/2014/0404/606651-abba-win-eurovision"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: ABBA won with Waterloo in Brighton 1974; Luxembourg (previous winner) declined to host. Date and Brighton Dome: RTE (and ITV page opened separately, which agrees). First Swedish win: EBU only (attributed). Points totals left out: an ITV page gave figures no other page supported. \"Launched ABBA onto the world stage\" is mild framing; \"best ever to win\" EBU participants page wording hedged as widely regarded."
+},
+{
+  "id": "dyk-0766",
+  "topic": "great-sparrow-campaign-china-1958",
+  "title": "The War on Sparrows",
+  "cats": [
+    "butterfly",
+    "animals"
+  ],
+  "len": "short",
+  "location": "China",
+  "date": "1958",
+  "hook": "In 1958, China launched a campaign to wipe out sparrows, and it backfired badly.",
+  "text": "In 1958, China launched a campaign to wipe out sparrows, and it backfired badly. Under Mao Zedong, as part of the Great Leap Forward, sparrows joined rats, flies and mosquitoes on a list of Four Pests, because farmers said they ate grain. Scientists warned against it and were ignored, since sparrows also eat locusts and other crop pests. Officials claimed about two billion sparrows were killed, though researchers doubt that figure. A 2025 study estimates the campaign caused about a fifth of the fall in crop output during the famine years and more than two million deaths.",
+  "question": "What small creature do you think we undervalue?",
+  "sources": [
+    {
+      "title": "How the persecution of sparrows killed 2m people",
+      "publisher": "Energy Policy Institute at the University of Chicago (EPIC)",
+      "url": "https://epic.uchicago.edu/news/how-the-persecution-of-sparrows-killed-2m-people"
+    },
+    {
+      "title": "The Four Pests campaign and China's Great Famine",
+      "publisher": "VoxDev (CEPR)",
+      "url": "https://www.voxdev.org/topic/agriculture/four-pests-campaign-and-chinas-great-famine"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: 1958, Mao, Great Leap Forward, Four Pests, sparrows blamed for grain, scientists ignored, sparrows eat locusts, about 2 billion claimed, study: about 20% of output fall and 2m+ deaths. NOTE both pages summarise the same 2025 NBER study, so figures are one study's estimates and are labelled so. 2 billion doubted: VoxDev only, hedged. Total famine deaths conflict, left out."
+},
+{
+  "id": "dyk-0767",
+  "topic": "frances-kelsey-thalidomide-fda-refused",
+  "title": "The Reviewer Who Said No to Thalidomide",
+  "cats": [
+    "butterfly",
+    "science"
+  ],
+  "len": "short",
+  "location": "Washington DC, USA",
+  "date": "1960-1962",
+  "hook": "Because one medical officer at the US Food and Drug Administration kept saying no, thalidomide was never approved in the United States.",
+  "text": "Because one medical officer at the US Food and Drug Administration kept saying no, thalidomide was never approved in the United States. Dr Frances Kelsey refused to sign off on the drug because she judged the safety evidence inadequate, despite pressure from the manufacturers. The drug was later linked to birth defects in thousands of babies in Europe. In 1962 President Kennedy gave her the President's Award for Distinguished Federal Civilian Service, and the episode helped push through reform of American drug law that year.",
+  "question": "Would you have held out under that much pressure?",
+  "sources": [
+    {
+      "title": "Frances Oldham Kelsey: medical reviewer famous for averting a public health tragedy",
+      "publisher": "US Food and Drug Administration",
+      "url": "https://www.fda.gov/about-fda/virtual-exhibits-fda-history/frances-oldham-kelsey-medical-reviewer-famous-averting-public-health-tragedy"
+    },
+    {
+      "title": "Frances Kelsey",
+      "publisher": "US National Library of Medicine",
+      "url": "https://nlm.nih.gov/exhibition/changing-the-face-of-medicine/physicians/biography_frances_kelsey.html"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: refused thalidomide on inadequate safety evidence despite pressure, not approved in US, birth defects in Europe in thousands, 1962 Kennedy award, helped drug law reform. FDA and NLM are separate US agencies. Manufacturer, dates of refusal, 4,000 figure left out (single source or not in both)."
+},
+{
+  "id": "dyk-0768",
+  "topic": "ali-maow-maalin-last-natural-smallpox-1977",
+  "title": "The Last Natural Smallpox Patient",
+  "cats": [
+    "science",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Merca, Somalia",
+  "date": "1977",
+  "hook": "The last person to catch smallpox naturally was a hospital cook in Somalia, in 1977.",
+  "text": "The last person to catch smallpox naturally was a hospital cook in Somalia, in 1977. The US Centers for Disease Control and Prevention says Ali Maow Maalin of Merca was the last person to acquire naturally occurring smallpox, the milder variola minor form. He recovered. The World Health Assembly declared smallpox eradicated on 8 May 1980. Maalin later worked on polio eradication, and he died on 22 July 2013 while doing so.",
+  "question": "What would it take to wipe out another disease?",
+  "sources": [
+    {
+      "title": "History of smallpox",
+      "publisher": "US Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/smallpox/about/history.html"
+    },
+    {
+      "title": "Remembering Ali Maalin",
+      "publisher": "Global Polio Eradication Initiative",
+      "url": "https://polioeradication.org/news/remembering-ali-maalin/"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: hospital cook in Merca, Somalia, recovered, died 22 July 2013 working on polio. Last natural case (variola minor): CDC (attributed); eradication declared 8 May 1980: CDC only; GPEI says 1979, a commission certification, so left out. Last variola major case was in Bangladesh in 1975 (CDC only), left out."
 }
 ]);
