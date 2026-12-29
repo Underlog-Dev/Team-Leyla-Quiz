@@ -547,5 +547,67 @@ DYK.add([
   "verified": "2026-12-29",
   "status": "verified",
   "notes": "Both agree: 2 July 1937, Noonan, Lockheed Electra, Howland, Itasca, low fuel/radio trouble, search failed, fate unknown. Left out: island size (conflicts), theories (NatGeo only), radio calls credibility (conflicts), search dates (NASM only), start of world flight."
+},
+{
+  "id": "dyk-0745",
+  "topic": "cluedo-anthony-pratt-murder-1949-five-thousand-pounds",
+  "title": "The Man Who Sold Cluedo for 5,000 Pounds",
+  "cats": [
+    "inventions",
+    "business",
+    "british"
+  ],
+  "len": "short",
+  "location": "England",
+  "date": "1940s to 1953",
+  "hook": "Cluedo, one of the most popular board games in the world, was originally called Murder!",
+  "text": "Cluedo, one of the most popular board games in the world, was originally called Murder!\n\nIt was dreamed up by Anthony Pratt, an Englishman who is said to have drawn on the murder mystery parlour games of his day. His patent had ten characters in it, and the game reached the shops in 1949 as Cluedo in Britain and Clue in America.\n\nSales were slow at first, so Pratt signed over the overseas rights for 5,000 pounds. Both sources say he missed out on a great deal of money in royalties as it went on to sell all over the world.",
+  "question": "Who do you think did it, in the library with the candlestick?",
+  "sources": [
+    {
+      "title": "How the Game Clue Was Born of Boredom During WWII Air-Raid Blackouts",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/clue-game-origin-wwii"
+    },
+    {
+      "title": "How One British Soldier Turned a Parlor Game into Clue",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/62111/how-one-british-soldier-turned-parlor-game-clue"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both agree: Anthony Pratt, original name Murder!, 10 characters in patent, 1949 release/production as Cluedo (UK) and Clue (US), 5,000 pounds for rights, missed royalties. Murder parties: Mental Floss clearly; HISTORY says he played piano at such parties. Left out: occupation (conflicts), wartime blackout cause (HISTORY states as fact, Mental Floss hedges), patent year (1944 vs 1947), 1953 sale date, victim name, ludo etymology."
+},
+{
+  "id": "dyk-0746",
+  "topic": "twister-game-1966-pretzel-carson-gabor",
+  "title": "Twister Was Nearly Too Naughty to Sell",
+  "cats": [
+    "screen",
+    "business",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "United States",
+  "date": "1966",
+  "hook": "Twister was almost killed off before it started, because it was thought to be too risqué.",
+  "text": "Twister was almost killed off before it started, because it was thought to be too risqué.\n\nThe game, produced by Milton Bradley, was first called Pretzel, then renamed because a toy dog of that name already existed. Critics called it \"sex in a box\" because of how close it put players to one another, and Sears turned it down.\n\nThen, on 3 May 1966, Johnny Carson played it with the actress Eva Gabor on The Tonight Show. Sales took off, and by the next year more than three million copies had been sold.",
+  "question": "Right hand red?",
+  "sources": [
+    {
+      "title": "How Johnny Carson Saved Twister",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/how-johnny-carson-saved-twister"
+    },
+    {
+      "title": "How the Classic American Game of Twister Went from Risqué to Record-Breaking",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/how-the-classic-american-game-of-twister-went-from-risque-to-record-breaking-180988656/"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both agree: Milton Bradley, 1966, called Pretzel then renamed (toy dog), \"sex in a box\", Sears rejected it (HISTORY: Christmas catalogue; Smithsonian: stores like Sears), Carson and Gabor 3 May 1966, over three million sold within a year (HISTORY: by end of 1967; Smithsonian: by next year). Left out: designers, patent year, which store was swamped, how it got on air, F.A.O. Schwartz/Abercrombie."
 }
 ]);
