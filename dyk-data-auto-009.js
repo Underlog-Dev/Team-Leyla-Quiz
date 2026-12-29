@@ -334,5 +334,154 @@ DYK.add([
   "verified": "2026-12-29",
   "status": "verified",
   "notes": "Both: 1872, Smith, British Museum, Nineveh fragments, flood account matching Noah, sensation. Left out Smith quotes, the whooping story, Telegraph expedition, job title."
+},
+{
+  "id": "dyk-0670",
+  "topic": "royal-game-of-ur-oldest-board-game",
+  "title": "The 4,600-Year-Old Board Game You Can Still Play",
+  "cats": [
+    "ancient",
+    "history"
+  ],
+  "len": "short",
+  "location": "Ur, Iraq / British Museum, London",
+  "date": "c. 4,600 years ago; rules tablet 177 BC",
+  "hook": "Around 4,600 years ago, people in Mesopotamia were playing a board game that you can still play today.",
+  "text": "Around 4,600 years ago, people in Mesopotamia were playing a board game that you can still play today.\n\nThe Royal Game of Ur is named after the city of Ur, in modern Iraq, where boards were dug up in a royal cemetery. The British Museum calls it the oldest playable board game in the world. Two players race their pieces from one end of the board to the other.\n\nThe rules come from a clay tablet written in 177 BC by a Babylonian scribe. Irving Finkel, a curator at the British Museum, worked out how to play from it. The tablet also shows that the central squares had a special meaning beyond the race itself, so this was more than just a game.",
+  "question": "Fancy a race on a board that old?",
+  "sources": [
+    {
+      "title": "Top 10 historical board games",
+      "publisher": "British Museum",
+      "url": "https://www.britishmuseum.org/blog/top-10-historical-board-games"
+    },
+    {
+      "title": "Ancient Wisdom",
+      "publisher": "TIME",
+      "url": "https://content.time.com/time/specials/2007/article/0,28804,1815747_1815707_1815665,00.html"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: about 4,600 years old; Mesopotamia; 177 BC tablet; Irving Finkel worked out the rules; central squares had extra meaning; race across the board. Left out piece counts, tablet author (BM says astronomer, TIME scribe), Woolley details."
+},
+{
+  "id": "dyk-0671",
+  "topic": "library-of-alexandria-burning-myth",
+  "title": "Did One Fire Really Destroy the Library of Alexandria?",
+  "cats": [
+    "ancient",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Alexandria, Egypt",
+  "date": "48 BC onwards",
+  "hook": "The story goes that one terrible fire destroyed the Library of Alexandria in a single night, but historians doubt it ever happened that way.",
+  "text": "The story goes that one terrible fire destroyed the Library of Alexandria in a single night, but historians doubt it ever happened that way.\n\nThere are a few famous culprits. One is Julius Caesar's fire in 48 BC, which began with burning ships in the harbour. Sources disagree about the damage. Plutarch said the whole library burned, yet the library seems to have carried on afterwards. Another tale says Caliph Omar had the books burned to heat bathhouses. Modern historians reject that one, and it only turns up in much later medieval writing.\n\nSo what do they favour instead? A long, slow decline through neglect, with fragile papyrus rolls needing constant recopying. One scholar calls it a slow fire. Even now, nobody can say exactly when the end came.",
+  "question": "Which would you have blamed?",
+  "sources": [
+    {
+      "title": "Who burned the Library of Alexandria?",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/who-burned-library-of-alexandria-egypt"
+    },
+    {
+      "title": "Who Destroyed the Library of Alexandria?",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/library-of-alexandria-destroyed"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: Caesar 48 BC fire from ships, damage disputed; Plutarch; library survived afterwards; Omar story rejected and only in later texts; gradual decline. Left out collection sizes, Serapeum, Aurelian, conquest date."
+},
+{
+  "id": "dyk-0672",
+  "topic": "first-pulsar-little-green-men-1967",
+  "title": "The Squiggle Nicknamed \"Little Green Men\"",
+  "cats": [
+    "space",
+    "science"
+  ],
+  "len": "short",
+  "location": "Cambridge, England",
+  "date": "1967",
+  "hook": "In 1967, a young Cambridge research student spotted a strange scribble on a roll of chart paper, and it ended up changing astronomy.",
+  "text": "In 1967, a young Cambridge research student spotted a strange scribble on a roll of chart paper, and it ended up changing astronomy.\n\nJocelyn Bell was working under her supervisor, Antony Hewish, on a brand-new radio telescope. The odd signal took up only a tiny stretch of a very long roll of paper, so it would have been easy to miss. Nobody knew what was making it, so the team labelled it 'LGM', short for Little Green Men. Accounts say the name was partly a joke, though they did wonder whether it might be a beacon from an alien source.\n\nIt wasn't. The signals came from rapidly spinning neutron stars, which we now call pulsars.",
+  "question": "Would you have noticed that tiny squiggle, or scrolled straight past it?",
+  "sources": [
+    {
+      "title": "Journeys of Discovery: Pulsars",
+      "publisher": "University of Cambridge",
+      "url": "https://www.cam.ac.uk/stories/journeysofdiscovery-pulsars"
+    },
+    {
+      "title": "Jocelyn Bell Burnell (StarChild)",
+      "publisher": "NASA GSFC",
+      "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/whos_who_level2/bell.html"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: 1967, Bell Cambridge student under Hewish, tiny signal on chart paper, LGM label, later explained as neutron stars/pulsars. Hedged as accounts say. Left out dates, period, paper length, Nobel (not clear Bell included)."
+},
+{
+  "id": "dyk-0673",
+  "topic": "pale-blue-dot-voyager-1-1990",
+  "title": "The Photo Where Earth Is Less Than a Pixel",
+  "cats": [
+    "space"
+  ],
+  "len": "short",
+  "location": "About 3.7 billion miles from the Sun",
+  "date": "14 February 1990",
+  "hook": "On 14 February 1990, a spacecraft billions of miles from home turned round and took a picture of all of us.",
+  "text": "On 14 February 1990, a spacecraft billions of miles from home turned round and took a picture of all of us.\n\nVoyager 1 was about 3.7 billion miles from the Sun when it snapped it, and the idea came from astronomer Carl Sagan, who was on the imaging team. In the finished image, Earth takes up about a single pixel, or even less. It's just a faint speck of light.\n\nIt became known as the Pale Blue Dot, and it is one of the most humbling photographs ever taken. Every person who has ever lived was somewhere on that speck.",
+  "question": "Next time you're having a bad day, does it help to remember you're standing on that speck?",
+  "sources": [
+    {
+      "title": "10 Things You Might Not Know About Voyager's Famous Pale Blue Dot Photo",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/solar-system/10-things-you-might-not-know-about-voyagers-famous-pale-blue-dot-photo/"
+    },
+    {
+      "title": "Iconic pale blue dot photo - Carl Sagan's idea - turns 30",
+      "publisher": "Cornell University (Cornell Chronicle)",
+      "url": "https://news.cornell.edu/index.php/node/318001"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: 14 Feb 1990, Voyager 1, Sagan on imaging team and the idea his, Earth about/less than one pixel, about 3.7 billion miles. Last line of text is interpretive framing, not a sourced claim. Left out approval history, sunbeam, mosaic."
+},
+{
+  "id": "dyk-0674",
+  "topic": "skylab-falls-on-esperance-1979",
+  "title": "When a Space Station Fell on Western Australia",
+  "cats": [
+    "space",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Esperance, Western Australia",
+  "date": "July 1979",
+  "hook": "In July 1979, pieces of America's first space station rained down on Western Australia.",
+  "text": "In July 1979, pieces of America's first space station rained down on Western Australia.\n\nSkylab was coming down out of orbit. In the end, debris landed around Esperance and the desert beyond. Locals heard sonic booms from the wreckage, which must have been alarming, but nobody was hurt.\n\nAfterwards, officials examined what people found, and the finders were generally allowed to keep their bits. Some pieces ended up in museums, and Esperance's own museum still shows off Skylab remains today.",
+  "question": "Would you have gone out looking for souvenirs?",
+  "sources": [
+    {
+      "title": "Skylab Falling",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/skylab-falling"
+    },
+    {
+      "title": "Skylab country: collaborating to salvage a space station",
+      "publisher": "National Archives of Australia",
+      "url": "https://www.naa.gov.au/blog/skylab-country-collaborating-salvage-space-station"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: first US space station, 1979 re-entry, debris around Esperance/WA, sonic booms, no injuries, wreckage in museums. Day left out (11 vs 12 July). Left out fine, prize and quotes (unverified/single source)."
 }
 ]);
