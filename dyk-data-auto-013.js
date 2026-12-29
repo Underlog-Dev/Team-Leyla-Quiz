@@ -149,5 +149,185 @@ DYK.add([
   "verified": "2026-12-29",
   "status": "verified",
   "notes": "Both: January 1796 letter to Cassandra from Steventon, quote about last flirt with Tom Lefroy, does not care sixpence, teasing tone. Irish Times only (attributed): age 20, Lefroy Irish lawyer, oldest surviving letter, on display at Chawton, Darcy is speculation. Romance, family interference, and 1795 left out as unsupported."
+},
+{
+  "id": "dyk-0752",
+  "topic": "jim-thorpe-1912-medals-stripped-restored-2022",
+  "title": "The Olympic Champion Who Waited 110 Years",
+  "cats": [
+    "sport",
+    "history"
+  ],
+  "len": "short",
+  "location": "Stockholm, Sweden",
+  "date": "1912 and 2022",
+  "hook": "Jim Thorpe won both the pentathlon and the decathlon at the 1912 Stockholm Olympics, but waited until 2022 to be officially recognised as the sole champion.",
+  "text": "Jim Thorpe won both the pentathlon and the decathlon at the 1912 Stockholm Olympics, but waited until 2022 to be officially recognised as the sole champion. He was stripped of his medals because of the amateur rules, after it emerged that, according to NPR, he had been paid to play minor-league baseball. The golds were passed to Hugo Wieslander in the decathlon and Ferdinand Bie in the pentathlon. A partial restoration came in 1982, but it did not make him the sole winner. Only in July 2022 did the International Olympic Committee recognise Thorpe as sole gold medallist in both events, moving Wieslander and Bie to silver.",
+  "question": "Should medals ever be taken away over a rule that has since changed?",
+  "sources": [
+    {
+      "title": "Jim Thorpe reinstated as sole winner of 1912 Olympic events",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2022/07/15/1111739166/jim-thorpe-reinstated-1912-olympics"
+    },
+    {
+      "title": "IOC to display the name of Jim Thorpe as sole Stockholm 1912 pentathlon and decathlon gold medallist",
+      "publisher": "International Olympic Committee",
+      "url": "https://olympics.com/ioc/news/ioc-to-display-the-name-of-jim-thorpe-as-sole-stockholm-1912-pentathlon-and-decathlon-gold-medallist"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: two golds 1912, stripped over amateurism, Wieslander and Bie given golds, 1982 partial restoration only, 2022 sole winner recognised. Baseball payment NPR only (attributed). Year of stripping (1913, IOC only) and details of the 1982 step left vague because the sources describe it differently (duplicate medals vs amateur status)."
+},
+{
+  "id": "dyk-0753",
+  "topic": "billie-jean-king-bobby-riggs-battle-of-the-sexes-1973",
+  "title": "The Battle of the Sexes",
+  "cats": [
+    "sport",
+    "history"
+  ],
+  "len": "short",
+  "location": "Houston Astrodome, Texas, USA",
+  "date": "20 September 1973",
+  "hook": "On 20 September 1973, Billie Jean King beat Bobby Riggs in straight sets in a tennis match billed as the Battle of the Sexes.",
+  "text": "On 20 September 1973, Billie Jean King beat Bobby Riggs in straight sets in a tennis match billed as the Battle of the Sexes. It was played at the Houston Astrodome in front of more than 30,000 spectators, with around 50 million people watching on television, and Howard Cosell commentated. King won 6-4, 6-3, 6-3. Riggs, a former world number one, was 55. Reports of the audience differ a little, since one source counts American viewers and the other counts worldwide, so around 50 million is the safe figure.",
+  "question": "Why do you think so many people tuned in?",
+  "sources": [
+    {
+      "title": "Billie Jean King and the Battle of the Sexes",
+      "publisher": "National Women's History Museum",
+      "url": "https://www.womenshistory.org/stories/articles/billie-jean-king-and-the-battle-of-the-sexes"
+    },
+    {
+      "title": "King triumphs in Battle of the Sexes",
+      "publisher": "HISTORY (A&E)",
+      "url": "https://www.history.com/this-day-in-history/september-20/king-triumphs-in-battle-of-sexes"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: date, Astrodome, score, Riggs aged 55, over 30,000 attendance, about 50 million TV viewers (US vs worldwide wording differs), Cosell. Prize money (NWHM only) and equal-prize US Open (HISTORY only) left out."
+},
+{
+  "id": "dyk-0754",
+  "topic": "tallis-spem-in-alium-forty-voices",
+  "title": "The Song for Forty Voices",
+  "cats": [
+    "music",
+    "british"
+  ],
+  "len": "short",
+  "location": "England",
+  "date": "c. 1570",
+  "hook": "Thomas Tallis wrote a piece of music for forty separate voices.",
+  "text": "Thomas Tallis wrote a piece of music for forty separate voices. Spem in alium is sung by eight choirs of five singers each, and it dates from around 1570. The famous story comes from a notebook kept by a man named Thomas Wateridge. It says a music-loving duke asked whether no English composer could match a 40-part work by the Italian composer Alessandro Striggio. That makes it more of a challenge than a formal commission, and the duke is probably Thomas Howard, 4th Duke of Norfolk. One of our sources adds that it was probably meant to be heard in the round, with singers surrounding the listeners.",
+  "question": "Could you pick out one voice among forty?",
+  "sources": [
+    {
+      "title": "Quick guide: Tallis's Spem in alium",
+      "publisher": "Classical Music magazine",
+      "url": "https://www.classical-music.com/features/articles/quick-guide-talliss-spem-alium/"
+    },
+    {
+      "title": "Spem in alium (transcript)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/transcripts/4841127"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: 40 parts, eight choirs of five, Wateridge notebook challenge story, link to Striggio. Date c.1570, Norfolk identification (probably) and in-the-round: Classical Music only, hedged. NPR page is thin. First performance details conflict or unclear, left out."
+},
+{
+  "id": "dyk-0755",
+  "topic": "attila-the-hun-wedding-night-death-453",
+  "title": "Attila the Hun's Wedding Night",
+  "cats": [
+    "deaths",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Europe",
+  "date": "453",
+  "hook": "Attila the Hun is said to have died on the night of his wedding in 453.",
+  "text": "Attila the Hun is said to have died on the night of his wedding in 453. He had married a woman called Ildico and, by most accounts, celebrated with a huge feast and a great deal of drink. No wound was found on his body. The usual explanation is that he suffered a nosebleed or internal haemorrhage and choked on his own blood. Jordanes, a sixth-century writer drawing on an earlier historian, said that drunkenness put a disgraceful end to a king renowned in war. Some have raised the possibility of murder, and historians still debate whether his death was natural.",
+  "question": "Natural causes or foul play, which would you pick?",
+  "sources": [
+    {
+      "title": "8 things you might not know about Attila the Hun",
+      "publisher": "HISTORY (A&E)",
+      "url": "https://www.history.com/news/8-things-you-might-not-know-about-attila-the-hun"
+    },
+    {
+      "title": "Attila the Hun",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/44417-attila-the-hun.html"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: died 453, wedding night to Ildico, feast and heavy drinking, no wound, haemorrhage/choking the standard account, murder possible, uncertain. Jordanes (Live Science only) attributed. Place of death and guards finding him left out (single source)."
+},
+{
+  "id": "dyk-0756",
+  "topic": "edgar-allan-poe-found-gunners-hall-baltimore-1849",
+  "title": "The Mystery of Poe's Last Days",
+  "cats": [
+    "mysteries",
+    "deaths"
+  ],
+  "len": "short",
+  "location": "Baltimore, Maryland, USA",
+  "date": "October 1849",
+  "hook": "On 3 October 1849, the writer Edgar Allan Poe was found in distress at a Baltimore tavern, and four days later he was dead.",
+  "text": "On 3 October 1849, the writer Edgar Allan Poe was found in distress at a Baltimore tavern, and four days later he was dead. The tavern, Gunner's Hall, was also a polling place. A printer named Joseph Walker found him, noticed that his clothes looked shabby and wrong, and wrote to Joseph Snodgrass for help. Poe was taken to hospital, where Dr John Moran attended him. He was delirious and hallucinating, and he died on 7 October. The cause of death has never been established. The National Park Service lists alcohol, a beating, rabies and election-day voter fraud as theories, none of them proven.",
+  "question": "What do you think happened to him?",
+  "sources": [
+    {
+      "title": "The death of Edgar Allan Poe",
+      "publisher": "US National Park Service",
+      "url": "https://www.nps.gov/articles/poe-death.htm"
+    },
+    {
+      "title": "The still mysterious death of Edgar Allan Poe",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/still-mysterious-death-edgar-allan-poe-180952936/"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: found 3 Oct 1849 at Gunner's Hall (polling place), Joseph Walker, letter to Snodgrass, odd clothes, Dr Moran, delirium, died 7 Oct, cause unknown. Theories list NPS only (attributed). Departure and arrival dates differ in framing, left out. Age 40 left out (single source)."
+},
+{
+  "id": "dyk-0757",
+  "topic": "william-henry-harrison-longest-inaugural-1841",
+  "title": "The President Who Talked Himself to Death (Maybe)",
+  "cats": [
+    "deaths",
+    "history"
+  ],
+  "len": "short",
+  "location": "Washington DC, USA",
+  "date": "March-April 1841",
+  "hook": "William Henry Harrison gave the longest inaugural address in American history, then died a month into his presidency.",
+  "text": "William Henry Harrison gave the longest inaugural address in American history, then died a month into his presidency. The speech ran to 8,445 words, and he delivered it outdoors in cold weather without a hat or gloves. For years that was blamed for the pneumonia that officially killed him on 4 April 1841, aged 68. But he did not fall ill until more than three weeks later. A 2014 analysis by Jane McHugh and Philip Mackowiak argues he more likely died of enteric fever, a typhoid-type illness, and notes that Washington's waste was dumped near the White House water supply.",
+  "question": "Would you have blamed the speech or the drinking water?",
+  "sources": [
+    {
+      "title": "What really killed the first president to die in office?",
+      "publisher": "National Constitution Center",
+      "url": "https://constitutioncenter.org/blog/what-really-killed-the-first-president-to-die-in-office"
+    },
+    {
+      "title": "Did William Henry Harrison's inauguration speech kill him?",
+      "publisher": "HISTORY (A&E)",
+      "url": "https://history.com/articles/did-william-henry-harrisons-inauguration-speech-kill-him"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: 8,445 words, longest ever, outdoors without hat or gloves, died 4 April 1841 aged 68, official diagnosis pneumonia, illness more than three weeks later, 2014 McHugh and Mackowiak enteric fever, sewage near water. Weather conflicts (not stated), distance to marsh conflicts (not stated), speech length in hours left out."
 }
 ]);
