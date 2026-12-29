@@ -1,4 +1,5 @@
 # Did You Know? overnight progress (auto branch)
+RUNNING since 2026-12-29 03:46 UTC (run 10).
 IDLE, finished 2026-12-29 02:25 UTC (run 9). Next run number: 10. Next auto file: dyk-data-auto-010.js. Next id: dyk-0682.
 Total now: 463 verified (440 + 23 in run 9).
 Run 9 ids added (dyk-data-auto-009.js): dyk-0659 to dyk-0681: randy-gardner-eleven-days-awake, switzer-kv-boston-marathon-1967, eric-the-eel-sydney-2000, derek-redmond-barcelona-1992, marat-assassinated-in-bath-1793, carnarvon-mosquito-bite-curse-1923, vallandigham-wrong-pistol-1871, irish-crown-jewels-stolen-dublin-castle-1907, crippen-caught-by-wireless-montrose-1910, great-brinks-robbery-boston-1950, george-smith-flood-tablet-1872, royal-game-of-ur-oldest-board-game, library-of-alexandria-burning-myth, first-pulsar-little-green-men-1967, pale-blue-dot-voyager-1-1990, skylab-falls-on-esperance-1979, alex-the-parrot-pepperberg-2007, war-of-the-bucket-modena-bologna-1325, quiz-word-dublin-bet-legend-1791, pandemonium-milton-paradise-lost-1667, sabotage-clog-myth, keats-fanny-brawne-wentworth-place, curie-nobel-1903-pierre-insisted.
