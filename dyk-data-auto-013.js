@@ -552,7 +552,7 @@ DYK.add([
   "location": "Brighton, England",
   "date": "6 April 1974",
   "hook": "On 6 April 1974, ABBA won the Eurovision Song Contest in Brighton with \"Waterloo\".",
-  "text": "On 6 April 1974, ABBA won the Eurovision Song Contest in Brighton with \"Waterloo\". The contest was held at the Brighton Dome in England because the previous winner, Luxembourg, had declined to host, and the BBC stepped in. According to the European Broadcasting Union, it was Sweden's first Eurovision win. The song is still widely regarded as one of the best ever to win the contest.",
+  "text": "On 6 April 1974, ABBA won the Eurovision Song Contest in Brighton with \"Waterloo\". The contest was held at the Brighton Dome in England because the previous winner, Luxembourg, had declined to host, and the BBC stepped in. According to the European Broadcasting Union, it was Sweden's first Eurovision win. RTE Archives adds that Luxembourg had won the two previous contests and turned down hosting again, and that the BBC funded the show. The song is still widely regarded as one of the best ever to win the contest.",
   "question": "Can you name another Eurovision winner who became a global star?",
   "sources": [
     {
