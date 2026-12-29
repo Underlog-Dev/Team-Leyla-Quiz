@@ -181,5 +181,185 @@ DYK.add([
   "verified": "2026-12-29",
   "status": "verified",
   "notes": "Both (plus MGH Treadwell Library): date, hospital, Warren, Morton, neck tumour, sceptical audience, first successful public surgical anaesthesia, Wells nitrous oxide failure in 1845. Patient name from Linda Hall and MGH library (Smithsonian leaves unnamed). Quote paraphrased as exact wording differs. Priority disputes (Long, Jackson) left out."
+},
+{
+  "id": "dyk-0708",
+  "topic": "keaton-falling-house-front-steamboat-bill-1928",
+  "title": "The Stunt Where a House Fell on Buster Keaton",
+  "cats": [
+    "screen",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "California, USA",
+  "date": "1927 filming, 1928 release",
+  "hook": "In Steamboat Bill, Jr., a whole building front falls on Buster Keaton, and there was no trick shot to save him.",
+  "text": "In Steamboat Bill, Jr., a whole building front falls on Buster Keaton, and there was no trick shot to save him.\n\nIn the 1928 comedy, a storm sends the front wall of a house crashing forward onto Keaton's character. He survives because an open window in the wall passes neatly around him, and he walks away unharmed.\n\nThe facade was solid and weighty, not a breakaway prop, and the stunt is acknowledged as genuinely dangerous. Accounts say it was worked out carefully and tested with stand-ins first. It was the biggest version of a gag Keaton had tried before with smaller buildings in earlier films, such as One Week in 1920.",
+  "question": "Would you stand in the right spot if the margin for error was a couple of inches?",
+  "sources": [
+    {
+      "title": "Steamboat Bill, Jr. (1928)",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/silent/74686/steamboat-bill-jr-1928"
+    },
+    {
+      "title": "Steamboat Bill, Jr.",
+      "publisher": "San Francisco Silent Film Festival",
+      "url": "https://silentfilm.org/steamboat-bill-jr-2/"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: 1928 film, facade falls and window passes round Keaton, solid weighted facade, real dangerous stunt. Earlier smaller gags: TCM (Back Stage, One Week) with TIME for One Week. Left out: weight, clearance in inches, storey count (sources differ), crew roles, filming date detail, legends about Keaton not flinching."
+},
+{
+  "id": "dyk-0709",
+  "topic": "first-oscars-1929-fifteen-minutes",
+  "title": "The First Oscars Took About Fifteen Minutes",
+  "cats": [
+    "screen",
+    "history"
+  ],
+  "len": "short",
+  "location": "Hollywood Roosevelt Hotel, Los Angeles, USA",
+  "date": "16 May 1929",
+  "hook": "The very first Academy Awards ceremony was over almost before the dinner had settled.",
+  "text": "The very first Academy Awards ceremony was over almost before the dinner had settled.\n\nIt took place on 16 May 1929 in the Blossom Room of the Hollywood Roosevelt Hotel, as a banquet-style dinner with several hundred guests. The Academy's first president, Douglas Fairbanks, hosted. The handing out of the awards took only about 15 minutes.\n\nThere was no suspense either. The winners had been chosen months earlier and told in advance. The top prize went to Wings, which is still the only silent film to win the main picture award. Radio coverage of the ceremony did not begin until the following year.",
+  "question": "Would you watch an awards show with no surprises and no speeches?",
+  "sources": [
+    {
+      "title": "Roosevelt Hotel",
+      "publisher": "Academy Museum of Motion Pictures",
+      "url": "https://www.academymuseum.org/en/hollywood-past-and-present/roosevelt-hotel"
+    },
+    {
+      "title": "First Academy Awards ceremony",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/may-16/first-academy-awards-ceremony"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Agreed: 16 May 1929, Hollywood Roosevelt, Fairbanks hosted, banquet, Wings, winners announced in advance (HISTORY, Mental Floss). 15 minutes from Academy Museum and Mental Floss. Radio-next-year from Mental Floss only. Attendance figure (250 vs 270) left as several hundred. Left out: Chaplin special award details, Oscar nickname, prices."
+},
+{
+  "id": "dyk-0710",
+  "topic": "raiders-swordsman-scene-dysentery-1981",
+  "title": "The Famous Raiders Scene That Was Shortened by Stomach Trouble",
+  "cats": [
+    "screen",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Tunisia",
+  "date": "1980-1981",
+  "hook": "One of the funniest moments in Raiders of the Lost Ark exists because the star was unwell.",
+  "text": "One of the funniest moments in Raiders of the Lost Ark exists because the star was unwell.\n\nIn the 1981 film, Indiana Jones faces a swordsman in a market. Instead of the long, whip-and-sword fight that was planned, he simply draws his revolver and shoots him.\n\nHarrison Ford had dysentery while filming in Tunisia, and the long fight would have taken days to shoot. As most accounts tell it, the shortcut was his idea, and director Steven Spielberg agreed. Who first thought of it is not completely settled, but the result is now one of the best-known gags in cinema.",
+  "question": "Do you prefer the scene as shot, or would you have liked to see the whole fight?",
+  "sources": [
+    {
+      "title": "Raiders of the Lost Ark",
+      "publisher": "Snopes",
+      "url": "https://snopes.com/movies/films/raiders.htm"
+    },
+    {
+      "title": "Why Harrison Ford Pitched Raiders' Famous Gun vs. Sword Scene",
+      "publisher": "Entertainment Tonight",
+      "url": "https://www.etonline.com/indiana-jones-why-harrison-ford-pitched-raiders-of-the-lost-arks-famous-gun-vs-sword-scene"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Agreed (Snopes, ET, ScreenCrush): Ford had dysentery, planned long fight, revolver instead, Ford proposed shortcut, Spielberg agreed, Tunisia. Credit for the idea disputed (Snopes notes Lucas credited Spielberg in 1995) so hedged. Left out: actor name, filming year, day counts/page counts (sources differ)."
+},
+{
+  "id": "dyk-0711",
+  "topic": "yellowstone-wolves-reintroduced-1995",
+  "title": "The Wolves That Came Back to Yellowstone",
+  "cats": [
+    "animals",
+    "science"
+  ],
+  "len": "short",
+  "location": "Yellowstone National Park, USA",
+  "date": "January 1995",
+  "hook": "For nearly seventy years, Yellowstone had no wolves at all.",
+  "text": "For nearly seventy years, Yellowstone had no wolves at all.\n\nThe last pack was wiped out in the park in 1926. Then, in January 1995, the first 14 wolves, brought from Canada, were released after time in holding pens. Another 17 arrived in 1996.\n\nThe wolves have had a big effect on elk, which are their main prey, changing both their numbers and where they feed. Many people credit that with helping willow and aspen trees recover, with knock-on benefits for beavers and birds. Scientists are still debating how much of that is down to wolves alone, because bears, cougars, bison and hunting outside the park all play a part.",
+  "question": "Should predators always be brought back where they once lived?",
+  "sources": [
+    {
+      "title": "History of Wolf Management",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/yell/learn/historyculture/wolf-management.htm"
+    },
+    {
+      "title": "Wolf reintroduction to Yellowstone helped restore aspen trees, but there is still much to learn",
+      "publisher": "Discover Magazine",
+      "url": "https://www.discovermagazine.com/wolf-reintroduction-to-yellowstone-national-park-helped-restore-aspen-trees-but-there-is-still-much-to-learn-48808"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Agreed (NPS, Discover): last pack gone by 1926, about 70 years without wolves, first wolves from Canada Jan 1995. 14 then 17 from NPS; elk effects NPS and National Geographic Education; tree recovery effect hedged with NPS (active research) and Discover (uneven, other factors). Left out: National Geographic Education 41-wolves figure (conflicts with NPS), rivers-changing claim, tourism figures."
+},
+{
+  "id": "dyk-0712",
+  "topic": "dodo-what-we-really-know-mauritius",
+  "title": "The Dodo Was Probably Not the Fat Fool You Imagine",
+  "cats": [
+    "animals",
+    "history"
+  ],
+  "len": "short",
+  "location": "Mauritius, Indian Ocean",
+  "date": "1598-1662",
+  "hook": "The dodo has a reputation as a fat, slow, silly bird, but that picture is out of date.",
+  "text": "The dodo has a reputation as a fat, slow, silly bird, but that picture is out of date.\n\nIt lived only on the island of Mauritius, and was a giant, flightless relative of pigeons and doves. Dutch sailors landed there in 1598, and the last reliable sighting was in 1662. Hunting, together with animals brought by ships such as rats, cats, pigs and dogs, drove it to extinction.\n\nVery little is known about the living bird. Natural History Museum researchers point out that no stuffed specimen survives and that many museum skeletons are mixtures of several birds. Newer research suggests it was leaner, more active and more upright than the classic cartoon, and probably a fast runner.",
+  "question": "What other famous animal might we have completely wrong?",
+  "sources": [
+    {
+      "title": "The dodo bird: the real facts about this icon of extinction",
+      "publisher": "Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html"
+    },
+    {
+      "title": "Rethinking the dodo",
+      "publisher": "University of Southampton",
+      "url": "https://www.southampton.ac.uk/biosci/news/2024/08/rethinking-the-dodo.page"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Agreed: Mauritius only, giant flightless pigeon family, Dutch sailors 1598, hunting plus introduced animals, new research leaner and more active. 1662 last reliable sighting, no stuffed specimen, composite skeletons: NHM only. Fast runner: Southampton (strong toe tendons). Left out: species counts, weight/height, Nicobar pigeon, Victorian rediscovery, tree legend. Southampton release is joint with the NHM, so independence is partial."
+},
+{
+  "id": "dyk-0713",
+  "topic": "crows-remember-faces-mask-study-2006",
+  "title": "The Crows That Held a Grudge Against a Rubber Mask",
+  "cats": [
+    "animals",
+    "psychology"
+  ],
+  "len": "short",
+  "location": "Seattle, Washington, USA",
+  "date": "2006 onwards",
+  "hook": "Crows can remember a human face, and they can hold a grudge for years.",
+  "text": "Crows can remember a human face, and they can hold a grudge for years.\n\nStarting in 2006, wildlife biologist John Marzluff and his team at the University of Washington caught and banded seven crows while wearing a \"caveman\" mask. Later, on the same campus, crows scolded and mobbed anyone wearing that mask, but largely ignored a neutral mask of the former US vice president Dick Cheney. The scolding carried on when the mask was worn upside down, so the face seemed to be the clue, not the clothes.\n\nCrows that had never been caught joined in too, apparently learning from others. Years later they still scolded, although the reaction faded over time, and by 2023 no scolding crows were heard on a masked walk.",
+  "question": "Would you still be annoyed about something 17 years later?",
+  "sources": [
+    {
+      "title": "Crows hold grudges against individual humans for up to 17 years",
+      "publisher": "University of Washington (Urban@UW)",
+      "url": "https://urban.uw.edu/news/crows-hold-grudges-against-individual-humans-for-up-to-17-years/"
+    },
+    {
+      "title": "Crows Don't Forget a Human Face, But We Can't Recognize Individual Crows",
+      "publisher": "Audubon",
+      "url": "https://www.audubon.org/news/crows-dont-forget-human-face-we-cant-recognize-individual-crows"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Agreed (UW, NWF, Audubon): Marzluff, caveman mask, seven crows trapped, Cheney mask ignored. 2006 start: UW + NWF. Upside-down: Audubon + NPR. Untrapped crows joining: UW + NWF. Fading and 2023 no scolding: UW only (NWF says still scolding ~7 years in). Left out: 47 of 53 count, NPR funeral experiment, genetic claims."
 }
 ]);
