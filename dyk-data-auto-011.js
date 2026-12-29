@@ -404,7 +404,7 @@ DYK.add([
   "location": "Baikonur Cosmodrome, Kazakhstan (then USSR)",
   "date": "16 June 1963",
   "hook": "The first woman in space was a textile worker and amateur parachutist.",
-  "text": "The first woman in space was a textile worker and amateur parachutist.\n\nValentina Tereshkova was born in 1937 in the Yaroslavl region of Russia. On 16 June 1963, aged 26, she was launched on Vostok 6 from the Baikonur Cosmodrome, using the call sign \"Chaika\", which means \"Seagull\".\n\nHer flight lasted almost three days. She became a Hero of the Soviet Union and a spokesperson, and she never flew in space again.",
+  "text": "The first woman in space was a textile worker and amateur parachutist.\n\nValentina Tereshkova was born in 1937 in the Yaroslavl region of Russia. On 16 June 1963, aged 26, she was launched on Vostok 6 from the Baikonur Cosmodrome, using the call sign \"Chaika\", which means \"Seagull\".\n\nHer flight lasted almost three days. According to the European Space Agency, she was chosen in 1962 from more than 400 applicants, and while in orbit she talked by radio with another cosmonaut, Valeri Bykovsky, who had launched two days earlier in Vostok 5. Her record-setting trip made her famous around the world.",
   "question": "How many years passed before another woman followed her into orbit?",
   "sources": [
     {
@@ -420,7 +420,7 @@ DYK.add([
   ],
   "verified": "2026-12-29",
   "status": "verified",
-  "notes": "Both: born 1937 Yaroslavl region, textile worker and parachutist, Vostok 6 on 16 June (1963 from NASA), first woman, about three days (71 h vs 70.8 h). Age 26, Baikonur, call sign: ESA only. Never flew again and hero/spokesperson: NASA. \"Parachuting helped get her noticed\" is a mild inference, kept hedged by wording; she was selected as parachutist per ESA. Left out: orbits count, landing, marriage. Question avoids a factual claim about the next woman."
+  "notes": "Both: born 1937 Yaroslavl region, textile worker and parachutist, Vostok 6 on 16 June (1963 from NASA), first woman, about three days (71 h vs 70.8 h). Age 26, Baikonur, call sign: ESA only. Never flew again and hero/spokesperson: NASA. \"Parachuting helped get her noticed\" is a mild inference, kept hedged by wording; she was selected as parachutist per ESA. Selection from 400+ applicants in 1962 and radio contact with Bykovsky (Vostok 5 launched 14 June): ESA only, attributed in text. Left out: orbits count, landing, marriage. Question avoids a factual claim about the next woman."
 },
 {
   "id": "dyk-0716",
@@ -542,5 +542,217 @@ DYK.add([
   "verified": "2026-12-29",
   "status": "verified",
   "notes": "Both: baked clay cylinder from Babylon, cuneiform, 539 BC, about Cyrus conquest, restoring temples and letting deportees return, now in British Museum, human-rights label overstated (BM explicit; Met reads it as symbol of religious tolerance). Propaganda reading: British Museum only, hedged (\"many scholars\"). Excavation 1879 (Met) / 19th century (BM): kept as 19th century. Left out: Jewish return link, size, UN replica, refiring."
+},
+{
+  "id": "dyk-0720",
+  "topic": "lindow-man-bog-body-1984",
+  "title": "Lindow Man: The Bog Body Found by Peat Cutters",
+  "cats": [
+    "ancient",
+    "mysteries",
+    "british"
+  ],
+  "len": "short",
+  "location": "Lindow Moss, north-west England",
+  "date": "1984",
+  "hook": "In 1984, peat cutters in north-west England pulled something from a bog that turned out to be more than 1,900 years old.",
+  "text": "In 1984, peat cutters in north-west England pulled something from a bog that turned out to be more than 1,900 years old.\n\nThe body, known as Lindow Man, was found at Lindow Moss, near Manchester. He was a man of about 25, and radiocarbon dating suggests he died in the first century AD, around the time the Romans were conquering the region. The acidic peat preserved his skin, tanning it brown.\n\nHe did not die peacefully. Researchers found signs of blows to the head, a cord around his neck and a broken neck. Why he was killed, and how, is still debated. He is now in the British Museum in London.",
+  "question": "What would you want to know first if you could ask him one question?",
+  "sources": [
+    {
+      "title": "Lindow Man",
+      "publisher": "The British Museum",
+      "url": "https://www.britishmuseum.org/explore/highlights/highlight_objects/pe_prb/l/lindow_man.aspx"
+    },
+    {
+      "title": "Bog bodies",
+      "publisher": "Archaeology magazine (Archaeological Institute of America)",
+      "url": "https://archive.archaeology.org/1005/bogbodies"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: 1984, Lindow Moss near Manchester, violent death (head blows, cord/garotte, broken neck). Age about 25 and radiocarbon range from British Museum; Archaeology says in his 20s and first century AD. Tanned skin: British Museum only. Now in British Museum: BM. Left out: Cheshire (not on opened pages), nickname, last meal, mistletoe, ritual theories, who found him, police skull story."
+},
+{
+  "id": "dyk-0721",
+  "topic": "capone-tax-evasion-conviction-1931",
+  "title": "The Gangster Who Was Brought Down by His Tax Return",
+  "cats": [
+    "crime",
+    "history"
+  ],
+  "len": "short",
+  "location": "Chicago, USA",
+  "date": "October 1931",
+  "hook": "Al Capone ran Chicago's underworld, but it was unpaid tax that finally put him behind bars.",
+  "text": "Al Capone ran Chicago's underworld, but it was unpaid tax that finally put him behind bars.\n\nFederal agents had struggled for years to stop his bootlegging. In October 1931, he was convicted of income tax evasion for the years 1925 to 1929. He was sentenced to 11 years in federal prison and fined $50,000, plus back taxes and court costs.\n\nHe served time at the Atlanta penitentiary and then at Alcatraz. He was released in November 1939, after around seven and a half years, and his health had by then declined.",
+  "question": "Is it fair that a paperwork charge ended a violent criminal career?",
+  "sources": [
+    {
+      "title": "Al Capone",
+      "publisher": "Federal Bureau of Investigation",
+      "url": "https://www.fbi.gov/history/famous-cases/al-capone"
+    },
+    {
+      "title": "Capone goes to prison",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/october-17/capone-goes-to-prison"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Agreed (FBI, HISTORY, National Archives Prologue): October 1931 conviction, tax evasion, 11-year sentence, $50,000 fine, Atlanta then Alcatraz. 1925-1929 and court costs from National Archives and FBI. Release Nov 1939 after about 7.5 years: FBI (7y 6m 15d) and Archives. Health decline: HISTORY mentions syphilis hospital year; wording kept general. Exact conviction day (17 vs 18 Oct) left out."
+},
+{
+  "id": "dyk-0722",
+  "topic": "ponzi-postal-coupons-boston-1920",
+  "title": "Charles Ponzi and the Postal Coupon Scheme",
+  "cats": [
+    "business",
+    "crime"
+  ],
+  "len": "short",
+  "location": "Boston, Massachusetts, USA",
+  "date": "1920",
+  "hook": "The word \"Ponzi scheme\" comes from a Boston man who promised to turn postal coupons into fortunes.",
+  "text": "The word \"Ponzi scheme\" comes from a Boston man who promised to turn postal coupons into fortunes.\n\nIn 1920, Charles Ponzi told investors he could buy international postal reply coupons cheaply in countries with weak post-war currencies and redeem them in the United States for more. He promised a 50 per cent profit.\n\nIn reality, early investors were being paid with money from later ones. Accounts say he took in around $15 million in about eight months. The scheme fell apart in the summer of 1920, after the Boston Post revealed Ponzi's earlier prison terms and officials stepped in.",
+  "question": "What makes a promise sound just believable enough?",
+  "sources": [
+    {
+      "title": "In Ponzi We Trust",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/in-ponzi-we-trust-64016168/"
+    },
+    {
+      "title": "Ponzi inmate case file",
+      "publisher": "U.S. National Archives (Prologue)",
+      "url": "https://www.archives.gov/publications/prologue/2010/summer/ponzi-inmate-case-file"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: Boston 1920, reply-coupon arbitrage claim, 50% promised, early investors paid from later ones, about $15 million over about 8 months, Boston Post revealed record, collapse summer 1920. Left out: promise period (45 vs 90 days), number of investors, audit dates, guilty plea/sentence (single org), name origin."
+},
+{
+  "id": "dyk-0723",
+  "topic": "whydah-gally-bellamy-pirate-wreck-1717",
+  "title": "The Pirate Ship Found Off Cape Cod",
+  "cats": [
+    "crime",
+    "survival",
+    "history"
+  ],
+  "len": "short",
+  "location": "Wellfleet, Cape Cod, Massachusetts, USA",
+  "date": "26 April 1717; found 1984",
+  "hook": "In 1984, divers found a real pirate ship off Cape Cod, and it came with its own bell.",
+  "text": "In 1984, divers found a real pirate ship off Cape Cod, and it came with its own bell.\n\nThe Whydah was a slave ship that the pirate Samuel \"Black Sam\" Bellamy captured and made his flagship. On 26 April 1717 it was wrecked in a storm off Wellfleet, Massachusetts. Bellamy drowned, and of the roughly 146 crew, only two survived.\n\nExplorer Barry Clifford found the wreck in 1984, and the bell, marked with the ship's name and the year 1716, was recovered in 1985. Around 200,000 objects have been brought up since. Many are displayed at the Whydah Pirate Museum in West Yarmouth.",
+  "question": "What would you most want to see from a pirate ship's cargo?",
+  "sources": [
+    {
+      "title": "We're still finding treasure from this 'golden age' pirate shipwreck",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/whydah-gally-pirate-ship"
+    },
+    {
+      "title": "First known pirate shipwreck salvaged",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/725288-first-known-pirate-shipwreck-salvaged"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Agreed (NatGeo, Yankee, Guinness, World History Encyclopedia): Bellamy captured the slave ship Whydah as flagship; wreck 26 April 1717 off Wellfleet (Yankee, Guinness, WHE; NatGeo says late April); Barry Clifford found it 1984; bell 1985 inscribed with 1716; about 200,000 objects. Crew 146 from NatGeo, Yankee, WHE (Guinness says roughly 200), so given as \"roughly\". Left out: capture date, build year, Bellamy fortune, Africans aboard, trial."
+},
+{
+  "id": "dyk-0724",
+  "topic": "chicken-tikka-masala-glasgow-claim-2001-cook",
+  "title": "Chicken Tikka Masala: A British National Dish?",
+  "cats": [
+    "food",
+    "british"
+  ],
+  "len": "short",
+  "location": "Glasgow, Scotland",
+  "date": "2001 speech; claimed 1970s origin",
+  "hook": "In 2001, a British Foreign Secretary called chicken tikka masala \"a true British national dish\".",
+  "text": "In 2001, a British Foreign Secretary called chicken tikka masala \"a true British national dish\".\n\nRobin Cook was making a point about how Britain absorbs and adapts influences from elsewhere. The origin of the dish itself is disputed. Glasgow's Shish Mahal restaurant, run by Ali Ahmed Aslam, says it was created there in the 1970s, when a customer found chicken tikka too dry and the kitchen added a creamy tomato-based sauce.\n\nOthers have made similar claims, and one account traces a similar dish to Moti Mahal in India in 1947. A bid in 2009 to win protected status for the Glasgow version did not succeed, so the true birthplace remains an open argument.",
+  "question": "Does it matter where a dish was first made if everyone loves it?",
+  "sources": [
+    {
+      "title": "Who created chicken tikka masala? The death of a curry king is reviving a debate",
+      "publisher": "NPR",
+      "url": "https://www.whro.org/national-news/2022-12-23/who-created-chicken-tikka-masala-the-death-of-a-curry-king-is-reviving-a-debate"
+    },
+    {
+      "title": "Ali Ahmed Aslam obituary: Restaurateur often credited with inventing chicken tikka masala",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/obituaries/2022/12/31/ali-ahmed-aslam-obituary-restaurateur-often-credited-with-inventing-chicken-tikka-masala"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: Cook 2001 quote, Shish Mahal Glasgow and Aslam, dry-tikka customer story, tomato-based creamy sauce, other cooks claim similar, 2009 protected-status bid failed. Cook reasoning (adapting influences): Irish Times plus curry-house page; paraphrased. Moti Mahal 1947 claim: NPR only, labelled as one account. Left out: speech date, Aslam biography, condensed soup detail, Cook speech full wording (Guardian page not opened)."
+},
+{
+  "id": "dyk-0725",
+  "topic": "china-syndrome-film-three-mile-island-1979",
+  "title": "The Film About a Nuclear Accident That Opened Days Before One",
+  "cats": [
+    "coincidences",
+    "screen"
+  ],
+  "len": "short",
+  "location": "United States; Three Mile Island, Pennsylvania",
+  "date": "March 1979",
+  "hook": "The China Syndrome, a thriller about a nuclear near-disaster, reached cinemas less than two weeks before a real one.",
+  "text": "The China Syndrome, a thriller about a nuclear near-disaster, reached cinemas less than two weeks before a real one.\n\nThe 1979 film starred Jane Fonda, Jack Lemmon and Michael Douglas, and told a fictional story of a near-meltdown at a nuclear plant in California. In it, a television reporter is told that an accident could make an area the size of Pennsylvania uninhabitable.\n\nOn 28 March 1979, a real accident began at Three Mile Island, near Middletown, Pennsylvania, when a reactor partly melted down. Michael Douglas later said the timing went beyond the realm of coincidence. The accident brought the film far more attention.",
+  "question": "Would you have gone to see it that week?",
+  "sources": [
+    {
+      "title": "Three Mile Island",
+      "publisher": "PBS American Experience",
+      "url": "https://www.pbs.org/wgbh/amex/three/index.html"
+    },
+    {
+      "title": "Three Mile Island accident was eerily foreshadowed by a Hollywood blockbuster days before",
+      "publisher": "WHYY",
+      "url": "https://whyy.org/articles/three-mile-island-accident-was-eerily-foreshadowed-by-a-hollywood-blockbuster-days-before"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Agreed (PBS, WHYY, TCM): film opened about 12 days or under two weeks before the accident; fictional California plant near-meltdown; Pennsylvania-sized line (PBS and WHYY); stars (WHYY, TCM); accident 28 March 1979 near Middletown (WHYY, NRC). Douglas quote: TCM (\"goes beyond the realm of coincidence\"). Accident partly melted core: NRC. Film attention boost: TCM. Left out: exact film release date (WHYY only), evacuation figures, box office."
+},
+{
+  "id": "dyk-0726",
+  "topic": "kaldi-goats-coffee-legend",
+  "title": "Kaldi and the Dancing Goats: A Coffee Legend",
+  "cats": [
+    "legends",
+    "food"
+  ],
+  "len": "short",
+  "location": "Ethiopia",
+  "date": "legend set around 800 CE",
+  "hook": "The story goes that coffee was discovered by a goatherd who noticed his goats dancing.",
+  "text": "The story goes that coffee was discovered by a goatherd who noticed his goats dancing.\n\nAccording to the popular Ethiopian legend, a goatherd called Kaldi saw his goats become lively after eating red berries from a shrub. He tried the berries himself. In some tellings a monk then shares them with other monks, who find they can stay awake through the night.\n\nIt is a legend, not a documented event. The story is usually set around the year 800, and historians such as UC Irvine's Steven Topik say no single person discovered coffee. Coffee as a drink seems to have taken hold later, with Yemen playing a key early role.",
+  "question": "Does the legend make your morning cup taste better?",
+  "sources": [
+    {
+      "title": "The Caffeinated History of Coffee",
+      "publisher": "PBS Food (The History Kitchen)",
+      "url": "https://www.pbs.org/food/the-history-kitchen/history-coffee/"
+    },
+    {
+      "title": "Coffee: the drink that changed the world",
+      "publisher": "UC Irvine News",
+      "url": "https://news.uci.edu/2009/01/20/coffee-the-drink-that-changed-the-world"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Agreed (PBS, UC Irvine, Zocalo/ASU): legend framing, goats lively after berries, goatherd tries berries, around 800 CE (UCI + Zocalo), monks (PBS only, hedged \"in some tellings\"), no single discoverer (UCI), Yemen early role (UCI). Left out: dates for coffee as a drink (sources conflict), 17th-century earliest written source (not verified), Ethiopian ceremony, plant arrival in Yemen."
 }
 ]);
