@@ -242,5 +242,158 @@ DYK.add([
   "verified": "2026-12-29",
   "status": "verified",
   "notes": "RMG and Historic UK agree on Malin (hedged, 1860s), Lees at Mossley c.1863 (hedged), WWII not rationed (London Museum says the same). Left out: Malin location (conflicts), Sephardic date (conflicts), WWI claim (London Museum only), shop numbers."
+},
+{
+  "id": "dyk-0735",
+  "topic": "sea-monkeys-instant-life-brine-shrimp-von-braunhut",
+  "title": "Sea-Monkeys Were Just Brine Shrimp in Disguise",
+  "cats": [
+    "inventions",
+    "ridiculous",
+    "business"
+  ],
+  "len": "short",
+  "location": "United States",
+  "date": "1950s-1960s",
+  "hook": "Sea-Monkeys, the pets kids sent off for from the back of comic books, were really a type of brine shrimp.",
+  "text": "Sea-Monkeys, the pets kids sent off for from the back of comic books, were really a type of brine shrimp.\n\nThe idea came from Harold von Braunhut, who in 1957 spotted a bucket of brine shrimp in a pet shop. The eggs can sit dried out for ages and then hatch when they hit water, which made them perfect for a mail-order kit. He first sold the idea as \"Instant Life\", and later breeders crossed the shrimp to create a hybrid called Artemia NYOS.\n\nMental Floss notes that one famous ad showed a whole Sea-Monkey family with human faces, with small print saying the pictures were only caricatures. The real thing was a speck of a shrimp.",
+  "question": "Did you ever send off for a tank of your own?",
+  "sources": [
+    {
+      "title": "What are Sea-Monkeys?",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/33907-sea-monkeys.html"
+    },
+    {
+      "title": "A Brief History of Sea-Monkeys",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/fun/sea-monkeys-history"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both agree: brine shrimp (Artemia), Harold von Braunhut 1957, first called Instant Life, dried eggs hatch in water, hybrid Artemia NYOS. Caricature disclaimer is Mental Floss only (hedged as \"one of the ads\"). Rename timing, the three-packet trick, ad artist and the founder's later associations left out as single-sourced or off-topic."
+},
+{
+  "id": "dyk-0736",
+  "topic": "louis-braille-age-fifteen-night-writing",
+  "title": "A Teenager Turned a Soldier's Secret Code into Braille",
+  "cats": [
+    "inventions",
+    "history"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "1820s",
+  "hook": "Braille was devised by a teenager, and the idea started life as a way for soldiers to read orders in the dark.",
+  "text": "Braille was devised by a teenager, and the idea started life as a way for soldiers to read orders in the dark.\n\nLouis Braille lost his sight as a small boy after an accident with a tool in his father's workshop. At ten he went to the Royal Institute for Blind Youth in Paris. In 1821 an army officer called Charles Barbier showed the students his \"night writing\", a code of raised dots made for the military.\n\nLouis saw the potential, and by the age of fifteen he had worked out his own, much simpler system. It was not accepted straight away, and he died of tuberculosis in 1852, aged 43. English-speaking countries only agreed a single uniform braille code in 1932.",
+  "question": "Could you read a page of dots with your fingertips?",
+  "sources": [
+    {
+      "title": "How Louis Braille revolutionized a writing system, despite efforts to stop him",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/louis-braille-writing-system-creator"
+    },
+    {
+      "title": "How Louis Braille Invented a Reading and Writing System for the Blind",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/louis-braille-reading-writing-system-blind"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both agree: sight lost as a child in father's workshop accident; entered Royal Institute at ten; Barbier 1821 night writing; devised at 15; died 1852 aged 43 of TB; English code 1932. Left out: age when fully blind (NG only), 12-dot detail, banned/burned books (NG only), 1829 book, headmaster name (conflicts), Barbier's unit (conflicts)."
+},
+{
+  "id": "dyk-0737",
+  "topic": "uncle-sam-samuel-wilson-troy-legend",
+  "title": "Was There a Real Uncle Sam?",
+  "cats": [
+    "words",
+    "legends",
+    "history"
+  ],
+  "len": "short",
+  "location": "Troy, New York",
+  "date": "War of 1812",
+  "hook": "The most popular story of where Uncle Sam came from is about a meat packer from Troy, New York.",
+  "text": "The most popular story of where Uncle Sam came from is about a meat packer from Troy, New York.\n\nAccording to legend, Samuel Wilson supplied beef to the army during the War of 1812, in barrels stamped with the initials U.S. People began joking that the letters stood for \"Uncle Sam\". In 1961 the US Congress passed a resolution saluting Wilson as the progenitor of the national symbol.\n\nHistorians are less sure. HISTORY notes that researchers doubt the tale, pointing to an 1810 naval diary that appears to use the term before the war. The famous look came later, with cartoonist Thomas Nast and James Montgomery Flagg's First World War recruitment poster.",
+  "question": "Do you think the barrel joke is true?",
+  "sources": [
+    {
+      "title": "Who Was the Inspiration for Uncle Sam?",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/was-there-a-real-uncle-sam"
+    },
+    {
+      "title": "Uncle Sam and National Identity",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/stories/uncle-sam.htm"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both agree: Wilson, Troy meat packer, War of 1812, barrels marked U.S., 1961 Congress resolution, Nast and Flagg shaped the look. 1810 diary doubt is HISTORY only and attributed. Left out: E.A.-U.S. stamp, 1830 Gazette, dates of Nast and Flagg, soldiers joke detail (HISTORY only; \"people joking\" kept vague)."
+},
+{
+  "id": "dyk-0738",
+  "topic": "bluetooth-name-harald-bluetooth-placeholder",
+  "title": "Bluetooth Is Named After a Viking King",
+  "cats": [
+    "words",
+    "inventions",
+    "history"
+  ],
+  "len": "short",
+  "location": "Denmark and the tech industry",
+  "date": "Late 1990s",
+  "hook": "The Bluetooth on your phone is named after a Danish king who ruled over a thousand years ago.",
+  "text": "The Bluetooth on your phone is named after a Danish king who ruled over a thousand years ago.\n\nHarald Bluetooth was known for bringing Denmark and Norway together. In the late 1990s, as tech firms worked on a wireless standard to link phones and computers, an Intel engineer called Jim Kardach suggested the king's name as a codename, since the technology would unite different industries.\n\nIt was only meant as a temporary label, and nobody expected it to stick. The logo is made from the runes for Harald's initials, H and B. As for the nickname, it is thought to come from a dead tooth that looked bluish or grey.",
+  "question": "Would you have picked a better name?",
+  "sources": [
+    {
+      "title": "Why Do We Call It Bluetooth?",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/91462/bluetooth-name-has-its-roots-viking-history"
+    },
+    {
+      "title": "Bluetooth etymology",
+      "publisher": "Snopes",
+      "url": "https://www.snopes.com/bluetooth-etymology/"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both agree: King Harald Bluetooth united Denmark and Norway, Kardach suggested it as a temporary codename, logo uses his initials, dead-tooth nickname hedged. Year conflicts (1996 vs 1997) so \"late 1990s\"; setting (meeting vs pub) left out; H and B named by Snopes, initials by both."
+},
+{
+  "id": "dyk-0739",
+  "topic": "kon-tiki-raft-1947-callao-raroia",
+  "title": "101 Days on a Balsa Raft",
+  "cats": [
+    "survival",
+    "history"
+  ],
+  "len": "short",
+  "location": "Pacific Ocean",
+  "date": "1947",
+  "hook": "In April 1947, six men set sail from Peru on a raft made of balsa wood.",
+  "text": "In April 1947, six men set sail from Peru on a raft made of balsa wood.\n\nThor Heyerdahl believed that people from South America could have settled the islands of Polynesia, so he decided to prove they could have made the crossing. The raft, named Kon-Tiki, left Callao on 28 April 1947 and spent 101 days at sea before running aground on a reef at Raroia in the Tuamotu Islands.\n\nThe voyage showed it was possible, and Heyerdahl's book and film made him famous. Most scholars, HISTORY reports, never accepted his theory about who settled Polynesia.",
+  "question": "Could you spend 101 days on a raft with five other people?",
+  "sources": [
+    {
+      "title": "Kon-Tiki, 1947",
+      "publisher": "Kon-Tiki Museum",
+      "url": "https://www.kon-tiki.no/en/heyerdahls-expeditions/kon-tiki"
+    },
+    {
+      "title": "Wood raft makes 4,300-mile voyage",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/august-7/wood-raft-makes-4300-mile-voyage"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both agree: six men, Callao 28 April 1947, 101 days, Raroia in Tuamotu, balsa raft, Heyerdahl theory, book and film. Parrot left out (museum only). Scholars rejecting theory is HISTORY only, attributed. Left out: 4,300 miles (HISTORY only), Heyerdahl's age (conflicts), nails/metal claims, DNA findings."
 }
 ]);
