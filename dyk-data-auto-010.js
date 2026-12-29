@@ -308,5 +308,193 @@ DYK.add([
   "verified": "2026-12-29",
   "status": "verified",
   "notes": "Both agree: Rosenthal and Jacobson, California elementary school, teachers told some pupils would bloom/spurt, pupils chosen at random, first-graders gained over 27 IQ points, replication difficult, criticism of data. Left out: exact year (1964 vs 1965; \"mid-1960s\"), school name, specific critics."
+},
+{
+  "id": "dyk-0692",
+  "topic": "john-snow-broad-street-pump-1854",
+  "title": "The Map That Pointed at a Pump",
+  "cats": [
+    "butterfly",
+    "science"
+  ],
+  "len": "short",
+  "location": "Soho, London",
+  "date": "1854",
+  "hook": "In 1854, a London doctor drew a map of cholera deaths and it pointed at a single water pump.",
+  "text": "In 1854, a London doctor drew a map of cholera deaths and it pointed at a single water pump. John Snow plotted the addresses of the dead in Soho, and they clustered around the pump in Broad Street, now called Broadwick Street. He took his evidence to the local authorities, and the pump handle was removed. Cholera deaths dropped soon afterwards, though a local curate, Henry Whitehead, argued that they had already been falling for several days. Either way, the map became a landmark in the history of public health. The cause was traced to a leaking sewer or cesspool near the well, and the cholera bacterium itself was not identified until 1884.",
+  "question": "Would you have believed a map over the experts of the day?",
+  "sources": [
+    {
+      "title": "John Snow: Cholera & the Broad Street pump",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/john-snow-cholera-broad-street-pump/"
+    },
+    {
+      "title": "Stream 2 Broad Street Pump Outbreak: Handle Removal, Index Case and Rev. Whitehead",
+      "publisher": "UCLA Fielding School of Public Health",
+      "url": "https://epi-snow.ph.ucla.edu/Stream2_BSPoutbreak_e.html"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both agree: 1854, Soho, Broad Street pump (now Broadwick Street), handle removed, contaminated by leaking sewer/cesspool. Mapping from London Museum; Whitehead and decline before removal from UCLA only (attributed as his argument); bacterium 1884 from UCLA only. Left out: death toll figures (differ in kind), start date, handle date, index case."
+},
+{
+  "id": "dyk-0693",
+  "topic": "oktoberfest-royal-wedding-1810",
+  "title": "Oktoberfest Began as a Royal Wedding Party",
+  "cats": [
+    "cultures",
+    "history"
+  ],
+  "len": "short",
+  "location": "Munich, Bavaria",
+  "date": "October 1810",
+  "hook": "The world's most famous beer festival began as a royal wedding celebration.",
+  "text": "The world's most famous beer festival began as a royal wedding celebration. In October 1810, Crown Prince Ludwig of Bavaria married Princess Therese of Saxe-Hildburghausen, and the people of Munich were invited to celebrate on the fields outside the city gates. The festivities finished with a horse race on 17 October, and the meadow was named Theresienwiese, after the bride. Locals still often shorten it to the Wies'n. The party proved so popular that it was repeated, and it grew into the annual Oktoberfest we know today.",
+  "question": "Would you rather go for the beer or the horse racing?",
+  "sources": [
+    {
+      "title": "The origin of Oktoberfest: a Bavarian royal wedding",
+      "publisher": "HISTORY (A+E Networks)",
+      "url": "https://www.history.com/this-day-in-history/the-origin-of-oktoberfest"
+    },
+    {
+      "title": "The History of the Oktoberfest",
+      "publisher": "City of Munich (muenchen.de)",
+      "url": "https://www.muenchen.de/en/events/oktoberfest/history-oktoberfest-munich"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both agree: Ludwig and Therese, 1810, horse race, meadow named for the bride, repeated and became annual. Race on 17 Oct (City of Munich; Oktoberfest.de says the festivities ended then). Wies'n shortening from HISTORY. Left out: wedding date (12 Oct vs 17 Oct start signal), year of decision to repeat (1811 vs 1819), length of fest."
+},
+{
+  "id": "dyk-0694",
+  "topic": "webb-ellis-rugby-legend-1823",
+  "title": "Did a Schoolboy Really Invent Rugby?",
+  "cats": [
+    "sport",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Rugby School, Warwickshire",
+  "date": "1823 (legend)",
+  "hook": "The story goes that in 1823 a Rugby School pupil called William Webb Ellis picked up a football and ran with it, inventing rugby.",
+  "text": "The story goes that in 1823 a Rugby School pupil called William Webb Ellis picked up a football and ran with it, inventing rugby. It is a lovely tale, and the sport's World Cup trophy is named after him. But historians are cautious. The story traces back to letters written in the 1870s by an old boy called Bloxam, who is described as the only source for the legend. Webb Ellis himself never commented on how the game developed. Rugby probably took shape gradually, over generations of schoolboys, rather than in one famous moment.",
+  "question": "Do you prefer the legend or the more complicated truth?",
+  "sources": [
+    {
+      "title": "William Webb Ellis: what we know",
+      "publisher": "World Rugby Museum",
+      "url": "https://worldrugbymuseum.com/from-the-vaults/uncategorized/william-webb-ellis-what-we-know"
+    },
+    {
+      "title": "Did William Webb Ellis really invent rugby?",
+      "publisher": "All About History (Future plc)",
+      "url": "https://www.historyanswers.co.uk/news/did-william-webb-ellis-really-invent-rugby/"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both agree: Bloxam 1870s source, 1823 story, Cup named for him. Cup date 1987 left out in text; plaque year and 1897 inquiry left out (sources unclear/conflict). Webb Ellis never commented: World Rugby Museum. Game evolving gradually: World Rugby Museum, All About History suggests other candidates (left out)."
+},
+{
+  "id": "dyk-0695",
+  "topic": "elgar-enigma-variations-premiere-1899",
+  "title": "The Musical Puzzle Elgar Never Solved Aloud",
+  "cats": [
+    "music",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "London",
+  "date": "19 June 1899",
+  "hook": "On 19 June 1899, Edward Elgar's Enigma Variations had its first performance, conducted by Hans Richter.",
+  "text": "On 19 June 1899, Edward Elgar's Enigma Variations had its first performance, conducted by Hans Richter. Each variation is a musical portrait of one of Elgar's friends, and he labelled them with their nicknames. The most famous, Nimrod, portrays his friend August Jaeger, whose surname is German for hunter, just like the mighty hunter Nimrod in the Bible. The enigma itself is the real puzzle. Elgar wrote that its dark saying must be left unguessed, and nobody has settled what the hidden theme is.",
+  "question": "Who would you want written into a piece of music?",
+  "sources": [
+    {
+      "title": "Meet the friends of Elgar who inspired the Enigma Variations",
+      "publisher": "Classic FM",
+      "url": "https://www.classicfm.com/composers/elgar/guides/enigma-variations-jane-jones/"
+    },
+    {
+      "title": "Enigma, Variations on an Original Theme, op. 36",
+      "publisher": "Berliner Philharmoniker",
+      "url": "https://www.berliner-philharmoniker.de/en/programme-notes/edward-elgar-enigma-variations-on-an-original-theme-op-36"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both agree: premiere 19 June 1899 under Richter, quote about the dark saying left unguessed, Nimrod is Jaeger. Hunter/Nimrod link from Classic FM, nickname labels from Berlin Phil. Left out: exact dedication wording (Berlin Phil only), where it was premiered, composition dates (differ in detail). \"Nobody has settled\" is a general summary and sources say it was never explained."
+},
+{
+  "id": "dyk-0696",
+  "topic": "cs-lewis-joy-davidman-marriage",
+  "title": "A Marriage of Convenience That Became a Love Story",
+  "cats": [
+    "love"
+  ],
+  "len": "short",
+  "location": "Oxford, England",
+  "date": "1950s-1960",
+  "hook": "C. S. Lewis first married Joy Davidman so that she could stay in England.",
+  "text": "C. S. Lewis first married Joy Davidman so that she could stay in England. It began as a legal arrangement, but their relationship deepened, and a Christian marriage ceremony followed later, reportedly in her hospital room after doctors said she had only months to live. She died in July 1960. Lewis then wrote about his grief in a book, A Grief Observed, in which he refers to her only as H. He later described the marriage as short but intensely happy.",
+  "question": "Can love really grow out of a practical arrangement?",
+  "sources": [
+    {
+      "title": "Romantic and realistic",
+      "publisher": "Christian History Institute",
+      "url": "https://christianhistoryinstitute.org/magazine/article/romantic-and-realistic"
+    },
+    {
+      "title": "C. S. Lewis's Joy in Marriage",
+      "publisher": "Christianity Today",
+      "url": "https://www.christianitytoday.com/2013/10/cs-lewis-joy-in-marriage/"
+    },
+    {
+      "title": "The Question of God: A Grief Observed",
+      "publisher": "PBS",
+      "url": "https://www.pbs.org/wgbh/questionofgod/transcript/grief.html"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "All agree the first marriage was so she could stay in England; CHI and Christianity Today agree a later Christian marriage; CHI and PBS agree July 1960 death. Hospital room from CHI only (hedged \"reportedly\"). \"H.\" from Christianity Today only. Left out: years of marriages (1956/1957 not supported by two pages), pseudonym, her age."
+},
+{
+  "id": "dyk-0697",
+  "topic": "nachos-ignacio-anaya-piedras-negras-1943",
+  "title": "Nachos Were Invented in a Hurry",
+  "cats": [
+    "food"
+  ],
+  "len": "short",
+  "location": "Piedras Negras, Mexico",
+  "date": "1943",
+  "hook": "Nachos were invented in a hurry in 1943 by a man whose nickname was Nacho.",
+  "text": "Nachos were invented in a hurry in 1943 by a man whose nickname was Nacho. Ignacio Anaya worked at a restaurant in Piedras Negras, Mexico, just over the border from Texas. When a group of American soldiers' wives arrived, he improvised a snack from what he had: fried tortilla chips topped with cheese and jalapeños. Accounts say the dish was called Nacho's especiales, after his own nickname, and the name later shortened to nachos.",
+  "question": "What would you improvise from whatever is in your kitchen?",
+  "sources": [
+    {
+      "title": "The International Day of the Nacho Would Not Be Possible Without This Man",
+      "publisher": "TIME",
+      "url": "https://time.com/4534655/international-day-of-the-nacho-history"
+    },
+    {
+      "title": "Toward a Theory of Perfect Nachos",
+      "publisher": "Saveur",
+      "url": "https://www.saveur.com/nachos-history"
+    },
+    {
+      "title": "Ignacio Anaya García: The Genius Who Invented Nachos",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/food/nachos-inventor-ignacio-anaya-gets-google-doodle"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "All three agree: 1943, Piedras Negras, Ignacio Nacho Anaya, soldiers' wives, tortilla chips, cheese, jalapeños. Name story from TIME and Saveur. Left out: restaurant name (Victory Club vs Club Victoria), type of cheese, why the women were there, whether he was maitre d' or chef."
 }
 ]);
