@@ -361,5 +361,186 @@ DYK.add([
   "verified": "2026-12-29",
   "status": "verified",
   "notes": "Agreed (UW, NWF, Audubon): Marzluff, caveman mask, seven crows trapped, Cheney mask ignored. 2006 start: UW + NWF. Upside-down: Audubon + NPR. Untrapped crows joining: UW + NWF. Fading and 2023 no scolding: UW only (NWF says still scolding ~7 years in). Left out: 47 of 53 count, NPR funeral experiment, genetic claims."
+},
+{
+  "id": "dyk-0714",
+  "topic": "apollo-14-moon-trees-roosa-1971",
+  "title": "The Trees That Went to the Moon and Back",
+  "cats": [
+    "space",
+    "science"
+  ],
+  "len": "short",
+  "location": "Lunar orbit, then across the United States",
+  "date": "1971 onwards",
+  "hook": "Hundreds of tree seeds orbited the Moon in 1971 and were later planted across America.",
+  "text": "Hundreds of tree seeds orbited the Moon in 1971 and were later planted across America.\n\nApollo 14 astronaut Stuart Roosa, a former US Forest Service smokejumper, carried the seeds in the command module while Alan Shepard and Edgar Mitchell walked on the surface. The idea came from Ed Cliff, then the Forest Service chief. The five types included loblolly pine, sycamore, sweetgum, redwood and Douglas fir.\n\nBack on Earth, the seeds were germinated at Forest Service sites in Mississippi and California. The seedlings were handed out to states, parks and schools around the time of the American bicentennial in 1975 and 1976. They became known as Moon trees.",
+  "question": "Would you plant a tree that had been to the Moon?",
+  "sources": [
+    {
+      "title": "Living Tributes to Lunar Exploration (Moon Trees)",
+      "publisher": "NASA History",
+      "url": "https://www.nasa.gov/history/moon-trees/"
+    },
+    {
+      "title": "Moon Trees",
+      "publisher": "USDA Forest Service",
+      "url": "https://www.usda.gov/node/17719"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: Apollo 14, Roosa ex-smokejumper, five species, idea from Ed Cliff, germinated at Mississippi and Placerville California sites, distributed around 1975-76. Seed counts conflict (2,000+ vs 500+) so left out as \"hundreds\"; counts of surviving trees and states left out. \"Several still stand\" is NASA general (trees listed in locations); kept vague."
+},
+{
+  "id": "dyk-0715",
+  "topic": "tereshkova-first-woman-in-space-1963",
+  "title": "The Textile Worker Who Became the First Woman in Space",
+  "cats": [
+    "space",
+    "history"
+  ],
+  "len": "short",
+  "location": "Baikonur Cosmodrome, Kazakhstan (then USSR)",
+  "date": "16 June 1963",
+  "hook": "The first woman in space was a textile worker and amateur parachutist.",
+  "text": "The first woman in space was a textile worker and amateur parachutist.\n\nValentina Tereshkova was born in 1937 in the Yaroslavl region of Russia. On 16 June 1963, aged 26, she was launched on Vostok 6 from the Baikonur Cosmodrome, using the call sign \"Chaika\", which means \"Seagull\".\n\nHer flight lasted almost three days. She became a Hero of the Soviet Union and a spokesperson, and she never flew in space again.",
+  "question": "How many years passed before another woman followed her into orbit?",
+  "sources": [
+    {
+      "title": "First woman in space: Valentina",
+      "publisher": "European Space Agency",
+      "url": "https://esa.int/About_Us/ESA_history/50_years_of_humans_in_space/First_woman_in_space_Valentina"
+    },
+    {
+      "title": "Valentina Tereshkova (StarChild Who's Who)",
+      "publisher": "NASA",
+      "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/whos_who_level2/tereshkova.html"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: born 1937 Yaroslavl region, textile worker and parachutist, Vostok 6 on 16 June (1963 from NASA), first woman, about three days (71 h vs 70.8 h). Age 26, Baikonur, call sign: ESA only. Never flew again and hero/spokesperson: NASA. \"Parachuting helped get her noticed\" is a mild inference, kept hedged by wording; she was selected as parachutist per ESA. Left out: orbits count, landing, marriage. Question avoids a factual claim about the next woman."
+},
+{
+  "id": "dyk-0716",
+  "topic": "safire-in-event-of-moon-disaster-1969",
+  "title": "The Speech Nobody Hoped Would Be Read",
+  "cats": [
+    "space",
+    "history"
+  ],
+  "len": "short",
+  "location": "White House, Washington D.C., USA",
+  "date": "July 1969",
+  "hook": "Before Apollo 11 landed, the White House quietly wrote a speech in case the astronauts never came home.",
+  "text": "Before Apollo 11 landed, the White House quietly wrote a speech in case the astronauts never came home.\n\nPresident Nixon's speechwriter William Safire drafted a memo titled \"In Event of Moon Disaster\" in July 1969. It was meant to be used if Neil Armstrong and Buzz Aldrin were stranded on the Moon and could not return.\n\nThe text mourned the men and presented their loss as a sacrifice for all of mankind. It was never needed. The memo is now held by the National Archives, at the Nixon Presidential Library.",
+  "question": "What do you think it would have felt like to be the person asked to write it?",
+  "sources": [
+    {
+      "title": "Nixon online exhibit: Moon disaster",
+      "publisher": "U.S. National Archives",
+      "url": "https://www.archives.gov/presidential-libraries/events/centennials/nixon/exhibit/nixon-online-exhibit-disaster.html"
+    },
+    {
+      "title": "Here's What Nixon Would Have Said if Apollo 11 Hadn't Returned",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/heres-what-nixon-would-have-said-if-apollo-11-hadnt-returned-4844625/"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: Safire wrote it, for Nixon, in case Apollo 11 astronauts stranded, never used. July 1969 (memo dated 18 July per National Archives; exact day not stated). Armstrong and Aldrin named by Smithsonian pages; gist of mourning/sacrifice from Smithsonian Magazine and NASM. Held at Nixon library: National Archives. Left out: opening-line quote (single source), Haldeman addressee, Borman detail, widows phone call."
+},
+{
+  "id": "dyk-0717",
+  "topic": "herrick-twins-first-kidney-transplant-1954",
+  "title": "Twin Brothers and the First Successful Organ Transplant",
+  "cats": [
+    "body",
+    "inventions",
+    "love"
+  ],
+  "len": "short",
+  "location": "Peter Bent Brigham Hospital, Boston, USA",
+  "date": "December 1954",
+  "hook": "In December 1954, one brother gave the other a kidney, and the operation changed medicine.",
+  "text": "In December 1954, one brother gave the other a kidney, and the operation changed medicine.\n\nRonald Herrick donated a kidney to his identical twin, Richard, who had severe kidney disease that was usually fatal at the time. The operation was led by surgeon Joseph Murray at the Peter Bent Brigham Hospital in Boston, and is described as the first successful organ transplant.\n\nThe twins were chosen because the body does not reject tissue from an identical twin, and rejection was the main obstacle. The new kidney worked, and Richard lived for roughly eight more years. Murray later shared the 1990 Nobel Prize in Physiology or Medicine for his work on transplantation.",
+  "question": "Would you have said yes if your sibling needed you?",
+  "sources": [
+    {
+      "title": "A transplant makes history",
+      "publisher": "Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2011/09/a-transplant-makes-history/"
+    },
+    {
+      "title": "A tale from Boston's history: the first human organ transplantation",
+      "publisher": "Nature",
+      "url": "https://blogs.nature.com/blog/a-tale-from-boston-s-history-the-first-human-organ-transplantation/"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: Ronald to Richard, identical twins, Brigham, Murray, December 1954, first successful transplant, about eight more years (Harvard Gazette and Nature), 1990 Nobel (both). Exact date conflicts (22 vs 23 Dec) and Richard age (23 vs 24) left out. Left out: Imuran 1962, operation length."
+},
+{
+  "id": "dyk-0718",
+  "topic": "gobekli-tepe-oldest-monumental-site",
+  "title": "Göbekli Tepe: Monuments Built Before Farming",
+  "cats": [
+    "ancient",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "near Şanlıurfa, Türkiye",
+  "date": "about 9600-8200 BCE",
+  "hook": "Göbekli Tepe was built by people who had not yet invented farming.",
+  "text": "Göbekli Tepe was built by people who had not yet invented farming.\n\nIn south-eastern Türkiye, near Şanlıurfa, archaeologists have uncovered round and oval stone enclosures ringed with T-shaped limestone pillars. Some of the pillars stand around 5.5 metres tall, and many are carved with wild animals. The site is roughly 11,000 years old, thousands of years older than Stonehenge.\n\nIt was made by hunter-gatherers, which surprised researchers who once assumed such huge projects needed settled farming communities. UNESCO calls it one of the earliest examples of monumental architecture. What it was for is still debated, though a ritual use is widely suggested.",
+  "question": "What would it take to get a community to build something that big with stone tools?",
+  "sources": [
+    {
+      "title": "Göbekli Tepe (World Heritage List no. 1572)",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1572/"
+    },
+    {
+      "title": "Gobekli Tepe: The World's First Temple?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/gobekli-tepe-the-worlds-first-temple-83613665/"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: south-eastern Anatolia near Urfa, T-shaped pillars up to about 5.5 m, animal carvings, hunter-gatherers before farming, age about 11,000 (UNESCO 11,500; Smithsonian 11,000). Stonehenge comparison: Smithsonian 2008. Ritual purpose hedged (UNESCO probably ritual; Smithsonian debate). Left out: World first temple label, houses/no houses conflict, excavation percentage, UNESCO translation issues."
+},
+{
+  "id": "dyk-0719",
+  "topic": "cyrus-cylinder-not-a-human-rights-charter",
+  "title": "The Cyrus Cylinder Is Famous, but Not for the Reason Often Claimed",
+  "cats": [
+    "ancient",
+    "history"
+  ],
+  "len": "short",
+  "location": "Babylon (modern Iraq), now British Museum, London",
+  "date": "539 BC",
+  "hook": "The Cyrus Cylinder is often called the world's first human rights charter, but the museum that owns it says that is an overstatement.",
+  "text": "The Cyrus Cylinder is often called the world's first human rights charter, but the museum that owns it says that is an overstatement.\n\nIt is a baked clay cylinder from Babylon, covered in cuneiform writing and dating to 539 BC. The text describes how the Persian king Cyrus conquered Babylon, and says he restored temples and allowed people deported by earlier rulers to return home.\n\nIt was dug up at Babylon in the 19th century and is now in the British Museum. The museum notes the text never mentions human rights, which would have been a foreign idea to Cyrus's contemporaries, and many scholars read it as royal propaganda aimed at Babylon. Even so, it remains a symbol of religious tolerance for many people.",
+  "question": "Is it still a good symbol, even if the claim about it is too big?",
+  "sources": [
+    {
+      "title": "Cyrus Cylinder (museum number 90920)",
+      "publisher": "The British Museum",
+      "url": "https://www.britishmuseum.org/explore/highlights/highlight_objects/me/c/cyrus_cylinder.aspx"
+    },
+    {
+      "title": "Cyrus the Great",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/articles/cyrus-the-great"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: baked clay cylinder from Babylon, cuneiform, 539 BC, about Cyrus conquest, restoring temples and letting deportees return, now in British Museum, human-rights label overstated (BM explicit; Met reads it as symbol of religious tolerance). Propaganda reading: British Museum only, hedged (\"many scholars\"). Excavation 1879 (Met) / 19th century (BM): kept as 19th century. Left out: Jewish return link, size, UN replica, refiring."
 }
 ]);
