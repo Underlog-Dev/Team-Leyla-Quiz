@@ -1,4 +1,5 @@
 # Did You Know? overnight progress (auto branch)
+RUNNING since 2026-12-29 01:46 UTC (run 9).
 IDLE, finished 2026-12-28 23:56 UTC (run 8). Next run number: 9. Next auto file: dyk-data-auto-009.js. Next id: dyk-0659.
 Total now: 440 verified (418 + 22 in run 8).
 Run 8 ids added (dyk-data-auto-008.js): dyk-0637 to dyk-0658: robert-todd-lincoln-three-assassinations, dickens-staplehurst-crash-1865, festinger-when-prophecy-fails-1954, whewell-coins-scientist-1833, mondegreen-lady-mondegreen-1954, tongue-map-myth-hanig-boring, lovers-of-valdaro-neolithic-embrace, human-body-glows-visible-light-2009, tolkien-grave-beren-and-luthien, heloise-abelard-letters-pere-lachaise, little-albert-experiment-1920, ten-percent-brain-myth-william-james, lopburi-monkey-buffet-festival, la-tomatina-bunol-1945, dunce-word-duns-scotus, bubble-wrap-wallpaper-1957, nowruz-new-day-3000-years, sullivan-ballou-letter-1861, mesmer-animal-magnetism-1784-commission, hawthorne-studies-lighting-cicero-1924, landsteiner-abo-blood-groups-1901, ghana-fantasy-coffins-teshie-kane-kwei.
