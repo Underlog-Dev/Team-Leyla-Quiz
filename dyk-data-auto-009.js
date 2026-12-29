@@ -639,5 +639,71 @@ DYK.add([
   "verified": "2026-12-29",
   "status": "verified",
   "notes": "Grammarphobia and wordorigins agree: from French sabot, reached English early 1900s, clog-in-machinery is a myth. MW says railway-strike origin is only \"said to\"; Grammarphobia calls it a myth. Left out Pouget, 1897 report, exact dates. wordorigins.org is a hobbyist site (weaker)."
+},
+{
+  "id": "dyk-0680",
+  "topic": "keats-fanny-brawne-wentworth-place",
+  "title": "Keats and the Girl Next Door",
+  "cats": [
+    "love",
+    "british"
+  ],
+  "len": "short",
+  "location": "Wentworth Place, Hampstead, London",
+  "date": "1819-1821",
+  "hook": "Keats fell in love with the girl next door, and all that separated their homes was a single wall.",
+  "text": "Keats fell in love with the girl next door, and all that separated their homes was a single wall.\n\nIn 1819 the Brawne family rented the other half of Wentworth Place in Hampstead, so Fanny Brawne and John Keats lived side by side. Accounts say they became secretly engaged, and one suggests it stayed quiet because a struggling poet was unlikely to win her mother's blessing.\n\nThen tuberculosis took hold. In September 1820 Keats left for Italy, hoping the warmer climate would help, and Fanny never saw him again. He died in Rome in February 1821, aged just 25.\n\nFanny later married and had children, yet she is said to have worn his engagement ring for the rest of her life.",
+  "question": "Could you have kept a secret engagement going with a wall as your only neighbour?",
+  "sources": [
+    {
+      "title": "Fanny Brawne (1800-1865)",
+      "publisher": "The Royal Parks",
+      "url": "https://www.royalparks.org.uk/visit/parks/brompton-cemetery/famous-graves-burials/fanny-brawne-1800-1865"
+    },
+    {
+      "title": "Keats House",
+      "publisher": "Historic UK",
+      "url": "https://www.historic-uk.com/DestinationsUK/Keats-House/"
+    },
+    {
+      "title": "The Life and Works of John Keats",
+      "publisher": "City of London Corporation (Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/story/the-life-and-works-of-john-keats-city-of-london-corporation/QQWxc6aX8h0fkQ?hl=en"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Royal Parks and Historic UK: secret engagement, ring worn for life, Fanny later married with children, Keats died of TB 1821 aged 25. Historic UK and City of London: neighbouring half of Wentworth Place, Italy trip, death in Rome. Mother-would-not-approve is Historic UK only, hedged. Left out meeting date, engagement date, letters (conflict/single source)."
+},
+{
+  "id": "dyk-0681",
+  "topic": "curie-nobel-1903-pierre-insisted",
+  "title": "The Prize Pierre Wouldn't Take Without Marie",
+  "cats": [
+    "love",
+    "science",
+    "history"
+  ],
+  "len": "short",
+  "location": "Paris, France / Stockholm, Sweden",
+  "date": "1903",
+  "hook": "Marie Curie very nearly missed out on the Nobel Prize because the French Academy of Sciences left her off the list.",
+  "text": "Marie Curie very nearly missed out on the Nobel Prize because the French Academy of Sciences left her off the list.\n\nIn 1903 the Academy put forward only Henri Becquerel and her husband Pierre for the physics prize. Pierre, after being tipped off, insisted that Marie's work be recognised too, and she was added. In the end all three shared the prize for research on radiation.\n\nOne account says the couple felt too ill and busy to travel to Stockholm that December, and Pierre was no fan of ceremonies. They went to give the required lecture in June 1905 instead.\n\nIt's a lovely example of a husband insisting his wife got the credit she'd earned.",
+  "question": "Would you have turned down a prize unless your partner shared it?",
+  "sources": [
+    {
+      "title": "Marie Curie - Women Who Changed Science",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/stories/marie-curie?gallery_style=page"
+    },
+    {
+      "title": "Recognition and Discovery (Marie Curie exhibit)",
+      "publisher": "American Institute of Physics, History Center",
+      "url": "https://history.aip.org/exhibits/curie/recdis2.htm"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: Academy first proposed only Pierre and Becquerel, Pierre insisted Marie share, 1903 physics prize for radiation. Non-attendance, illness and June 1905 lecture are AIP only, hedged as one account. Left out prize-money use, 1911 prize."
 }
 ]);
