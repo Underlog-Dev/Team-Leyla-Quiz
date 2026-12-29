@@ -496,5 +496,139 @@ DYK.add([
   "verified": "2026-12-29",
   "status": "verified",
   "notes": "All three agree: 1943, Piedras Negras, Ignacio Nacho Anaya, soldiers' wives, tortilla chips, cheese, jalapeños. Name story from TIME and Saveur. Left out: restaurant name (Victory Club vs Club Victoria), type of cheese, why the women were there, whether he was maitre d' or chef."
+},
+{
+  "id": "dyk-0698",
+  "topic": "captain-kidd-hanged-rope-broke-1701",
+  "title": "The Pirate Who Had to Be Hanged Twice",
+  "cats": [
+    "crime",
+    "history"
+  ],
+  "len": "short",
+  "location": "London",
+  "date": "23 May 1701",
+  "hook": "Captain William Kidd was hanged in London on 23 May 1701, and the rope reportedly broke the first time.",
+  "text": "Captain William Kidd was hanged in London on 23 May 1701, and the rope reportedly broke the first time. He was hanged a second time, successfully. Kidd had been convicted of piracy and of murdering a member of his crew, though his trial was politically charged, with his political opponents using it to embarrass the powerful backers who had sponsored his voyage. Part of his legend is buried treasure. Some of his loot was recovered from Gardiners Island, but tales of far greater hoards, and of treasure still hidden, remain legend.",
+  "question": "Would a snapped rope have changed your mind about an execution?",
+  "sources": [
+    {
+      "title": "Captain William Kidd",
+      "publisher": "Historic UK",
+      "url": "https://www.historic-uk.com/HistoryUK/HistoryofScotland/Captain-William-Kidd/"
+    },
+    {
+      "title": "What Happened to Captain Kidd's Treasure?",
+      "publisher": "HISTORY (A&E)",
+      "url": "https://www.history.com/articles/captain-kidd-treasure"
+    },
+    {
+      "title": "Captain Kidd is executed",
+      "publisher": "HISTORY (A&E)",
+      "url": "https://www.history.com/this-day-in-history/captain-kidd-walks-the-plank"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Date 23 May 1701 all pages; rope broke from Historic UK and HISTORY treasure article; piracy and murder charges both; Gardiners Island recovery both; political trial from HISTORY this-day page. Left out: Wapping/Execution Dock (not on opened pages), gibbet detail (Historic UK only), trial year (conflict), loot inventory. Note: two HISTORY pages count as one organisation, Historic UK is the second."
+},
+{
+  "id": "dyk-0699",
+  "topic": "sergeant-reckless-outpost-vegas-1953",
+  "title": "The Horse Who Became a Marine Sergeant",
+  "cats": [
+    "animals",
+    "war"
+  ],
+  "len": "short",
+  "location": "Korea",
+  "date": "March 1953",
+  "hook": "In March 1953, a small Mongolian mare carried ammunition for US Marines through the Battle of Outpost Vegas.",
+  "text": "In March 1953, a small Mongolian mare carried ammunition for US Marines through the Battle of Outpost Vegas. Her name was Reckless. The Marines had bought her at a racetrack in Seoul in October 1952, and she served with the Recoilless Rifle Platoon of the 5th Marines. She earned a Purple Heart, was promoted to sergeant in 1954, and later rose to staff sergeant. Today statues of her stand at the National Museum of the Marine Corps, which unveiled hers in 2013, and at Camp Pendleton, where one followed in 2016.",
+  "question": "Would you trust a horse with a job like that?",
+  "sources": [
+    {
+      "title": "The Four-Legged Marine Who Became a Korean War Hero",
+      "publisher": "HISTORY (A&E)",
+      "url": "https://www.history.com/articles/the-four-legged-marine-who-became-a-korean-war-hero"
+    },
+    {
+      "title": "SSgt Reckless",
+      "publisher": "5th Marine Regiment, 1st Marine Division (marines.mil)",
+      "url": "https://www.1stmardiv.marines.mil/Units/5TH-MARINE-REGT/History/SSgt-Reckless/"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both agree: Outpost Vegas March 1953, ammunition for Recoilless Rifle Platoon 5th Marines, bought October 1952, sergeant 1954, Purple Heart, statues 2013 and 2016 (Marines page says statue installed in Pendleton; HISTORY too). Left out: 51 trips and weights (HISTORY only), purchase price, number of promotions to staff sergeant, other medals, Kentucky statue."
+},
+{
+  "id": "dyk-0700",
+  "topic": "adolf-frederick-sweden-semla-legend-1771",
+  "title": "The King Who Supposedly Died of Cream Buns",
+  "cats": [
+    "deaths",
+    "food"
+  ],
+  "len": "short",
+  "location": "Stockholm, Sweden",
+  "date": "12 February 1771",
+  "hook": "A famous Swedish story says King Adolf Frederick died in 1771 after eating too many cream buns.",
+  "text": "A famous Swedish story says King Adolf Frederick died in 1771 after eating too many cream buns. He did die on Shrove Tuesday, 12 February 1771, after a large meal. A diary from the time lists dishes such as sauerkraut, lobster, caviar and champagne, with the buns known as hetvagg, served in milk, to finish. The legend that he ate as many as fourteen is only that. Historians point instead to the doctors' view that he died of a stroke, and to his long-standing poor health.",
+  "question": "Would you rather have the legend or the likely explanation?",
+  "sources": [
+    {
+      "title": "The King Who Died of Sweet Rolls, or what?",
+      "publisher": "Livrustkammaren (Royal Armoury, Stockholm)",
+      "url": "https://www.livrustkammaren.se/en/aktuellt/the-king-who-died-of-sweet-rolls-or-what"
+    },
+    {
+      "title": "A Swedish Tradition: Swedes celebrate Fat Tuesday",
+      "publisher": "Radio Sweden (Sveriges Radio)",
+      "url": "https://www.sverigesradio.se/artikel/4977346"
+    },
+    {
+      "title": "Death by Cinnamon Bun: The Mystery of King Frederick of Sweden's Last Meal",
+      "publisher": "Snopes",
+      "url": "https://www.snopes.com/fact-check/death-by-cinnamon-bun-the-mystery-of-king-frederick-of-swedens-last-meal/"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Livrustkammaren and Snopes: died 12 Feb 1771; Livrustkammaren (diary of Count Oxenstierna) lists the meal; stroke per doctors (Livrustkammaren and Snopes). Radio Sweden calls the fourteen-servings tale legend; Snopes says number has no evidence. Left out: hot milk detail (Snopes traces to Reddit), empty-intestines autopsy remark. Wrote \"a diary from the time\" for Oxenstierna account. Note the \"died 12 Feb on Shrove Tuesday\" date is Livrustkammaren/Snopes; Radio Sweden gives only the year."
+},
+{
+  "id": "dyk-0701",
+  "topic": "casablanca-everybody-comes-to-ricks-script",
+  "title": "Casablanca Began as a Play Nobody Staged",
+  "cats": [
+    "screen"
+  ],
+  "len": "short",
+  "location": "Hollywood, USA",
+  "date": "1942",
+  "hook": "Casablanca, one of the most quoted films ever made, began as a play that was never produced.",
+  "text": "Casablanca, one of the most quoted films ever made, began as a play that was never produced. Its title was Everybody Comes to Rick's, and the film was adapted from it. Several writers worked on the script. Ingrid Bergman is said to have not known which man Ilsa would end up with until late in filming, though another account calls the idea that nobody knew the ending nonsense.",
+  "question": "Would you want to know the ending before filming started?",
+  "sources": [
+    {
+      "title": "National Film Registry: Celebrating 'Casablanca' (1942)",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/now-see-hear/2022/03/national-film-registry-celebrating-casablanca-1942/"
+    },
+    {
+      "title": "Trivia - CASABLANCA (1942)",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/71616/trivia-casablanca-1942"
+    },
+    {
+      "title": "Here's Looking at You, Casablanca",
+      "publisher": "PBS American Experience",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/casablanca"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "LOC and TCM agree on the unproduced play. Several writers (LOC). Bergman quote from LOC; PBS calls the \"nobody knew the ending\" story nonsense, so hedged. Best Picture win left out (LOC only). Removed 'actors worried' line as unsupported. Left out: $20,000 price (TCM only), Wallis writing final line, premiere dates, reshot scene. Check: \"the actors famously worried\" is loose wording; spot-check."
 }
 ]);
