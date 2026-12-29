@@ -395,5 +395,96 @@ DYK.add([
   "verified": "2026-12-29",
   "status": "verified",
   "notes": "Both agree: six men, Callao 28 April 1947, 101 days, Raroia in Tuamotu, balsa raft, Heyerdahl theory, book and film. Parrot left out (museum only). Scholars rejecting theory is HISTORY only, attributed. Left out: 4,300 miles (HISTORY only), Heyerdahl's age (conflicts), nails/metal claims, DNA findings."
+},
+{
+  "id": "dyk-0740",
+  "topic": "hovercraft-cockerell-cat-food-tin-1959",
+  "title": "The Hovercraft Began with a Cat Food Tin",
+  "cats": [
+    "inventions",
+    "british"
+  ],
+  "len": "short",
+  "location": "England",
+  "date": "1950s",
+  "hook": "The hovercraft started out as an experiment with a cat food tin, a coffee tin and a vacuum cleaner.",
+  "text": "The hovercraft started out as an experiment with a cat food tin, a coffee tin and a vacuum cleaner.\n\nChristopher Cockerell, a British boat-maker, wanted to find out whether a cushion of air could help a boat slide through the water. With the vacuum cleaner blowing, the tins showed how a layer of air could lift a craft clear of the surface.\n\nHis idea was so new that it was placed on the Government's secret list over its possible military use. Then, in July 1959, a full-sized hovercraft crossed the English Channel. It was built by Saunders-Roe and nicknamed Britain's flying saucer.",
+  "question": "Is it a boat, a plane, or something else entirely?",
+  "sources": [
+    {
+      "title": "Is it a boat? Is it a plane?",
+      "publisher": "IET Archives",
+      "url": "https://ietarchivesblog.org/2016/02/18/is-it-a-boat-is-it-a-plane"
+    },
+    {
+      "title": "1959: First public flight by a full-sized hovercraft",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/news/2015/8/60/1959-first-public-flight-by-a-full-sized-hovercraft-393014"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "IET and Guinness agree: cat food can, coffee tin, vacuum cleaner; patent on Government secret list; Channel crossing July 1959. Saunders-Roe and \"flying saucer\" nickname are Guinness (Saunders-Roe also Lemelson MIT). Left out: kitchen scales, Norfolk vs Lowestoft, Ministry of Supply, funder name, route, day, weights, Blériot link (no page)."
+},
+{
+  "id": "dyk-0741",
+  "topic": "hula-hoop-wham-o-craze-australia",
+  "title": "The Hula Hoop Craze",
+  "cats": [
+    "inventions",
+    "business",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "United States and Australia",
+  "date": "1950s",
+  "hook": "The Hula Hoop, one of the biggest toy crazes ever, began with a hoop seen in Australia.",
+  "text": "The Hula Hoop, one of the biggest toy crazes ever, began with a hoop seen in Australia.\n\nA woman called Joan Anderson spotted people swivelling hoops around their waists on a visit home in the 1950s and brought the idea to the United States. It reached Richard Knerr and Arthur \"Spud\" Melin, founders of the toy company Wham-O, who put it into production and made it from lightweight plastic.\n\nThe hoops flew off the shelves, with sales of more than twenty million in a matter of months. The name came from the hula, the Hawaiian dance that the swivelling seemed to imitate.",
+  "question": "How long could you keep one going?",
+  "sources": [
+    {
+      "title": "Hula Hoop",
+      "publisher": "The Strong National Museum of Play",
+      "url": "https://www.museumofplay.org/toys/hula-hoop/"
+    },
+    {
+      "title": "The Iconic Hula Hoop Keeps Rolling",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/iconic-hula-hoop-keeps-rolling-180969355/"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both agree: Knerr and Melin of Wham-O, Australian hoop seen by Joan Anderson, plastic hoop, name from the hula dance, 20 million+ hoops in months (25M in two months per museum; 20M+ in six months per Smithsonian, so kept as \"more than twenty million in months\"). Left out: bamboo/wood/cane, Marlex, year of craze, price, Anderson's later dispute."
+},
+{
+  "id": "dyk-0742",
+  "topic": "bermuda-triangle-gaddis-1964-no-evidence-extra-losses",
+  "title": "The Bermuda Triangle Is Not as Mysterious as It Sounds",
+  "cats": [
+    "mysteries",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Atlantic Ocean, off Florida",
+  "date": "1945 and 1964",
+  "hook": "The Bermuda Triangle is an imaginary shape, and the name only dates from 1964.",
+  "text": "The Bermuda Triangle is an imaginary shape, and the name only dates from 1964.\n\nThe region is roughly bounded by Miami, Bermuda and Puerto Rico. Writer Vincent Gaddis coined the name in a 1964 magazine article, which linked the area with strange losses such as Flight 19, five Navy bombers with 14 men aboard that vanished in December 1945, and the cargo ship USS Cyclops, which disappeared in March 1918.\n\nBut look at the evidence and the mystery fades. HISTORY says Lloyd's of London does not treat the area as especially dangerous, while National Geographic notes that nobody keeps statistics. It is a busy stretch of sea with sudden storms and a fast-moving Gulf Stream.",
+  "question": "Would you sail through it?",
+  "sources": [
+    {
+      "title": "The mystery behind the Bermuda Triangle",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/bermuda-triangle-mystery-disappearance"
+    },
+    {
+      "title": "Bermuda Triangle",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/topics/mysteries/bermuda-triangle"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both agree: Miami/Bermuda/Puerto Rico corners, Gaddis 1964, Flight 19 five bombers 14 men Dec 1945, Cyclops March 1918, weather/Gulf Stream as factors. Lloyd's statement is HISTORY only and attributed; no statistics is NatGeo only and attributed. Left out: Argosy, Navy verdict, methane theory, Columbus, area size."
 }
 ]);
