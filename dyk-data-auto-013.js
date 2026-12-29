@@ -329,5 +329,185 @@ DYK.add([
   "verified": "2026-12-29",
   "status": "verified",
   "notes": "Both: 8,445 words, longest ever, outdoors without hat or gloves, died 4 April 1841 aged 68, official diagnosis pneumonia, illness more than three weeks later, 2014 McHugh and Mackowiak enteric fever, sewage near water. Weather conflicts (not stated), distance to marsh conflicts (not stated), speech length in hours left out."
+},
+{
+  "id": "dyk-0758",
+  "topic": "hatshepsut-statues-defaced-deir-el-bahri",
+  "title": "What Happened to Hatshepsut's Statues?",
+  "cats": [
+    "ancient",
+    "rulers"
+  ],
+  "len": "short",
+  "location": "Deir el-Bahri, Egypt",
+  "date": "c. 1458 BC onwards",
+  "hook": "After the death of the pharaoh Hatshepsut around 1458 BC, many of her statues and images were defaced or removed.",
+  "text": "After the death of the pharaoh Hatshepsut around 1458 BC, many of her statues and images were defaced or removed. Her stepson and successor Thutmose III is traditionally blamed, and the damage was concentrated at her mortuary temple at Deir el-Bahri. National Geographic reports that her name was removed from king lists and that her image and her daughter Neferure's were taken out of the temple, though much of the decoration survived. A 2025 study in the journal Antiquity, reported by Archaeology magazine, offers a different reading: because the faces were not smashed and the statues broke at the neck, waist and knees, they may have been ritually deactivated rather than destroyed in revenge.",
+  "question": "Was it revenge, or something stranger?",
+  "sources": [
+    {
+      "title": "Study suggests new reason for vandalism of female pharaoh's statues",
+      "publisher": "Archaeology magazine (Archaeological Institute of America)",
+      "url": "https://archaeology.org/news/2025/06/25/study-suggests-new-reason-for-vandalism-of-female-pharaohs-statues/"
+    },
+    {
+      "title": "Hatshepsut",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/hatshepsut"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: damage after her death around 1458 BC, Thutmose III traditionally blamed, at Deir el-Bahri. King-list removal and Neferure: NatGeo only (attributed). Deactivation theory: Archaeology only (attributed, labelled as new reading). Reign start date conflicts, left out; \"stepson\" is standard but Thutmose described as co-ruler/stepson/successor by sources."
+},
+{
+  "id": "dyk-0759",
+  "topic": "ashoka-kalinga-war-edict-remorse",
+  "title": "The Emperor Who Regretted a Victory",
+  "cats": [
+    "rulers",
+    "ancient"
+  ],
+  "len": "short",
+  "location": "Kalinga, India",
+  "date": "c. 260 BC",
+  "hook": "Around 260 BC, the emperor Ashoka won a brutal war in Kalinga and later wrote that he felt remorse for it.",
+  "text": "Around 260 BC, the emperor Ashoka won a brutal war in Kalinga and later wrote that he felt remorse for it. His own rock edict, known as Rock Edict 13, expresses pain at the killing and deportation that the conquest caused. Afterwards he renounced further conquest and embraced Buddhism, becoming its patron. Casualty figures are not firm. Accounts claim 100,000 or more deaths, and one source warns that the famous tale of him walking the battlefield is traditional rather than proven, and that his turn to Buddhism may have been gradual.",
+  "question": "Can a ruler really change completely after one war?",
+  "sources": [
+    {
+      "title": "Ashoka the Great",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Ashoka_the_Great/"
+    },
+    {
+      "title": "Ashoka",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/people/reference/ashoka/"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: war c. 260 BC (one says about 262), Rock Edict 13 remorse, renounced conquest, embraced Buddhism. Deaths: 100,000 (WHE) vs 100,000-300,000 (NatGeo) so \"100,000 or more\" and hedged. Battlefield walk and gradual conversion: WHE only, attributed. Deportation numbers left out."
+},
+{
+  "id": "dyk-0760",
+  "topic": "night-of-the-radishes-oaxaca-1897",
+  "title": "The Night of the Radishes",
+  "cats": [
+    "cultures",
+    "food"
+  ],
+  "len": "short",
+  "location": "Oaxaca, Mexico",
+  "date": "23 December, since 1897",
+  "hook": "Every 23 December, the main square of Oaxaca in Mexico fills with sculptures carved from radishes.",
+  "text": "Every 23 December, the main square of Oaxaca in Mexico fills with sculptures carved from radishes. The Night of the Radishes dates back to 1897, when the city's mayor, Francisco Vasconcelos, declared a radish-carving contest for that day. Carving began as a way to draw shoppers to the produce markets, and the contest is still held more than a century later, with cash prizes. Smithsonian Magazine reports that some of the radishes grow to more than 30 inches, about 76 centimetres, long.",
+  "question": "Would you rather carve a radish or a pumpkin?",
+  "sources": [
+    {
+      "title": "Why radish carving has become a popular holiday event in Oaxaca",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/why-radish-carving-has-become-popular-holiday-event-oaxaca-180971096/"
+    },
+    {
+      "title": "Oaxaca's Night of the Radishes",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/geography/wanderlust/oaxacas-night-radishes"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: 23 December, main square, 1897 declaration by mayor Vasconcelos, started to draw shoppers to markets, contest continues with cash prizes. Size: Smithsonian only (attributed). Woodcarver origin and colonial radish history (Mental Floss only) left out."
+},
+{
+  "id": "dyk-0761",
+  "topic": "yule-lads-yule-cat-iceland-christmas",
+  "title": "Iceland's Thirteen Yule Lads",
+  "cats": [
+    "cultures",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Iceland",
+  "date": "December",
+  "hook": "In Iceland, thirteen Yule Lads come down from the mountains in the run-up to Christmas, one at a time.",
+  "text": "In Iceland, thirteen Yule Lads come down from the mountains in the run-up to Christmas, one at a time. Their mother is the ogress Grýla, who is said to eat naughty children, and their father is Leppalúði. Children who behave find small gifts in their shoes, while naughty ones get a potato. The last Lad, the Candle Beggar, arrives on Christmas Eve. Each stays thirteen days, so the first leaves on 25 December and the last on 6 January. Then there is the Yule Cat, which is said to eat anyone who does not get new clothes for Christmas.",
+  "question": "Which would you least like to meet, Grýla or the Yule Cat?",
+  "sources": [
+    {
+      "title": "Meet the Icelandic Yule troll family",
+      "publisher": "Visit Iceland",
+      "url": "https://www.visiticeland.com/article/meet-the-icelandic-yule-troll-family/"
+    },
+    {
+      "title": "10 facts about the Icelandic Yule Lads",
+      "publisher": "Iceland Monitor (mbl.is)",
+      "url": "https://icelandmonitor.mbl.is/news/culture_and_living/2016/12/20/10_facts_about_the_icelandic_yule_lads"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: 13 Lads, Grýla and Leppalúði, shoes with gifts or potato, Yule Cat and clothes, Candle Beggar on Christmas Eve, first leaves 25 Dec, last leaves 6 Jan, 13 days each. Start dates (12 Dec) left out because one source is internally inconsistent. Visit Iceland is a tourist board and Iceland Monitor is a newspaper, so two organisations."
+},
+{
+  "id": "dyk-0762",
+  "topic": "burns-night-address-to-a-haggis-first-supper-1801",
+  "title": "Why We Address a Haggis",
+  "cats": [
+    "cultures",
+    "british"
+  ],
+  "len": "short",
+  "location": "Alloway, Scotland",
+  "date": "1801",
+  "hook": "The very first Burns Supper was held in 1801, five years after the death of the poet Robert Burns.",
+  "text": "The very first Burns Supper was held in 1801, five years after the death of the poet Robert Burns. It took place at Burns Cottage in Alloway, and a poem was recited over a haggis, a tradition that survives. Burns Night is held every 25 January, the poet's birthday. According to VisitScotland, a modern supper usually has the haggis piped in, the Address performed, then a toast, with neeps and tatties on the plate and Auld Lang Syne at the end. The University of Glasgow notes that the poem itself dates from 1786.",
+  "question": "Have you ever tried haggis?",
+  "sources": [
+    {
+      "title": "Burns Night",
+      "publisher": "University of Glasgow",
+      "url": "https://www.gla.ac.uk/news/headline_1232174_en.html"
+    },
+    {
+      "title": "Burns Night",
+      "publisher": "VisitScotland",
+      "url": "https://www.visitscotland.com/things-to-do/events/burns-night"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: 25 January, first supper 1801 at Burns Cottage Alloway five years after death, poem recited over haggis. Ritual details VisitScotland only (attributed); poem year 1786 Glasgow only (attributed). Attendee numbers, first-supper date and menu left out (single source)."
+},
+{
+  "id": "dyk-0763",
+  "topic": "hanami-cherry-blossom-viewing-history",
+  "title": "Japan's Blossom-Viewing Began with Plums",
+  "cats": [
+    "cultures",
+    "history"
+  ],
+  "len": "short",
+  "location": "Japan",
+  "date": "Heian and Edo periods",
+  "hook": "Japan's famous cherry-blossom viewing, hanami, started out as a celebration of a different flower: the plum.",
+  "text": "Japan's famous cherry-blossom viewing, hanami, started out as a celebration of a different flower: the plum. Early nobles admired plum blossom in the Chinese style. Cherry blossom took over during the Heian period, which ran from 794 to 1185. Then, in the Edo period, from 1603, hanami spread to ordinary people in public places. One example is Asukayama, where a Tokugawa shogun planted cherry trees for the public to enjoy.",
+  "question": "Would you travel to Japan just for the blossom?",
+  "sources": [
+    {
+      "title": "Hanami: a springtime symphony of blossoms",
+      "publisher": "nippon.com (Nippon Communications Foundation)",
+      "url": "https://www.nippon.com/en/japan-topics/g00833/hanami-a-springtime-symphony-of-blossoms.html"
+    },
+    {
+      "title": "The history of Japan's cherry blossom viewing tradition",
+      "publisher": "HISTORY (A&E)",
+      "url": "https://www.history.com/articles/japanese-cherry-blossom-viewing-tradition-sakura-hanami"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: nobles admired plum first, cherry replaced it in Heian (794-1185), Edo-period spread to commoners, Asukayama planted by a Tokugawa shogun. Tree numbers conflict (hundreds vs over 1,200) and shogun naming (A only) left out."
 }
 ]);
