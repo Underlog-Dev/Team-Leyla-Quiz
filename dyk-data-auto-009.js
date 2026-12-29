@@ -483,5 +483,161 @@ DYK.add([
   "verified": "2026-12-29",
   "status": "verified",
   "notes": "Both: first US space station, 1979 re-entry, debris around Esperance/WA, sonic booms, no injuries, wreckage in museums. Day left out (11 vs 12 July). Left out fine, prize and quotes (unverified/single source)."
+},
+{
+  "id": "dyk-0675",
+  "topic": "alex-the-parrot-pepperberg-2007",
+  "title": "The Parrot Who Answered Back",
+  "cats": [
+    "animals",
+    "science",
+    "psychology"
+  ],
+  "len": "short",
+  "location": "United States",
+  "date": "1977-2007",
+  "hook": "Alex the African grey parrot did far more than repeat the words he heard around the lab.",
+  "text": "Alex the African grey parrot did far more than repeat the words he heard around the lab. Psychologist Irene Pepperberg worked with him for about thirty years, and he learned to name colours and shapes, and to tell her how many objects were in front of him. Hold up two items and ask what was the same or different, or which was bigger, and he could answer in spoken English. That is a lot more than a party trick.\n\nAlex died suddenly in September 2007, aged 31. His death ended three decades of research and, as Pepperberg describes it, a friendship too.",
+  "question": "Would you have believed a parrot could tell you which of two things was bigger?",
+  "sources": [
+    {
+      "title": "Alex the African Grey parrot (Monitor on Psychology, Feb 2009)",
+      "publisher": "American Psychological Association",
+      "url": "https://www.apa.org/monitor/2009/02/pepperberg"
+    },
+    {
+      "title": "Alex the Parrot, an Apt Student, Passes Away",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2007/09/10/14293868/alex-the-parrot-an-apt-student-passes-away"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: Pepperberg research, colour/shape labels, number, same/different, bigger/smaller, death 2007 (APA: 6 Sept; NPR: age 31). Location generalised (neither page names the lab). Left out last words, object counts, zero concept (single source)."
+},
+{
+  "id": "dyk-0676",
+  "topic": "war-of-the-bucket-modena-bologna-1325",
+  "title": "The War of the Bucket",
+  "cats": [
+    "war",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Modena and Bologna, Italy",
+  "date": "1325",
+  "hook": "Two Italian cities supposedly went to war over a bucket.",
+  "text": "Two Italian cities supposedly went to war over a bucket. The story goes that raiders from Modena stole a wooden bucket from a well in Bologna, and wouldn't give it back. In 1325 the rivals met in battle near Zappolino, and Modena won, even though Bologna's army is reportedly far bigger.\n\nNow, historians treat the bucket tale as a legend. The cities were already bitter rivals, and a stolen pail makes a lovely excuse. But here's the delightful part. Modena still has a bucket on show: the original is kept in the city hall, while a replica sits up in the Ghirlandina tower, where it was once displayed.\n\nSo whether or not it truly started a war, Modena clearly never intended to give it back.",
+  "question": "If a cheap wooden bucket was your city's greatest trophy, would you be tempted to keep it too?",
+  "sources": [
+    {
+      "title": "What We Learned from the Battle of Zappolino, 1325",
+      "publisher": "HistoryNet",
+      "url": "https://www.historynet.com/what-we-learned-from-the-battle-of-zappolino-1325.htm"
+    },
+    {
+      "title": "Management Plan for the UNESCO Site of Modena",
+      "publisher": "Comune di Modena (UNESCO site office)",
+      "url": "https://archiviopatrimoniomondiale.comune.modena.it/en/institutional-scientific-area/management-of-unesco-site-1/management-plan-unesco-site-of-modena_web.pdf"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: contested bucket, 1325 Battle of Zappolino, bucket kept in Modena city hall. HistoryNet: theft tale is a legend, Modena won. Army sizes omitted (HistoryNet only), hedged reportedly. Replica in Ghirlandina is UNESCO plan only. Left out casualty figures."
+},
+{
+  "id": "dyk-0677",
+  "topic": "quiz-word-dublin-bet-legend-1791",
+  "title": "The Famous Story Behind \"Quiz\"",
+  "cats": [
+    "words",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Dublin, Ireland",
+  "date": "1791 (as the legend has it)",
+  "hook": "Here is a lovely story about the word quiz, and you should probably take it with a pinch of salt.",
+  "text": "Here is a lovely story about the word quiz, and you should probably take it with a pinch of salt. The tale goes that in 1791 a Dublin theatre manager called Richard Daly bet he could make a meaningless word the talk of the city within a day. So the letters q, u, i and z were chalked up on walls all over town, and everyone wondered what on earth they meant. Daly, supposedly, won his bet. It's a cracking yarn, but word historians aren't buying it. The Oxford English Dictionary already has quiz in print by 1782, so the word was around before the famous stunt. Other people have even been named as the winner of the same bet. Merriam-Webster says plainly that nobody knows where it really comes from.",
+  "question": "Does it change how you feel about your pub quiz night to know nobody really knows where the word came from?",
+  "sources": [
+    {
+      "title": "The Questionable Origin of \"Quiz\"",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/wordplay/word-history-of-quiz"
+    },
+    {
+      "title": "Quiz (Oxford Etymologist blog)",
+      "publisher": "Oxford University Press",
+      "url": "https://blog.oup.com/2007/10/quiz/"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: Daly wager is an unconfirmed anecdote; true origin unknown. OUP: 1791, 24-hour bet, OED citation 1782, other claimed winners. Left out first-print date of the story (sources differ)."
+},
+{
+  "id": "dyk-0678",
+  "topic": "pandemonium-milton-paradise-lost-1667",
+  "title": "Pandemonium: Milton's Capital of Hell",
+  "cats": [
+    "words",
+    "british"
+  ],
+  "len": "short",
+  "location": "England",
+  "date": "1667",
+  "hook": "Pandemonium, the word we use for utter chaos, began life as the name of a place.",
+  "text": "Pandemonium, the word we use for utter chaos, began life as the name of a place. John Milton is credited with inventing it for his epic poem Paradise Lost, published in 1667. In the poem, Pandaemonium is the capital of Hell, where Satan and his fallen angels build a grand palace and plot against God. The name was built from classical pieces: pan, meaning all, and a word for evil spirits, so it literally means the home of all the demons. Over time it drifted. First it meant Hell itself, then any place of wickedness, and by the late eighteenth century it was being used for confusion and uproar. So the next time the house is in uproar, you can tell everyone it's practically Milton's Hell.",
+  "question": "Which room in your house is closest to Pandaemonium on a Sunday morning?",
+  "sources": [
+    {
+      "title": "Word of the Day: Pandemonium",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/word-of-the-day/pandemonium-2017-08-11"
+    },
+    {
+      "title": "Why Did \"Pandemonium\" Trend This Week?",
+      "publisher": "Dictionary.com",
+      "url": "https://www.dictionary.com/articles/pandemonium-trending-word-2019"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: Milton named the capital of Hell in Paradise Lost; pan + demon element; sense shifted from Hell to wickedness to uproar. 1667 and coined claim from Dictionary.com only, hence \"credited with\". Late 18th century from MW only."
+},
+{
+  "id": "dyk-0679",
+  "topic": "sabotage-clog-myth",
+  "title": "The Flying Clog That Probably Never Flew",
+  "cats": [
+    "words",
+    "legends"
+  ],
+  "len": "short",
+  "location": "France",
+  "date": "early 1900s (arrival in English)",
+  "hook": "Ask where sabotage comes from and you'll often hear that angry workers threw their wooden clogs into the machinery.",
+  "text": "Ask where sabotage comes from and you'll often hear that angry workers threw their wooden clogs into the machinery. It's a vivid picture, and it's almost certainly a myth. The word does come from sabot, the French word for a wooden shoe or clog, and it reached English in the early twentieth century. But the writers who've looked into it say there's no evidence anybody ever chucked a clog into a machine. Even the other popular tale, about a French railway strike, is only offered with an 'is said to' by Merriam-Webster, and others dismiss it. So the clog is real. The flying clog isn't.",
+  "question": "Had you always pictured a clog flying into the works?",
+  "sources": [
+    {
+      "title": "Sabotage",
+      "publisher": "Grammarphobia",
+      "url": "https://www.grammarphobia.com/blog/2010/09/sabotage.html"
+    },
+    {
+      "title": "Sabotage (Big List)",
+      "publisher": "wordorigins.org",
+      "url": "https://www.wordorigins.org/big-list-entries/sabotage"
+    },
+    {
+      "title": "Word of the Day: sabot",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/word-of-the-day/sabot-2016-11-13"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Grammarphobia and wordorigins agree: from French sabot, reached English early 1900s, clog-in-machinery is a myth. MW says railway-strike origin is only \"said to\"; Grammarphobia calls it a myth. Left out Pouget, 1897 report, exact dates. wordorigins.org is a hobbyist site (weaker)."
 }
 ]);
