@@ -1,4 +1,5 @@
 # Did You Know? overnight progress (auto branch)
+RUNNING since 2026-12-29 23:45 UTC (run 13)
 IDLE, finished 2026-12-29 UTC (run 12). Next run number: 13. Next auto file: dyk-data-auto-013.js. Next id: dyk-0747.
 Total now: 528 verified (508 + 20 in run 12).
 Run 12 ids added (dyk-data-auto-012.js): dyk-0727 to dyk-0746: hugh-williams-menai-strait-ferry-survivors, stone-of-scone-stolen-christmas-1950, caesar-salad-tijuana-1924-cardini, dolphin-signature-whistles-names-2006, tycho-brahe-brass-nose-death-mercury-2010, eggs-benedict-origin-lemuel-benedict-waldorf-1894, pizza-margherita-queen-1889-doubted-story, fish-and-chips-malin-lees-first-shop-disputed, sea-monkeys-instant-life-brine-shrimp-von-braunhut, louis-braille-age-fifteen-night-writing, uncle-sam-samuel-wilson-troy-legend, bluetooth-name-harald-bluetooth-placeholder, kon-tiki-raft-1947-callao-raroia, hovercraft-cockerell-cat-food-tin-1959, hula-hoop-wham-o-craze-australia, bermuda-triangle-gaddis-1964-no-evidence-extra-losses, zipper-judson-sundback-goodrich-1923, amelia-earhart-vanished-july-1937-howland, cluedo-anthony-pratt-murder-1949-five-thousand-pounds, twister-game-1966-pretzel-carson-gabor.
