@@ -1,4 +1,5 @@
 # Did You Know? overnight progress (auto branch)
+RUNNING since 2026-12-29 05:46 UTC (run 11)
 IDLE, finished 2026-12-29 03:57 UTC (run 10). Next run number: 11. Next auto file: dyk-data-auto-011.js. Next id: dyk-0702.
 Total now: 483 verified (463 + 20 in run 10).
 Run 10 ids added (dyk-data-auto-010.js): dyk-0682 to dyk-0701: cocktail-party-effect-cherry-moray, sugihara-transit-visas-kaunas-1940, patient-hm-1953-memory-mirror-tracing, dia-de-muertos-ofrendas-marigolds, chang-eng-bunker-married-sisters-1843, beaumont-st-martin-stomach-1822, dick-kerr-ladies-goodison-1920-fa-ban-1921, gertrude-ederle-channel-swim-1926, salieri-poisoned-mozart-myth, pygmalion-effect-rosenthal-jacobson-1960s, john-snow-broad-street-pump-1854, oktoberfest-royal-wedding-1810, webb-ellis-rugby-legend-1823, elgar-enigma-variations-premiere-1899, cs-lewis-joy-davidman-marriage, nachos-ignacio-anaya-piedras-negras-1943, captain-kidd-hanged-rope-broke-1701, sergeant-reckless-outpost-vegas-1953, adolf-frederick-sweden-semla-legend-1771, casablanca-everybody-comes-to-ricks-script.
