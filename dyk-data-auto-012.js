@@ -486,5 +486,66 @@ DYK.add([
   "verified": "2026-12-29",
   "status": "verified",
   "notes": "Both agree: Miami/Bermuda/Puerto Rico corners, Gaddis 1964, Flight 19 five bombers 14 men Dec 1945, Cyclops March 1918, weather/Gulf Stream as factors. Lloyd's statement is HISTORY only and attributed; no statistics is NatGeo only and attributed. Left out: Argosy, Navy verdict, methane theory, Columbus, area size."
+},
+{
+  "id": "dyk-0743",
+  "topic": "zipper-judson-sundback-goodrich-1923",
+  "title": "The Zipper Was a Flop for Twenty Years",
+  "cats": [
+    "inventions",
+    "everyday",
+    "business"
+  ],
+  "len": "short",
+  "location": "United States",
+  "date": "1893 to 1923",
+  "hook": "The zipper was invented in 1893, and almost nobody wanted it.",
+  "text": "The zipper was invented in 1893, and almost nobody wanted it.\n\nWhitcomb Judson patented his \"clasp locker\" that year and showed it off at the Chicago World's Fair, but the public largely ignored it. His company never managed to sell it properly, and one account says the fasteners had sharp and awkward hooks.\n\nThen a Swedish-American engineer called Gideon Sundback reworked the design, and by 1913 it was much closer to the zipper we know. The name arrived in 1923, when B.F. Goodrich put the fastener on rubber boots and called them zippers.",
+  "question": "Is there any zip you couldn't live without?",
+  "sources": [
+    {
+      "title": "Whitcomb Judson",
+      "publisher": "Lemelson-MIT Program",
+      "url": "https://lemelson.mit.edu/resources/whitcomb-judson"
+    },
+    {
+      "title": "How WWI Made the Zipper a Success",
+      "publisher": "JSTOR Daily",
+      "url": "https://daily.jstor.org/how-wwi-made-the-zipper-a-success/"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Lemelson and JSTOR agree: Judson 1893 patent, commercial failure, Swedish-American Sundback redesign, Goodrich boots 1923 and the name zipper. World's Fair is Lemelson (and a Smithsonian blog also read). Hooks detail JSTOR only, attributed as \"one account\". \"By 1913\" is Lemelson plus Smithsonian; JSTOR gives other dates, so wording kept loose. Left out: WWI uses (sources differ), device name variants, Walker's role."
+},
+{
+  "id": "dyk-0744",
+  "topic": "amelia-earhart-vanished-july-1937-howland",
+  "title": "Amelia Earhart and the Island She Never Reached",
+  "cats": [
+    "mysteries",
+    "history"
+  ],
+  "len": "short",
+  "location": "Pacific Ocean",
+  "date": "2 July 1937",
+  "hook": "On 2 July 1937, Amelia Earhart took off for Howland Island, a tiny speck of land in the Pacific, and was never seen again.",
+  "text": "On 2 July 1937, Amelia Earhart took off for Howland Island, a tiny speck of land in the Pacific, and was never seen again.\n\nShe was flying a Lockheed Electra with her navigator, Fred Noonan, on a round-the-world attempt, and the final leg stretched more than 2,500 miles of open ocean. The Coast Guard cutter Itasca was waiting off Howland. Her voice came through in broken messages, but the sources suggest the two never managed proper two-way contact, and her last messages said she was low on fuel.\n\nThe United States carried out a huge search that ended with no trace of either of them. Numerous theories have been put forward since, but where they ended up is still not known.",
+  "question": "Do you think we will ever find out?",
+  "sources": [
+    {
+      "title": "Amelia Earhart's last flight",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/history-magazine/article/aviator-amelia-earhart-last-flight"
+    },
+    {
+      "title": "Amelia Earhart, missing for 80 years but not forgotten",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/amelia-earhart-missing-80-years-not-forgotten"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both agree: 2 July 1937, Noonan, Lockheed Electra, Howland, Itasca, low fuel/radio trouble, search failed, fate unknown. Left out: island size (conflicts), theories (NatGeo only), radio calls credibility (conflicts), search dates (NASM only), start of world flight."
 }
 ]);
