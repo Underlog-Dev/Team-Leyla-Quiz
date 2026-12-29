@@ -179,5 +179,160 @@ DYK.add([
   "verified": "2026-12-29",
   "status": "verified",
   "notes": "Both: infected mosquito bite on the cheek, blood poisoning, died soon after the tomb opened; no real link between exposure and death. Time to death differs (two vs four months) so left as a few months. Left out razor nick, terrier and lights stories."
+},
+{
+  "id": "dyk-0665",
+  "topic": "vallandigham-wrong-pistol-1871",
+  "title": "The Lawyer Who Proved His Point Too Well",
+  "cats": [
+    "deaths",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Lebanon, Ohio, USA",
+  "date": "June 1871",
+  "hook": "A prominent American lawyer once died during a murder trial because he picked up the wrong pistol.",
+  "text": "A prominent American lawyer once died during a murder trial because he picked up the wrong pistol. His name was Clement Vallandigham, a former congressman, and the year was 1871.\n\nHe was defending a man called Thomas McGehan, accused of shooting another man during a bar fight in Hamilton, Ohio. Vallandigham's theory was that the victim had accidentally shot himself while drawing his own gun. To show how that could happen, he demonstrated with a pistol.\n\nAccounts say he grabbed his own loaded revolver rather than the unloaded one. It went off, and doctors couldn't find the bullet. He died of his wound.\n\nThe bleakly ironic twist is that McGehan was eventually acquitted.",
+  "question": "Would you want that lawyer's job on a bad day?",
+  "sources": [
+    {
+      "title": "1871: Lawyer dies after using wrong pistol for demonstration",
+      "publisher": "Alpha History",
+      "url": "https://alphahistory.com/pastpeculiar/1871-lawyer-dies-wrong-pistol/"
+    },
+    {
+      "title": "Tough Way to Win a Case",
+      "publisher": "American Bar Association",
+      "url": "https://www.americanbar.org/groups/senior_lawyers/resources/voice-of-experience/2026-september/tough-way-to-win-a-case"
+    },
+    {
+      "title": "Clement L. Vallandigham",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/people/clement-l-vallandigham.htm"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Alpha History and ABA agree: Lebanon Ohio 1871; McGehan case; victim-shot-himself theory; took his own loaded gun instead of unloaded one; bullet not found; died; McGehan acquitted. NPS confirms June 1871 accidental self-shooting. Left out time of day/time to death and acquittal route (sources conflict)."
+},
+{
+  "id": "dyk-0666",
+  "topic": "irish-crown-jewels-stolen-dublin-castle-1907",
+  "title": "The Jewels That Vanished From Dublin Castle",
+  "cats": [
+    "crime",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Dublin Castle, Ireland",
+  "date": "1907",
+  "hook": "In the summer of 1907, somebody walked into Dublin Castle and quietly made off with the Irish Crown Jewels.",
+  "text": "In the summer of 1907, somebody walked into Dublin Castle and quietly made off with the Irish Crown Jewels.\n\nThese were the dazzling regalia of the Order of St Patrick, glittering with diamonds, emeralds and rubies, and they lived in a safe at the castle's Office of Arms. They were last seen on 11 June. By 6 July the boxes were found empty, and accounts say the safe hadn't been forced open.\n\nScotland Yard joined the Dublin police, but the jewels were never recovered. The man in charge, Sir Arthur Vicars, suspected Francis Shackleton, brother of the polar explorer Ernest. Investigators never found evidence against him, though. Vicars was blamed for poor care of the jewels and lost his job in January 1908.\n\nMore than a century later, nobody can say who did it, or where the jewels ended up.",
+  "question": "Who do you think took them?",
+  "sources": [
+    {
+      "title": "Why the case of Ireland's missing crown jewels remains unsolved after more than a century",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/ireland-crown-jewels-heist-unsolved-mystery"
+    },
+    {
+      "title": "Crown Jewels",
+      "publisher": "National Archives of Ireland",
+      "url": "https://nationalarchives.ie/topics/crown_jewels"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: Order of St Patrick regalia; last seen 11 June 1907, found missing 6 July; Vicars suspected Shackleton, no evidence; Scotland Yard involved; never recovered; Vicars removed Jan 1908. Safe not forced is NatGeo, hedged. Left out value, who discovered it, reward, seance (conflict/single source)."
+},
+{
+  "id": "dyk-0667",
+  "topic": "crippen-caught-by-wireless-montrose-1910",
+  "title": "The Murder Suspect Caught by Radio",
+  "cats": [
+    "crime",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "SS Montrose, Atlantic Ocean to Quebec",
+  "date": "1910",
+  "hook": "In 1910, a ship's captain helped catch a murder suspect, and he did it by radio rather than by chasing him.",
+  "text": "In 1910, a ship's captain helped catch a murder suspect, and he did it by radio rather than by chasing him.\n\nLondon police wanted Dr Hawley Crippen, who was suspected of murdering his wife, Belle Elmore. Crippen fled with his secretary, Ethel Le Neve. He shaved off his moustache, and she dressed as a boy. They boarded the SS Montrose, bound for Canada.\n\nThe captain grew suspicious and sent a wireless message back to the shipowners. Meanwhile, Inspector Walter Dew boarded a faster ship, the Laurentic, crossed the Atlantic and arrested Crippen as the Montrose neared Canada.\n\nCrippen was tried in London and hanged in November 1910. Le Neve was acquitted.",
+  "question": "Would you have spotted them?",
+  "sources": [
+    {
+      "title": "The Modern Manhunt Began With an Arrest by Wireless Telegraph",
+      "publisher": "Atlas Obscura",
+      "url": "https://atlasobscura.com/articles/the-modern-manhunt-began-with-an-arrest-by-wireless-telegraph"
+    },
+    {
+      "title": "Miscreants, Murder and the Montrose",
+      "publisher": "Lloyd's Register Foundation Heritage & Education Centre",
+      "url": "https://hec.lrfoundation.org.uk/whats-on/online-exhibitions/miscreants-murder-and-the-montrose"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: moustache, boy disguise, SS Montrose, captain used wireless, Dew on faster Laurentic, arrest near Quebec, hanged Nov 1910, Le Neve acquitted. Left out 2009 DNA doubt and flight route (conflict/single source)."
+},
+{
+  "id": "dyk-0668",
+  "topic": "great-brinks-robbery-boston-1950",
+  "title": "The Gang That Waited Six Years",
+  "cats": [
+    "crime"
+  ],
+  "len": "short",
+  "location": "Boston, Massachusetts, USA",
+  "date": "17 January 1950",
+  "hook": "On 17 January 1950, a gang walked into a Brink's depot in Boston wearing chauffeur's caps and rubber Halloween masks.",
+  "text": "On 17 January 1950, a gang walked into a Brink's depot in Boston wearing chauffeur's caps and rubber Halloween masks.\n\nThey tied up the staff and left with a fortune in cash, with more in cheques and securities. They left almost no clues, and the case baffled investigators for years.\n\nThe gang agreed to leave the money alone for six years, because the statute of limitations meant they could not be charged after that. They nearly made it. In January 1956, just days before the deadline, gang member Joseph \"Specs\" O'Keefe, who felt cheated over his share and had survived an attack by a hitman, struck a deal and talked to the FBI.\n\nEight men were convicted, and two others had died before trial. A big chunk of the money was never recovered.",
+  "question": "Would you have kept your nerve for six years?",
+  "sources": [
+    {
+      "title": "Brink's armored car depot robbery, Boston, 1950",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/brinks-armored-car-depot-robbery-boston-1950"
+    },
+    {
+      "title": "On This Day in 1950, Thieves Stole Millions in a Famous Robbery That Took Years for the Police to Solve",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/on-this-day-in-1950-thieves-stole-millions-in-a-famous-robbery-that-took-years-for-the-police-to-solve-180985843/"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: 17 Jan 1950; chauffeur caps and Halloween masks; six-year limit; O'Keefe talked Jan 1956 days before expiry after being shortchanged and attacked; 8 convicted, 2 died earlier; much money never recovered. Left out haul total, duration, number of robbers (conflict)."
+},
+{
+  "id": "dyk-0669",
+  "topic": "george-smith-flood-tablet-1872",
+  "title": "The Flood Story Hiding in a Box of Broken Clay",
+  "cats": [
+    "ancient",
+    "history",
+    "british"
+  ],
+  "len": "short",
+  "location": "British Museum, London (tablets from Nineveh, Iraq)",
+  "date": "1872",
+  "hook": "In 1872, a young scholar at the British Museum found a flood story hiding among broken clay tablets.",
+  "text": "In 1872, a young scholar at the British Museum found a flood story hiding among broken clay tablets. His name was George Smith, and the fragments had come from ancient Nineveh, in what is now Iraq.\n\nOnce the grime was cleaned off one piece, Smith could read about a great flood, a boat that came to rest on a mountain, and a dove sent out to look for land. Sound familiar? It was strikingly like the story of Noah. The hero here was called Uta-napishtim, and the tale belonged to the Epic of Gilgamesh.\n\nThe news caused a sensation in Victorian Britain, a time when people were arguing fiercely about religion and science. All that, from a few lumps of old clay sitting in a museum.",
+  "question": "Would you have spotted a Bible story in a box of broken clay?",
+  "sources": [
+    {
+      "title": "Lost Treasure",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/lost-treasure-152253432/"
+    },
+    {
+      "title": "The Epic of Gilgamesh discovery",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/magazine/2018/01-02/history-gilgamesh-epic-discovery/"
+    }
+  ],
+  "verified": "2026-12-29",
+  "status": "verified",
+  "notes": "Both: 1872, Smith, British Museum, Nineveh fragments, flood account matching Noah, sensation. Left out Smith quotes, the whooping story, Telegraph expedition, job title."
 }
 ]);
