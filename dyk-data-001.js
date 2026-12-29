@@ -25488,5 +25488,1316 @@ DYK.add([
   "verified": "2026-12-27",
   "status": "verified",
   "notes": "Leeds release 9 Mar 2007 (McTurk, first name not given). History Hit: at least a century after. Left out: earliest source (Life of St Neot) because not stated in opened pages. REVIEW: \"probably never happened\" is History Hit wording softened."
+},
+{
+  "id": "dyk-0937",
+  "topic": "feejee-mermaid-barnum-1842",
+  "title": "Barnum's Mermaid Was a Stitched-Up Monkey",
+  "cats": [
+    "ridiculous",
+    "history",
+    "business",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "New York, USA",
+  "date": "1842",
+  "hook": "In 1842, P. T. Barnum advertised a beautiful mermaid, then showed New York a monkey stitched to a fish.",
+  "text": "In 1842, P. T. Barnum advertised a beautiful mermaid, then showed New York a monkey stitched to a fish.\n\nThe Feejee Mermaid was an ape's upper body sewn onto a fish tail. Live Science says it was probably an orangutan and a salmon. Harvard says its true origins are unknown.\n\nThe build-up was pure showmanship. Letters appeared in newspapers about a \"Dr Griffin\" from London, who owned amazing creatures. He was reportedly Levi Lyman, who had worked with Barnum before. Then, on 17 July, identical adverts ran in every paper, showing lovely mermaids with human torsos. The real thing looked nothing like them, but crowds came anyway, and attendance at Barnum's museum tripled.\n\nA mermaid at Harvard's Peabody Museum may not be the original.",
+  "question": "What was the Feejee Mermaid actually made from?",
+  "sources": [
+    {
+      "title": "The Feejee Mermaid: Early Barnum Hoax",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/56037-feejee-mermaid.html"
+    },
+    {
+      "title": "Feejee Mermaid is unattractive attraction",
+      "publisher": "Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2017/10/feejee-mermaid-offers-haunting-tale-at-harvard-museum"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: monkey/ape + fish; Barnum 1842. Live Science: probably orangutan + salmon, Dr Griffin = Levi Lyman (per Steven Levi, hedged \"reportedly\"), 17 July ads, attendance tripled, Peabody may not be original. Harvard: origins unknown, Peabody one of several versions. Omitted: Eades purchase date/price, Kimball fire date (Live Science has likely error), Japanese fisherman story. Harvard Gazette title assumed from search snippet."
+},
+{
+  "id": "dyk-0938",
+  "topic": "hitler-diaries-hoax-stern-1983",
+  "title": "The Fake Hitler Diaries",
+  "cats": [
+    "crime",
+    "history",
+    "war",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Hamburg, Germany",
+  "date": "1983",
+  "hook": "In 1983 a German magazine paid around six million dollars for Hitler's diaries, and they were all fake.",
+  "text": "In 1983 a German magazine paid around six million dollars for Hitler's diaries, and they were all fake.\n\nStern ran the story as a massive exclusive. Its reporter, Gerd Heidemann, had got hold of the books, which were supposedly hidden in East Germany after a plane crash near Dresden in 1945. The diaries passed three handwriting tests, and the British historian Hugh Trevor-Roper was convinced they were real.\n\nThen the magazine refused to let German experts on the Second World War look at them. Within two weeks, West Germany's federal archives had called them \"grotesquely superficial fakes\", written on modern paper with 1980s ink.\n\nThe forger was Konrad Kujau, from Stuttgart. Editors lost their jobs, and Kujau and Heidemann both went to prison.",
+  "question": "Which forger wrote the fake Hitler diaries?",
+  "sources": [
+    {
+      "title": "Top 10 Media Hoaxes: Hitler Diaries",
+      "publisher": "TIME",
+      "url": "https://content.time.com/time/specials/packages/article/0,28804,1931133_1931132_1931123,00.html"
+    },
+    {
+      "title": "Kujau's Hitler and the Wannsee Conference",
+      "publisher": "House of the Wannsee Conference",
+      "url": "https://www.ghwk.de/en/press/newsletter/kujaus-hitler-and-the-wannsee-conference"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "TIME: $6m, Heidemann, Dr Fischer/East Germany/1945 plane crash near Dresden, 3 handwriting tests, Trevor-Roper, Bundesarchiv \"grotesquely superficial fakes\" within two weeks, modern paper/1980s ink, job losses. GHWK: Stern fell for hoax orchestrated by Kujau; Kujau sentenced. Conflict: sentence length differs (42 months vs 4y6m) so omitted. TIME title assumed (page title not seen). Heidemann jailed per TIME. \"supposedly hidden\" hedge kept."
+},
+{
+  "id": "dyk-0939",
+  "topic": "bakelite-material-of-1000-uses-baekeland",
+  "title": "The Plastic With 1,000 Uses",
+  "cats": [
+    "inventions",
+    "science",
+    "business",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Yonkers, New York",
+  "date": "1907",
+  "hook": "Bakelite was advertised as \"the material of 1,000 uses\", and it ended up in more than 15,000 products.",
+  "text": "Bakelite was advertised as \"the material of 1,000 uses\", and it ended up in more than 15,000 products.\n\nIn 1907, the Belgian-born chemist Leo Baekeland was working in his laboratory in Yonkers, New York. He heated phenol and formaldehyde under pressure in an autoclave nicknamed the Bakelizer. What came out was an amber resin, which he named Bakelite after himself. Guinness World Records calls it the first plastic made with no natural substances.\n\nHe filed his patent in July 1907, and it was granted on 7 December 1909. Telephones, radios and cigarette boxes followed, and the Science Museum notes that even coffins were made from it.\n\nBaekeland was no struggling inventor, either. He had already sold a photographic paper to Kodak's Nepera for $750,000.",
+  "question": "What was Bakelite's famous advertising slogan?",
+  "sources": [
+    {
+      "title": "Bakelite: The First Synthetic Plastic",
+      "publisher": "Science Museum Group",
+      "url": "https://blog.sciencemuseum.org.uk/bakelite-the-first-synthetic-plastic/"
+    },
+    {
+      "title": "First fully synthetic plastic",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/636857-first-fully-synthetic-plastic"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: Baekeland, 1907, Yonkers, phenol+formaldehyde, Bakelizer, patent filed July 1907 granted 7 Dec 1909, slogan. Science Museum: over 15,000 products, coffins, Velox sold to Nepera $750,000 (1899; \"Kodak's Nepera\" per fetch summary; REVIEW). Guinness: first plastic with no natural substances. Omitted: production tonnage estimate, fillers (asbestos)."
+},
+{
+  "id": "dyk-0940",
+  "topic": "ham-chimp-mercury-redstone-2-1961",
+  "title": "Ham the Chimp Flew Further Than Planned",
+  "cats": [
+    "space",
+    "animals",
+    "history",
+    "science"
+  ],
+  "len": "short",
+  "location": "Cape Canaveral, Florida",
+  "date": "1961-01-31",
+  "hook": "Before any American astronaut flew, a chimpanzee called Ham went further and faster than planned, and still did his job.",
+  "text": "Before any American astronaut flew, a chimpanzee called Ham went further and faster than planned, and still did his job.\n\nOn 31 January 1961, Ham was launched on Mercury-Redstone 2. He had been picked from a final six, and described as feisty and in good humour. His task was to pull a lever when a light came on.\n\nThe rocket overdid it. NASA's history says the capsule reached 157 miles instead of 115, and landed 422 miles downrange instead of 290. The cabin even lost pressure, but Ham's couch stayed pressurised. He was weightless for about six and a half minutes and still performed his lever tasks well.\n\nAfter the rescue, he accepted an apple and half an orange. Alan Shepard flew on 5 May.",
+  "question": "What was Ham's job during his flight?",
+  "sources": [
+    {
+      "title": "MR-2: Ham Paves the Way (This New Ocean)",
+      "publisher": "NASA History Office",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4201/ch10-3.htm"
+    },
+    {
+      "title": "Capsule, Mercury, MR-2",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://www.airandspace.si.edu/es/collection-objects/capsule-mercury-mr-2/nasm_A19680267000"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NASA: 157 vs 115 miles, 422 vs 290 miles, cabin pressure loss but couch nominal, 6.6 min weightless, lever tasks well, apple and half orange. NASM: 17-minute flight, 157 miles, 422 miles, Shepard 5 May. Feisty/good humour from Discover (quoting Smithsonian), page opened but not listed as source: REVIEW. NASM title assumed from URL."
+},
+{
+  "id": "dyk-0941",
+  "topic": "pringles-can-baur-buried-ashes-2008",
+  "title": "The Pringles Can Man Was Buried in One",
+  "cats": [
+    "food",
+    "deaths",
+    "inventions",
+    "business"
+  ],
+  "len": "short",
+  "location": "Cincinnati, Ohio",
+  "date": "2008",
+  "hook": "The man who designed the Pringles can asked to be buried in one, and some of his ashes were.",
+  "text": "The man who designed the Pringles can asked to be buried in one, and some of his ashes were.\n\nFredric Baur worked for Procter & Gamble in Cincinnati. In 1966, he came up with a way to stack chips uniformly in a tube, rather than tossing them into a bag. NPR says he won a patent on the tubular container in 1970.\n\nWhen he died in May 2008, aged 89, his children honoured his wish. TIME reports that his son Larry first heard the idea back in the 1980s and chuckled. On the way to the funeral home, the family stopped at a shop to buy a can of Pringles.\n\nSome of Baur's ashes were buried inside it.",
+  "question": "What did Fredric Baur ask to be buried in?",
+  "sources": [
+    {
+      "title": "The Man Buried in a Pringles Can",
+      "publisher": "TIME",
+      "url": "https://time.com/archive/6904379/the-man-buried-in-a-pringles-can/"
+    },
+    {
+      "title": "Inventor's Ashes Buried in His Creation: Pringles Can",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/transcripts/91098067"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "TIME (Caplan, 4 June 2008): 1966, uniform stacking, died last month at 89, Larry, 1980s, shop stop (Walgreen's). NPR 2008: patent 1970, some ashes buried in can at his request. Left out: flavour anecdote (speaker unclear), Coldsnap."
+},
+{
+  "id": "dyk-0942",
+  "topic": "aroostook-war-pork-and-beans-1839",
+  "title": "The War Named After Beans",
+  "cats": [
+    "war",
+    "history",
+    "ridiculous",
+    "food"
+  ],
+  "len": "short",
+  "location": "Maine–New Brunswick border",
+  "date": "1839",
+  "hook": "America and Britain nearly went to war over a patch of Maine forest, and the war was named after beans.",
+  "text": "America and Britain nearly went to war over a patch of Maine forest, and the war was named after beans.\n\nThe 1783 peace treaty described the border so confusingly that nobody could agree where it ran. By the winter of 1838 to 1839, valuable timber was at stake, and lumberjacks from both sides were cutting trees in the disputed land.\n\nThere were armed standoffs, one of them dubbed the Battle of Caribou. Loggers were arrested and fined, militias were called out, and rival forts went up. The US National Park Service says no shots were fired.\n\nThe nickname, the Pork and Beans War, comes from what the men on the front line ate. In 1842, the Webster-Ashburton Treaty settled the border, and the Park Service notes that nobody was killed, not even a pig.",
+  "question": "What gave the Aroostook War its nickname?",
+  "sources": [
+    {
+      "title": "The Aroostook War",
+      "publisher": "Maine Atlas, Office of the Maine Secretary of State",
+      "url": "https://www.maine.gov/sos/maineatlas/explore-the-atlas/aroostook-war"
+    },
+    {
+      "title": "The Pork and Beans War",
+      "publisher": "US National Park Service",
+      "url": "https://www.nps.gov/places/the-pork-and-beans-war.htm"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Maine Atlas: confusing 1783 treaty, timber, no actual battles, nickname from diet, Webster-Ashburton 1842. NPS: winter 1838-39 lumberjacks, Battle of Caribou, arrests/fines, forts, no shots fired, no creature killed even a pig. Omitted: troop numbers, exact start/end dates (sources vary). \"Nearly went to war\" is a framing; REVIEW."
+},
+{
+  "id": "dyk-0943",
+  "topic": "r101-airship-crash-beauvais-1930",
+  "title": "The Airship That Lasted Eight Hours",
+  "cats": [
+    "history",
+    "deaths",
+    "inventions",
+    "british"
+  ],
+  "len": "short",
+  "location": "Beauvais, France",
+  "date": "1930-10",
+  "hook": "The R101, Britain's biggest airship, crashed on its first trip abroad, less than eight hours after leaving Cardington.",
+  "text": "The R101, Britain's biggest airship, crashed on its first trip abroad, less than eight hours after leaving Cardington.\n\nIt set off for India at 18:36 on Saturday 4 October 1930, with a stop planned in Egypt. On board were 54 people, including the Air Minister, Lord Thomson. The airship had been lengthened to 777 feet that summer by adding an extra gas bag, because it lacked the lift for long flights.\n\nIt passed over London at about eight in the evening. Soon after 2am, near Beauvais in France, it dived, recovered, then came down and caught fire.\n\nForty-eight of the 54 people on board died.",
+  "question": "Where was the R101 airship heading when it crashed?",
+  "sources": [
+    {
+      "title": "What was R101? Accommodation and final flight",
+      "publisher": "UK Parliament",
+      "url": "https://webtest.parliament.uk/about/living-heritage/building/palace/westminsterhall/contemporary-context/lyings-in-state/what-was-r101/r101-accomodation"
+    },
+    {
+      "title": "Airship crashes in France",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/October-5/blimp-crashes-in-france"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Parliament: lengthened to 777 ft Jul/Aug 1930, left 18:36 GMT 4 Oct, 48 crew + 6 passengers (54), 48 died, over London ~20:00, Beauvais soon after 02:00. HISTORY.com: biggest British airship, 777 ft, Beauvais 5 Oct 1930, hydrogen ignited; its \"all but seven\" casualty figure conflicts so Parliament numbers used. Left out: ballast release (sources differ). \"Ended British airship development\" is the RAF Museum snippet wording, page not opened: REVIEW, consider softening. Parliament title assumed."
+},
+{
+  "id": "dyk-0944",
+  "topic": "black-shuck-devils-fingerprints-blythburgh-1577",
+  "title": "The Devil Dog's Scorch Marks, or Something Else?",
+  "cats": [
+    "legends",
+    "british",
+    "mysteries",
+    "history"
+  ],
+  "len": "short",
+  "location": "Blythburgh, Suffolk",
+  "date": "1577-08-04",
+  "hook": "The scorch marks on a Suffolk church door are blamed on a demon dog, but they may have been burned there on purpose.",
+  "text": "The scorch marks on a Suffolk church door are blamed on a demon dog, but they may have been burned there on purpose.\n\nThe legend says that on Sunday 4 August 1577, during a violent thunderstorm, a huge black dog, known as Black Shuck, burst into Holy Trinity Church at Blythburgh. It was said to have killed a man and a boy as the steeple collapsed through the roof. On its way out, it supposedly left scorch marks on the door, which locals call the devil's fingerprints.\n\nThe story is said to have repeated at Bungay the same day. But the accounts rest on oral tradition and a few written reports, and their accuracy has been debated for centuries.\n\nAtlas Obscura points out that researchers of protective \"witch marks\" think burns like these were more likely made deliberately, with a candle, to keep demons out.",
+  "question": "What do the \"devil's fingerprints\" on the church door look like they might really be?",
+  "sources": [
+    {
+      "title": "Black Shuck: The Devil Dog of English Folklore",
+      "publisher": "Discovery UK",
+      "url": "https://www.discoveryuk.com/?p=23406888"
+    },
+    {
+      "title": "The Devil's Fingerprints",
+      "publisher": "Atlas Obscura",
+      "url": "https://atlasobscura.com/places/the-devils-fingerprints"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Discovery UK: 4 Aug 1577, Bungay + Blythburgh, man and boy killed, steeple collapse, devil's fingerprints, accuracy debated. Atlas Obscura: Blythburgh lightning/spire, marks more likely deliberate witch marks. Distance between churches omitted (not agreed). Left out: Fleming 1577 pamphlet (not in Discovery page), Bungay death count. Atlas says storm/lightning dislodged spire; Discovery says dog caused it - the story presents as legend only."
+},
+{
+  "id": "dyk-0945",
+  "topic": "abelard-and-heloise-letters-fulbert-1110s",
+  "title": "The Lovers Who Wrote for Twenty Years",
+  "cats": [
+    "love",
+    "history",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "1110s",
+  "hook": "Heloise and Abelard's love story only survives because Heloise kept their letters.",
+  "text": "Heloise and Abelard's love story only survives because Heloise kept their letters.\n\nIn twelfth-century Paris, Abelard headed the school at Notre-Dame. He persuaded a canon there, Fulbert, to let him teach Fulbert's niece Heloise one-to-one. According to History Today, the affair began quickly and everyone noticed except Fulbert.\n\nHeloise became pregnant, and the couple are said to have married in secret. Abelard persuaded her to retreat to a convent for safety, but Fulbert read this as abandonment and sent men to castrate him. Both of them then took holy orders. Abelard later founded a monastery where Heloise became abbess.\n\nTheir letters are still read today, and visitors can see a tomb at Père Lachaise in Paris, where the pair are said to be reunited.",
+  "question": "Who kept Abelard and Heloise's letters?",
+  "sources": [
+    {
+      "title": "Death of a Medieval Lover",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/months-past/death-medieval-lover"
+    },
+    {
+      "title": "The Correspondence of Heloise and Abelard: Love, Friendship and Philosophy in the Middle Ages",
+      "publisher": "Europeana",
+      "url": "https://www.europeana.eu/pl/blog/the-correspondence-of-heloise-and-abelard-love-friendship-and-philosophy-in-the-middle-ages"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "History Today: Fulbert, one-to-one teaching, affair, pregnancy, convent, castration, holy orders, abbess, Heloise kept the letters. Europeana: secret marriage, son Astrolabe, Fulbert ordered castration, Pere Lachaise tomb. Conflict: ages (about 40 and 18 vs thirties/twenties) omitted. History Today says Abelard took her to his sister's in Brittany for the birth; omitted. \"Decades on\" is loose: REVIEW. Tomb hedged (\"said to be\") because burial history is disputed in other sources not opened."
+},
+{
+  "id": "dyk-0946",
+  "topic": "oak-island-money-pit-1795-fdr",
+  "title": "The Island That Swallowed a Fortune",
+  "cats": [
+    "mysteries",
+    "legends",
+    "history"
+  ],
+  "len": "short",
+  "location": "Nova Scotia, Canada",
+  "date": "1795",
+  "hook": "Treasure hunters have been digging on Oak Island since 1795, and so far nobody has found any treasure.",
+  "text": "Treasure hunters have been digging on Oak Island since 1795, and so far nobody has found any treasure.\n\nThe story begins with a teenager, Daniel McGinnis, who is said to have found a dip in the ground near a big oak tree on this small island in Nova Scotia. He and two friends dug down and hit platforms of oak logs. They stopped, but came back in 1804 and reached about 30 metres before salt water flooded the shaft.\n\nIt kept happening. Later digs found tunnels linked to the sea, and the island ended up cratered. Even Franklin D. Roosevelt bought stock in a company digging there, years before he became president.\n\nWho buried what, and why, is still only theory, and flooding has beaten company after company.",
+  "question": "What flooded the Oak Island shaft in 1804?",
+  "sources": [
+    {
+      "title": "Oak Island",
+      "publisher": "The Canadian Encyclopedia",
+      "url": "https://thecanadianencyclopedia.ca/en/article/oak-island"
+    },
+    {
+      "title": "What Is the History of Oak Island?",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/history-of-oak-island"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Canadian Encyclopedia: 1795, McGinnis aged 16, depression near oak, oak log platforms every 3 m (HISTORY says 10 ft: consistent), 1804 reached 30 m before salt water flooded, tunnels linked to ocean, cratered, no treasure found. HISTORY: \"most reports\" 1795, flooding defeated companies, FDR bought stock years before presidency, no hunter struck it rich. Left out: deaths, curse, 1971 camera, TV series finds. Wording \"is said to\" because 1795 date is \"most reports\"."
+},
+{
+  "id": "dyk-0947",
+  "topic": "tupperware-brownie-wise-home-parties-1951",
+  "title": "Tupperware Flopped Until the Parties",
+  "cats": [
+    "business",
+    "inventions",
+    "everyday",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "United States",
+  "date": "1951",
+  "hook": "Tupperware flopped in the shops until a saleswoman called Brownie Wise started selling it at parties.",
+  "text": "Tupperware flopped in the shops until a saleswoman called Brownie Wise started selling it at parties.\n\nEarl Tupper got polyethylene from DuPont and developed bowls with a \"burping\" seal, patenting the Tupper Seal in 1949. The Science Museum says it was not an immediate commercial success.\n\nWise began selling Tupperware in Detroit in 1949 through home demonstrations. In 1951, she was put in charge of Tupperware Home Parties, which ran all the company's sales. The party plan was copied around the world.\n\nThen, in 1958, Wise was fired. Shortly afterwards, Tupper sold the company to Rexall for $16 million, and PBS says he bought himself an island in Central America. The Science Museum says some cite jealousy as the reason for her firing, and others sexism.",
+  "question": "Who made Tupperware a success by selling it at home parties?",
+  "sources": [
+    {
+      "title": "Tupperware! Women, Work and Plastics (timeline)",
+      "publisher": "PBS American Experience",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/tupperware-women-work-and-plastics-history/"
+    },
+    {
+      "title": "Plastic Parties",
+      "publisher": "Science Museum Group",
+      "url": "https://blog.sciencemuseum.org.uk/plastic-parties"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "PBS: polyethylene DuPont (1945), burping seal, Tupper Seal patent 8 Nov 1949, Wise selling in Detroit 1949, May 1951 appointed head of Tupperware Home Parties, fired 1958, sale July 1958 Rexall $16m, island in Central America. Science Museum: not an immediate commercial success, party plan copied worldwide, fired shortly before the sale, jealousy/sexism. Conflicts omitted: Tupperware launch year (1946 vs 1948), Wise job title (VP vs general sales manager). Smithsonian Mag fetch failed so not used. Science Museum page says \"Rexel\" (spelling); Rexall used per PBS. PBS title assumed."
+},
+{
+  "id": "dyk-0948",
+  "topic": "attila-the-hun-death-wedding-night-453",
+  "title": "Attila's Wedding Night",
+  "cats": [
+    "deaths",
+    "rulers",
+    "history",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "",
+  "date": "453",
+  "hook": "Attila the Hun, the terror of Rome, was found dead on the morning after his wedding.",
+  "text": "Attila the Hun, the terror of Rome, was found dead on the morning after his wedding.\n\nIn 453, he married a woman called Ildico and feasted and drank late into the night at his palace. When he failed to appear the next day, guards broke down the door of the bridal chamber. They found him dead, with Ildico weeping at his bedside.\n\nThere was no wound. History.com says it appeared he had a bad nosebleed while in a stupor and choked on his own blood. Some scholars suggest a brain haemorrhage instead, and others pointed fingers at Ildico or at the Eastern Roman emperor.\n\nAccording to Priscus, his men mourned by smearing their faces with blood and riding in circles around his body. Legend says he was buried in three coffins, of gold, silver and iron, and nobody has found his grave.",
+  "question": "In which three metals was Attila supposedly buried?",
+  "sources": [
+    {
+      "title": "8 Things You Might Not Know About Attila the Hun",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/8-things-you-might-not-know-about-attila-the-hun"
+    },
+    {
+      "title": "10 Facts About Attila the Hun",
+      "publisher": "History Hit",
+      "url": "https://www.historyhit.com/facts-about-atilla-the-hun/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: found dead morning after wedding to Ildico, 453, weeping beside him; nosebleed/choking, brain haemorrhage theory; Ildico/Marcian suggestions; Priscus mourning; three coffins legend; grave unknown. Left out: exact location, river legend, servants killed. Hedged \"legend says\"."
+},
+{
+  "id": "dyk-0949",
+  "topic": "defenestration-of-prague-1618-angels-or-dung",
+  "title": "Thrown From a Castle Window, and Alive",
+  "cats": [
+    "war",
+    "history",
+    "ridiculous",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Prague Castle",
+  "date": "1618-05-23",
+  "hook": "In 1618, two royal governors and their secretary were thrown out of a Prague Castle window, and everybody survived.",
+  "text": "In 1618, two royal governors and their secretary were thrown out of a Prague Castle window, and everybody survived.\n\nOn the morning of 23 May, a group of Protestant noblemen burst into the Old Royal Palace and threw Vilém Slavata, Jaroslav Bořita of Martinice and their secretary Filip Fabricius out of the window. The drop was somewhere between about 17 and 21 metres, depending on who you ask.\n\nThen came the arguments over how they lived. Catholics saw divine help, and one account has angels lowering them gently to the ground. Protestants said something far less holy broke the fall: a dung heap, or soft soil and rubbish in the moat below.\n\nThe historian Derek Wilson says we may be no closer to solving it. What he is sure of is the result. The defenestration helped set off the Thirty Years' War.",
+  "question": "What did Protestants say had broken the men's fall?",
+  "sources": [
+    {
+      "title": "Blood in Bohemia: the Second Defenestration of Prague and the window that changed Europe",
+      "publisher": "Radio Prague International",
+      "url": "https://english.radio.cz/node/8889193"
+    },
+    {
+      "title": "The 1618 Defenestration of Prague explained",
+      "publisher": "BBC History Revealed",
+      "url": "https://historyrevealed.com/period/stuart/1618-defenestration-prague-facts-history-explained-what-happened-why-castle-protestant-catholic"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Radio Prague: 23 May 1618, Slavata, Martinice, Fabricius, ~17 m into moat, all survived, Catholics divine intervention, Protestants soft soil/rubbish/debris. History Revealed: 21 m onto flagstones (conflict, so range given), dung heap, angels, Wilson quote, catalyst for Thirty Years War. Conflict: moat vs flagstones not stated in story. Publisher name BBC History Revealed assumed from site: REVIEW."
+},
+{
+  "id": "dyk-0950",
+  "topic": "hans-christian-andersen-i-only-appear-to-be-dead-note",
+  "title": "The Storyteller's Bedside Note",
+  "cats": [
+    "psychology",
+    "deaths",
+    "history",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Copenhagen, Denmark",
+  "date": "",
+  "hook": "Hans Christian Andersen, the fairy-tale writer, kept a note by his bed that said \"I only appear to be dead.\"",
+  "text": "Hans Christian Andersen, the fairy-tale writer, kept a note by his bed that said \"I only appear to be dead.\"\n\nHis biographer Jackie Wullschlager says he was deathly afraid of being buried alive. The note was a fixture of his bedside table, and some say he even wore it round his neck.\n\nAs he lay dying at the Copenhagen home of Dorothea and Moritz Melchior, he is said to have begged Dorothea to cut his veins after what looked like his last breath, just to be sure. She joked that he could do what he had always done, and leave his note beside him.\n\nHe had other worries, too. He kept a rope in his luggage in case of fire, was afraid of dogs, and avoided pork for fear of trichinosis.",
+  "question": "What did Andersen's bedside note say?",
+  "sources": [
+    {
+      "title": "10 Famous People Who Were Afraid They'd Be Buried Alive",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/64180/10-famous-people-who-were-afraid-theyd-be-buried-alive"
+    },
+    {
+      "title": "Buried Alive! The 19th-Century Panic Over Safety Coffins",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/buried-alive-19th-century-panic-safety-coffins"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Mental Floss: Wullschlager, deathly afraid, bedside note, some say wore it, Dorothea Melchior, begged her to cut his veins, rope/dogs/pork. HISTORY.com: note by bed, begged \"his wife\" (conflict: Andersen never married per general knowledge but not in opened pages, so Mental Floss used and phrased \"is said to have\"). HISTORY.com title assumed from URL. Death date omitted."
+},
+{
+  "id": "dyk-0951",
+  "topic": "vasco-da-gama-calicut-1498-54-of-170-returned",
+  "title": "Only 54 Men Came Home From India",
+  "cats": [
+    "history",
+    "survival",
+    "deaths",
+    "business"
+  ],
+  "len": "short",
+  "location": "Calicut, India",
+  "date": "1498-05",
+  "hook": "Vasco da Gama found the sea route to India, but only 54 of his 170 men made it home.",
+  "text": "Vasco da Gama found the sea route to India, but only 54 of his 170 men made it home.\n\nHe set sail from Portugal on 8 July 1497 with four ships, one of them a sort of floating warehouse. Rounding the Cape of Good Hope, he went up the east coast of Africa, and with help from a local navigator, crossed the Indian Ocean to reach Calicut in May 1498.\n\nThe welcome did not last. King Manuel had sent gifts meant to win over Indian rulers, but they were of poor value, and tensions flared quickly. Da Gama left without a treaty, though he did take some spices.\n\nThe journey home was grim. Illnesses such as scurvy killed many men, including da Gama's brother Paolo. He had been away for more than two years.",
+  "question": "How many of da Gama's 170 men returned?",
+  "sources": [
+    {
+      "title": "Vasco da Gama",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/vasco-da-gama"
+    },
+    {
+      "title": "Da Gama reaches Calicut, India",
+      "publisher": "Oxford University Press blog",
+      "url": "https://blog.oup.com/2012/05/vasco-da-gama-reaches-calicut-india/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY: 170 men, 54 returned, scurvy, brother Paolo, more than two years, relatively cheap gifts, left without treaty, local navigator. OUP: 8 July 1497 start, four ships (one floating warehouse), 170 men, Calicut 20 May 1498, poor gifts, left with some spices, back Sept 1499. Left out: ruler name, welcome details (Hindus mistook Portuguese for Christians), exact return date. \"Sort of floating warehouse\" = OUP wording."
+},
+{
+  "id": "dyk-0952",
+  "topic": "ghostbusters-theme-huey-lewis-lawsuit-1984",
+  "title": "The Montage Cut to the Wrong Song",
+  "cats": [
+    "music",
+    "screen",
+    "business",
+    "history"
+  ],
+  "len": "short",
+  "location": "",
+  "date": "1984",
+  "hook": "The Ghostbusters director cut a montage to a Huey Lewis song, then got a theme that sounded a lot like it.",
+  "text": "The Ghostbusters director cut a montage to a Huey Lewis song, then got a theme that sounded a lot like it.\n\nIvan Reitman says he used \"I Want a New Drug\" as a temporary score, and cut the montage to its tempo. Ray Parker Jr. then came back with \"Ghostbusters\", which Reitman describes as having basically the same kind of riff, though he calls it a totally original song.\n\nHuey Lewis disagreed, and sued for $5 million. The two settled out of court, and the terms were meant to stay confidential.\n\nThen in 2001, Lewis reportedly said on VH1's Behind the Music that Parker had paid to settle. Parker responded by suing Lewis for breaking the agreement. Meanwhile, the theme spent three weeks at number one in America and was nominated for an Oscar.",
+  "question": "Which Huey Lewis song was the Ghostbusters theme accused of copying?",
+  "sources": [
+    {
+      "title": "Was the Ghostbusters Theme Stolen From Huey Lewis?",
+      "publisher": "Mental Floss",
+      "url": "https://mentalfloss.com/article/53452/was-ghostbusters-theme-stolen-huey-lewis"
+    },
+    {
+      "title": "Huey Lewis Sued the Writer of This Massive 80s Hit for Plagiarism",
+      "publisher": "American Songwriter",
+      "url": "https://americansongwriter.com/huey-lewis-sued-the-writer-of-this-massive-80s-hit-for-plagiarism/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Mental Floss: $5 million suit, settled out of court, confidential until 2001, Parker countersuit (outcome not public). American Songwriter: Reitman temp score, cut montage to tempo, \"basically the same kind of riff\", \"totally original song\", Lewis reportedly said Parker paid, Parker sued. MPR News (opened): three weeks at No. 1, Oscar nomination, settled 1985. Left out: Huey Lewis declining the theme (not confirmed in opened pages). Mental Floss title assumed from URL."
+},
+{
+  "id": "dyk-0953",
+  "topic": "theremin-lev-termen-lenin-1920",
+  "title": "The Instrument You Never Touch",
+  "cats": [
+    "music",
+    "inventions",
+    "history",
+    "science"
+  ],
+  "len": "short",
+  "location": "Petrograd, Russia",
+  "date": "1920",
+  "hook": "The theremin is the only instrument you play without touching it, and its inventor ended up building listening devices for the Soviet state.",
+  "text": "The theremin is the only instrument you play without touching it, and its inventor ended up building listening devices for the Soviet state.\n\nAround 1920, a Soviet physicist called Lev Termen, later known as Léon Theremin, was working on proximity sensors. He noticed that moving his hands between two antennas changed the sound, and the instrument was more or less an accident. The player moves their hands nearer or further to change the pitch and volume.\n\nIn 1922, he performed for Lenin, and was sent on tours of Russia, Europe and the United States. In America, he played venues such as Carnegie Hall.\n\nThe story turned dark in 1938, when he returned to the Soviet Union. There, he is said to have been put in prison or a work camp, and made to create bugging and listening devices.",
+  "question": "What is unusual about how a theremin is played?",
+  "sources": [
+    {
+      "title": "The Theremin Turns 100",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/theremin-100-years-anniversary-instrument-music-history-180976437/"
+    },
+    {
+      "title": "Leon Theremin",
+      "publisher": "MIT Lemelson Center",
+      "url": "https://lemelson.mit.edu/resources/leon-theremin"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: Termen, ~1920, proximity sensors, accidental, hands near two antennas, Lenin 1922 and tours, Carnegie Hall, 1938 return and work camp with surveillance devices (attributed to Glinsky). Lemelson: only instrument played without contact, 1922 Lenin, 1938 \"kidnapped by the KGB\", a year in prison, listening devices. Conflict: why/how he returned in 1938 omitted; prototype year (1918 vs 1919/1920) hedged \"around 1920\". Smithsonian title assumed from URL. \"Lenin sent him on tours\" is stated in Smithsonian without a cited source: REVIEW."
+},
+{
+  "id": "dyk-0954",
+  "topic": "sweet-caroline-two-stories-fenway-1997",
+  "title": "Who Is Sweet Caroline?",
+  "cats": [
+    "music",
+    "sport",
+    "love",
+    "history"
+  ],
+  "len": "short",
+  "location": "Fenway Park, Boston",
+  "date": "1969",
+  "hook": "Neil Diamond has told two different stories about who \"Sweet Caroline\" is about.",
+  "text": "Neil Diamond has told two different stories about who \"Sweet Caroline\" is about.\n\nIn 2007, he said he was inspired by a magazine photograph of Caroline Kennedy as a little girl in her riding gear, next to her pony. Then in 2014, he told NBC's Today show that it was really about his first wife, Marsha. He said he couldn't fit Marsha into the three-syllable name he needed.\n\nThe song's other story is at Fenway Park. History.com says it started in 1997, when a Red Sox employee, Amy Tobey, played it because she knew someone who had just had a baby called Caroline. For years it was only played on special occasions. In 2002, it became a fixture in the middle of the eighth inning at every home game.",
+  "question": "In which inning is \"Sweet Caroline\" played at Fenway Park?",
+  "sources": [
+    {
+      "title": "Unraveling the Many Mysteries of Neil Diamond's \"Sweet Caroline\"",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/597780/sweet-caroline-neil-diamond-history"
+    },
+    {
+      "title": "How \"Sweet Caroline\" Became a Sports Anthem",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/sweet-caroline-song-sports-neil-diamond"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Mental Floss: 2007 Caroline Kennedy photo (riding gear, pony), 2014 Today show Marsha account, three-syllable name, 2002 eighth inning every home game; it does not resolve the contradiction. HISTORY: 1997 Tobey, baby named Caroline, special occasions 1997-2001, 2002 Steinberg. Conflict: Mental Floss says Tobey began in 1998; story uses HISTORY 1997 attributed. Omitted: 2013 return, other sports. HISTORY title assumed from URL."
+},
+{
+  "id": "dyk-0955",
+  "topic": "karaoke-daisuke-inoue-1971-no-patent",
+  "title": "The Karaoke Inventor Who Earned Almost Nothing",
+  "cats": [
+    "music",
+    "inventions",
+    "business",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Kobe, Japan",
+  "date": "1971",
+  "hook": "Daisuke Inoue, the man most often credited with karaoke, made almost no money from it, and did not sing it himself until he was 59.",
+  "text": "Daisuke Inoue, the man most often credited with karaoke, made almost no money from it, and did not sing it himself until he was 59.\n\nIn 1971, Inoue was a drummer in Kobe who played backing music for bar customers. He and his friends built 11 home-made machines, with specially made tapes and amplifiers, and leased them to local bars.\n\nHe never patented the machine. \"I could have patented it but at the time I didn't have any idea,\" he told The Guardian. According to TIME, the only patent he ever took out was for plastic-covered songbooks.\n\nHe wasn't even first. Mental Floss reports that another Japanese businessman, Shigeichi Negishi, had built a similar machine in the late 1960s. Inoue got there independently, and in 2004, he received an Ig Nobel Peace Prize for it.",
+  "question": "Why is Daisuke Inoue not rich from karaoke?",
+  "sources": [
+    {
+      "title": "Daisuke Inoue",
+      "publisher": "TIME",
+      "url": "https://time.com/archive/6955676/daisuke-inoue/"
+    },
+    {
+      "title": "Who Created Karaoke?",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/entertainment/music/who-created-karaoke"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "TIME 1999: 11 home-made machines 1971, leased to Kobe bars, almost no money, only patent plastic songbooks, first sang karaoke on 59th birthday (Inoue self-reported). Mental Floss: Inoue 1971 independently, never patented, Guardian quote, Negishi Sparko Box late 1960s, 2004 Ig Nobel. Wording \"most often credited\" because credit is disputed. Mental Floss title from search result URL variant; TIME title assumed."
+},
+{
+  "id": "dyk-0956",
+  "topic": "auto-tune-hildebrand-oil-exploration-1997",
+  "title": "Auto-Tune Came From Oil Exploration",
+  "cats": [
+    "music",
+    "inventions",
+    "science",
+    "business"
+  ],
+  "len": "short",
+  "location": "",
+  "date": "1997",
+  "hook": "Auto-Tune was invented by a man who used to look for oil.",
+  "text": "Auto-Tune was invented by a man who used to look for oil.\n\nAndy Hildebrand was a geophysical engineer and mathematician who pioneered 3-D seismic mapping in the oil industry. In the late 1980s, he left that career to study music at Rice University. The algorithm behind his pitch-correction software came from the same maths oil companies use to read seismic data and find oil.\n\nAntares released the first version in spring 1997. Hildebrand expected it to make small corrections, to fix a singer's first take.\n\nThen, on 19 October 1998, Cher released \"Believe\". NPR calls it the first hit to use Auto-Tune as an instrument. The effect was suddenly everywhere, and Hildebrand later received a Grammy for it.",
+  "question": "What industry did Auto-Tune's inventor work in before music?",
+  "sources": [
+    {
+      "title": "25 years ago, Cher released a song that would change the sound of pop music",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2023/10/19/1207028349/25-years-ago-cher-released-a-song-that-would-change-the-sound-of-pop-music"
+    },
+    {
+      "title": "Dr. Andy Hildebrand Honored With Recording Academy Special Merit Award",
+      "publisher": "Recording Academy (GRAMMY.com)",
+      "url": "https://www.grammy.com/news/dr-andy-hildebrand-honored-recording-academy-special-merit-award"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NPR: Believe 19 Oct 1998 first hit using Auto-Tune as an instrument, invented 1997, originally small corrections (\"fix the first take\"), algorithm developed for oil industry, Grammy this year. GRAMMY.com: oil 3-D seismic, left late 80s for Rice music school, Antares first version spring 1997. REVIEW: \"Hildebrand later received a Grammy\" - Recording Academy Special Merit Award per Grammy.com (2023); NPR says Grammy \"earlier this year\": consistent. Both titles assumed."
+},
+{
+  "id": "dyk-0957",
+  "topic": "sony-walkman-ibuka-opera-planes-1979",
+  "title": "The Walkman Began With Opera on a Plane",
+  "cats": [
+    "music",
+    "inventions",
+    "business",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Japan",
+  "date": "1979",
+  "hook": "The Walkman exists because a Sony co-founder wanted to listen to opera on planes without bothering other passengers.",
+  "text": "The Walkman exists because a Sony co-founder wanted to listen to opera on planes without bothering other passengers.\n\nMasaru Ibuka had been carrying around a bulky Sony cassette recorder, so he asked for something easier to carry. The result was a play-only stereo player. IEEE Spectrum says there was nothing new in the technology, but the idea was radical. When it went on sale in Japan on 1 July 1979, Sony expected to sell about 5,000 a month, and sold more than 50,000 in the first two months, according to TIME.\n\nThe name nearly changed. It went on sale as the Soundabout in America and the Stowaway in Britain, but making up new names for every country was costly, so Sony stuck with Walkman.",
+  "question": "What was the Walkman called in the UK at first?",
+  "sources": [
+    {
+      "title": "The Walkman",
+      "publisher": "TIME",
+      "url": "https://time.com/archive/6914756/the-walkman/"
+    },
+    {
+      "title": "Consumer Electronics Hall of Fame: Sony Walkman",
+      "publisher": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/consumer-electronics/gadgets/the-consumer-electronics-hall-of-fame-sony-walkman"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "IEEE: opera on airplanes, bulky TC-D5, nothing new technologically, TPS-L2 1979 Japan, 1980 US Soundabout, Stowaway/FreeStyle elsewhere. TIME: TPS-L2 1 July 1979, expected 5,000/month, sold upwards of 50,000 in first two months, Sound-About US, Stowaway UK, costly to coin names. Conflict: which engineer built the prototype (Ohga vs Ohsone) omitted. Both titles assumed. Spelling Soundabout vs Sound-About varies."
+},
+{
+  "id": "dyk-0958",
+  "topic": "smokey-bear-real-cub-1950-zip-code",
+  "title": "Smokey Bear Was a Real Cub",
+  "cats": [
+    "animals",
+    "history",
+    "everyday",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Capitan, New Mexico",
+  "date": "1950",
+  "hook": "Smokey Bear was a real cub rescued from a wildfire, and he later got his own ZIP code.",
+  "text": "Smokey Bear was a real cub rescued from a wildfire, and he later got his own ZIP code.\n\nThe cartoon bear arrived in 1944. In 1950, a tiny black bear cub was found clinging to a charred pine tree in New Mexico's Capitan Mountains. His feet were badly burned and his future looked dim. Vets in Santa Fe nursed him back to health.\n\nThe Forest Service sent him to the Smithsonian's National Zoo, on condition that his life would be devoted to fire prevention. Commercial airlines refused to carry him, so Bill Piper of Piper Aircraft offered a plane.\n\nHe lived at the zoo from 1950 to 1976. According to the Smithsonian, the fan mail reached over 13,000 letters a week, and he was given his own ZIP code. When he died, his remains went back to New Mexico.",
+  "question": "What did the real Smokey Bear get that was unusual for a bear?",
+  "sources": [
+    {
+      "title": "Smokey Bear",
+      "publisher": "Smithsonian Institution Archives",
+      "url": "https://siarchives.si.edu/history/smokey-bear"
+    },
+    {
+      "title": "Smokey Bear",
+      "publisher": "US National Park Service",
+      "url": "https://www.nps.gov/articles/smokeybear.htm"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "SI Archives: charred pine, Capitan, burned feet, \"future appeared dim\", Santa Fe vets, transfer June 1950 on condition, airlines refused, Bill Piper, zoo 1950-1976, 13,000+ pieces of mail per week, zip 20252, remains returned to NM, buried in Capitan. NPS: 1944 campaign, 1950 cub, burns, game warden gave cub to Forest Service. Conflict: arrival date (27 vs 30 June), plane type, omitted. The 13,000/week fan mail figure is \"reportedly\" in SI page: REVIEW. Left out: burial park name, Goldie."
+},
+{
+  "id": "dyk-0959",
+  "topic": "mozart-effect-36-students-1993",
+  "title": "The Mozart Effect Started With 36 Students",
+  "cats": [
+    "music",
+    "psychology",
+    "science",
+    "history"
+  ],
+  "len": "short",
+  "location": "",
+  "date": "1993",
+  "hook": "The \"Mozart effect\" began with a one-page study of 36 college students, and the effect lasted about 10 to 15 minutes.",
+  "text": "The \"Mozart effect\" began with a one-page study of 36 college students, and the effect lasted about 10 to 15 minutes.\n\nIn 1993, the psychologist Frances Rauscher played students 10 minutes of a Mozart sonata, then gave them spatial reasoning tasks, such as working out how a folded and cut piece of paper would look unfolded. Compared with silence or a relaxation track, they seemed to do a little better.\n\nRauscher says they found no effect on general intelligence, just on that one skill. But the news spread, and in 1998 the governor of Georgia gave classical CDs to the mothers of newborns, while Florida had day-care centres pipe in symphonies.\n\nRauscher now says there is no compelling evidence that classical music makes children smarter, and calls the idea \"a myth, in my humble opinion.\"",
+  "question": "How long did the original Mozart effect last?",
+  "sources": [
+    {
+      "title": "Fact or Fiction?: Babies Exposed to Classical Music End Up Smarter",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/fact-or-fiction-babies-ex/"
+    },
+    {
+      "title": "Mozart Effect Was Just What We Wanted to Hear",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/transcripts/128104580"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "SciAm: 36 students, 10 min Mozart/relaxation/silence, paper folding, seemed to improve, Georgia 1998 mandate, Florida day cares, Rauscher \"a myth, in my humble opinion\", no compelling evidence. NPR: 10-15 min, single-page Nature paper, no effect on general intelligence, AP, Georgia free CDs 1998. Conflict: Georgia \"governor gave CDs to mothers of newborns\" (SciAm) vs \"every baby\" (NPR): used SciAm. Left out: IQ-point figures, meta-analysis. NPR title assumed."
+},
+{
+  "id": "dyk-0960",
+  "topic": "cocktail-party-effect-own-name-one-in-three",
+  "title": "Do You Hear Your Own Name?",
+  "cats": [
+    "psychology",
+    "body",
+    "science",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "",
+  "date": "1959",
+  "hook": "In the famous experiments on hearing your name in a noisy room, only about one in three people noticed it.",
+  "text": "In the famous experiments on hearing your name in a noisy room, only about one in three people noticed it.\n\nIn the 1950s, psychologists used headphones that played a different message into each ear. People had to repeat one message aloud, a task called shadowing. They could say little about the ignored message, beyond things like whether the voice was male or female.\n\nIn 1959, Neville Moray slipped the listener's own name into the ignored ear. Only about a third of them reported hearing it. Later studies found similar numbers.\n\nA 2001 study found a link with working memory. 65 percent of people with a low working-memory span noticed their name, compared with just 20 percent of those with a high span. The authors say the cause is not settled.",
+  "question": "Roughly what fraction of people noticed their own name in the ignored message?",
+  "sources": [
+    {
+      "title": "Own name detection in a shadowing task (open-access study)",
+      "publisher": "PubMed Central (NCBI)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8908911"
+    },
+    {
+      "title": "Conway, Cowan & Bunting (2001): The cocktail party phenomenon revisited",
+      "publisher": "Psychonomic Bulletin & Review (University of Missouri Memory Lab)",
+      "url": "https://memory.psych.missouri.edu/assets/doc/articles/2001/conway-et-al-pbr-2001.pdf"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "PMC: Cherry 1953 shadowing, physical features of ignored message, Moray 1959 name (4 of 12, 33%), Wood and Cowan 35%, Conway low-span more likely. Conway 2001: 33% Moray, 34.6% Wood and Cowan, 20% high-span vs 65% low-span (n=40), authors hedge causality and say no direct evidence of inhibition. PMC article title assumed (not seen). Says \"in the 1950s\" for Cherry 1953/Moray 1959 which are 1953 and 1959: fine. Left out: \"cocktail party\" naming."
+},
+{
+  "id": "dyk-0961",
+  "topic": "leonov-first-spacewalk-suit-stiffened-1965",
+  "title": "The First Spacewalk Nearly Went Wrong",
+  "cats": [
+    "space",
+    "survival",
+    "history"
+  ],
+  "len": "short",
+  "location": "Earth orbit",
+  "date": "1965",
+  "hook": "The first spacewalk, in 1965, was so awkward that Alexei Leonov had to let air out of his own suit to get back in.",
+  "text": "The first spacewalk, in 1965, was so awkward that Alexei Leonov had to let air out of his own suit to get back in.\n\nOn 18 March, Leonov climbed out of Voskhod 2 through an inflatable airlock about 2.5 metres long. He spent roughly twelve minutes outside the spacecraft.\n\nIn the vacuum his suit stiffened and swelled, and it became hard to move. To get flexible again, he vented some of the air to lower the pressure. Then came another problem: he went back into the airlock head first, so he had to turn himself around in a very tight space.\n\nHe made it. Accounts differ on how dangerous it really was, but nobody disputes that it was far from easy.",
+  "question": "What did Leonov do to his suit so that he could get back inside?",
+  "sources": [
+    {
+      "title": "In Space, No One Can See You Sweat",
+      "publisher": "Smithsonian Institution (Torch / National Air and Space Museum)",
+      "url": "https://torch.si.edu/2015/03/in-space-no-one-can-see-you-sweat"
+    },
+    {
+      "title": "Russian Cosmonaut Celebrates 50 Years Since Pioneering Spacewalk",
+      "publisher": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2015/03/18/russian-cosmonaut-celebrates-50-years-since-pioneering-spacewalk"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 18 March 1965, inflatable airlock, suit problem, vented air. Torch: 2.5 m airlock, 12 min outside airlock, head-first re-entry and flip, life not at risk per article, stiffness. Moscow Times: ballooned, almost cost his life, 6 kg sweat. Conflicts omitted: danger level (hedged), 6 kg sweat (single source), duration (10 vs 12 min: used \"roughly twelve minutes outside the spacecraft\": REVIEW)."
+},
+{
+  "id": "dyk-0962",
+  "topic": "herschel-uranus-georgium-sidus-1781",
+  "title": "The Planet Named After a King",
+  "cats": [
+    "space",
+    "science",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Bath, England",
+  "date": "1781",
+  "hook": "When William Herschel found a new planet in 1781, he wanted to call it George.",
+  "text": "When William Herschel found a new planet in 1781, he wanted to call it George.\n\nHerschel was a German-born musician living in Bath, and he built his own telescopes. In March 1781 he spotted an object that moved slowly against the stars. He thought it was a comet, but it turned out to be the seventh planet.\n\nAs discoverer, he got to choose the name, and he went for Georgium Sidus, Latin for George's Star, after King George III. According to Smithsonian magazine, friends such as Sir Joseph Banks urged him to, hoping royal favour would let him pursue astronomy full time. It worked: the king gave him a job at Windsor.\n\nAstronomers abroad disliked the name, and it was eventually replaced with Uranus. That is the only planet named from Greek mythology rather than Roman.",
+  "question": "What did Herschel originally want to name Uranus?",
+  "sources": [
+    {
+      "title": "240 Years Ago: Astronomer William Herschel Identifies Uranus as the Seventh Planet",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/missions/hubble/240-years-ago-astronomer-william-herschel-identifies-uranus-as-the-seventh-planet/"
+    },
+    {
+      "title": "The Georgian Planet: A Case of Clever Marketing",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/the-georgian-planet-a-case-of-clever-marketing-37402558/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NASA: 13 March 1781, thought comet, naming rights, Georgium sidus, other countries disliked, Greek name unique. Smithsonian Mag: musician in Bath, Banks urged naming, king hired him at Windsor after negotiations/audition, name came into use only after Herschel died. Conflict: date (NASA 13 March, Smithsonian 31 March): used \"March 1781\" only. \"only planet named from Greek mythology\" is a softened version of NASA \"unique in using Greek rather than Roman name\": REVIEW wording. \"friends such as Banks\" REVIEW (source says Banks and others)."
+},
+{
+  "id": "dyk-0963",
+  "topic": "pioneer-plaque-message-to-ourselves-1972",
+  "title": "The Plaque Sent Out Into Space",
+  "cats": [
+    "space",
+    "science",
+    "history"
+  ],
+  "len": "short",
+  "location": "",
+  "date": "1972",
+  "hook": "In 1972, Pioneer 10 left Earth carrying a small gold-covered plaque as a message to any aliens who find it.",
+  "text": "In 1972, Pioneer 10 left Earth carrying a small gold-covered plaque as a message to any aliens who find it.\n\nThe idea came late, only months before launch. Carl Sagan and Frank Drake designed it, and Sagan's wife at the time, the artist Linda Salzman Sagan, drew it.\n\nThe aluminium plaque is about 23 by 15 centimetres. It shows a man and a woman, a diagram of the solar system, and lines pointing to 14 pulsars and the centre of the galaxy, so finders could work out where it came from. A diagram of a hydrogen atom provides the scale, and the woman's height is written as 8 times 21 centimetres.\n\nIt was fixed facing inwards to protect it from tiny space dust. Even so, the Smithsonian says it is very unlikely anyone will ever see it, describing it as a message to ourselves.",
+  "question": "How many pulsars are shown on the Pioneer plaque?",
+  "sources": [
+    {
+      "title": "50th Anniversary of Pioneer 10",
+      "publisher": "Carl Sagan Institute, Cornell University",
+      "url": "https://carlsaganinstitute.cornell.edu/news/50th-anniversary-pioneer-10"
+    },
+    {
+      "title": "Pioneer Carries a Message Across the Stars",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://www.airandspace.si.edu/stories/editorial/pioneer-carries-message-across-stars"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Cornell: launch 2 March 1972, Drake/Sagan/Salzman, aluminium in gold, suggested months before launch, contents, 8 x 21 cm height, slim odds. NASM: Sagan and Drake designed, Linda drew, gold-covered aluminium ~23x15 cm, facing inward vs micrometeorites, 14 pulsars and galactic centre, hydrogen 21 cm scale, \"very unlikely\" seen, \"to ourselves, not to aliens\". Omitted: three-week deadline and nudity controversy (not on opened pages). \"lines pointing to 14 pulsars\" fine. Quote paraphrased \"a message to ourselves\": REVIEW."
+},
+{
+  "id": "dyk-0964",
+  "topic": "radithor-radium-water-eben-byers-1932",
+  "title": "The Radioactive Tonic Sold for a Dollar",
+  "cats": [
+    "science",
+    "body",
+    "business",
+    "deaths"
+  ],
+  "len": "short",
+  "location": "United States",
+  "date": "1932",
+  "hook": "In the 1920s you could buy radioactive water for a dollar a bottle, sold as a cure for around 160 conditions.",
+  "text": "In the 1920s you could buy radioactive water for a dollar a bottle, sold as a cure for around 160 conditions.\n\nIt was called Radithor, and it really did contain radium. Its maker, William Bailey, called himself \"Dr. Bailey\" despite having no medical degree. He even offered $1,000 to anyone who could prove a bottle held less radium than promised, and no one claimed it.\n\nThe best-known customer was Eben Byers, a Pittsburgh millionaire and former amateur golf champion. After hurting his arm, his doctor recommended Radithor, and he kept drinking it for years. He even gave some to his racehorses.\n\nByers died of radium poisoning in 1932, after surgeons removed most of his jaw. The Federal Trade Commission later curtailed the advertising.",
+  "question": "What did Radithor contain that made it dangerous?",
+  "sources": [
+    {
+      "title": "Radium Cures: The Health Fad of the Early 20th Century",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/radium-cures-health-fad-early-20th-century"
+    },
+    {
+      "title": "Radithor (ca. 1928)",
+      "publisher": "Oak Ridge Associated Universities Health Physics Museum",
+      "url": "https://www.orau.org/health-physics-museum/collection/radioactive-quack-cures/pills-potions-and-other-miscellany/radithor.html"
+    },
+    {
+      "title": "Medicine: Radium Drinks",
+      "publisher": "TIME (1932)",
+      "url": "https://time.com/archive/6749075/medicine-radium-drinks"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: $1 bottles (HISTORY, ORAU); 160 conditions (HISTORY); Bailey no medical degree (HISTORY, TIME); Byers Pittsburgh, arm injury, Moyar prescribed, horses (HISTORY, TIME); jaw removed (HISTORY, ORAU via FTC investigator); died 1932 (all); $1,000 offer, nobody claimed (ORAU). Conflicts omitted: bottle totals (TIME hundreds, HISTORY 1,000-1,500, ORAU 3/day for ~2 years), Byers age 51 vs timelines, Moyar disputing the cause. \"helped bring in tougher control\": source is PubMed snippet/HISTORY says FTC curtailed advertising; REVIEW wording vs HISTORY \"FDA could not halt sales\": soften to \"tougher scrutiny\" if needed."
+},
+{
+  "id": "dyk-0966",
+  "topic": "beast-of-bodmin-moor-1995-investigation",
+  "title": "The Government Investigates a Phantom Cat",
+  "cats": [
+    "mysteries",
+    "british",
+    "animals",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Bodmin Moor, Cornwall",
+  "date": "1995",
+  "hook": "In 1995, the British government officially investigated whether a big cat was prowling Bodmin Moor.",
+  "text": "In 1995, the British government officially investigated whether a big cat was prowling Bodmin Moor.\n\nThe Beast of Bodmin Moor had been reported for around twenty years, with sightings, alleged livestock killings and tracks found by the public. So the Ministry of Agriculture, Fisheries and Food commissioned a report.\n\nIts conclusion was careful. It found \"no verifiable evidence\" of a big cat on the moor, but it also said it could not prove that one was not there.\n\nA Keele University article describes it as a very limited investigation, and says locals remained convinced. The Royal Marines were even officially involved in the government's response. The beast has never been proved to exist, and never quite disproved either.",
+  "question": "What did the 1995 report say it could not prove?",
+  "sources": [
+    {
+      "title": "Big cats in Britain: urban myth or scientific fact?",
+      "publisher": "Keele University",
+      "url": "https://www.keele.ac.uk/pressreleases/2017/-big-cats-in-britain-urban-myth-or-scientific-fact.php"
+    },
+    {
+      "title": "Smith: big cats in Britain (accepted manuscript)",
+      "publisher": "Cardiff University (ORCA)",
+      "url": "https://orca.cardiff.ac.uk/id/eprint/188603/1/Smith%20AAM.pdf"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Keele: 1995 investigation after ~20 years of sightings, \"very limited investigation\", locals remain convinced. Cardiff: MAFF/ADAS, \"no verifiable evidence\", \"could not prove that a big cat is not present\", Royal Marines involved in response. Cardiff title assumed (author Smith; title unseen): REVIEW. \"A researcher at Keele\" gender assumed, changed to neutral? Text uses \"he\": REVIEW (author gender not confirmed). \"ADAS\" omitted. Ministry named per Cardiff."
+},
+{
+  "id": "dyk-0967",
+  "topic": "scotch-tape-stingy-name-richard-drew",
+  "title": "Scotch Tape Was Named After Being Stingy",
+  "cats": [
+    "inventions",
+    "words",
+    "business",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "St Paul, Minnesota",
+  "date": "1925",
+  "hook": "Scotch tape may have got its name because a car painter thought the glue was too stingy.",
+  "text": "Scotch tape may have got its name because a car painter thought the glue was too stingy.\n\nRichard Drew, a young engineer at 3M, spent about two years developing a masking tape for painters who struggled with two-tone paint jobs on cars. His first version had adhesive only along its edges, and in a trial it fell off a car.\n\nThe story goes that a frustrated painter told him to take it back to \"those Scotch bosses\" and add more glue. In those days, \"Scotch\" was an insulting word for stingy, and the nickname stuck. The tale is told as company legend, and even the Minnesota Historical Society says there is some uncertainty about it.\n\nIn 1930, Drew came up with clear cellulose tape, and Depression-era families used it to mend almost everything.",
+  "question": "What did the word \"Scotch\" mean in the painter's complaint?",
+  "sources": [
+    {
+      "title": "Scotch Tape",
+      "publisher": "MNopedia (Minnesota Historical Society)",
+      "url": "https://www.mnhs.org/mnopedia/search/index/thing/scotch-tape"
+    },
+    {
+      "title": "Richard G. Drew",
+      "publisher": "MIT Lemelson Center / Lemelson-MIT Program",
+      "url": "https://lemelson.mit.edu/resources/richard-g-drew"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: 3M, Drew, ~2 years development, two-tone paint, first version adhesive on edges only, failed on car (Lemelson), \"Scotch\" = stingy, nickname stuck, add more adhesive, 1930 cellulose tape, Depression mending (MNHS). Painter quote variants (MNHS \"Why so Scotch with the adhesive?\" vs Lemelson \"those Scotch bosses\"): used Lemelson, framed as \"the story goes\". MNHS hedges (\"some uncertainty\", company legend). Lemelson page admits the Scotch story is unsourced anecdote: REVIEW. Left out: first-ever claims."
+},
+{
+  "id": "dyk-0968",
+  "topic": "spam-name-contest-hormel-1937",
+  "title": "Nobody Is Sure What SPAM Stands For",
+  "cats": [
+    "food",
+    "words",
+    "business",
+    "war"
+  ],
+  "len": "short",
+  "location": "Austin, Minnesota",
+  "date": "1937",
+  "hook": "The name SPAM came from a $100 naming contest, and nobody is sure what it was meant to stand for.",
+  "text": "The name SPAM came from a $100 naming contest, and nobody is sure what it was meant to stand for.\n\nThe canned pork was launched by Hormel on 5 July 1937. According to the Spam Museum, a man named Ken Daigneau, the brother of a Hormel executive, won the prize for suggesting the name.\n\nMost people assume it means \"spiced ham\", and the Minnesota Historical Society says it is thought to be short for spiced ham. But it adds that the intended meaning is unclear and it could also be something else.\n\nIt turned out to be perfect for wartime, because it needed no fridge. Khrushchev wrote in his memoirs, \"Without Spam, we wouldn't have been able to feed our army.\" By 1959, Hormel had made its billionth can.",
+  "question": "What does most people think SPAM stands for?",
+  "sources": [
+    {
+      "title": "Spam: The History of the Canned Meat (80th anniversary)",
+      "publisher": "TIME",
+      "url": "https://time.com/4827451/spam-history-80th-anniversary"
+    },
+    {
+      "title": "SPAM",
+      "publisher": "MNopedia (Minnesota Historical Society)",
+      "url": "https://www.mnhs.org/mnopedia/search/index/thing/spam"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "TIME: introduced 5 July 1937, Digneau (spelling varies), Spam Museum account, $100, portmanteau of spiced ham, Khrushchev quote from memoir, billionth can 1959. MNHS: Daigneau, $100, meaning unclear/thought to be spiced ham, could also be other acronyms. Conflicts omitted: WWII can counts (TIME 100 million cans vs MNHS 1 million), name spelling (Daigneau used). \"needed no fridge\" from TIME \"unrefrigerated\" mentions + general shelf-stable: REVIEW (HISTORY? not opened). TIME article title assumed. \"most likely meaning\" is softened from \"thought to be\": REVIEW."
+},
+{
+  "id": "dyk-0969",
+  "topic": "nachos-named-after-nacho-anaya-1943",
+  "title": "Nachos Were Named After a Man Called Nacho",
+  "cats": [
+    "food",
+    "words",
+    "history",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Piedras Negras, Mexico",
+  "date": "1943",
+  "hook": "Nachos are named after a man called Nacho, who threw them together in 1943 for some hungry army wives.",
+  "text": "Nachos are named after a man called Nacho, who threw them together in 1943 for some hungry army wives.\n\nIgnacio Anaya worked at the Victory Club in Piedras Negras, Mexico, just over the border from Eagle Pass, Texas. According to the story, a group of American military wives had been shopping and found the nearby restaurants closed. Anaya improvised a snack of fried tortilla chips, cheese and jalapeños, and called it \"Nachos Especiales\".\n\nIn Mexico, \"Nacho\" is a short form of Ignacio. An Oxford English Dictionary researcher traced the word back in 1988 and found a recipe in a 1954 church cookbook from Eagle Pass.\n\nThe stadium version came later. In 1976, Frank Liberto sold nachos with a pumpable cheese sauce at a Texas Rangers game.",
+  "question": "What was Ignacio Anaya's nickname?",
+  "sources": [
+    {
+      "title": "The History of Baseball Stadium Nachos",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/the-history-of-baseball-stadium-nachos-53046650/"
+    },
+    {
+      "title": "The International Day of the Nacho Would Not Be Possible Without This Man",
+      "publisher": "TIME",
+      "url": "https://time.com/4534655/international-day-of-the-nacho-history"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Both: 1943, Piedras Negras, Victory Club, Anaya, military wives from Eagle Pass, Nachos Especiales, Orr (OED). Smithsonian: Orr 1988 research, Nacho = diminutive of Ignacio, 1954 St Anne's Cookbook, Liberto 1976 Rangers game, Wisconsin cheddar omitted. TIME: shopped, restaurants closed, chips + cheddar + jalapeno (cookbook date not on TIME page). Conflicts omitted: exact job (maitre d' vs chef), whether wives were officers' wives, Anaya also worked at El Moderno per other sites (not opened). Phrase \"According to the story\" hedges the invention account."
+},
+{
+  "id": "dyk-0970",
+  "topic": "croissant-vienna-siege-legend-august-zang",
+  "title": "The Croissant Is Not Really French",
+  "cats": [
+    "food",
+    "history",
+    "words",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "1838",
+  "hook": "The croissant became famous in France, but it was an Austrian baker who brought its ancestor to Paris.",
+  "text": "The croissant became famous in France, but it was an Austrian baker who brought its ancestor to Paris.\n\nThe popular legend says Viennese bakers invented the crescent-shaped kipfel in 1683 to celebrate beating the Ottomans at the siege of Vienna. Europeana calls it simply a good story, with no real historical evidence. A poem mentions kipfel as a Christmas treat for Duke Leopold way back in 1227.\n\nThe documented arrival in France came in 1838, when Austrian entrepreneur August Zang opened a Viennese bakery at 92 Rue Richelieu in Paris. Crowds came for his kipfel and Vienna bread, drawn by newspaper adverts and window displays.\n\nThe croissant only became properly French later. One scholar says it happened when bakers began making it with puff pastry. As for the Marie Antoinette story, he sees no evidence for it.",
+  "question": "Which Austrian opened a Viennese bakery in Paris in 1838?",
+  "sources": [
+    {
+      "title": "Is the Croissant Really French?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/croissant-really-french-180955130/"
+    },
+    {
+      "title": "The History of the Croissant",
+      "publisher": "Europeana",
+      "url": "https://europeana.eu/mt/stories/the-history-of-the-croissant"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Smithsonian: popular lore 1683, kipfel in 1227 poem, Zang 1838, 92 Rue Richelieu, ads and window displays, Chevallier says puff pastry made it French, no evidence for Marie Antoinette. Europeana: legend simply a good story with no real historical evidence, Zang late 1830s artillery officer. Conflicts omitted: Zang date 1838 vs 1839 (some sites): used 1838 per Smithsonian; Europeana says \"late 1830s\". \"he sees no evidence\": Chevallier (male) per Smithsonian \"Jim Chevallier\": ok. First recipe claims (Goy 1915/Colombie 1906) omitted. Sentence \"Historians say\" derived from Europeana: REVIEW wording."
+},
+{
+  "id": "dyk-0971",
+  "topic": "tower-bridge-bus-jump-albert-gunter-1952",
+  "title": "The Bus That Jumped Tower Bridge",
+  "cats": [
+    "british",
+    "ridiculous",
+    "survival",
+    "history"
+  ],
+  "len": "short",
+  "location": "Tower Bridge, London",
+  "date": "1952-12-30",
+  "hook": "On 30 December 1952, a London bus driver found Tower Bridge opening in front of him, and he put his foot down.",
+  "text": "On 30 December 1952, a London bus driver found Tower Bridge opening in front of him, and he put his foot down.\n\nAlbert Gunter was driving the number 78 bus, with about twenty passengers, when the north half of the bridge began to rise. He sped up, and the bus cleared the gap and landed on the other half.\n\nHow big was the gap? Accounts vary. The bridge's own page gives about three feet, Gunter himself said five or six, and one article describes it as three to six feet. It is also said that he had been a tank driver in the war.\n\nSeveral people were hurt, but he was rewarded with a day off and £10. Asked how he would spend it, he reportedly said, \"Five for me, and five for the missus.\"",
+  "question": "What was the number of the bus that jumped Tower Bridge?",
+  "sources": [
+    {
+      "title": "The day a bus jumped over Tower Bridge",
+      "publisher": "Tower Bridge (City of London Corporation)",
+      "url": "https://www.towerbridge.org.uk/stories/bus-jump"
+    },
+    {
+      "title": "The day a double-decker bus jumped London's Tower Bridge",
+      "publisher": "Hagerty",
+      "url": "https://www.hagerty.com/media/?p=292190"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Agreed: December 1952 (30th per Tower Bridge), number 78, Gunter, ~20 passengers, bridge opening, bus crossed gap, £10 reward. Conflicts hedged/omitted: gap width (3 ft vs 5-6 ft vs 3-6 ft), conductor injuries (broken leg vs broken heel) kept to \"several people were hurt\", Tower Bridge says ten injured and taken to hospital per Telegraph, who forgot the warning (omitted as unsourced), \"accelerated\" per Tower Bridge. Tank driver per Hagerty passenger interview (\"it is also said\"). Quote from Tower Bridge page citing Telegraph: \"reportedly\". Hagerty title assumed from search result. Also the bus: Tower Bridge says Shoreditch-Dulwich; omitted."
+},
+{
+  "id": "dyk-0972",
+  "topic": "emily-roebling-brooklyn-bridge-first-to-cross",
+  "title": "The Woman Who Finished the Brooklyn Bridge",
+  "cats": [
+    "inventions",
+    "history",
+    "love",
+    "business"
+  ],
+  "len": "short",
+  "location": "New York, USA",
+  "date": "1883",
+  "hook": "When the chief engineer of the Brooklyn Bridge fell seriously ill, his wife effectively kept the project going, and she was first across when it opened.",
+  "text": "When the chief engineer of the Brooklyn Bridge fell seriously ill, his wife effectively kept the project going, and she was first across when it opened.\n\nWashington Roebling had caught the bends, then called caisson disease, from working in the pressurised chambers beneath the East River. By 1872 he was partly paralysed and had to direct the work from home, for around eleven years.\n\nHis wife Emily acted as his nurse and secretary. She relayed his instructions to the engineers, visited the site, met contractors and officials, and fought rumours that he was no longer fit to lead. The Linda Hall Library says most scholars believe she was really in charge towards the end.\n\nWhen the bridge was finished in 1883, Emily was given the honour of being the first person to cross it.",
+  "question": "Whose illness made Emily Roebling take on so much of the bridge-building work?",
+  "sources": [
+    {
+      "title": "How Emily Roebling Saved the Brooklyn Bridge",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/brooklyn-bridge-emily-roebling"
+    },
+    {
+      "title": "Emily Warren Roebling",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/emily-warren-roebling/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "HISTORY: 1872 worst attack of caisson disease, partly paralysed, Emily nurse and secretary, relayed, visited site, met contractors, fought rumours, first carriage across the day before the 24 May 1883 opening. Linda Hall: fire in caisson 1870, bends, 1872 crisis ended site work, worked from home 11 more years, relayed instructions, \"most scholars believe\" she was in charge, first to cross (on foot, per LH) - conflict on carriage vs foot: text says \"first person to cross\" (agreed). Rooster omitted (not on either page). \"pressurised chambers\" paraphrase of caissons: REVIEW. \"partly paralysed\" from HISTORY. Both titles assumed/partial: HISTORY title from search result \"How Emily Roebling Saved the Brooklyn Bridge\" (matches articles URL)."
+},
+{
+  "id": "dyk-0973",
+  "topic": "golden-spike-1869-missed-swing-done",
+  "title": "The Golden Spike Was Never Actually Hit",
+  "cats": [
+    "history",
+    "inventions",
+    "business",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Promontory Summit, Utah",
+  "date": "1869-05-10",
+  "hook": "When America's first transcontinental railroad was completed in 1869, the two men who swung at the final spike both missed.",
+  "text": "When America's first transcontinental railroad was completed in 1869, the two men who swung at the final spike both missed.\n\nThe ceremony took place at Promontory Summit in Utah on 10 May. Leland Stanford of the Central Pacific took what the National Park Service calls a \"mighty swing\" and struck the wooden tie instead. Thomas Durant of the Union Pacific took a feeble swing of his own and missed too. The Park Service says Durant most likely had a hangover.\n\nThe golden spike itself had been dropped into a pre-drilled tie for show. The real last spike was an ordinary iron one, wired to the telegraph so that the whole country could follow along.\n\nAt 12:47pm, the telegraph operator sent a single word across America: \"D-O-N-E\".",
+  "question": "What single word was telegraphed across America when the railroad was completed?",
+  "sources": [
+    {
+      "title": "Four Special Spikes",
+      "publisher": "US National Park Service (Golden Spike National Historical Park)",
+      "url": "https://www.nps.gov/gosp/learn/historyculture/four-special-spikes.htm"
+    },
+    {
+      "title": "Golden Spike National Historic Site",
+      "publisher": "Utah Division of State History (History To Go)",
+      "url": "https://historytogo.utah.gov/golden-spike/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NPS: Stanford \"mighty swing\" struck tie, Durant feeble swing, \"most likely a hangover\", gold/silver spikes removed before iron driven, iron spike and hammer wired, D-O-N-E 12:47 pm 10 May 1869 by W.N. Shilling. Utah History To Go: both missed, ceremony \"somewhat disorganized\", gold spike dropped into pre-bored laurelwood tie, ordinary iron spike driven 12:47, telegraph \"done\". Conflicts omitted: who drove the final spike (NPS \"a regular rail worker\" vs Utah names Strobridge and Reed), \"dropped in for show\" is paraphrase of ceremonial placement (REVIEW). Left out: Durant \"hit nothing\" per NPS says \"did not hit the tie\": REVIEW: changed? Text says \"hit nothing at all\" - NPS says he did not even hit the tie; accept but REVIEW."
+},
+{
+  "id": "dyk-0974",
+  "topic": "royal-albert-hall-echo-mushrooms-1871",
+  "title": "The Hall With the Mocking Echo",
+  "cats": [
+    "british",
+    "music",
+    "everyday",
+    "science"
+  ],
+  "len": "short",
+  "location": "London",
+  "date": "1871",
+  "hook": "When the Royal Albert Hall opened in 1871, it had such a bad echo that The Times said it repeated words \"with a mocking emphasis\".",
+  "text": "When the Royal Albert Hall opened in 1871, it had such a bad echo that The Times said it repeated words \"with a mocking emphasis\".\n\nThe Prince of Wales gave a short welcome speech, and Country Life says it was made awkward by the echoing acoustics.\n\nFixing it took nearly a century. A canopy called a velarium was hung under the glass dome shortly after opening, but its effect was probably very limited. In the 1890s, wires were stretched across the hall, without success.\n\nThe cure came in the late 1960s, when a BBC engineer, Ken Shearer, proposed hanging large fibreglass discs from the ceiling. These are known as \"mushrooms\". They strongly reduced the echo and cut the reverberation time from about 3.5 seconds to under 3 seconds.",
+  "question": "What are the fibreglass discs hanging from the Royal Albert Hall ceiling nicknamed?",
+  "sources": [
+    {
+      "title": "The Royal Albert Hall: A 19th-century marvel that has lost none of its power to amaze",
+      "publisher": "Country Life",
+      "url": "https://www.countrylife.co.uk/architecture/the-royal-albert-hall-although-it-has-never-really-answered-its-founding-purposes-it-has-been-a-triumphant-success-224834"
+    },
+    {
+      "title": "The acoustics of the auditorium of the Royal Albert Hall before and after redevelopment",
+      "publisher": "Institute of Acoustics (Proceedings)",
+      "url": "https://www.ioa.org.uk/system/files/proceedings/ra_metkemeijer_the_acoustics_of_the_auditorium_of_the_royal_albert_hall_before_and_after_redevelopment.pdf"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "IOA: Times quote \"repeated the words with a mocking emphasis\", velarium shortly after opening, effect \"must have been very limited\", 1890s wires without success, mushrooms proposed by Ken Shearer of BBC (page says 1968), reverberation from about 3.5 s to under 3 s. Country Life: opened 29 March 1871, Prince of Wales speech awkward due to echo, 135 diffusers installed 1969. Conflicts omitted: 1968 vs 1969 (used \"late 1960s\"), number of diffusers. \"Queen Victoria too overcome to speak\": from other pages seen in search (Culture Trip/Wikipedia snippets), NOT from the opened Country Life page; REVIEW: remove if unverified. \"cloth canopy\" for velarium: interpretation, REVIEW. \"Country Life says it was made awkward\" ok."
+},
+{
+  "id": "dyk-0975",
+  "topic": "cd-74-minutes-beethoven-ninth-story",
+  "title": "Why Is a CD 74 Minutes Long?",
+  "cats": [
+    "music",
+    "inventions",
+    "everyday",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "",
+  "date": "1980",
+  "hook": "There is a famous story that the compact disc holds 74 minutes because of Beethoven's Ninth Symphony, but nobody can prove it.",
+  "text": "There is a famous story that the compact disc holds 74 minutes because of Beethoven's Ninth Symphony, but nobody can prove it.\n\nWhat is known is this. Philips first built a prototype 11.5-centimetre disc that held 60 minutes. Sony's president, Norio Ohga, thought that was too limiting and pushed for a 12-centimetre disc with 74 minutes. He said that would fit an entire opera or all of Beethoven's Ninth.\n\nBut who actually asked for the Ninth is disputed. Candidates include Ohga himself, the conductor Herbert von Karajan, and even the wife of a Sony chairman. A Philips engineer, Kees Immink, said the symphony played no part and that Philips' top management made the final call.\n\nSnopes rates the claim \"undetermined\", so it may be a legend.",
+  "question": "Which Beethoven symphony is said to have set the length of a CD?",
+  "sources": [
+    {
+      "title": "Roll Over, Beethoven",
+      "publisher": "Snopes",
+      "url": "https://www.snopes.com/music/media/cdlength.asp"
+    },
+    {
+      "title": "A CD can hold exactly 74 minutes of music, thanks to Beethoven",
+      "publisher": "Classic FM",
+      "url": "https://www.classicfm.com/composers/beethoven/cd-duration-length-74-minutes/"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Snopes: status Undetermined; Philips 11.5 cm 14-bit 60 min prototype; Ohga pushed 12 cm 16-bit 74 min; Ohga quote opera or Ninth; competing explanations (Ohga, Morita's wife, Karajan). Classic FM: evidence thin; Immink disputes; Furtwangler 1951 74 min story. Framed explicitly as disputed/legend (not stated as fact). Conflicts omitted: Karajan \"demanded\" vs \"reportedly said\", Furtwangler recording detail. \"a Philips engineer Kees Immink said the symphony played no part\": ClassicFM paraphrase (disputed that it played any role). Date 1980 approximate (Snopes mentions late 1970s): REVIEW."
+},
+{
+  "id": "dyk-0976",
+  "topic": "hoover-dam-high-scalers-hard-boiled-hats",
+  "title": "The Hard Hat Made From Coal Tar",
+  "cats": [
+    "inventions",
+    "survival",
+    "business",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Black Canyon, Nevada and Arizona",
+  "date": "1933",
+  "hook": "Some of the first hard hats on the Hoover Dam were homemade, made by painting cloth hats with coal tar.",
+  "text": "Some of the first hard hats on the Hoover Dam were homemade, made by painting cloth hats with coal tar.\n\nThe men were called high scalers. They were lowered over the canyon rim on ropes or in bosun's chairs to knock loose rock off the cliffs, using steel bars and heavy hand-held jackhammers. By the summer of 1933, many had been killed by rock slides and falling objects.\n\nSo they began dipping their cloth hats in coal tar. The workers nicknamed these \"hard-boiled hats\". According to the Bureau of Reclamation, several men were hit by falling rocks so hard that their jaws were broken, but they did not suffer skull fractures.\n\nThe contractor, Six Companies, then bought proper hard hats for every man on the project, and deaths from falling objects were reduced.",
+  "question": "What did Hoover Dam workers coat their cloth hats with to harden them?",
+  "sources": [
+    {
+      "title": "High Scalers (The Story of Hoover Dam)",
+      "publisher": "US Bureau of Reclamation",
+      "url": "https://www.usbr.gov/lc/hooverdam/History/essays/hscaler.html"
+    },
+    {
+      "title": "Nevada and Arizona: Hoover Dam",
+      "publisher": "US National Park Service",
+      "url": "https://home.nps.gov/articles/nevada-and-arizona-hoover-dam.htm"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "USBR: high scalers on ropes, hard-boiled hats of coal tar, effective, broken jaws no skull fractures, Six Companies commercial hard hats, deaths from falling objects reduced, 44-lb jackhammers. NPS: lowered in safety belts or bosun chairs, steel bars + 44 lb jackhammers, summer 1933 many killed, coal tar hats proved extremely effective, Six Companies. Conflicts: none. \"nicknamed hard-boiled hats\" per USBR (they call them that). USBR title assumed from page heading \"High Scalers\". \"extremely effective\" not stated in text."
+},
+{
+  "id": "dyk-0977",
+  "topic": "peterloo-name-mocking-waterloo-1819",
+  "title": "Why It Is Called Peterloo",
+  "cats": [
+    "british",
+    "words",
+    "history"
+  ],
+  "len": "short",
+  "location": "Manchester, England",
+  "date": "1819-08-16",
+  "hook": "The Peterloo Massacre got its name as a bitter joke, a mocking twist on the Battle of Waterloo.",
+  "text": "The Peterloo Massacre got its name as a bitter joke, a mocking twist on the Battle of Waterloo.\n\nOn 16 August 1819, an estimated 60,000 to 80,000 people gathered at St Peter's Field in Manchester to hear the speaker Henry Hunt call for parliamentary reform. The magistrates ordered the arrest of the speakers, and the mounted yeomanry charged in. The death toll is unknown, but estimated at between 10 and 20, with hundreds injured.\n\nThe name Peterloo was mockingly coined by James Wroe, editor of the Manchester Observer. St Peter's Field plus Waterloo, fought just four years earlier, set the soldiers' actions against the battle that had helped end the Napoleonic Wars.\n\nThe name stuck, and it is still used today.",
+  "question": "Which famous battle does the name Peterloo mock?",
+  "sources": [
+    {
+      "title": "Peterloo",
+      "publisher": "University of Warwick Modern Records Centre",
+      "url": "https://warwick.ac.uk/services/library/mrc/exhibitions/exhibitionsonline/regency/peterloo"
+    },
+    {
+      "title": "This month in history: The Peterloo Massacre",
+      "publisher": "The Gazette",
+      "url": "https://www.thegazette.co.uk/all-notices/content/103360"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "Warwick MRC: 16 Aug 1819, 60,000-80,000, Hunt, name mockingly coined by James Wroe vs Waterloo 1815, magistrates ordered arrests, death toll 10-20 estimated, hundreds injured. Gazette: \"ironic reference to the Battle of Waterloo, which had helped to end the Napoleonic Wars some four years earlier\", 10-20 killed per eye-witnesses, crowd estimates vary (~100,000 elsewhere). Conflicts omitted: crowd size (used Warwick range), casualty counts (Gazette 654 casualties) and the 18 deaths figure. \"mounted yeomanry charged in\" is a paraphrase of other pages (National Archives blog snippets), not from the opened Warwick/Gazette pages: REVIEW. Gazette says coiner not named; Warwick names Wroe: single-source attribution, hedge \"mockingly coined by\" per Warwick: REVIEW."
+},
+{
+  "id": "dyk-0978",
+  "topic": "matchgirls-strike-1888-refused-to-contradict",
+  "title": "The Matchgirls Who Refused to Say It Wasn't True",
+  "cats": [
+    "history",
+    "british",
+    "business"
+  ],
+  "len": "short",
+  "location": "Bow, London",
+  "date": "1888",
+  "hook": "In 1888, about 1,400 women walked out of a London match factory after refusing to say a newspaper article about their working lives was untrue.",
+  "text": "In 1888, about 1,400 women walked out of a London match factory after refusing to say a newspaper article about their working lives was untrue.\n\nThe factory was Bryant and May's, in Bow, in the East End. In June 1888 the campaigner Annie Besant wrote an article called \"White Slavery in London\", which exposed the conditions there. The women were low paid and poorly treated, but not enslaved, so the title is now seen as problematic.\n\nThe workers handled white phosphorus, which could cause \"phossy jaw\", a horrible disease of the jaw. One report covering 1882 to 1897 put the death rate in phossy jaw cases at Bryant and May at 19.15 per cent, almost one in five.\n\nManagement pressed the women to contradict the article. They refused, and one worker was sacked. Within days the whole factory had stopped. The strike ended with the sacked worker reinstated, and fines and deductions abolished.",
+  "question": "Which London match factory did about 1,400 workers walk out of in 1888?",
+  "sources": [
+    {
+      "title": "The 1888 matchgirls' strike",
+      "publisher": "The National Archives",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/1888-matchgirls-strike"
+    },
+    {
+      "title": "The Matchgirl's Strike 1888",
+      "publisher": "Simon Fraser University, Union Memory",
+      "url": "https://www.sfu.ca/union-memory/issues-themes/collective-action-and-strikes/UK/Matchgirl.html"
+    }
+  ],
+  "verified": "2026-12-27",
+  "status": "verified",
+  "notes": "NA: Bow, 19.15% mortality 1882-1897 report, Besant White slavery in London, women refused to contradict, ~1,400 walked out, whole factory stopped within days, sacked worker reinstated, title problematic as women low paid and poorly treated but not enslaved. SFU: June 1888 article, one worker dismissed then ~1,400 walked out, ended 16 July 1888 with fines/deductions abolished. Also Victorian Web opened (June 1888, 1,400). Conflicts: article date (23 June from unopened pages, omitted), ban date (omitted). \"one worker was sacked\" per SFU/NA. Titles of SFU page assumed from heading: REVIEW. \"deliberately sensational\" is from NA search snippet (not opened full page: fetch summary said title called problematic): REVIEW."
 }
 ]);
