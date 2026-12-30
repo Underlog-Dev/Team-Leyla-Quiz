@@ -282,7 +282,7 @@ DYK.add([
   "location": "London, England",
   "date": "1862-1890",
   "hook": "Joseph Carey Merrick was born in Leicester in 1862 and spent his last years in a room at the London Hospital.",
-  "text": "Joseph Carey Merrick was born in Leicester in 1862 and spent his last years in a room at the London Hospital.\n\nAs a young man he went into the Leicester workhouse, and later he was exhibited in a show as the \"Elephant Man\". His show was on Whitechapel Road, opposite the London Hospital, which is where the surgeon Frederick Treves met him.\n\nIn 1886 he was admitted to the hospital, and it became his home for life. A letter in The Times appealed for support, and visitors included Alexandra, the Princess of Wales.\n\nJoseph Merrick died on 11 April 1890, aged 27. Both sources describe a man who was far more than the nickname he was given.",
+  "text": "Joseph Carey Merrick was born in Leicester in 1862 and spent his last years in a room at the London Hospital.\n\nAs a young man he went into the Leicester workhouse, and later he was exhibited in a show as the \"Elephant Man\". His show was on Whitechapel Road, opposite the London Hospital, which is where the surgeon Frederick Treves met him.\n\nIn 1886 he was admitted to the hospital, and it became his home for life. A letter in The Times appealed for support, and visitors included Alexandra, the Princess of Wales.\n\nJoseph Merrick died on 11 April 1890, aged 27.",
   "question": "What do you think the show posters left out about the man himself?",
   "sources": [
     {
