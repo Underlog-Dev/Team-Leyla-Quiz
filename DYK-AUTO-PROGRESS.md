@@ -1,4 +1,5 @@
 # Did You Know? overnight progress (auto branch)
+RUNNING since 2026-12-30 05:46 UTC (run 16)
 IDLE, finished 2026-12-30 05:30 UTC (run 15). Next run number: 16. Next auto file: dyk-data-auto-016.js. Next id: dyk-0810.
 Total now: 591 verified (570 + 21 in run 15).
 Run 15 ids added (dyk-data-auto-015.js): dyk-0789 to dyk-0809: typhoid-mary-mallon-north-brother-island, jenner-phipps-cowpox-1796, valentines-day-chaucer-link-to-love, abu-simbel-small-temple-nefertari-hathor, tolpuddle-martyrs-dorset-1834, johnson-dictionary-1755-oats-lexicographer, robbers-cave-experiment-sherif-1954, halberstadt-organ-cage-slow-as-possible-2001, moonlight-sonata-nickname-rellstab-1801, joseph-merrick-elephant-man-london-hospital-1886, harlow-wire-cloth-surrogate-mothers-1950s, lennon-ono-bed-in-amsterdam-montreal-1969, gunpowder-plot-monteagle-letter-1605, queen-live-aid-wembley-1985, holi-festival-holika-prahlad-krishna-radha, kumbh-mela-unesco-2017-four-cities, stockholm-syndrome-norrmalmstorg-1973, edith-cavell-brussels-1915, kindertransport-10000-children-1938-1939, meitner-hahn-fission-nobel-1944, egas-moniz-leucotomy-nobel-1949.
