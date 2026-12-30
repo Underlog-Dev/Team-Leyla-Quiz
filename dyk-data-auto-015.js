@@ -119,5 +119,245 @@ DYK.add([
   "verified": "2026-12-30",
   "status": "verified",
   "notes": "Both pages agree: small temple dedicated to Hathor and Nefertari, six colossal statues about 10 m, four of the king and two of the queen, reign c.1279-1213 BCE. Dressed as Hathor is Memphis only; same size as the king is World History Encyclopedia only; both attributed. \"Love letter\" is a light framing. Left out: construction dates (differ), relocation, pylon details."
+},
+{
+  "id": "dyk-0793",
+  "topic": "tolpuddle-martyrs-dorset-1834",
+  "title": "The Dorset Farm Workers Sentenced for an Oath",
+  "cats": [
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Tolpuddle, Dorset, England",
+  "date": "1834",
+  "hook": "In 1834 six farm workers from a Dorset village were sentenced to seven years in Australia for swearing an oath.",
+  "text": "In 1834 six farm workers from a Dorset village were sentenced to seven years in Australia for swearing an oath.\n\nThe village was Tolpuddle, and the men, including George Loveless, had formed a lodge of the Friendly Society of Agricultural Labourers. Wages were low, and they wanted around ten shillings a week. New members paid a shilling and swore an oath of secrecy. Unions were not banned, but the authorities charged the men with taking unlawful oaths.\n\nThe sentence caused a public outcry, with protest meetings and petitions. In the end the sentences were lifted and the six were allowed home. Today they are remembered as the Tolpuddle Martyrs, and an annual rally in the village marks their story.",
+  "question": "Would you have signed the petition?",
+  "sources": [
+    {
+      "title": "The Tolpuddle Martyrs: the origins of trade unionism",
+      "publisher": "The Gazette",
+      "url": "https://thegazette.co.uk/all-notices/content/100553"
+    },
+    {
+      "title": "The Tolpuddle Martyrs",
+      "publisher": "Historic UK",
+      "url": "https://www.historic-uk.com/HistoryUK/HistoryofEngland/Tolpuddle-Martyrs/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: Tolpuddle in Dorset, six men, George Loveless, Friendly Society of Agricultural Labourers, shilling entry, unlawful oaths charge, seven years transportation to Australia, 10 shillings demand, public protest, sentences lifted and men returned. The annual rally is Historic UK only. Left out because pages conflict: spellings Standfield/Stansfield, the oath setting (tree vs skeleton picture), the wage cut figures, Melbourne role, who emigrated to Canada, pardon date, petition and march numbers."
+},
+{
+  "id": "dyk-0794",
+  "topic": "johnson-dictionary-1755-oats-lexicographer",
+  "title": "Dr Johnson and the Dictionary That Teased Scotland",
+  "cats": [
+    "words",
+    "british"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1755",
+  "hook": "When Samuel Johnson published his Dictionary in 1755, he could not resist a few jokes.",
+  "text": "When Samuel Johnson published his Dictionary in 1755, he could not resist a few jokes.\n\nHe had help from six assistants, but the personality is all his. His entry for oats reads: \"a grain which in England is generally given to horses, but in Scotland supports the people.\" And when he came to define his own job, a lexicographer, he wrote: \"a writer of dictionaries; a harmless drudge.\"\n\nHe was not shy about opinions either. His definition of excise was \"a hateful tax\" and went on from there.\n\nJohnson was not the first to write an English dictionary, as Robert Cawdrey had done that in 1604, but his is remembered for its wit.",
+  "question": "How would you define your own job in one cheeky line?",
+  "sources": [
+    {
+      "title": "What Samuel Johnson Really Did",
+      "publisher": "National Endowment for the Humanities",
+      "url": "https://www.neh.gov/humanities/2009/septemberoctober/feature/what-samuel-johnson-really-did"
+    },
+    {
+      "title": "10 Facts About Samuel Johnson's Dictionary",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/language/10-facts-about-samuel-johnsons-dictionary"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: published 1755, six assistants (NEH: half a dozen), the oats, lexicographer and excise definitions, Cawdrey 1604 as the first English dictionary. Left out: years taken, entry counts, payment (Mental Floss only), and the claim that it was the first dictionary to use quotations (Mental Floss says so, NEH says Florio earlier, so left out)."
+},
+{
+  "id": "dyk-0795",
+  "topic": "robbers-cave-experiment-sherif-1954",
+  "title": "The Summer Camp That Turned Boys Into Rivals",
+  "cats": [
+    "psychology",
+    "science"
+  ],
+  "len": "short",
+  "location": "Oklahoma, USA",
+  "date": "1954",
+  "hook": "In 1954 a group of eleven-year-old boys went to a summer camp in Oklahoma without knowing they were part of an experiment.",
+  "text": "In 1954 a group of eleven-year-old boys went to a summer camp in Oklahoma without knowing they were part of an experiment.\n\nThe psychologist Muzafer Sherif split them into two groups, including one called the Rattlers, and set up competitions between them. Before long there were food fights, name-calling and flag burning, which both articles describe as hostility growing out of competition. Later the boys were given shared jobs that needed both groups to cooperate, and the hostility eased.\n\nThe story has a twist. Writing in The Psychologist, Gina Perry argues the staff were far from neutral, and that the conflict was nudged along by them.",
+  "question": "If you were one of those boys, would you have noticed?",
+  "sources": [
+    {
+      "title": "Revisiting Robbers Cave: the easy spontaneity of intergroup conflict",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/blog/literally-psyched/revisiting-the-robbers-cave-the-easy-spontaneity-of-intergroup-conflict/"
+    },
+    {
+      "title": "The view from the boys",
+      "publisher": "British Psychological Society (The Psychologist)",
+      "url": "https://bps.org.uk/psychologist/view-boys"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: Sherif, southeastern Oklahoma, 1954, boys about 11, Rattlers, competition produced hostility, cooperative tasks reduced it. The criticism that staff influenced events is from the BPS article (Gina Perry) only, attributed. Left out: group sizes, the Eagles, prizes, the 1949 and 1953 studies, number of phases (pages differ)."
+},
+{
+  "id": "dyk-0796",
+  "topic": "halberstadt-organ-cage-slow-as-possible-2001",
+  "title": "The Organ Concert That Lasts 639 Years",
+  "cats": [
+    "music",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Halberstadt, Germany",
+  "date": "2001-2640",
+  "hook": "In a medieval church in Germany, one piece of music started in 2001 and is due to finish in the year 2640.",
+  "text": "In a medieval church in Germany, one piece of music started in 2001 and is due to finish in the year 2640.\n\nIt is John Cage's As Slow As Possible, played on a custom organ in Halberstadt, and the performance is meant to last 639 years. It began on 5 September 2001, Cage's birthday.\n\nNothing is pressed by hand. Small sandbags hold the keys down, and a backup power supply keeps the bellows going. Only when it is time to change the chord do people come to swap the pipes.\n\nAccording to 99% Invisible, it even started with a rest, so the first sounds were a long wait.",
+  "question": "Would you want tickets for the final chord?",
+  "sources": [
+    {
+      "title": "Pipe organ to play single song for 639 years",
+      "publisher": "Popular Science",
+      "url": "https://popsci.com/technology/pipe-organ-one-song-2640"
+    },
+    {
+      "title": "As Slow As Possible",
+      "publisher": "99% Invisible",
+      "url": "https://99percentinvisible.org/episode/588-as-slow-as-possible/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: start 5 Sept 2001, 639 years, end 2640, sandbags hold keys, backup power for bellows, pipes swapped for chord changes. The rest at the start is 99% Invisible only (attributed). Left out: chord counts (Popular Science body and caption conflict), why 639, next chord date (both pages mention August 2026, already past), years remaining."
+},
+{
+  "id": "dyk-0797",
+  "topic": "moonlight-sonata-nickname-rellstab-1801",
+  "title": "The Moonlight Sonata Never Had That Name",
+  "cats": [
+    "music",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Vienna, Austria",
+  "date": "1801",
+  "hook": "Beethoven never called his Moonlight Sonata the Moonlight Sonata.",
+  "text": "Beethoven never called his Moonlight Sonata the Moonlight Sonata.\n\nHe finished it in 1801 and dedicated it to Giulietta Guicciardi, one of his pupils. The nickname arrived years after his death, when the poet and critic Ludwig Rellstab compared the first movement to moonlight on Lake Lucerne. The Interlude article says Beethoven probably never even heard the name.\n\nIt stuck. uDiscover Music argues the label has masked how groundbreaking the piece was, and it has also fed plenty of romantic stories. Interlude calls those more legend than fact.\n\nThe piece Beethoven actually gave us is a sonata \"quasi una fantasia\", something close to a fantasy.",
+  "question": "Would you hear it differently if it had never been called Moonlight?",
+  "sources": [
+    {
+      "title": "Beethoven's 'Moonlight' Piano Sonata: Masterpiece Guide",
+      "publisher": "uDiscover Music",
+      "url": "https://www.udiscovermusic.com/classical-features/beethoven-moonlight-piano-sonata-masterpiece-guide"
+    },
+    {
+      "title": "Beethoven's Moonlight Sonata: The True Story Behind Its Many Myths",
+      "publisher": "Interlude",
+      "url": "https://interlude.hk/?p=149300"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: 1801, dedication to Giulietta/Julie Guicciardi, Rellstab as source of the nickname, Lake Lucerne comparison, not Beethoven's own title. Left out: the year of the nickname (1832 vs 1836), Immortal Beloved claims, blind-girl myth (neither page), Heiligenstadt links. \"Quasi una fantasia\" subtitle appears on both pages; that it is Beethoven's own is Interlude only."
+},
+{
+  "id": "dyk-0798",
+  "topic": "joseph-merrick-elephant-man-london-hospital-1886",
+  "title": "Joseph Merrick and the Room at the London Hospital",
+  "cats": [
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1862-1890",
+  "hook": "Joseph Carey Merrick was born in Leicester in 1862 and spent his last years in a room at the London Hospital.",
+  "text": "Joseph Carey Merrick was born in Leicester in 1862 and spent his last years in a room at the London Hospital.\n\nAs a young man he went into the Leicester workhouse, and later he was exhibited in a show as the \"Elephant Man\". His show was on Whitechapel Road, opposite the London Hospital, which is where the surgeon Frederick Treves met him.\n\nIn 1886 he was admitted to the hospital, and it became his home for life. A letter in The Times appealed for support, and visitors included Alexandra, the Princess of Wales.\n\nJoseph Merrick died on 11 April 1890, aged 27. Both sources describe a man who was far more than the nickname he was given.",
+  "question": "What do you think the show posters left out about the man himself?",
+  "sources": [
+    {
+      "title": "Joseph Merrick, the Elephant Man",
+      "publisher": "London Museum",
+      "url": "https://londonmuseum.org.uk/collections/london-stories/joseph-merrick-elephant-man/"
+    },
+    {
+      "title": "Joseph Merrick biography",
+      "publisher": "National Human Genome Research Institute",
+      "url": "https://www.genome.gov/27544895/joseph-merrick-biography"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: born Leicester 1862, Joseph Carey Merrick, workhouse, exhibit as Elephant Man on Whitechapel Road, Treves, admitted to the London Hospital in 1886 as a permanent home, Times appeal, visit from Princess Alexandra, died 11 April 1890 aged 27. Left out: diagnosis (neither names one), cause of death (NHGRI only), reason for entering the workhouse (pages differ), the December 1882 Pathological Society date (London Museum only, doubtful), skeleton, burial. Last sentence is light framing."
+},
+{
+  "id": "dyk-0799",
+  "topic": "harlow-wire-cloth-surrogate-mothers-1950s",
+  "title": "The Baby Monkeys Who Chose Comfort Over Food",
+  "cats": [
+    "psychology",
+    "science"
+  ],
+  "len": "short",
+  "location": "Wisconsin, USA",
+  "date": "1950s",
+  "hook": "In the 1950s a psychologist offered baby monkeys a choice between two substitute mothers, and the answer changed how we think about love.",
+  "text": "In the 1950s a psychologist offered baby monkeys a choice between two substitute mothers, and the answer changed how we think about love.\n\nHarry Harlow gave infant rhesus monkeys two surrogates: one made of bare wire, one covered in soft terry cloth. The babies clearly preferred the cloth mother, even when the wire mother was the one with the food.\n\nThe common view at the time was that babies attach to whoever feeds them. Both articles say the monkeys showed attachment was not just about hunger. As the APS puts it, comfort and companionship mattered.\n\nIt was a huge shift in how psychologists thought about parents and babies.",
+  "question": "Which would you choose: the warm hug or the snack?",
+  "sources": [
+    {
+      "title": "Harlow's Classic Studies Revealed the Importance of Maternal Contact",
+      "publisher": "Association for Psychological Science",
+      "url": "https://www.psychologicalscience.org/publications/observer/obsonline/harlows-classic-studies-revealed-the-importance-of-maternal-contact.html"
+    },
+    {
+      "title": "Harry F. Harlow, Monkey Love Experiments",
+      "publisher": "University of Oregon (Adoption History Project)",
+      "url": "https://pages.uoregon.edu/adoption/studies/HarlowMLE.htm"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: infant monkeys, wire and cloth surrogates, preferred cloth even when food was on the wire mother, attachment not simply feeding, 1950s. Left out: University of Wisconsin (Oregon page only), isolation findings, fear tests (accounts differ), ethical commentary (neither article). The \"comfort and companionship\" wording is APS."
+},
+{
+  "id": "dyk-0800",
+  "topic": "lennon-ono-bed-in-amsterdam-montreal-1969",
+  "title": "The Honeymoon That Became a Peace Protest",
+  "cats": [
+    "music",
+    "love"
+  ],
+  "len": "short",
+  "location": "Amsterdam and Montreal",
+  "date": "1969",
+  "hook": "In March 1969 John Lennon and Yoko Ono turned their honeymoon into a week-long protest, in bed.",
+  "text": "In March 1969 John Lennon and Yoko Ono turned their honeymoon into a week-long protest, in bed.\n\nFrom 25 to 31 March they stayed in pyjamas in a Hilton hotel in Amsterdam while the press crowded in. Lennon called it \"a commercial for peace\", and since the world was watching the couple anyway, they used the attention.\n\nThey did it again at the Queen Elizabeth Hotel in Montreal at the end of May, again for about a week. History.com says that is where Give Peace a Chance was recorded, in the hotel room, with friends and visitors singing along.\n\nBoth articles say the song became a rallying cry for anti-war protesters.",
+  "question": "What would your bed-in be for?",
+  "sources": [
+    {
+      "title": "John Lennon and Yoko Ono begin bed-in for peace",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/march-25/john-lennon-yoko-ono-bed-in-for-peace-amsterdam"
+    },
+    {
+      "title": "Lennon and Ono's Bed-In for Peace",
+      "publisher": "TIME",
+      "url": "https://time.com/5557089/lennon-ono-bed-in/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: Amsterdam Hilton bed-in 25-31 March, pyjamas, press access, honeymoon used as protest, \"commercial for peace\" quote, Montreal Queen Elizabeth Hotel bed-in at end of May about a week, song as protest anthem/rallying cry. Hotel-room recording and visitors are HISTORY only (attributed); TIME says Lennon was inspired to write it there. Left out: Gibraltar wedding date (TIME only), Bahamas (neither page), named visitors, release dates, Smothers."
 }
 ]);
