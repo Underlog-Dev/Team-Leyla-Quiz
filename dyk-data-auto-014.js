@@ -299,5 +299,155 @@ DYK.add([
   "verified": "2026-12-30",
   "status": "verified",
   "notes": "Both: Guangdong confederation c.1807-1810, coloured flags, Red Flag, Chang Pao, strict rules/death penalty, loot registered and one-fifth to crew, abuse of captives forbidden, 1810 amnesty negotiated with Chang Pao, lived on peacefully. Fleet size conflicts, left out. Husband, death in Macao 1844, exact surrender figures left out as single-source."
+},
+{
+  "id": "dyk-0779",
+  "topic": "songkran-thai-new-year-water-festival",
+  "title": "From Gentle Blessing to Giant Water Fight",
+  "cats": [
+    "cultures",
+    "history"
+  ],
+  "len": "short",
+  "location": "Thailand",
+  "date": "mid-April",
+  "hook": "Songkran, the Thai New Year, began as a gentle ritual of cleansing.",
+  "text": "Songkran, the Thai New Year, began as a gentle ritual of cleansing. The name comes from a Sanskrit word for the sun moving into a new zodiac sign, and the festival may be linked to Hindu festivals, though that is not certain. It is rooted in Buddhist ideas of renewal, with water standing for washing away the past. People clean their homes and temples, pour scented water over Buddha statues and sprinkle water on elders for blessings. The famous street water fights came later in the festival and are the part visitors know best. It falls in mid-April, the hottest time of year, and it was the official Thai New Year until Siam adopted a solar calendar in 1888.",
+  "question": "Would you rather be blessed or soaked?",
+  "sources": [
+    {
+      "title": "What is Songkran? The cultural meaning behind Thailand's famous water festival",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/songkran-new-year-water-fight"
+    },
+    {
+      "title": "See how Thailand splashes into spring with Songkran, a New Year's water festival",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/see-how-thailand-splashes-into-spring-with-songkran-a-new-years-water-festival-starting-april-13-180988536/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: Sanskrit name for sun entering new sign; possible Hindu link not certain; Buddhist renewal and water as cleansing; official Thai New Year until 1888 solar calendar; mid-April hot season; cleaning, scented water on Buddha statues, sprinkling elders; street water fights part of festival; UNESCO. Dates 13-15 April, Bangkok water use, ritual names single-source, left out. UNESCO year left out (A vague)."
+},
+{
+  "id": "dyk-0780",
+  "topic": "diwali-festival-of-lights-different-stories",
+  "title": "One Festival, Many Stories",
+  "cats": [
+    "cultures",
+    "legends"
+  ],
+  "len": "short",
+  "location": "India and beyond",
+  "date": "autumn, five days",
+  "hook": "Diwali is one festival with several different origin stories, depending on where you are.",
+  "text": "Diwali is one festival with several different origin stories, depending on where you are. It is the festival of lights, marking the victory of light over darkness, knowledge over ignorance and good over evil, and it lasts five days. In northern India, the story told is Lord Rama returning home with Sita after fourteen years of exile. In the south, it is Lord Krishna defeating the demon Narakasura. Other faiths have their own links: Jains remember Mahavira reaching nirvana, Sikhs mark Guru Hargobind's release, and Buddhists recall Emperor Ashoka's conversion. Across all of them you will find clay lamps, fireworks, sweets, gifts and rangoli patterns.",
+  "question": "Which version of the story had you heard?",
+  "sources": [
+    {
+      "title": "Diwali is India's most important holiday and a celebration of good over evil",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/diwali-history-customs-indian-festival-of-lights"
+    },
+    {
+      "title": "What is Diwali, and how is it celebrated in India and the diaspora?",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/what-is-diwali"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: festival of lights, light over dark/good over evil, five days, Rama/Sita 14-year exile (north), Krishna and Narakasura (south), Jain Mahavira, Sikh Hargobind release, Buddhist Ashoka, lamps, fireworks, sweets, gifts, rangoli. Western India Bali story and regional customs single-source, left out. PBS page (AP, Nov 2023) re-opened and checked for all listed points; it names the demon Naraka."
+},
+{
+  "id": "dyk-0781",
+  "topic": "obon-japan-welcoming-ancestors-bon-odori",
+  "title": "The Festival Where the Dead Come Home",
+  "cats": [
+    "cultures",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Japan",
+  "date": "mid-August",
+  "hook": "In Japan, many families spend a few days each summer welcoming their ancestors home.",
+  "text": "In Japan, many families spend a few days each summer welcoming their ancestors home. Obon is a festival of honouring the dead, based on the belief that the spirits return for a short visit and are then sent back. It has Buddhist roots, in a story about a disciple and his mother, mixed with older Japanese folk beliefs. It is mostly held in mid-August, though some regions keep to July. Fires guide the spirits home at the start and send them off at the end. Families visit graves, attend temple services and set out offerings of fruit and special food. And there is bon odori, community dancing that anyone can join, which is meant to be joyful.",
+  "question": "Would you join the dance?",
+  "sources": [
+    {
+      "title": "Summer Obon: Festival of the Dead",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/summer-obon-festival-of-the-dead"
+    },
+    {
+      "title": "Obon: A Summer Festival for Honoring Ancestors",
+      "publisher": "Nippon.com (Nippon Communications Foundation)",
+      "url": "https://www.nippon.com/en/features/jg00098/obon-a-summer-festival-for-honoring-ancestors.html"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: ancestors return and sent back; Buddhist roots (disciple and mother) plus folk belief; mid-August, some regions July; welcome and farewell fires; bon odori open dancing; grave visits, temple services, offerings. Exact dates (13-15 vs 13-16) conflict, left out. Lanterns NatGeo only, left out. Joyful tone: both describe dancing as hallmark; \"meant to be joyful\" is mildly interpretive."
+},
+{
+  "id": "dyk-0782",
+  "topic": "bob-beamon-1968-long-jump-55cm",
+  "title": "The Jump That Broke the Tape Measure",
+  "cats": [
+    "sport",
+    "history"
+  ],
+  "len": "short",
+  "location": "Mexico City",
+  "date": "18 October 1968",
+  "hook": "At the 1968 Olympics, Bob Beamon beat the long jump world record by 55 centimetres.",
+  "text": "At the 1968 Olympics, Bob Beamon beat the long jump world record by 55 centimetres. On 18 October in Mexico City, he leapt 8.90 metres, about 29 feet 2.5 inches. Between 1901 and 1968, no single jump had improved the record by more than 15 centimetres, so this was a giant leap in more ways than one. The Olympics.com account says the optical measuring device was not long enough to reach the landing mark, so officials had to measure by hand. The record lasted about 23 years, until Mike Powell jumped 8.95 metres at the 1991 World Championships in Tokyo. The jump even produced a word, \"Beamonesque\".",
+  "question": "Could you imagine seeing it live?",
+  "sources": [
+    {
+      "title": "Classics finals: The measuring device wasn't long enough for Bob Beamon",
+      "publisher": "Olympics.com (IOC)",
+      "url": "https://olympics.com/en/news/classics-finals-the-measuring-device-wasn-t-long-enough-for-bob-beamon"
+    },
+    {
+      "title": "1968: Longest Long-jump",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/news/2015/8/60/1968-longest-long-jump-392979"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: 8.90m (29ft 2.5in), beat record by 55cm, stood about 23 years, Powell 8.95m 1991 Tokyo. Guinness only: 18 Oct date, 15cm statement (attributed to no one; given as fact from Guinness). Olympics.com only: measuring device, hand measuring, Beamonesque (attributed in text for device). Previous record holders and 20 minutes left out."
+},
+{
+  "id": "dyk-0783",
+  "topic": "red-rum-three-grand-nationals-aintree",
+  "title": "The Horse That Trained on a Beach",
+  "cats": [
+    "sport",
+    "animals"
+  ],
+  "len": "short",
+  "location": "Aintree, Liverpool",
+  "date": "1973-1977",
+  "hook": "Red Rum is the only horse ever to win the Grand National three times.",
+  "text": "Red Rum is the only horse ever to win the Grand National three times. He won in 1973, 1974 and 1977, and he was also second in 1975 and 1976, which makes three wins and two seconds in just five runs. His trainer was Ginger McCain, who worked him on Southport Beach. In 1973, ridden by Brian Fletcher, he caught the front-runner Crisp, who had once led by around 20 lengths, in the closing stages. Racing Post says he died in October 1995 at the age of 30 and was buried at the winning post at Aintree, which feels exactly right.",
+  "question": "Do you have a favourite Grand National memory?",
+  "sources": [
+    {
+      "title": "Red Rum: an Aintree icon who won the hearts of a nation",
+      "publisher": "Racing Post",
+      "url": "https://www.racingpost.com/news/features/red-rum-an-aintree-icon-who-won-hearts-of-a-nation-ayupv8x6T1ZH/"
+    },
+    {
+      "title": "Most wins of the horse racing Grand National (horse)",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/71053-most-wins-of-the-horse-racing-grand-national-horse"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Racing Post + Guinness: wins 1973/74/77, only horse to win three times, second 1975 and 1976. Racing Post + Jockey Club (third page opened): McCain, Southport, Fletcher, Crisp. Racing Post only: death/burial, attributed in text. Crisp \"led by about 20 lengths\" Racing Post + Jockey Club; phrase \"once led\" is mild paraphrase. Racing Post and Jockey Club count as different organisations."
 }
 ]);
