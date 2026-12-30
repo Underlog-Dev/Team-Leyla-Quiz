@@ -212,5 +212,95 @@ DYK.add([
   "verified": "2026-12-30",
   "status": "verified",
   "notes": "Both pages agree: originally Overcast, later Paperclip; German rocket specialists incl. von Braun brought to Fort Bliss, Texas; Saturn rockets/NASA; aim to benefit from German expertise and keep it from the Soviets; incriminating Nazi records were covered up or whitewashed. Left out: number of scientists (History ~1,600 incl. families; Smithsonian gives no total), start year (neither), the origin of the name (neither explains it), Nazi Party share (Smithsonian only)."
+},
+{
+  "id": "dyk-0817",
+  "topic": "walter-hunt-safety-pin-15-dollar-debt-1849",
+  "title": "The Safety Pin That Paid Off a Fifteen Dollar Debt",
+  "cats": [
+    "inventions",
+    "business"
+  ],
+  "len": "quick",
+  "location": "New York, USA",
+  "date": "1849",
+  "hook": "The safety pin began as a way to settle a debt of fifteen dollars.",
+  "text": "The safety pin began as a way to settle a debt of fifteen dollars. The American inventor Walter Hunt patented it in 1849, then sold the rights for just $400. Later, others made good money from it, while Hunt saw little reward.",
+  "question": "Would you have sold your idea for the quick cash?",
+  "sources": [
+    {
+      "title": "Walter Hunt",
+      "publisher": "Lemelson-MIT Program",
+      "url": "https://lemelson.mit.edu/resources/walter-hunt"
+    },
+    {
+      "title": "The Inventive Mind of Walter Hunt, Yankee Mechanical Genius",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/the-inventive-mind-of-walter-hunt-yankee-mechanical-genius-5331323/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: 1849 patent, $15 debt, rights sold for $400. Lemelson says others later earned fortunes from it and Hunt never earned another penny; Smithsonian calls him a poor businessman who sold designs for far less than they were worth. Left out: who the creditor was, the buyer's name (Smithsonian only), the three hours (Smithsonian only), the sewing-machine story (Lemelson only), birth year (pages conflict)."
+},
+{
+  "id": "dyk-0818",
+  "topic": "galileo-jupiter-moons-medicean-stars-1610",
+  "title": "Galileo and the Stars That Wandered Round Jupiter",
+  "cats": [
+    "space",
+    "history"
+  ],
+  "len": "short",
+  "location": "Italy",
+  "date": "January 1610",
+  "hook": "On 7 January 1610, Galileo pointed his telescope at Jupiter and noticed some small stars next to it.",
+  "text": "On 7 January 1610, Galileo pointed his telescope at Jupiter and noticed some small stars next to it.\n\nHe first took them for ordinary distant stars. But over the next nights they changed position, always staying close to Jupiter, and he realised they were circling the planet.\n\nIn March 1610 he published what he had seen in a short book called The Starry Messenger. He named the new moons the Medicean Stars, in honour of the Medici family, who were his patrons.\n\nThe discovery made it harder to hold on to the old idea that everything in the heavens circled the Earth.",
+  "question": "What would you have thought you were looking at?",
+  "sources": [
+    {
+      "title": "410 Years Ago: Galileo Discovers Jupiter's Moons",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/history/410-years-ago-galileo-discovers-jupiters-moons"
+    },
+    {
+      "title": "Galileo observes the satellites of Jupiter",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/node/48551"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both agree: 7 Jan 1610, small stars near Jupiter that moved, realised they were orbiting it, March 1610 publication (The Starry Messenger), called the Medicean Stars after the Medici, evidence against an Earth-centred cosmos. Left out: exact city (neither page names it), magnification (NASA only 20-power), fourth moon date, Kepler names, book title spelling differs, sales figures."
+},
+{
+  "id": "dyk-0819",
+  "topic": "william-addis-toothbrush-nylon-1938",
+  "title": "The Toothbrush Before Nylon",
+  "cats": [
+    "everyday",
+    "inventions"
+  ],
+  "len": "quick",
+  "location": "England",
+  "date": "late 1700s",
+  "hook": "Until 1938, the bristles in most toothbrushes came from animals.",
+  "text": "Until 1938, the bristles in most toothbrushes came from animals. An Englishman named William Addis made the first mass-produced toothbrush in the late 1700s, and boar bristles were used until DuPont introduced nylon bristles in 1938.",
+  "question": "How would you feel about brushing with boar hair?",
+  "sources": [
+    {
+      "title": "Who invented the toothbrush and when was it invented?",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/everyday-mysteries/technology/item/who-invented-the-toothbrush-and-when-was-it-invented/"
+    },
+    {
+      "title": "Who Invented the Toothbrush?",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/who-invented-the-toothbrush"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: William Addis of England made the first mass-produced toothbrush (LOC c.1780; History late 18th century), boar bristles, DuPont nylon in 1938. Left out: the prison/riot story (History only), the China 1498 vs about 800 years ago conflict, Wadsworth patent, chew sticks."
 }
 ]);
