@@ -453,5 +453,95 @@ DYK.add([
   "verified": "2026-12-30",
   "status": "verified",
   "notes": "IWM confirms POWs built the glider at Colditz and holds hand-drawn plans; World History Encyclopedia names Goldfinch as designer and says the plans survive. The 1945 discovery by Allied troops is WHE only and was left out. Left out: build dates, materials, launch plan, replica flight, first name (IWM says Bill; WHE initials L. J. E.)."
+},
+{
+  "id": "dyk-0825",
+  "topic": "battle-of-britain-the-few-churchill-1940",
+  "title": "\"So Few\" Was Not Quite Just British",
+  "cats": [
+    "war",
+    "british"
+  ],
+  "len": "short",
+  "location": "Southern England",
+  "date": "Summer-autumn 1940",
+  "hook": "In August 1940, Winston Churchill told Parliament that never had so much been owed by so many to so few.",
+  "text": "In August 1940, Winston Churchill told Parliament that never had so much been owed by so many to so few.\n\nHe was talking about the RAF airmen defending Britain during the Battle of Britain, which raged through the summer and into the autumn of 1940.\n\nBut the \"few\" were not only British. The Imperial War Museums' profiles of pilots include a New Zealander, a Czechoslovak and an American, while the National WWII Museum says exiled Polish pilots and Canadian, Czech, Belgian, French and American volunteers also joined Fighter Command.\n\nThe famous line came to stand for them all.",
+  "question": "Which of those nationalities surprised you most to find in the RAF?",
+  "sources": [
+    {
+      "title": "The Few: pilots in the Battle of Britain",
+      "publisher": "Imperial War Museums",
+      "url": "https://www.iwm.org.uk/history/the-few-pilots-in-the-battle-of-britain"
+    },
+    {
+      "title": "The Battle of Britain: The (Not So) Few",
+      "publisher": "The National WWII Museum",
+      "url": "https://www.nationalww2museum.org/war/articles/battle-britain-not-so-few"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages quote Churchill's line verbatim and place the battle in summer/autumn 1940; both show airmen from several countries (IWM profiles: New Zealand, Czechoslovakia, USA; NWW2M: Polish, Canadian, Czech, Belgian, French, American). Day of the speech: IWM says August 1940 only, NWW2M gives no date. Left out: 20 August, aircrew totals (IWM teaser 3,000; NWW2M other measures), 303 Squadron (neither page), casualty figures. 'The famous line came to stand for them all' is light framing."
+},
+{
+  "id": "dyk-0826",
+  "topic": "thermopylae-480-bc-shepherd-path",
+  "title": "The Mountain Path That Doomed the Last Stand at Thermopylae",
+  "cats": [
+    "ancient",
+    "war"
+  ],
+  "len": "short",
+  "location": "Thermopylae, Greece",
+  "date": "480 BC",
+  "hook": "In 480 BC, a small Greek force led by the Spartan king Leonidas held a narrow pass against the might of Persia.",
+  "text": "In 480 BC, a small Greek force led by the Spartan king Leonidas held a narrow pass against the might of Persia.\n\nThe pass, Thermopylae, was narrow. The Persians waited several days and then attacked, and the fighting lasted three days. But a local shepherd is said to have shown the Persians a mountain path that led around to the Greeks' rear.\n\nLeonidas and his Spartans stayed to fight on, and the last defenders were wiped out.\n\nHow big the Persian army was is still debated. Ancient writers gave enormous numbers, and modern estimates are far smaller, at around 300,000 or fewer.",
+  "question": "Would you have stayed to hold the pass?",
+  "sources": [
+    {
+      "title": "Betrayal crushed Sparta's last stand at the Battle of Thermopylae",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/history-magazine/article/betrayal-crushed-spartas-last-stand-at-the-battle-of-thermopylae"
+    },
+    {
+      "title": "The Epic Battle of Thermopylae Remains One of the Most Stirring Defeats of All Time",
+      "publisher": "Discover Magazine",
+      "url": "https://www.discovermagazine.com/the-epic-battle-of-thermopylae-remains-one-of-the-most-stirring-defeats-of-42106"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: 480 BC, Leonidas led a Greek force including the 300 Spartans, three-day fight after the Persians waited four days, a local shepherd revealed a mountain path to the rear, last defenders died; modern Persian estimates are around 300,000 or less (NatGeo gives 120,000-300,000; Discover 300,000 or less). Left out: Ephialtes's name (NatGeo only), size of the Greek army (7,000 total but breakdown differs), what happened to the Thebans (pages differ), Persian ancient figures, the Immortals."
+},
+{
+  "id": "dyk-0827",
+  "topic": "moai-rapa-nui-carvers-rano-raraku",
+  "title": "The Statues Carved in a Volcano",
+  "cats": [
+    "ancient",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Rapa Nui (Easter Island)",
+  "date": "about 1100-1650",
+  "hook": "Roughly a thousand giant stone statues stand on Rapa Nui, and they were carved at the quarry of an extinct volcano.",
+  "text": "Roughly a thousand giant stone statues stand on Rapa Nui, and they were carved at the quarry of an extinct volcano.\n\nThe Rapa Nui people made them from soft volcanic rock called tuff, at a quarry called Rano Raraku. An average statue is about 13 feet tall and weighs around ten tonnes, and some unfinished ones are far bigger.\n\nExactly how they were moved is still discussed. The leading ideas involve sleds, ropes and rollers.\n\nCounts vary between sources, with one museum saying some 900 and another counting more than a thousand, and the true total is uncertain.",
+  "question": "How would you move ten tonnes of stone without a machine?",
+  "sources": [
+    {
+      "title": "Everything to know about Easter Island's iconic statues",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/everything-to-know-about-easter-islands-iconic-statues"
+    },
+    {
+      "title": "Easter Island (Rapa Nui)",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/ko/essays/easter-island"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: made by Rapa Nui carvers from volcanic tuff at the Rano Raraku quarry, average about 13 ft tall and 10 tonnes (Met 10-12), sleds/rollers theories. Count differs (Met some 900; NatGeo 1,043 complete and true number unknown), so the story gives both. Left out: dates (1100-1650 vs 1300-1600s), settlement date (conflict), largest statue (69 ft vs over 70 ft), distance (Met only), buried bodies. 'True total uncertain' is NatGeo's remark."
 }
 ]);
