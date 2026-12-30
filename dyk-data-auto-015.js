@@ -508,5 +508,125 @@ DYK.add([
   "verified": "2026-12-30",
   "status": "verified",
   "notes": "Both pages agree: August 1973, Norrmalmstorg, Olsson, Olofsson brought to the bank, three million kronor, four hostages, live TV, Palme involved, some hostages sided with captors, Bejerot. Six days is stated by TIME and implied by AP dates. Not an official diagnosis and expert doubt are AP only (attributed). Left out: Kreditbanken name, tear gas ending, Kristin Enmark quote, other cases."
+},
+{
+  "id": "dyk-0806",
+  "topic": "edith-cavell-brussels-1915",
+  "title": "Edith Cavell: The Nurse Who Helped Soldiers Escape",
+  "cats": [
+    "war",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Brussels, Belgium",
+  "date": "1915",
+  "hook": "Edith Cavell was a Norfolk-born nurse who stayed in Brussels when the First World War began.",
+  "text": "Edith Cavell was a Norfolk-born nurse who stayed in Brussels when the First World War began.\n\nShe was back in Norfolk when war broke out and returned to Belgium straight away. Her nursing school became a Red Cross hospital that treated wounded soldiers from both sides.\n\nBut she also helped Allied soldiers escape the occupied country, smuggling them to the neutral Netherlands. The Imperial War Museum says around 200 were helped, while the Red Cross says more than 200.\n\nShe was arrested, and shot by firing squad on 12 October 1915. Her death caused outrage in Britain and abroad, and after the war her body was brought home and buried at Norwich Cathedral.",
+  "question": "What would it take for you to stay when leaving was safer?",
+  "sources": [
+    {
+      "title": "Edith Cavell",
+      "publisher": "Imperial War Museums",
+      "url": "https://www.iwm.org.uk/history/first-world-war/western-front/edith-cavell"
+    },
+    {
+      "title": "Remembering Edith Cavell: a brave First World War nurse",
+      "publisher": "British Red Cross",
+      "url": "https://www.redcross.org.uk/stories/our-movement/our-history/remembering-edith-cavell-a-brave-first-world-war-nurse"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: Norfolk-born, in Norfolk when war began and returned, Brussels nursing school treated both sides, helped Allied soldiers to the neutral Netherlands, arrested, executed by firing squad 12 Oct 1915, Norwich Cathedral burial. Count is \"around 200\" (IWM) vs \"more than 200\" (Red Cross), both given. Outrage and return of body from IWM only. Left out: arrest/trial dates (pages conflict), last words (Red Cross only, hearsay), network name, 7am and 16 soldiers."
+},
+{
+  "id": "dyk-0807",
+  "topic": "kindertransport-10000-children-1938-1939",
+  "title": "The Trains That Took 10,000 Children to Britain",
+  "cats": [
+    "survival",
+    "war"
+  ],
+  "len": "short",
+  "location": "Germany, Austria, Czechoslovakia to Britain",
+  "date": "1938-1939",
+  "hook": "After Kristallnacht in November 1938, Britain agreed to take in thousands of Jewish children without their parents.",
+  "text": "After Kristallnacht in November 1938, Britain agreed to take in thousands of Jewish children without their parents.\n\nThe rescue became known as the Kindertransport. Around 10,000 children, mostly Jewish, travelled from Germany, Austria and Czechoslovakia between late 1938 and September 1939. Their parents had to stay behind. Each child needed a £50 guarantee, and the money was raised so that none would be a burden on the public.\n\nThe children were placed with foster families, or in hostels and schools. It was expected that the danger might be temporary, but the Holocaust Memorial Day Trust notes that most children had lost their parents by the end of the war.\n\nThe last group left on 1 September 1939, the day the war began.",
+  "question": "What do you think a parent packs into a suitcase for a child they may never see again?",
+  "sources": [
+    {
+      "title": "Kindertransport refugees",
+      "publisher": "Holocaust Memorial Day Trust",
+      "url": "https://hmd.org.uk/learn-about-the-holocaust-and-genocides/the-holocaust/kindertransport-refugees/"
+    },
+    {
+      "title": "Kindertransport, 1938-40",
+      "publisher": "United States Holocaust Memorial Museum",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/kindertransport-1938-40"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: about 10,000 children, mostly Jewish, after Kristallnacht, from Germany, Austria and Czechoslovakia, 50 pound guarantee per child, parents stayed behind, foster families/group homes/hostels, ended September 1939, many lost parents. HMDT says most children were orphaned by the war; USHMM says many (text uses HMDT attributed). Last group left 1 Sept 1939 is in both. Left out: transport numbers, age limits, 1940 transport, start date framing (pages differ), Winton (separate rescue)."
+},
+{
+  "id": "dyk-0808",
+  "topic": "meitner-hahn-fission-nobel-1944",
+  "title": "Lise Meitner and the Nobel Prize She Never Got",
+  "cats": [
+    "science",
+    "psychology"
+  ],
+  "len": "short",
+  "location": "Berlin, Germany and Stockholm, Sweden",
+  "date": "1938-1944",
+  "hook": "The woman who helped explain nuclear fission never received the Nobel Prize for it.",
+  "text": "The woman who helped explain nuclear fission never received the Nobel Prize for it.\n\nLise Meitner was an Austrian-born physicist who worked with the chemist Otto Hahn in Berlin for decades. In 1938 she had to flee Germany. In early 1939 she and her colleague Otto Frisch published an explanation of the process Hahn's experiments had revealed.\n\nIn 1944 Hahn won the Nobel Prize in Chemistry for the work. The National Park Service says Meitner's and Frisch's contributions were not recognised, and the American Physical Society says Meitner's went unrecognised.\n\nShe later refused to work on the Manhattan Project, saying: \"I will have nothing to do with a bomb.\"",
+  "question": "Should a prize go to the experiment, the explanation, or both?",
+  "sources": [
+    {
+      "title": "Women of the Manhattan Project: Lise Meitner",
+      "publisher": "US National Park Service",
+      "url": "https://www.nps.gov/people/women-of-the-manhattan-project-lise-meitner.htm"
+    },
+    {
+      "title": "This Month in Physics History: Meitner and Frisch explain fission",
+      "publisher": "American Physical Society",
+      "url": "https://www.aps.org/apsnews/2015/02/1939-meitner-frisch-nuclear-fission"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: Austrian, worked with Hahn in Berlin, fled Germany 1938, 1939 paper explaining fission, Hahn won the 1944 Nobel Prize in Chemistry, Meitner not recognised, refused Manhattan Project with the quote. Left out: who coined the word fission (NPS: Meitner and Frisch; APS: Frisch), the Christmas walk (neither page), meitnerium and nomination count (APS only), first woman professor claims (conflict)."
+},
+{
+  "id": "dyk-0809",
+  "topic": "egas-moniz-leucotomy-nobel-1949",
+  "title": "The Nobel Prize for a Controversial Operation",
+  "cats": [
+    "body",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Lisbon, Portugal",
+  "date": "1949",
+  "hook": "In 1949 a Portuguese doctor won a Nobel Prize for an operation that is now remembered as highly controversial.",
+  "text": "In 1949 a Portuguese doctor won a Nobel Prize for an operation that is now remembered as highly controversial.\n\nEgas Moniz was a neurologist and politician who also developed cerebral angiography, a way to see blood vessels in the brain. In the mid-1930s he introduced prefrontal leucotomy, an operation on the brain's frontal lobe meant to ease severe mental illness. The Nobel committee honoured it in the Physiology or Medicine prize.\n\nBut the operation could cause serious personality changes. A review in the journal Cureus describes how psychiatric drugs arrived in the 1950s and the procedure's use declined, and it quotes Torsten Wiesel calling the prize a terrible mistake.\n\nIt is a reminder that medical progress is sometimes judged very differently later.",
+  "question": "How should we judge past doctors who followed the knowledge of their day?",
+  "sources": [
+    {
+      "title": "Egas Moniz: facts",
+      "publisher": "The Nobel Prize",
+      "url": "https://www.nobelprize.org/prizes/medicine/1949/moniz/facts/"
+    },
+    {
+      "title": "The Legacy of Egas Moniz: Triumphs and Controversies in Medical Innovation",
+      "publisher": "National Library of Medicine (PMC, Cureus review)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11578627/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: Portuguese, cerebral angiography, prefrontal leucotomy introduced in the mid-1930s (Nobel: mid-1930s; review: 1936), 1949 Nobel Prize in Physiology or Medicine, serious personality changes, decline with psychiatric drugs. Wiesel quote and \"terrible mistake\" are from the review only, attributed. Left out: co-laureate (not on either page), shooting by a patient (review only, no year), side-effect figures, Almeida Lima. Last sentence is light framing."
 }
 ]);
