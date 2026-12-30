@@ -543,5 +543,65 @@ DYK.add([
   "verified": "2026-12-30",
   "status": "verified",
   "notes": "Both pages agree: made by Rapa Nui carvers from volcanic tuff at the Rano Raraku quarry, average about 13 ft tall and 10 tonnes (Met 10-12), sleds/rollers theories. Count differs (Met some 900; NatGeo 1,043 complete and true number unknown), so the story gives both. Left out: dates (1100-1650 vs 1300-1600s), settlement date (conflict), largest statue (69 ft vs over 70 ft), distance (Met only), buried bodies. 'True total uncertain' is NatGeo's remark."
+},
+{
+  "id": "dyk-0828",
+  "topic": "great-escape-stalag-luft-iii-1944-76-out",
+  "title": "Seventy-Six Men Out of Two Hundred",
+  "cats": [
+    "war",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Stalag Luft III, Sagan, Germany",
+  "date": "24-25 March 1944",
+  "hook": "On the night of 24 March 1944, prisoners of war began crawling out of a tunnel at Stalag Luft III, and the plan was to get 200 men out.",
+  "text": "On the night of 24 March 1944, prisoners of war began crawling out of a tunnel at Stalag Luft III, and the plan was to get 200 men out.\n\nThe operation was led by Roger Bushell. The prisoners dug three tunnels, codenamed Tom, Dick and Harry, and the escape used Harry.\n\nIn the end only 76 men made it out before the escape was discovered. Fifty of those escapers were later murdered, and just three completed their journeys to freedom.\n\nIt has become known as the Great Escape.",
+  "question": "Would you have volunteered to crawl through that tunnel?",
+  "sources": [
+    {
+      "title": "Roger Bushell and the Great Escape",
+      "publisher": "The National Archives (UK)",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/roger-bushell-and-the-great-escape/"
+    },
+    {
+      "title": "The Great Escape from Stalag Luft III",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/great-escape-wwii-nazi-stalag-luft-iii"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: night of 24 March 1944, 200 planned, 76 got out, Tom/Dick/Harry with Harry used, Bushell led, 50 executed, 3 reached freedom. Left out: who ordered the executions (National Archives says Gestapo, History says Hitler ordered), depth/length (History only), dirt-hiding methods (History only), recapture total (History 73), camp location detail."
+},
+{
+  "id": "dyk-0829",
+  "topic": "rosa-parks-arrest-1955-colvin-boycott",
+  "title": "Months Before Rosa Parks, Someone Else Said No",
+  "cats": [
+    "history",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Montgomery, Alabama, USA",
+  "date": "1 December 1955",
+  "hook": "On 1 December 1955, Rosa Parks was arrested in Montgomery, Alabama, for refusing to give up her seat on a bus.",
+  "text": "On 1 December 1955, Rosa Parks was arrested in Montgomery, Alabama, for refusing to give up her seat on a bus.\n\nShe had worked for the Montgomery branch of the NAACP. Her arrest was followed by the Montgomery bus boycott, which lasted 381 days and ended in December 1956.\n\nBut she was not the first. Earlier that same year, another woman, Claudette Colvin, had also been arrested for refusing to give up her seat.\n\nThe story is a reminder that big moments often have people behind them who are less remembered.",
+  "question": "Had you heard of Claudette Colvin before today?",
+  "sources": [
+    {
+      "title": "Anniversary of Rosa Parks' Arrest: December 1, 1955",
+      "publisher": "The Henry Ford",
+      "url": "https://www.thehenryford.org/collections/explore/articles/anniversary-of-rosa-parks-arrest-december-1-1955"
+    },
+    {
+      "title": "The Montgomery Bus Boycott",
+      "publisher": "U.S. National Archives (Pieces of History)",
+      "url": "https://prologue.blogs.archives.gov/2015/11/30/the-montgomery-bus-boycott/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both agree: arrest on 1 Dec 1955 (Henry Ford in title), NAACP link, Claudette Colvin arrested earlier that year, a long boycott (Henry Ford: 381 days; National Archives gives 5 Dec 1955 to 20 Dec 1956, which fits). Left out single-source details: seamstress, secretary role and Colvin's age and the leaders' reasoning (National Archives only). Left out also: James Blake 1943, court ruling name, the bus details."
 }
 ]);
