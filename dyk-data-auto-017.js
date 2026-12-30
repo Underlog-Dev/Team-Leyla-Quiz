@@ -179,5 +179,185 @@ DYK.add([
   "verified": "2026-12-30",
   "status": "verified",
   "notes": "Both agree: Fortitude South was a fictitious army aimed at Pas-de-Calais; dummy equipment; radio deception; double agents; panzer units diverted toward Calais after D-Day. Left out: Patton role/timing (sources differ), Garbo, exact divisions/duration (differ), Fortitude North, claims about decisive effect. \"Bought time\" is mild interpretation; NWWII says it did not hold for long. Legion caption mentions inflatable tanks; omitted."
+},
+{
+  "id": "dyk-0836",
+  "topic": "first-insulin-injection-1922",
+  "title": "The first insulin injection did not work",
+  "cats": [
+    "body",
+    "science"
+  ],
+  "len": "short",
+  "location": "Toronto, Canada",
+  "date": "11 January 1922",
+  "hook": "On 11 January 1922, a boy named Leonard Thompson became the first person to be given insulin, and the very first attempt did not work.",
+  "text": "On 11 January 1922, a boy named Leonard Thompson became the first person to be given insulin, and the very first attempt did not work.\n\nBiochemist James Collip then purified the extract for human use, and later doses helped Leonard improve. He went home a few months afterwards.\n\nThe work had begun in 1921 in Toronto, with Frederick Banting and Charles Best working in John Macleod's lab. In 1923 Banting and Macleod won the Nobel Prize in Physiology or Medicine, and each shared their prize money with Best and Collip.",
+  "question": "Did you know the very first patient was a boy, and that the first try failed?",
+  "sources": [
+    {
+      "title": "The miracle discovery that reversed the diabetes death sentence",
+      "publisher": "NobelPrize.org (Nobel Prize Outreach)",
+      "url": "https://www.nobelprize.org/the-miracle-discovery-that-reversed-the-diabetes-death-sentence/"
+    },
+    {
+      "title": "The Discovery of Insulin",
+      "publisher": "The Canadian Encyclopedia (Historica Canada)",
+      "url": "https://www.thecanadianencyclopedia.ca/en/article/the-discovery-of-insulin"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both agree: first injection 11 Jan 1922 to Leonard Thompson, failed; Collip purified extract; later doses worked; 1923 Nobel to Banting and Macleod, money shared with Best and Collip. Left out Thompson age (13 vs 14 across sources), patent sale ($1, only Nobel page), second-dose date (only Canadian Encyclopedia)."
+},
+{
+  "id": "dyk-0837",
+  "topic": "laennec-rolled-paper-stethoscope",
+  "title": "A roll of paper and the first stethoscope",
+  "cats": [
+    "body",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "1816",
+  "hook": "The stethoscope began in 1816 with nothing fancier than a roll of paper.",
+  "text": "The stethoscope began in 1816 with nothing fancier than a roll of paper.\n\nThe French doctor René Laennec was due to examine a young woman with heart symptoms. He rolled paper into a tube, held it against her chest, and found he could listen to her heart through it.\n\nHe went on to name the device the stethoscope, from the Greek word for chest. Between 1816 and 1819 he experimented with hollow tubes, and in 1819 he published his book on listening to the body.",
+  "question": "Next time a doctor listens to your chest, will you picture that roll of paper?",
+  "sources": [
+    {
+      "title": "Laennec's stethoscope",
+      "publisher": "Science Museum Group",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co90986/laennecs-stethoscope"
+    },
+    {
+      "title": "A curious inspiration for the first stethoscope",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/health/a-curious-inspiration-for-the-first-stethoscope"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both agree: 1816, rolled paper, young woman patient, name from Greek stethos (chest). PBS adds 1816-1819 tube experiments and 1819 book. Left out: why he used paper (propriety, only Science Museum), the children-with-a-beam story (PBS says doubtful), hospital (only PBS), and any claim it was the first/oldest."
+},
+{
+  "id": "dyk-0838",
+  "topic": "black-sunday-dust-storm-1935",
+  "title": "Black Sunday: the day the dust blacked out the plains",
+  "cats": [
+    "history",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Great Plains, USA",
+  "date": "14 April 1935",
+  "hook": "On 14 April 1935, a vast wall of dust rolled across the American Great Plains and blacked out the afternoon.",
+  "text": "On 14 April 1935, a vast wall of dust rolled across the American Great Plains and blacked out the afternoon.\n\nIn Dodge City, Kansas, the dust arrived at about 3pm on a warm day, with the temperature at 84°F. Within moments visibility was down to zero.\n\nThe day is remembered as Black Sunday. Accounts put the length of the storm at roughly 800 to 1,000 miles, so it was far bigger than any single town could have seen for itself.",
+  "question": "Could you have kept calm as the sky went dark in the middle of the afternoon?",
+  "sources": [
+    {
+      "title": "Black Sunday, April 14, 1935",
+      "publisher": "US National Weather Service, Dodge City",
+      "url": "https://www.weather.gov/ddc/BlackSunday1935"
+    },
+    {
+      "title": "This 1,000-Mile-Long Storm Showed the Horror of Life in the Dust Bowl",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/1000-mile-long-storm-showed-horror-life-dust-bowl-180962847/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both agree: 14 April 1935, huge dust storm across the Plains, warm day, near-total blackout. Length differs (NWS ~800 miles, Smithsonian ~1,000) so given as a range. Left out: death toll (NWS cites Red Cross Kansas figures, Smithsonian says unclear), Dust Bowl naming story (hedged, one source), Smithsonian anecdotes."
+},
+{
+  "id": "dyk-0839",
+  "topic": "vivaldi-manuscripts-turin",
+  "title": "Vivaldi's scores and the church college that needed a new roof",
+  "cats": [
+    "music",
+    "history"
+  ],
+  "len": "short",
+  "location": "Turin and Genoa, Italy",
+  "date": "1926-1930",
+  "hook": "Antonio Vivaldi died in 1741, and for a long time much of his handwritten music sat quietly in private hands.",
+  "text": "Antonio Vivaldi died in 1741, and for a long time much of his handwritten music sat quietly in private hands.\n\nThen, in 1926, a church-run college near Alessandria in northern Italy wanted money for repairs and thought of selling some old books. Experts from the National Library in Turin came to look, and realised that the volumes held Vivaldi's own scores. The library had no spare cash, so a wealthy businessman paid for them, in memory of his son.\n\nThat was only part of the collection, though. The rest was still in a family palace in Genoa. In 1930 the heirs agreed to sell, and another businessman bought it for the library, again in memory of a lost son.\n\nToday Turin holds 27 volumes, which contain roughly nine-tenths of Vivaldi's surviving autograph scores.",
+  "question": "If you found a dusty pile of old music in an attic, would you know what to look for?",
+  "sources": [
+    {
+      "title": "On The Trail Of The Vivaldi Manuscripts",
+      "publisher": "Classic FM",
+      "url": "https://classicfm.com/composers/vivaldi/guides/trail-vivaldi-manuscripts"
+    },
+    {
+      "title": "Antonio Vivaldi's autographs in Turin: story of a discovery",
+      "publisher": "Finestre sull'Arte",
+      "url": "https://finestresullarte.info/en/works-and-artists/antonio-vivaldi-s-autographs-in-turin-story-of-a-discovery"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both agree: 1926 sale prompted by repairs, Turin library appraised, businessman bought in memory of son; 1930 rest from Genoa bought by another businessman in memory of son; 27 volumes in Turin. Left out: names (Foa, Giordano), exact institution (Classic FM says monastery, Finestre says Salesian college - hedged as church-run college), percent (92 vs ~90 - given as roughly nine-tenths), word \"discovered\" (people knew of them earlier), prices."
+},
+{
+  "id": "dyk-0840",
+  "topic": "jazz-singer-few-spoken-minutes",
+  "title": "The \"talkie\" that was mostly silent",
+  "cats": [
+    "screen",
+    "music"
+  ],
+  "len": "short",
+  "location": "New York, USA",
+  "date": "6 October 1927",
+  "hook": "The Jazz Singer, which opened in New York on 6 October 1927, is remembered as the film that brought sound to the movies, yet most of it was silent.",
+  "text": "The Jazz Singer, which opened in New York on 6 October 1927, is remembered as the film that brought sound to the movies, yet most of it was silent.\n\nWarner Bros used Vitaphone, a system that put the sound on a separate disc played alongside the film. The story, about a singer whose father wanted him to be a cantor, starred the hugely popular Al Jolson. For most scenes, the dialogue still appeared on title cards, just as in any silent picture, with recorded music playing along.\n\nThe excitement came from the few moments when Jolson sang and spoke. Accounts say much of his spoken patter was improvised.\n\nAudiences loved it, and within a few years silent films were all but finished.",
+  "question": "Would you have been thrilled, or just baffled, to hear a film star speak for the first time?",
+  "sources": [
+    {
+      "title": "The Jazz Singer Premieres as the First Talkie",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/history/jazz-singer-premieres-first-talkie"
+    },
+    {
+      "title": "1927: 75 Years Ago",
+      "publisher": "American Heritage",
+      "url": "https://www.americanheritage.com/1927-75-years-ago"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both agree: opened 6 Oct 1927 NYC; Warner Bros; Vitaphone sound-on-disc; Jolson; most dialogue on title cards; few sing/talk scenes; mostly improvised speech (hedged). Left out: \"first talkie\" claim, Harry Warner quote (reported only), exact quote Jolson ad-lib, box office (EBSCO only), two-minute figure (third page only)."
+},
+{
+  "id": "dyk-0841",
+  "topic": "lightsaber-hum-accident",
+  "title": "The lightsaber hum that began as a mistake",
+  "cats": [
+    "screen",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Los Angeles, USA",
+  "date": "1970s",
+  "hook": "The famous lightsaber hum in Star Wars owes a lot to a happy accident.",
+  "text": "The famous lightsaber hum in Star Wars owes a lot to a happy accident.\n\nSound designer Ben Burtt was recording with a microphone when it picked up a strong, angry buzz from an old television set nearby. Rather than treating it as interference, he kept it. Burtt describes a second ingredient too: the idle drone of a film projector motor, recorded while he worked in a university cinema booth. Blended together, the two sounds gave the saber its sputtering hum.\n\nThe movement was part of it as well. One account says Burtt swung a microphone about like a swordsman, to give the sound that whooshing life.\n\nSometimes a good idea is just a mistake you decide not to throw away.",
+  "question": "Which everyday gadget in your house do you think would make the best spaceship noise?",
+  "sources": [
+    {
+      "title": "Ben Burtt on the lightsaber hum (transcript)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/transcripts/131968222"
+    },
+    {
+      "title": "How Ben Burtt Designed the Sounds of Star Wars",
+      "publisher": "Fast Company",
+      "url": "https://www.fastcompany.com/3045177/how-ben-burtt-designed-the-sounds-of-star-wars"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both agree: accidental pickup of a TV buzz by Burtt's microphone became the sound. NPR only: projector motor, USC booth, broken cable (cable left out) - hedged as Burtt's account. Fast Company only: microphone swinging - hedged \"one account\". Left out: Doppler/processing, \"first sound made\" claim."
 }
 ]);
