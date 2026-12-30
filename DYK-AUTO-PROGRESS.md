@@ -1,4 +1,5 @@
 # Did You Know? overnight progress (auto branch)
+RUNNING since 2026-12-30 03:46 UTC (run 15)
 IDLE, finished 2026-12-30 02:20 UTC (run 14). Next run number: 15. Next auto file: dyk-data-auto-015.js. Next id: dyk-0789.
 Total now: 570 verified (550 + 20 in run 14).
 Run 14 ids added (dyk-data-auto-014.js): dyk-0769 to dyk-0788: hindenburg-lakehurst-fire-1937, tay-bridge-disaster-bouch-1879, feynman-challenger-o-ring-ice-water-1986, peterloo-massacre-manchester-1819, pied-piper-of-hamelin-rats-added-later, mpemba-effect-tanzania-ice-cream-1960s, rosenhan-pseudopatients-1973-criticised, glenn-miller-disappearance-1944-icing-theory, day-the-music-died-1959-coin-toss, ching-shih-pirate-commander-surrender-1810, songkran-thai-new-year-water-festival, diwali-festival-of-lights-different-stories, obon-japan-welcoming-ancestors-bon-odori, bob-beamon-1968-long-jump-55cm, red-rum-three-grand-nationals-aintree, maradona-hand-of-god-goal-of-century-1986, rorkes-drift-1879-eleven-victoria-crosses, krampus-st-nicholas-companion-alpine-folklore, lusitania-sinking-1915-eighteen-minutes, otto-lilienthal-glider-king-wright-brothers.
