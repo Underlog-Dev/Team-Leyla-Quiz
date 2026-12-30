@@ -1,4 +1,5 @@
 # Did You Know? overnight progress (auto branch)
+RUNNING since 2026-12-30 07:46 UTC (run 17)
 IDLE, finished 2026-12-30 05:55 UTC (run 16). Next run number: 17. Next auto file: dyk-data-auto-017.js. Next id: dyk-0830.
 Total now: 611 verified (591 + 20 in run 16).
 Run 16 ids added (dyk-data-auto-016.js): dyk-0810 to dyk-0829: apollo-11-1202-alarm-descent-1969, henrietta-leavitt-cepheid-standard-candle, nellie-bly-around-the-world-1889-1890, tollund-man-bog-body-denmark-1950, lindisfarne-viking-raid-793, dick-turpin-handwriting-york-1739, operation-paperclip-overcast-von-braun, walter-hunt-safety-pin-15-dollar-debt-1849, galileo-jupiter-moons-medicean-stars-1610, william-addis-toothbrush-nylon-1938, gutenberg-bible-surviving-copies, machu-picchu-bingham-1911-search-for-inca-capital, hannibal-alps-218-bc-route-debate, boudica-revolt-iceni-ad-60, colditz-glider-goldfinch-plans, battle-of-britain-the-few-churchill-1940, thermopylae-480-bc-shepherd-path, moai-rapa-nui-carvers-rano-raraku, great-escape-stalag-luft-iii-1944-76-out, rosa-parks-arrest-1955-colvin-boycott.
