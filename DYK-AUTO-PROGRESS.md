@@ -1,4 +1,5 @@
 # Did You Know? overnight progress (auto branch)
+RUNNING since 2026-12-30 23:45 UTC (run 18).
 IDLE, finished 2026-12-30 08:20 UTC (run 17). Next run number: 18. Next auto file: dyk-data-auto-018.js. Next id: dyk-0853.
 Total now: 634 verified (611 + 23 in run 17).
 Run 17 ids added (dyk-data-auto-017.js): dyk-0830 to dyk-0852: event-horizon-telescope-first-image, cassini-grand-finale-2017, vera-rubin-flat-rotation-curves, winnipeg-bear-real-winnie-pooh, sergeant-stubby-wwi-dog-smithsonian, operation-fortitude-phantom-army, first-insulin-injection-1922, laennec-rolled-paper-stethoscope, black-sunday-dust-storm-1935, vivaldi-manuscripts-turin, jazz-singer-few-spoken-minutes, lightsaber-hum-accident, mcclintock-jumping-genes-maize, mantis-shrimp-punch-cavitation, kakapo-rimu-breeding, chandrasekhar-white-dwarf-limit, eisteddfod-gorsedd-iolo-morganwg, welsh-lovespoons-1667, stoke-mandeville-archery-1948, highland-games-braemar-legend, dead-sea-scrolls-shepherd-stone, linear-b-ventris-architect, staffordshire-hoard-found-with-old-detector.
