@@ -538,5 +538,155 @@ DYK.add([
   "verified": "2026-12-30",
   "status": "verified",
   "notes": "Both agree: oldest dated spoon at the museum is 1667; given by suitors to sweethearts as love tokens. Symbols and single-piece carving from Museum Wales only, hedged as \"said to\". Left out: eating-use claims, sailor myths (unsupported)."
+},
+{
+  "id": "dyk-0848",
+  "topic": "stoke-mandeville-archery-1948",
+  "title": "The Archery Contest That Started the Paralympics",
+  "cats": [
+    "sport",
+    "history"
+  ],
+  "len": "short",
+  "location": "Stoke Mandeville, Buckinghamshire",
+  "date": "29 July 1948",
+  "hook": "On the day the 1948 London Olympics opened, a small archery contest took place at a hospital in Buckinghamshire.",
+  "text": "On the day the 1948 London Olympics opened, a small archery contest took place at a hospital in Buckinghamshire.\n\nOn 29 July 1948, Dr Ludwig Guttmann organised a competition at Stoke Mandeville for wheelchair users. Sixteen people took part, and the sport was archery. Guttmann ran the hospital's spinal injuries unit, set up to treat people hurt in the Second World War, and he championed sport as part of rehabilitation.\n\nThe Paralympic Heritage Trust says it later became an annual event, the Stoke Mandeville Games, and the International Paralympic Committee counts it as the first competition for wheelchair athletes in its history.",
+  "question": "Did you know the Paralympics began with a hospital archery match?",
+  "sources": [
+    {
+      "title": "Paralympics History",
+      "publisher": "International Paralympic Committee",
+      "url": "https://www.paralympic.org/ipc/history"
+    },
+    {
+      "title": "1940s: The Beginning",
+      "publisher": "National Paralympic Heritage Trust",
+      "url": "https://www.paralympicheritage.org.uk/1940s-the-beginning"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both agree: 29 July 1948, Olympic opening day, Guttmann, 16 participants, archery, spinal unit for WWII injured. Left out: year the unit opened (1943 vs 1944), 14 men/2 women, 1952 and Rome 1960 (one source each)."
+},
+{
+  "id": "dyk-0849",
+  "topic": "highland-games-braemar-legend",
+  "title": "The Legendary Race Behind the Highland Games",
+  "cats": [
+    "cultures",
+    "sport"
+  ],
+  "len": "short",
+  "location": "Braemar, Scotland",
+  "date": "11th century (legend)",
+  "hook": "Tossing tree trunks and heaving heavy weights in kilts has a legend behind it.",
+  "text": "Tossing tree trunks and heaving heavy weights in kilts has a legend behind it.\n\nVisitScotland says legend has it that King Malcolm III organised a race near Braemar to find his fastest messenger, though it admits the exact origins are debated. The Braemar Gathering also says it traces back to Malcolm Canmore, more than 900 years ago.\n\nVisitScotland says Queen Victoria's love of the Highlands and her patronage helped raise the profile of the gathering, and Braemar itself says royals have regularly attended ever since. Braemar is still held on the first Saturday of September, so if you fancy watching the caber toss, that is your date.",
+  "question": "Could you toss a caber, or would you stick to the haggis?",
+  "sources": [
+    {
+      "title": "Highland Games",
+      "publisher": "VisitScotland",
+      "url": "https://www.visitscotland.com/things-to-do/events/highland-games"
+    },
+    {
+      "title": "Braemar Gathering",
+      "publisher": "Braemar Royal Highland Society",
+      "url": "https://www.braemargathering.org/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: Malcolm legend (hedged as legend), Victoria/royal link (phrased per each source), first Saturday of September. Left out: 1832, 1848, 60+ games (single source)."
+},
+{
+  "id": "dyk-0850",
+  "topic": "dead-sea-scrolls-shepherd-stone",
+  "title": "The Stone Thrown Into a Cave",
+  "cats": [
+    "ancient",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Near Qumran, Judean Desert",
+  "date": "1947",
+  "hook": "In 1947, a Bedouin shepherd chucked a stone into a cave and set off one of the biggest manuscript discoveries ever made.",
+  "text": "In 1947, a Bedouin shepherd chucked a stone into a cave and set off one of the biggest manuscript discoveries ever made.\n\nThe shepherd, named in one account as Mohammed edh-Dhib, was looking for an animal that had wandered off in the desert above the Dead Sea. When his stone landed inside the cave, he heard the sound of pottery breaking. Inside he found jars, and in the jars were ancient scrolls.\n\nMore finds followed in other caves, and the pieces now run to hundreds of scrolls and thousands of fragments. Some are thought to date back to around 300 BC.\n\nAnd who wrote them, and why they were hidden, is still argued over to this day.",
+  "question": "If you heard something clink inside a dark cave, would you be brave enough to go in and look?",
+  "sources": [
+    {
+      "title": "Discovery and Acquisition",
+      "publisher": "Centre for the Study of the Jewish and Christian Heritage (cojs.org)",
+      "url": "https://cojs.org/discovery_and_acquisition/"
+    },
+    {
+      "title": "Who Wrote the Dead Sea Scrolls?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/who-wrote-the-dead-sea-scrolls-11781900/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both agree: 1947, Bedouin shepherd, stone thrown into cave, sound of pottery, scrolls in jars. Differ on the animal (sheep vs goat) so left as 'an animal'. Smithsonian gives 800+ documents / ~850 scrolls and ~15,000 fragments; counts vary so kept vague ('hundreds of scrolls, thousands of fragments'). Name edh-Dhib from cojs only, hedged 'named in one account'. Earliest ~300 BC from Smithsonian (cojs says dating approximate). Authorship disputed per Smithsonian. Cave count, sale prices left out."
+},
+{
+  "id": "dyk-0851",
+  "topic": "linear-b-ventris-architect",
+  "title": "The Architect Who Cracked an Ancient Code",
+  "cats": [
+    "ancient",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Crete and England",
+  "date": "1952",
+  "hook": "The ancient script Linear B was cracked by an architect who first saw it as a schoolboy.",
+  "text": "The ancient script Linear B was cracked by an architect who first saw it as a schoolboy.\n\nMichael Ventris was a largely self-taught British amateur with a gift for languages. At fourteen, on a school visit in 1936, he met the archaeologist Arthur Evans, who had found the clay tablets at Knossos on Crete. Evans believed the language would be anything but Greek.\n\nVentris kept working on the puzzle alongside his career, building on the earlier work of the American scholar Alice Kober. In 1952 he showed the language was Greek after all, an archaic form of it. He later teamed up with the Cambridge scholar John Chadwick.\n\nSadly, Ventris died in a car crash in 1956, aged just thirty-four.",
+  "question": "Would you have spent years on a puzzle like that just for the love of it?",
+  "sources": [
+    {
+      "title": "Cracking the code: the decipherment of Linear B 60 years on",
+      "publisher": "University of Cambridge",
+      "url": "https://www.cam.ac.uk/research/news/cracking-the-code-the-decipherment-of-linear-b-60-years-on"
+    },
+    {
+      "title": "Decoding Linear B",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/months-past/decoding-linear-b"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both agree: Ventris amateur/architect, saw tablets/met Evans as schoolboy, Greek, Kober's earlier work, Knossos/Evans, 1952, died 1956 car crash. Age 14, 1936, Evans's 'anything but Greek' and 'aged 34' from History Today only; Chadwick from Cambridge only (2nd source silent) - kept brief. Work Note 1 June vs BBC broadcast 1 July left out; just '1952'. Dropped 'first to decipher' claims."
+},
+{
+  "id": "dyk-0852",
+  "topic": "staffordshire-hoard-found-with-old-detector",
+  "title": "Five Days of Digging in a Farmer's Field",
+  "cats": [
+    "ancient",
+    "british"
+  ],
+  "len": "short",
+  "location": "Staffordshire, England",
+  "date": "July 2009",
+  "hook": "In July 2009, a man with an old metal detector walked across a Staffordshire field and found a huge Anglo-Saxon hoard.",
+  "text": "In July 2009, a man with an old metal detector walked across a Staffordshire field and found a huge Anglo-Saxon hoard.\n\nTerry Herbert, who was fifty-five, was a member of a metal detecting club. The first finds were shallow, just under the surface of a cultivated field. Reports say he spent about five days digging before calling in the archaeologists.\n\nThey ended up with well over 1,300 gold and silver pieces, with around five kilograms of gold alone. Experts dated the objects to roughly the seventh century, in the heart of the old kingdom of Mercia.\n\nReports say any reward would be shared between Terry and the landowner.",
+  "question": "If your detector started bleeping, how many days could you keep it secret?",
+  "sources": [
+    {
+      "title": "Anglo-Saxon treasure trove unearthed",
+      "publisher": "ABC Science (Australian Broadcasting Corporation)",
+      "url": "https://www.abc.net.au/science/archive/articles/2009/09/25/2696451.htm"
+    },
+    {
+      "title": "Amateur Finds Treasure Trove In English Field",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2009/09/24/113161603/amateur-finds-treasure-trove-in-english-field"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both agree: Terry Herbert, 55, July 2009, Staffordshire field, 1,345+ items (ABC 'at least 1,350' so said 'well over 1,300'), gold ~5 kg / ~11 lb, 7th century (NPR says 7th-8th), Mercia (NPR), reward split with landowner. Five days digging and 'old detector' from ABC only: hedged 'reports say'; 'old' = ABC's 14-year-old detector. Left out value (undecided), 'richest' unsupported so hook softened to 'huge'."
 }
 ]);
