@@ -149,5 +149,155 @@ DYK.add([
   "verified": "2026-12-30",
   "status": "verified",
   "notes": "Both: window c.1300 now destroyed; 15th-century manuscript says 1284 and 130 children; rats are a later addition (16th century; Zimmer Chronicle c.1565); explanations speculative (Children's Crusade, migration). Black Death theory left out (sources disagree). Bamberg chronicle 1283 noted in Medievalists only, hence vague dating. Presented as legend."
+},
+{
+  "id": "dyk-0774",
+  "topic": "mpemba-effect-tanzania-ice-cream-1960s",
+  "title": "The Schoolboy and the Freezing Mystery",
+  "cats": [
+    "science",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Magamba Secondary School, Tanzania",
+  "date": "1960s",
+  "hook": "A Tanzanian schoolboy making ice cream started a scientific argument that is still going.",
+  "text": "A Tanzanian schoolboy making ice cream started a scientific argument that is still going. In the 1960s, Erasto Mpemba, a student at Magamba Secondary School, noticed that his hot milk-and-sugar mixture froze before his classmates' cooler ones. His physics teacher dismissed the idea and his classmates mocked it. But the physicist Denis Osborne took it seriously, and the pair published a paper in 1969. Hot water freezing first goes against Newton's law of cooling, and the result has not been reliably reproduced in water. Some researchers think small experimental details, like where the thermometer sits, can fake it. Newer physics work suggests similar effects in other systems, but whether water does it is still unresolved.",
+  "question": "Would you have trusted your own ice cream?",
+  "sources": [
+    {
+      "title": "The ice cream that changed physics",
+      "publisher": "PBS NOVA",
+      "url": "https://www.pbs.org/wgbh/nova/article/why-hot-water-freezes-faster"
+    },
+    {
+      "title": "Does Hot Water Freeze Faster Than Cold? Physicists Keep Asking",
+      "publisher": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/does-hot-water-freeze-faster-than-cold-physicists-keep-asking-20220629/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: Mpemba at Magamba, 1960s, teacher dismissed, Osborne took it up, 1969 paper, contested, not consistently reproduced in water, Burridge-Linden 2016 detail argument, newer non-equilibrium work. Exact year 1963 NOVA only, left out. Mpemba career/death left out. Aristotle etc left out."
+},
+{
+  "id": "dyk-0775",
+  "topic": "rosenhan-pseudopatients-1973-criticised",
+  "title": "The Experiment That Fooled the Doctors",
+  "cats": [
+    "psychology",
+    "science"
+  ],
+  "len": "short",
+  "location": "Stanford, California, USA",
+  "date": "1973",
+  "hook": "In 1973, a Stanford psychologist published a study claiming that healthy people could walk into psychiatric hospitals and be admitted.",
+  "text": "In 1973, a Stanford psychologist published a study claiming that healthy people could walk into psychiatric hospitals and be admitted. David Rosenhan's volunteers, including himself, said they heard voices saying words like \"empty\", \"hollow\" and \"thud\". All were admitted, most with a diagnosis of schizophrenia, and all were later discharged with the condition described as \"in remission\". Rosenhan concluded that staff could not tell sane from insane. The paper was hugely influential. But it has since been criticised, and a 2019 book by Susannah Cahalan said she could not verify details Rosenhan reported. So it is best treated as a famous study with real question marks over it, not as settled fact.",
+  "question": "How much should we trust a classic study?",
+  "sources": [
+    {
+      "title": "The Fraud That Transformed Psychiatry",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/stories/distillations-pod/the-fraud-that-transformed-psychiatry/"
+    },
+    {
+      "title": "Textbook fail",
+      "publisher": "British Psychological Society (Research Digest)",
+      "url": "https://bps.org.uk/research-digest/textbook-fail"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: Rosenhan, Science 1973, healthy volunteers faked voices (empty/hollow/dull/thud), all admitted mostly schizophrenia, discharged in remission, conclusion; both give later criticism (differing kinds). Number of pseudopatients conflicts, left out. Cahalan 2019 Science History Institute only, attributed. Not called proven fraud."
+},
+{
+  "id": "dyk-0776",
+  "topic": "glenn-miller-disappearance-1944-icing-theory",
+  "title": "The Bandleader Who Vanished Over the Channel",
+  "cats": [
+    "mysteries",
+    "music"
+  ],
+  "len": "short",
+  "location": "English Channel",
+  "date": "15 December 1944",
+  "hook": "The American bandleader Glenn Miller took off from England in December 1944 and was never seen again.",
+  "text": "The American bandleader Glenn Miller took off from England in December 1944 and was never seen again. Glenn Miller left on 15 December on a flight to France, where he was due to play for troops after the liberation of Paris. His plane vanished over the English Channel and no wreckage was ever found, so his official status is Missing in Action. Over the years there have been wild theories. A University of Colorado Boulder account says the most likely answer is far plainer: the small single-engine plane was flying low in cloud over freezing water, and carburettor or fuel icing probably brought it down within seconds. That is a researcher's conclusion, not proof.",
+  "question": "Do you prefer the dull explanation or the dramatic one?",
+  "sources": [
+    {
+      "title": "Legendary bandleader Glenn Miller disappears over the English Channel",
+      "publisher": "HISTORY (History.com)",
+      "url": "https://www.history.com/this-day-in-history/december-15/legendary-bandleader-glenn-miller-disappears-over-the-english-channel"
+    },
+    {
+      "title": "Revealed: What really happened when Glenn Miller disappeared in 1944",
+      "publisher": "University of Colorado Boulder, College of Music",
+      "url": "https://www.colorado.edu/music/2014/07/08/revealed-what-really-happened-when-glenn-miller-disappeared-1944"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: left England 15 Dec 1944 flying to France, vanished over Channel. History: morale performance, wreckage never found, MIA. CU Boulder only: Norseman, carburettor icing as most likely, rejects bomb and other theories (attributed as researcher conclusion). PBS lists theories as open; so presented as likely, not proven. Passengers/pilot details left out."
+},
+{
+  "id": "dyk-0777",
+  "topic": "day-the-music-died-1959-coin-toss",
+  "title": "Two Seat Swaps on the Day the Music Died",
+  "cats": [
+    "music",
+    "deaths"
+  ],
+  "len": "short",
+  "location": "near Clear Lake, Iowa, USA",
+  "date": "3 February 1959",
+  "hook": "On 3 February 1959, two small swaps decided who lived and who died.",
+  "text": "On 3 February 1959, two small swaps decided who lived and who died. Buddy Holly, Ritchie Valens and J.P. \"The Big Bopper\" Richardson were on the Winter Dance Party tour, and the tour bus was proving miserable. So Holly chartered a small plane. Waylon Jennings gave up his seat to Richardson, who was unwell. Valens won a coin toss for another seat. The plane crashed in Iowa shortly after take-off, killing all three musicians and the pilot. Investigators blamed bad weather and pilot error. Holly was 22, Valens was 17 and Richardson was 28.",
+  "question": "Which of those two decisions would have been hardest to live with?",
+  "sources": [
+    {
+      "title": "The Day the Music Died",
+      "publisher": "HISTORY (History.com)",
+      "url": "https://www.history.com/this-day-in-history/february-3/the-day-the-music-died"
+    },
+    {
+      "title": "February 3, 1959: The Day the Music Died",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/20776/day-music-died"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: 3 Feb 1959, Iowa, tour bus problems, chartered plane, Jennings gave seat to ill Richardson, Valens coin toss, ages 22/17/28, pilot also died. Destination differs (Moorhead vs Fargo), left out. Peterson name, Allsup name, fare left out as single-source. Nickname origin unverified, not discussed."
+},
+{
+  "id": "dyk-0778",
+  "topic": "ching-shih-pirate-commander-surrender-1810",
+  "title": "The Pirate Commander Who Negotiated Her Own Pardon",
+  "cats": [
+    "crime",
+    "history"
+  ],
+  "len": "short",
+  "location": "Guangdong, China",
+  "date": "1807-1810",
+  "hook": "One of history's most successful pirate commanders was a woman, and she ended her career by negotiating an amnesty.",
+  "text": "One of history's most successful pirate commanders was a woman, and she ended her career by negotiating an amnesty. Ching Shih led a huge confederation around Guangdong in the early 1800s, organised into coloured-flag squadrons, with her own the Red Flag. Her partner and lieutenant was Chang Pao. She enforced strict written rules backed by the death penalty. Loot had to be registered, the capturing crew kept a fifth and the rest went to a common fund, and abusing captives was forbidden. In 1810 the confederation surrendered under a government amnesty that she and Chang Pao negotiated together. She did not die in battle, and later accounts say she lived on in peace.",
+  "question": "Was she a pirate, a businesswoman, or both?",
+  "sources": [
+    {
+      "title": "Ching Shih (fl. 1807-1810)",
+      "publisher": "Encyclopedia.com (Women in World History)",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/ching-shih-fl-1807-1810"
+    },
+    {
+      "title": "Chinese Pirates (case study)",
+      "publisher": "University of Oxford, Global Capitalism project",
+      "url": "https://globalcapitalism.history.ox.ac.uk/files/case20-chinesepiratespdf"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: Guangdong confederation c.1807-1810, coloured flags, Red Flag, Chang Pao, strict rules/death penalty, loot registered and one-fifth to crew, abuse of captives forbidden, 1810 amnesty negotiated with Chang Pao, lived on peacefully. Fleet size conflicts, left out. Husband, death in Macao 1844, exact surrender figures left out as single-source."
 }
 ]);
