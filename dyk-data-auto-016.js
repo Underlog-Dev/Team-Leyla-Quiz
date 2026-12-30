@@ -150,5 +150,67 @@ DYK.add([
   "verified": "2026-12-30",
   "status": "verified",
   "notes": "Both pages agree: 8 June 793, church of St Cuthbert on Lindisfarne, Alcuin wrote letters to Higbald, shock because of the holy target. Sea arrival is History Today only (Alcuin said no one expected attack from the sea). The 'blood of the priests' quote is English Heritage only, attributed. The closing line is light framing, not a claim of 'first raid'. Left out: fate of monks, relic journey, Sicga, exact Alcuin location details."
+},
+{
+  "id": "dyk-0815",
+  "topic": "dick-turpin-handwriting-york-1739",
+  "title": "The Highwayman Caught by His Own Handwriting",
+  "cats": [
+    "crime",
+    "british",
+    "legends"
+  ],
+  "len": "short",
+  "location": "York, England",
+  "date": "1739",
+  "hook": "Dick Turpin, the most famous highwayman in English legend, was unmasked by something as ordinary as a letter.",
+  "text": "Dick Turpin, the most famous highwayman in English legend, was unmasked by something as ordinary as a letter.\n\nHe had been living under a false name, and he wrote a letter. It ended up with someone who had taught him as a boy, and that person recognised his handwriting. Turpin was tried, and he was hanged at York in 1739.\n\nThe romantic bits of his legend came later. The famous gallop from London to York is not something he did: one account says it was a ride by another man, William Nevison, that was pinned on him in later stories, and another says a novelist invented it in the 1800s.\n\nThe real Turpin was a much less glamorous figure.",
+  "question": "Would a little handwriting have given you away?",
+  "sources": [
+    {
+      "title": "The Death of Dick Turpin",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/months-past/death-dick-turpin"
+    },
+    {
+      "title": "Dick Turpin: five myths about the 18th-century highwayman debunked",
+      "publisher": "The Conversation (University of Southampton)",
+      "url": "https://theconversation.com/dick-turpin-five-myths-about-the-18th-century-highwayman-debunked-225004"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: hanged 1739 (York per The Conversation; History Today says taken to York Castle, tried and hanged), false name, his handwriting on a letter was recognised by someone who had taught him, London-York ride is legend not fact. The two pages differ on who recognised it (postmaster vs school tutor), the alias spelling (Parmen/Palmer), who received the letter and the origin of the ride myth (chapbooks attributing Nevison's ride vs Ainsworth's Rookwood 1834), so both versions of the ride origin are hedged and neither the alias nor the identifier's job is stated. Left out: age 33, butcher/deer gang, Gregory Gang, rooster quarrel, price on his head, Black Bess."
+},
+{
+  "id": "dyk-0816",
+  "topic": "operation-paperclip-overcast-von-braun",
+  "title": "The Secret Programme That Brought German Rocket Experts to America",
+  "cats": [
+    "war",
+    "history",
+    "space"
+  ],
+  "len": "short",
+  "location": "United States and Germany",
+  "date": "1945 onwards",
+  "hook": "After the Second World War, the United States quietly brought German scientists and engineers to work on its own projects.",
+  "text": "After the Second World War, the United States quietly brought German scientists and engineers to work on its own projects.\n\nThe programme began as Operation Overcast and was later renamed Operation Paperclip, though the National Air and Space Museum says that name is something of a misnomer. Among those recruited was the rocket engineer Wernher von Braun, who had been central to Germany's V-2 rocket. He and colleagues were sent to Fort Bliss in Texas, and he went on to work on America's Saturn rockets with NASA.\n\nThe aim was to gain German expertise, and to keep it out of Soviet hands as the Cold War developed.\n\nThe programme remains controversial. Both sources say evidence of some recruits' Nazi pasts was played down or covered up.",
+  "question": "Is a scientist's skill ever worth overlooking their past?",
+  "sources": [
+    {
+      "title": "Project Paperclip and American Rocketry after World War II",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://www.airandspace.si.edu/stories/editorial/project-paperclip-and-american-rocketry-after-world-war-ii"
+    },
+    {
+      "title": "What was Operation Paperclip?",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/what-was-operation-paperclip"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: originally Overcast, later Paperclip; German rocket specialists incl. von Braun brought to Fort Bliss, Texas; Saturn rockets/NASA; aim to benefit from German expertise and keep it from the Soviets; incriminating Nazi records were covered up or whitewashed. Left out: number of scientists (History ~1,600 incl. families; Smithsonian gives no total), start year (neither), the origin of the name (neither explains it), Nazi Party share (Smithsonian only)."
 }
 ]);
