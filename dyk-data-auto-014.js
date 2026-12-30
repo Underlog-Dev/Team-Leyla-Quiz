@@ -449,5 +449,155 @@ DYK.add([
   "verified": "2026-12-30",
   "status": "verified",
   "notes": "Racing Post + Guinness: wins 1973/74/77, only horse to win three times, second 1975 and 1976. Racing Post + Jockey Club (third page opened): McCain, Southport, Fletcher, Crisp. Racing Post only: death/burial, attributed in text. Crisp \"led by about 20 lengths\" Racing Post + Jockey Club; phrase \"once led\" is mild paraphrase. Racing Post and Jockey Club count as different organisations."
+},
+{
+  "id": "dyk-0784",
+  "topic": "maradona-hand-of-god-goal-of-century-1986",
+  "title": "Two Goals in Four Minutes",
+  "cats": [
+    "sport",
+    "history"
+  ],
+  "len": "short",
+  "location": "Estadio Azteca, Mexico City",
+  "date": "22 June 1986",
+  "hook": "In one World Cup quarter-final, Diego Maradona scored the most controversial goal and one of the most celebrated goals in football history within four minutes.",
+  "text": "In one World Cup quarter-final, Diego Maradona scored the most controversial goal and one of the most celebrated goals in football history within four minutes. On 22 June 1986 at the Estadio Azteca, Argentina met England. Soon after the restart, a loose ball came off Steve Hodge, and Maradona put it in with his hand. England protested, but the goal stood. He later joked that it was scored a little with the head of Maradona and a little with the hand of God. Four minutes later he picked up the ball in his own half, dribbled past a string of English players, rounded goalkeeper Peter Shilton and scored. It became known as the Goal of the Century. Argentina won 2-1, with Gary Lineker getting England's goal.",
+  "question": "Which goal do you remember more?",
+  "sources": [
+    {
+      "title": "30 years on: Maradona's 'hand of God'",
+      "publisher": "UEFA.com",
+      "url": "https://www.uefa.com/uefaeuro/history/news/0253-0d818e7ae229-235c7915f403-1000--30-years-on-maradonas-hand-of-god/"
+    },
+    {
+      "title": "World Cup Classic Matches: Argentina 2-1 England (1986 quarterfinal)",
+      "publisher": "ESPN",
+      "url": "https://africa.espn.com/football/story/_/id/37372670/argentina-2-1-england-1986-world-cup"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: quarter-final 22 June 1986 Azteca; first goal soon after restart off Hodge, handball, stood; second goal four minutes later, solo dribble past Shilton; Argentina 2-1, Lineker scored. Hand of God quote is ESPN only (UEFA gives a different quote), so worded as \"later joked\". Goal of the Century label ESPN only. Referee name conflicts, left out."
+},
+{
+  "id": "dyk-0785",
+  "topic": "rorkes-drift-1879-eleven-victoria-crosses",
+  "title": "Eleven Victoria Crosses in One Night",
+  "cats": [
+    "war",
+    "british"
+  ],
+  "len": "short",
+  "location": "Rorke's Drift, Natal",
+  "date": "22-23 January 1879",
+  "hook": "After the shock of defeat at Isandlwana, a small British post at Rorke's Drift held out for about twelve hours.",
+  "text": "After the shock of defeat at Isandlwana, a small British post at Rorke's Drift held out for about twelve hours. The fighting began on 22 January 1879, in the late afternoon, and carried on into the next day. Up to about 4,000 Zulu warriors attacked a garrison of roughly 150, depending on how you count. The defence was commanded by Lieutenant John Chard of the Royal Engineers and Lieutenant Gonville Bromhead of the 24th Foot. Seventeen defenders were killed and nearly all the survivors were wounded. Eleven Victoria Crosses were awarded for the defence, along with five Distinguished Conduct Medals.",
+  "question": "Would you have stayed?",
+  "sources": [
+    {
+      "title": "Defence of Rorke's Drift",
+      "publisher": "National Army Museum",
+      "url": "https://www.nam.ac.uk/explore/defence-rorkes-drift"
+    },
+    {
+      "title": "Battle of Rorke's Drift: Heroic Stand of the Anglo-Zulu War",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/article/2910/battle-of-rorkes-drift/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: 22-23 Jan 1879 after Isandlwana, about 12 hours, up to 4,000 attackers, Chard and Bromhead, eleven VCs plus five DCMs, 17 defenders killed. Garrison size conflicts (about 150 vs 140/81), so hedged as roughly 150. Zulu dead conflict, left out. Claim \"most VCs for a single action\" unsupported, left out."
+},
+{
+  "id": "dyk-0786",
+  "topic": "krampus-st-nicholas-companion-alpine-folklore",
+  "title": "Krampus: The Christmas Companion Nobody Wants",
+  "cats": [
+    "legends",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Austria and the Alpine region",
+  "date": "5-6 December",
+  "hook": "In Alpine folklore, St Nicholas has a companion who is not there to hand out presents.",
+  "text": "In Alpine folklore, St Nicholas has a companion who is not there to hand out presents. Krampus is a horned, hairy figure linked to Austria and nearby German-speaking lands. Where Nicholas rewards good children, Krampus threatens or punishes naughty ones, with birch switches and a sack. Nicholas visits on 5 or 6 December. In the late 1800s, \"Greetings from Krampus\" postcards became a craze in Germany and Austria. Revived interest in those cards helped bring him to the US, and the 2015 film Krampus was a hit. Many people say Krampus has pagan roots, but the Library of Congress calls those claims unsupported and points instead to medieval plays about St Nicholas.",
+  "question": "Would you have been scared of him?",
+  "sources": [
+    {
+      "title": "Krampus Christmas Legend Origin",
+      "publisher": "HISTORY (History.com)",
+      "url": "https://www.history.com/news/krampus-christmas-legend-origin"
+    },
+    {
+      "title": "Krampus: Origins and Development of a Winter Devil",
+      "publisher": "Library of Congress (Folklife Today)",
+      "url": "https://blogs.loc.gov/folklife/2025/12/krampus-origins-and-development-of-a-winter-devil/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: horned hairy Alpine figure, companion/punisher to St Nicholas, 5/6 December, birch switches and sack, Krampus postcards late 1800s, revival via Beauchamp books, 2015 film. Pagan origin: HISTORY says roots in pagan solstice, LOC calls it unsupported; presented as disputed, attributed to LOC. Names, regional detail, half-goat left out (single-source)."
+},
+{
+  "id": "dyk-0787",
+  "topic": "lusitania-sinking-1915-eighteen-minutes",
+  "title": "Eighteen Minutes Off the Irish Coast",
+  "cats": [
+    "war",
+    "survival"
+  ],
+  "len": "short",
+  "location": "off the coast of Ireland",
+  "date": "7 May 1915",
+  "hook": "The liner Lusitania sank in under twenty minutes.",
+  "text": "The liner Lusitania sank in under twenty minutes. On 7 May 1915, on her way from New York to Liverpool, she was hit by a torpedo from the German submarine U-20. There was a second explosion, and what caused it is still not fully explained. Around 1,200 people died, including 128 Americans. Germany said the ship carried munitions, and shells and ammunition were indeed aboard. The sinking caused international outrage, was used in British propaganda, and is seen as one of the steps on the road to American entry into the war in 1917.",
+  "question": "How much does one event change a war?",
+  "sources": [
+    {
+      "title": "18 Minutes That Shocked the World",
+      "publisher": "Imperial War Museums",
+      "url": "https://www.iwm.org.uk/history/18-minutes-that-shocked-the-world"
+    },
+    {
+      "title": "The Sinking of the Lusitania",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/maritime-history/sinking-lusitania"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: 7 May 1915, U-20, New York to Liverpool, one torpedo then second explosion of uncertain cause, under 20 minutes, about 1,200 dead, 128 Americans, ammunition aboard, outrage/propaganda/US entry 1917. \"Britain denied\" RMG only, attributed loosely. Exact times, passenger totals, survivor count left out (differ or derived)."
+},
+{
+  "id": "dyk-0788",
+  "topic": "otto-lilienthal-glider-king-wright-brothers",
+  "title": "The Glider King Who Inspired the Wrights",
+  "cats": [
+    "inventions",
+    "deaths"
+  ],
+  "len": "short",
+  "location": "near Berlin, Germany",
+  "date": "1891-1896",
+  "hook": "Before the Wright brothers, a German engineer made roughly two thousand documented glider flights.",
+  "text": "Before the Wright brothers, a German engineer made roughly two thousand documented glider flights. Otto Lilienthal began his gliding work in 1891 and kept at it for about five years. On 9 August 1896, a gust or stall sent his glider down from around 50 feet, on a hill near Berlin. He died of his injuries. He is reportedly said to have uttered the line \"Sacrifices must be made\", though Smithsonian Magazine says it first appeared in print in 1930 and is doubtful as a true last utterance. The Wright brothers admired him, and Wilbur Wright is quoted as saying that his own serious interest in flight began with the news of Lilienthal's death.",
+  "question": "Would you have been brave enough to jump off that hill?",
+  "sources": [
+    {
+      "title": "The Last Flight of Germany's Glider King, Who Inspired the Wright Brothers",
+      "publisher": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/articles/the-final-flight-of-the-glider-king"
+    },
+    {
+      "title": "The Last Words of Otto Lilienthal",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/daily-planet/last-words-otto-lilienthal-180960084/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: gliding from 1891 for about five years, roughly 2,000 flights, 9 Aug 1896 fall of about 50 feet near Berlin, died of injuries, \"Sacrifices must be made\" attributed, Wright admiration. Date of death conflicts (10 Aug vs same day), left out. Wilbur quote Smithsonian only, attributed. Quote first printed 1930: Smithsonian only, attributed."
 }
 ]);
