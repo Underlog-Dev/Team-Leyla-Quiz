@@ -302,5 +302,95 @@ DYK.add([
   "verified": "2026-12-30",
   "status": "verified",
   "notes": "Both pages agree: William Addis of England made the first mass-produced toothbrush (LOC c.1780; History late 18th century), boar bristles, DuPont nylon in 1938. Left out: the prison/riot story (History only), the China 1498 vs about 800 years ago conflict, Wadsworth patent, chew sticks."
+},
+{
+  "id": "dyk-0820",
+  "topic": "gutenberg-bible-surviving-copies",
+  "title": "The Gutenberg Bibles That Survived",
+  "cats": [
+    "inventions",
+    "history"
+  ],
+  "len": "short",
+  "location": "Mainz, Germany",
+  "date": "1450s",
+  "hook": "Fewer than fifty Gutenberg Bibles are known to survive today, and less than half of those are complete.",
+  "text": "Fewer than fifty Gutenberg Bibles are known to survive today, and less than half of those are complete.\n\nJohannes Gutenberg began printing them in Mainz in the 1450s. Estimates of how many were made vary, from around 180 to a range of 70 to 270, and most were printed on paper, with around 45 on vellum.\n\nThe printing was only part of the job. Chapter headings and other details were finished by hand afterwards, so copies differ from one another.",
+  "question": "Would you swap your phone for a book that took this much work?",
+  "sources": [
+    {
+      "title": "The Gutenberg Bible",
+      "publisher": "Harvard Library",
+      "url": "https://library.harvard.edu/collections/gutenberg-bible"
+    },
+    {
+      "title": "7 Things You May Not Know About the Gutenberg Bible",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/7-things-you-may-not-know-about-the-gutenberg-bible"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: surviving copies number 48 (Harvard) or 49 (History), fewer than half complete; most on paper and roughly 45 on vellum; headings and capitals added by hand; Mainz and early 1450s (History; Harvard gives 1448 press in Mainz). Print run is given as a range because the pages differ (History about 180; Harvard 70 to 270). Left out: exact count, 42 lines, exact date, ink details, 170 calfskins. 'Copies differ' is a mild inference from hand-finishing."
+},
+{
+  "id": "dyk-0821",
+  "topic": "machu-picchu-bingham-1911-search-for-inca-capital",
+  "title": "The Explorer Who Was Looking for a Different Lost City",
+  "cats": [
+    "ancient",
+    "history"
+  ],
+  "len": "short",
+  "location": "Cusco region, Peru",
+  "date": "24 July 1911",
+  "hook": "On 24 July 1911, the American explorer Hiram Bingham reached Machu Picchu, though it was not really the city he had come to find.",
+  "text": "On 24 July 1911, the American explorer Hiram Bingham reached Machu Picchu, though it was not really the city he had come to find.\n\nBingham was a Yale lecturer who had gone to Peru in search of the last capital of the Incas. He was pointed towards the ruins by local people, who knew the area far better than he did, and his later publicity made the site world-famous.\n\nHis fame came with a long argument. Peru later sued Yale over the artefacts he had taken home, and the dispute rumbled on for years.\n\nIt is a reminder that publicising a place is not the same as discovering it.",
+  "question": "Who do you think really gets the credit for a discovery?",
+  "sources": [
+    {
+      "title": "Who Discovered Machu Picchu?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/who-discovered-machu-picchu-52654657/"
+    },
+    {
+      "title": "Finding Machu Picchu: A Look at Explorer Hiram Bingham, a Real-Life Indiana Jones",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/adventure/article/machu-picchu-hiram-bingham"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: 24 July 1911; Bingham taught/lectured at Yale; he was searching for the Incas' last (fabled) capital; local people (farmers per Smithsonian, informants per NatGeo) directed him; Peru sued Yale over artefacts. Left out: Arteaga (neither names him), Vilcabamba/Vitcos detail, the German engineer claim, the 2011-12 return (neither covers it)."
+},
+{
+  "id": "dyk-0822",
+  "topic": "hannibal-alps-218-bc-route-debate",
+  "title": "Hannibal, the Alps and 37 Elephants",
+  "cats": [
+    "ancient",
+    "war"
+  ],
+  "len": "short",
+  "location": "The Alps",
+  "date": "218 BC",
+  "hook": "In 218 BC the Carthaginian general Hannibal led an army, including 37 elephants, across the Alps to attack Rome.",
+  "text": "In 218 BC the Carthaginian general Hannibal led an army, including 37 elephants, across the Alps to attack Rome.\n\nHistorians still argue about exactly where he went. Researchers studying ancient soil deposits, including traces linked to animal dung, have pointed to the high Col de la Traversette on the French and Italian border. Livy's account says the crossing took just 16 days.\n\nThe sources do not agree on how big his army was, so the numbers are best treated with caution.\n\nStill, the march became one of the most famous journeys in military history.",
+  "question": "Would you have followed an elephant over a mountain pass?",
+  "sources": [
+    {
+      "title": "How Hannibal Crossed the Alps",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/hannibal-crosses-alps"
+    },
+    {
+      "title": "How (and Where) Did Hannibal Cross the Alps? Experts Finally Have Answers",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/62265-hannibal-alps-crossing-mystery.html"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: 218 BC, 37 elephants, route still debated, soil/dung evidence points to Col de la Traversette, 16 days. Army size conflicts (70,000 men and 20,000 horses vs 30,000 soldiers and 15,000 horses) so no numbers given beyond elephants. Left out: elephant survivors, Cannae, snow tricks, Polybius quotes. Title of the History page is as fetched; Live Science describes the Col du Clapier as the most obvious route."
 }
 ]);
