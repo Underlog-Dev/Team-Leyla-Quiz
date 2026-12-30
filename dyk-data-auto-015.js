@@ -359,5 +359,154 @@ DYK.add([
   "verified": "2026-12-30",
   "status": "verified",
   "notes": "Both pages agree: Amsterdam Hilton bed-in 25-31 March, pyjamas, press access, honeymoon used as protest, \"commercial for peace\" quote, Montreal Queen Elizabeth Hotel bed-in at end of May about a week, song as protest anthem/rallying cry. Hotel-room recording and visitors are HISTORY only (attributed); TIME says Lennon was inspired to write it there. Left out: Gibraltar wedding date (TIME only), Bahamas (neither page), named visitors, release dates, Smothers."
+},
+{
+  "id": "dyk-0801",
+  "topic": "gunpowder-plot-monteagle-letter-1605",
+  "title": "The Anonymous Letter That Saved Parliament",
+  "cats": [
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1605",
+  "hook": "On 26 October 1605 a nobleman was handed an anonymous letter that may have saved Parliament.",
+  "text": "On 26 October 1605 a nobleman was handed an anonymous letter that may have saved Parliament.\n\nIt was addressed to Lord Monteagle, and delivered by a stranger in the road. It warned him to find an excuse not to attend the opening of Parliament. He passed it on, and the authorities began to look.\n\nIn the early hours of 5 November 1605, Guy Fawkes was discovered in the vaults beneath the House of Lords. The National Archives says 36 barrels of gunpowder were found there, and Royal Museums Greenwich says the barrels turned up later.\n\nRoyal Museums Greenwich says an Act of Parliament made sure the plot's failure was marked every year, which is how Bonfire Night began.",
+  "question": "Who do you think wrote the letter?",
+  "sources": [
+    {
+      "title": "The Monteagle letter",
+      "publisher": "The National Archives",
+      "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-monteagle-letter/"
+    },
+    {
+      "title": "What was the Gunpowder Plot?",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/topics/gunpowder-plot-what-history-behind-bonfire-night"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: 1605, Monteagle letter dated 26 Oct, anonymous, delivered in the road, warned him not to attend Parliament, Fawkes found in vaults/cellar beneath the House of Lords, 36 barrels, 4-5 Nov. They differ on timing of the barrels (TNA: night of 4 Nov; RMG: arrest in early hours of 5 Nov, barrels later) so the text gives both. Bonfire Night marking is RMG only (an Act of Parliament); Act name and year not confirmed so left out. Left out: torture, executions, who showed the letter to whom, authorship (unknown on both pages)."
+},
+{
+  "id": "dyk-0802",
+  "topic": "queen-live-aid-wembley-1985",
+  "title": "Queen's Twenty Minutes at Live Aid",
+  "cats": [
+    "music",
+    "british"
+  ],
+  "len": "short",
+  "location": "Wembley Stadium, London",
+  "date": "13 July 1985",
+  "hook": "On 13 July 1985 Queen walked onto the Live Aid stage at Wembley with only about twenty minutes to play.",
+  "text": "On 13 July 1985 Queen walked onto the Live Aid stage at Wembley with only about twenty minutes to play.\n\nBoth History.com and uDiscover Music describe a tightly planned set: a medley of six songs, opening with Bohemian Rhapsody at the piano and finishing with We Will Rock You and We Are the Champions. They rehearsed at the Shaw Theatre in London beforehand.\n\nThe moment people still talk about is Freddie Mercury leading the crowd in a call-and-response, and both articles say it has been called \"the note heard around the world\".\n\nFor a band some thought was past its best, it was a big night.",
+  "question": "Which song would you have put in a twenty-minute set?",
+  "sources": [
+    {
+      "title": "Freddie Mercury and Queen's Live Aid performance",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/freddie-mercury-queen-live-aid-performance-1985"
+    },
+    {
+      "title": "Queen at Live Aid: How Rock's Royalty Stole The Show",
+      "publisher": "uDiscover Music",
+      "url": "https://www.udiscovermusic.com/stories/queen-live-aid-concert-performance"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: 13 July 1985, Wembley, six-song medley in the same order, opened with Bohemian Rhapsody at the piano, Shaw Theatre rehearsals, crowd call-and-response, \"the note heard around the world\", band hesitated about Live Aid. Set length differs (20 vs 21 minutes) so given as about twenty. \"Past its best\" is HISTORY only (band seen as past its prime) and light. Left out: rehearsal length, crowd size, TV audience, Mercury clothing, polls, quotes."
+},
+{
+  "id": "dyk-0803",
+  "topic": "holi-festival-holika-prahlad-krishna-radha",
+  "title": "Holi: Why India Throws Colour at Spring",
+  "cats": [
+    "cultures",
+    "legends"
+  ],
+  "len": "short",
+  "location": "India and South Asia",
+  "date": "Spring",
+  "hook": "Holi is the Hindu spring festival where people throw coloured powder at each other.",
+  "text": "Holi is the Hindu spring festival where people throw coloured powder at each other.\n\nThe night before the colour day comes Holika Dahan, a bonfire night. Both National Geographic and History.com link it to the story of Prahlad, a boy who worshipped Vishnu, and the demoness Holika, who dies while Prahlad survives. It is told as good beating evil.\n\nThe colours have their own story. In the legend, a demon turned the god Krishna's skin blue, he feared Radha would not love him, and his mother suggested he colour Radha's face.\n\nAnd the powder itself is called gulal.",
+  "question": "What colour would you pick first?",
+  "sources": [
+    {
+      "title": "9 things to know about Holi, India's most colorful festival",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/facts-hindu-holi-festival"
+    },
+    {
+      "title": "Holi: The Festival of Colors",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/holi"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: spring festival, bonfire night before, Prahlad/Holika/Vishnu legend as good over evil, Krishna and Radha colour story (his skin turned blue by a demon and his mother suggesting he colour Radha), gulal. Left out: Holika fire immunity (NatGeo only), how the king tried to kill Prahlad (pages differ), age of the festival (HISTORY only), colour meanings (differ), dates."
+},
+{
+  "id": "dyk-0804",
+  "topic": "kumbh-mela-unesco-2017-four-cities",
+  "title": "The Festival That Rotates Between Four Cities",
+  "cats": [
+    "cultures"
+  ],
+  "len": "short",
+  "location": "India",
+  "date": "Inscribed 2017",
+  "hook": "The Kumbh Mela is a Hindu pilgrimage festival that moves between four Indian cities.",
+  "text": "The Kumbh Mela is a Hindu pilgrimage festival that moves between four Indian cities.\n\nThe cities are Prayagraj (once called Allahabad), Haridwar, Ujjain and Nashik. Pilgrims bathe in a sacred river, which both UNESCO and a CNN report on the 2025 festival say is believed to wash away sins and free people from the cycle of rebirth.\n\nIn 2017 UNESCO added it to its list of intangible cultural heritage of humanity. UNESCO calls it the largest peaceful congregation of pilgrims on earth, and CNN describes it as the world's largest religious gathering.\n\nCNN also tells a legend: gods and demons fought over a pitcher of the elixir of immortality, and four drops fell in those four places.",
+  "question": "Could you find your friends in a crowd of millions?",
+  "sources": [
+    {
+      "title": "Kumbh Mela",
+      "publisher": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/rl/kumbh-mela-01258"
+    },
+    {
+      "title": "One of the world's greatest religious spectacles is underway",
+      "publisher": "CNN (via Yahoo)",
+      "url": "https://www.yahoo.com/news/one-world-greatest-religious-spectacles-050515866.html"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: four host cities rotating, bathing in sacred river for liberation from sins, UNESCO inscription 2017, described as the largest gathering of its kind. Legend is CNN only (attributed). Left out: how often it is held (UNESCO says every four years, CNN every three, Maha every 12), crowd numbers (CNN forecast only), 2025 details."
+},
+{
+  "id": "dyk-0805",
+  "topic": "stockholm-syndrome-norrmalmstorg-1973",
+  "title": "The Bank Robbery That Named Stockholm Syndrome",
+  "cats": [
+    "crime",
+    "psychology"
+  ],
+  "len": "short",
+  "location": "Stockholm, Sweden",
+  "date": "August 1973",
+  "hook": "In August 1973 a robbery at a bank in Stockholm gave psychology one of its most famous phrases.",
+  "text": "In August 1973 a robbery at a bank in Stockholm gave psychology one of its most famous phrases.\n\nA gunman, Jan-Erik Olsson, took four bank employees hostage at Norrmalmstorg square and demanded three million kronor and the release of Clark Olofsson to join him. The siege lasted six days and was shown on live television, and the prime minister, Olof Palme, became involved.\n\nSome of the hostages appeared to side with their captors rather than the police. The psychiatrist Nils Bejerot, who advised the police, described this, and it became known as Stockholm syndrome.\n\nAP says it is not an official diagnosis, and some experts question whether it is a condition at all.",
+  "question": "Why do you think people sometimes bond with someone who frightens them?",
+  "sources": [
+    {
+      "title": "The Real Bank Robbery That Gave the World Stockholm Syndrome",
+      "publisher": "TIME",
+      "url": "https://www.time.com/5874808/stockholm-syndrome-history/"
+    },
+    {
+      "title": "What is Stockholm syndrome? It all started with a bank robbery 50 years ago",
+      "publisher": "NBC New York (AP)",
+      "url": "https://www.nbcnewyork.com/news/national-international/what-is-stockholm-syndrome-it-all-started-with-a-bank-robbery-50-years-ago/4623162/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: August 1973, Norrmalmstorg, Olsson, Olofsson brought to the bank, three million kronor, four hostages, live TV, Palme involved, some hostages sided with captors, Bejerot. Six days is stated by TIME and implied by AP dates. Not an official diagnosis and expert doubt are AP only (attributed). Left out: Kreditbanken name, tear gas ending, Kristin Enmark quote, other cases."
 }
 ]);
