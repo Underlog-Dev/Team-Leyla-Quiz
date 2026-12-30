@@ -491,5 +491,222 @@ DYK.add([
   "verified": "2026-12-30",
   "status": "verified",
   "notes": "Both: plough parts. Museums Victoria: armour for each of four members, bullet-stopping but heavy. SLV: stolen/gifted parts unconfirmed, Ned suit held by SLV. National Museum of Australia page also opened (four suits, plough-related) but is a government site on the same gov.au root as SLV so not listed as a source. Left out: weights (ambiguous), injuries, capture and hanging, quote, where other suits are."
+},
+{
+  "id": "dyk-0869",
+  "topic": "henry-every-ganj-i-sawai-1695-vanished",
+  "title": "The pirate who robbed an emperor and vanished",
+  "cats": [
+    "crime",
+    "history",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Red Sea and Indian Ocean",
+  "date": "1694 to 1696",
+  "hook": "In 1695, the pirate Henry Every captured a Mughal treasure ship, and then he disappeared.",
+  "text": "In 1695, the pirate Henry Every captured a Mughal treasure ship, and then he disappeared. Every had led a mutiny in 1694 aboard a privateer and renamed the ship Fancy. In 1695 he sailed to the Red Sea, where he joined other pirates and went after a Mughal fleet of 25 ships. On 7 September they attacked the flagship, the Ganj-i-Sawai, and took a vast haul.\n\nThe raid was brutal, and the Mughal emperor Aurangzeb reacted by arresting several East India Company officials. The English paid compensation and put a bounty on Every's head.\n\nSome of his crew were captured and executed, but Every never was. HISTORY says he is believed to have sailed to Ireland, and Mental Floss says Ireland or England. The trail ends there, and the later tales of a pirate kingdom are legend.",
+  "question": "Where would you have disappeared to?",
+  "sources": [
+    {
+      "title": "The Most Successful Pirate You've Never Heard Of",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/henry-everys-bloody-pirate-raid-320-years-ago"
+    },
+    {
+      "title": "Henry Every and the Pirate Heist That Rocked the World",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/649921/henry-every-pirate-heist"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: 1694 mutiny, ship renamed Fancy, Red Sea 1695, Mughal fleet of 25 ships, attack on Ganj-i-Sawai on 7 September 1695, Aurangzeb arrested EIC officials, compensation and bounty, crew executed but not Every, trail goes cold (Ireland; MF adds England). Left out: loot values (different units), escort ship name (spelling differs), details of violence, Madagascar kingdom (legend, flagged by HISTORY), birth, aliases."
+},
+{
+  "id": "dyk-0870",
+  "topic": "jack-sheppard-newgate-escapes-1724",
+  "title": "Jack Sheppard, the escape artist",
+  "cats": [
+    "crime",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1724",
+  "hook": "In 1724, a young London thief called Jack Sheppard became famous for escaping from prison again and again.",
+  "text": "In 1724, a young London thief called Jack Sheppard became famous for escaping from prison again and again. He was born in Spitalfields in 1702 and trained as a carpenter's apprentice before turning to crime. He met Elizabeth Lyon, known as Edgeworth Bess, and both pages say he escaped from Newgate prison twice.\n\nHe was recaptured, guarded day and night, and hanged at Tyburn on 16 November 1724, aged 21 or 22 depending on the source. London Museum describes a huge and sympathetic crowd. National Geographic puts it at around 200,000, which would make it unusually big for the time, though that number comes from one source.",
+  "question": "Why do you think the crowd was on his side?",
+  "sources": [
+    {
+      "title": "London's most notorious thief was also a hero of the people",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/jack-sheppard-london-thief"
+    },
+    {
+      "title": "Jack Sheppard: An 18th-century working class hero",
+      "publisher": "London Museum",
+      "url": "https://londonmuseum.org.uk/collections/london-stories/jack-sheppard-18th-century-working-class-hero"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: born 1702 Spitalfields, carpenter apprentice, Edgeworth Bess, two Newgate escapes, hanged at Tyburn 16 November 1724. Age at death differs (21 vs 22) so both given. Crowd of 200,000: NatGeo only, attributed; London Museum says huge sympathetic crowd. Left out: methods of escape (accounts differ), Jonathan Wild, betrayal details."
+},
+{
+  "id": "dyk-0871",
+  "topic": "great-gold-robbery-1855-lead-shot-paris",
+  "title": "The first great train robbery",
+  "cats": [
+    "crime",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "London to Paris",
+  "date": "15 May 1855",
+  "hook": "On the night of 15 May 1855, thieves swapped £12,000 of gold bullion for lead shot, and nobody noticed until the boxes were opened in Paris.",
+  "text": "On the night of 15 May 1855, thieves swapped £12,000 of gold bullion for lead shot, and nobody noticed until the boxes were opened in Paris. The gold had been sent in locked boxes from London, and the theft is often called the first great train robbery.\n\nThe British Transport Police and the National Railway Museum agree on the four men in the gang, including the safe-cracker Edward Agar and a railway guard, James Burgess. The plot fell apart when Agar's partner, Fanny Kay, went to the authorities and Agar confessed.\n\nThe two sources differ on the exact route the boxes took, so that detail is best left vague.",
+  "question": "How would you have spotted the swap?",
+  "sources": [
+    {
+      "title": "The Great Gold Robbery, 1855",
+      "publisher": "British Transport Police",
+      "url": "https://www.btp.police.uk/police-forces/british-transport-police/areas/campaigns/our-history/crime-history/gold-robbery/"
+    },
+    {
+      "title": "Turning gold to lead: the first Great Train Robbery",
+      "publisher": "National Railway Museum (Science Museum Group)",
+      "url": "https://blog.railwaymuseum.org.uk/turning-gold-to-lead-the-first-great-train-robbery"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: night of 15 May 1855, £12,000 of gold, replaced with lead shot, discovered in Paris, guard Burgess in gang, four-man gang, Fanny Kay informed and Agar confessed. Route differs (Folkestone/Boulogne vs London-Dover) so left vague. Name spellings differ (Pierce/Peirce, Burges). NRM is a museum blog; BTP is a police history page. Left out: method details (NRM only), shares, sentences."
+},
+{
+  "id": "dyk-0872",
+  "topic": "pavlova-australia-new-zealand-dispute-1926",
+  "title": "Who invented the pavlova?",
+  "cats": [
+    "food",
+    "cultures",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Australia and New Zealand",
+  "date": "1926 to 1935",
+  "hook": "Australia and New Zealand both claim to have invented the pavlova, and the evidence does not settle it.",
+  "text": "Australia and New Zealand both claim to have invented the pavlova, and the evidence does not settle it. The dessert is named after the ballerina Anna Pavlova, who toured both countries in 1926.\n\nThe Australian claim is that a chef called Herbert Sachse created it in 1935 at the Esplanade Hotel in Perth, and that the hotel manager said it was as light as Pavlova. The earliest recipes actually labelled pavlova that the two pages mention are from New Zealand, though they give different examples.\n\nBoth pages also make clear that meringue-cake ideas are European and far older than either claim.",
+  "question": "Whose side are you on, over the whipped cream?",
+  "sources": [
+    {
+      "title": "The story behind pavlova, the dessert that sparked an international rivalry",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/the-story-behind-pavlova-recipe-where-to-eat"
+    },
+    {
+      "title": "The surprising truth about pavlova's origins",
+      "publisher": "RNZ",
+      "url": "https://www.rnz.co.nz/news/on-the-inside/423073/the-surprising-truth-about-pavlova-s-origins"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: Pavlova toured Australia and NZ in 1926; Sachse, Esplanade Hotel Perth, 1935; manager line about lightness; earliest labelled recipes NZ (different examples, so none named); meringue cakes European and older. Left out: NZ Wellington-chef claim (RNZ only, unverified), research duration (decade vs seven years), toppings. RNZ is a public broadcaster."
+},
+{
+  "id": "dyk-0873",
+  "topic": "ketchup-fish-sauce-origins-mease-1812",
+  "title": "Ketchup before tomatoes",
+  "cats": [
+    "food",
+    "words",
+    "history"
+  ],
+  "len": "short",
+  "location": "China, England and the USA",
+  "date": "Ancient times to 1812",
+  "hook": "Ketchup began life as a fermented fish sauce, not a tomato one.",
+  "text": "Ketchup began life as a fermented fish sauce, not a tomato one. Both HISTORY and the Smithsonian say the name and the idea appear to trace back to fermented fish sauce. In 18th-century England, 'catsups' were made from things like mushrooms, walnuts and oysters, with no tomato in sight.\n\nBoth pages also point to a Philadelphia scientist, James Mease, who published a tomato ketchup recipe in 1812. HISTORY calls it the first, while the Smithsonian says one of the first, so 'one of the earliest' is the safe version.\n\nThe Smithsonian adds that early recipes with added sugar could ferment, so bottles sometimes soured or burst.",
+  "question": "Would you have dipped your chips in fish sauce?",
+  "sources": [
+    {
+      "title": "Ketchup's Surprising Ancient History",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/ketchup-surprising-ancient-history"
+    },
+    {
+      "title": "The Birth of Non-Alcoholic Ketchup",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/legacy_blog/the-birth-of-non-alcoholic-ketchup/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: fish-sauce origin, English mushroom/walnut/oyster catsups, Mease 1812 tomato recipe (first vs one of the first). Smithsonian only: sugar causing fermentation and souring (attributed; the exploding detail is its wording). Left out: Chinese date and name derivations (HISTORY detail), Heinz 1876, 57 varieties, tomato medicine story (not in these pages)."
+},
+{
+  "id": "dyk-0874",
+  "topic": "shopping-trolley-sylvan-goldman-1937-rejected",
+  "title": "Nobody wanted the first shopping trolley",
+  "cats": [
+    "inventions",
+    "business",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Oklahoma City, USA",
+  "date": "1937",
+  "hook": "When Sylvan Goldman introduced the shopping trolley in Oklahoma City in 1937, shoppers did not want to use it.",
+  "text": "When Sylvan Goldman introduced the shopping trolley in Oklahoma City in 1937, shoppers did not want to use it. His design was a basket on a folding-chair frame, and customers rejected it. Smithsonian says men saw it as women's work, while women disliked pushing something like a pram. HISTORY says the men found it embarrassing and the women compared it to a baby carriage.\n\nHis fix was a clever one. Both pages say he hired people, models according to the Smithsonian and actors according to HISTORY, to push the carts around his shop so that real customers would copy them. It worked, and the trolley caught on.",
+  "question": "Have you ever copied what a stranger was doing in a shop?",
+  "sources": [
+    {
+      "title": "The Industrious Grocer of the 1930s Who Wanted to Make It Easier for Customers to Buy More",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/industrious-grocer-1930s-wanted-make-easier-customers-buy-more-just-needed-push-180987633/"
+    },
+    {
+      "title": "Shopping cart inventor Sylvan Goldman",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/shopping-cart-inventor-sylvan-goldman-supermarkets"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: 1937, Oklahoma City, basket on folding-chair frame, customers rejected it, Goldman hired people to push carts. Wording of the objections differs by page so each attributed. Left out: patent and nesting-cart dates (pages differ), June 4 date, number of carts in use, chain names."
+},
+{
+  "id": "dyk-0875",
+  "topic": "first-traffic-signal-westminster-1868-gas-explosion",
+  "title": "London's first traffic light exploded",
+  "cats": [
+    "everyday",
+    "british",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Westminster, London, England",
+  "date": "1868",
+  "hook": "London's first traffic signal, which stood outside the Houses of Parliament in 1868, was worked by a policeman and ended with a gas explosion.",
+  "text": "London's first traffic signal, which stood outside the Houses of Parliament in 1868, was worked by a policeman and ended with a gas explosion. It was about 20 feet tall and looked like a railway signal, with arms to tell traffic to stop. By night it used red and green gas lamps, and there was no amber.\n\nA gas explosion seriously injured the constable operating it, and the signal was taken down soon afterwards. Transport for London says it was removed after a month, and that traffic lights did not return to London until 1926.\n\nSmithsonian notes that some reports claim the constable died, but treats that as unconfirmed.",
+  "question": "Would you have stood next to it?",
+  "sources": [
+    {
+      "title": "When the Street Light First Came to London, Disaster Ensued",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/when-street-light-first-came-london-disaster-ensued-180970965/"
+    },
+    {
+      "title": "TfL marks the 150th anniversary of the traffic light",
+      "publisher": "Transport for London",
+      "url": "https://nile.tfl.gov.uk/info-for/media/press-releases/2018/december/tfl-marks-the-150th-anniversary-of-the-traffic-light"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both: outside Parliament, about 20 feet, railway-signal look, red and green gas lamps (no amber, TfL), policeman operated, gas explosion seriously injured constable, removed soon after. TfL: one month, 1926 return. Smithsonian: constable-died claim unconfirmed. Left out: exact December date (Smithsonian only), inventor, base design."
 }
 ]);
