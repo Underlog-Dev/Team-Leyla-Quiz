@@ -359,5 +359,184 @@ DYK.add([
   "verified": "2026-12-30",
   "status": "verified",
   "notes": "Both agree: accidental pickup of a TV buzz by Burtt's microphone became the sound. NPR only: projector motor, USC booth, broken cable (cable left out) - hedged as Burtt's account. Fast Company only: microphone swinging - hedged \"one account\". Left out: Doppler/processing, \"first sound made\" claim."
+},
+{
+  "id": "dyk-0842",
+  "topic": "mcclintock-jumping-genes-maize",
+  "title": "The scientist who spotted genes on the move",
+  "cats": [
+    "science",
+    "body"
+  ],
+  "len": "short",
+  "location": "Cold Spring Harbor, New York, USA",
+  "date": "1950s; Nobel Prize 1983",
+  "hook": "Barbara McClintock worked out that some genes can move around, and she did it by staring at corn.",
+  "text": "Barbara McClintock worked out that some genes can move around, and she did it by staring at corn.\n\nWorking with maize at Cold Spring Harbor on Long Island, she noticed patterns of coloured spots on the kernels. She decided they were caused by pieces of DNA shifting position along the chromosomes. She published the idea in 1950 and presented it at a major meeting in 1951.\n\nThe reaction was not warm. By her own account, people were puzzled, and sometimes hostile. Researchers only began to find similar movable elements in bacteria and other living things in the following decades.\n\nIn 1983 she won the Nobel Prize in Physiology or Medicine, and she received it entirely on her own.",
+  "question": "Have you ever been sure of something that nobody else could see yet?",
+  "sources": [
+    {
+      "title": "Barbara McClintock: A Visionary Ahead of Her Time",
+      "publisher": "Carnegie Science",
+      "url": "https://carnegiescience.edu/news/barbara-mcclintock-visionary-ahead-her-time"
+    },
+    {
+      "title": "Barbara McClintock's Transposon Experiments in Maize (1931-1951)",
+      "publisher": "Arizona State University Embryo Project",
+      "url": "https://embryo.asu.edu/pages/barbara-mcclintocks-transposon-experiments-maize-1931-1951"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both agree: maize, Cold Spring Harbor, 1950 paper, 1951 symposium met with puzzlement, similar elements later found in bacteria etc., Nobel 1983 Physiology or Medicine. Left out 'only/first woman to win unshared' (sources word it differently), the 1944 start date (one source), and Emerson's date (sources inconsistent). 'Won alone' is stated by Carnegie; ASU says first woman unshared."
+},
+{
+  "id": "dyk-0843",
+  "topic": "mantis-shrimp-punch-cavitation",
+  "title": "The shrimp whose punch makes the water boil",
+  "cats": [
+    "animals",
+    "science"
+  ],
+  "len": "short",
+  "location": "Warm shallow Pacific and Indian Ocean waters",
+  "date": "Studied in a 2004 paper",
+  "hook": "A mantis shrimp can throw a punch so fast that the water in front of it boils.",
+  "text": "A mantis shrimp can throw a punch so fast that the water in front of it boils.\n\nThe species known as smashers keep a club folded against their body, held back by a spring and latch. When it releases, the club shoots out at roughly the speed of a bullet leaving a gun, something like 50 miles an hour, in a few thousandths of a second.\n\nThat speed drops the pressure of the water ahead of the club, so tiny bubbles form. When they collapse, they release a burst of energy, and even a flash of light. Not bad for a creature that is often only around ten centimetres long.",
+  "question": "Would you want one of these as a pet, or keep a very safe distance?",
+  "sources": [
+    {
+      "title": "Mantis shrimp: The crustacean that packs a punch",
+      "publisher": "Natural History Museum, London",
+      "url": "https://www.nhm.ac.uk/discover/mantis-shrimps.html"
+    },
+    {
+      "title": "The Mantis Shrimp Has the World's Fastest Punch",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/science/article/the-mantis-shrimp-has-the-worlds-fastest-punch"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both agree: spring-and-latch club, cavitation bubbles, flashes of light, speed comparable to a bullet (NHM 23 m/s; NatGeo ~50 mph = ~22 m/s), tiny strike time (NatGeo under 0.003 s). Size: NHM says most adults 2-10 cm. Left out 'fastest' claim (NatGeo's own update notes trapjaw ants are faster), 'boils' phrased via both pages' mention of boiling/low pressure."
+},
+{
+  "id": "dyk-0844",
+  "topic": "kakapo-rimu-breeding",
+  "title": "The parrot that waits for the trees",
+  "cats": [
+    "animals"
+  ],
+  "len": "short",
+  "location": "New Zealand",
+  "date": "Seasons in 2022 and 2026",
+  "hook": "The kākāpō, a big flightless parrot from New Zealand, only breeds when the trees say so.",
+  "text": "The kākāpō, a big flightless parrot from New Zealand, only breeds when the trees say so.\n\nThese birds are nocturnal, and they nest only every two to four years. The trigger is the rimu tree: when it fruits heavily, the kākāpō get going. In a lean year, they simply skip it.\n\nThat makes every good season a big event for conservationists. In 2022, a bumper season produced dozens of chicks, which helped push the total population up to roughly a quarter of a thousand birds. For a species that rare, a tree having a good year really matters.",
+  "question": "Can you think of another animal whose year runs on one particular food?",
+  "sources": [
+    {
+      "title": "Bumper breeding season boosts Kākāpō population",
+      "publisher": "New Zealand Department of Conservation",
+      "url": "https://www.doc.govt.nz/news/media-releases/2022-media-releases/bumper-breeding-season-boosts-kakapo-population/"
+    },
+    {
+      "title": "Strange bird from New Zealand set for rare breeding event as 'blood' tree fruits",
+      "publisher": "Discover Wildlife",
+      "url": "https://www.discoverwildlife.com/animal-facts/birds/kakapo-breeding-as-rimu-tree-fruits-new-zealand"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both agree: nocturnal flightless parrot, breeds every 2-4 years tied to rimu fruiting, population around 250 (DOC: 252 in 2022; Discover: fewer than 250). Left out exact counts, 55 chicks (one source), 'world's only' claim (one source), and 'about 50 in 1990s' (one source)."
+},
+{
+  "id": "dyk-0845",
+  "topic": "chandrasekhar-white-dwarf-limit",
+  "title": "The limit a young student put on dying stars",
+  "cats": [
+    "science",
+    "space"
+  ],
+  "len": "short",
+  "location": "Cambridge, England",
+  "date": "1930s; Nobel Prize 1983",
+  "hook": "A young Indian student worked out a mass limit for dying stars, and it still carries his name.",
+  "text": "A young Indian student worked out a mass limit for dying stars, and it still carries his name.\n\nSubrahmanyan Chandrasekhar headed to Cambridge on a Government of India scholarship. There, he worked on white dwarfs, the compact remains of stars like our Sun. He found that above a certain mass, somewhere around one and a half times the Sun's, a white dwarf simply cannot stay stable.\n\nThat figure is now called the Chandrasekhar limit. In 1983 he won the Nobel Prize in Physics for his studies of how stars are built and how they evolve.",
+  "question": "What do you think happens to a star that's too heavy to become a white dwarf?",
+  "sources": [
+    {
+      "title": "Subrahmanyan Chandrasekhar",
+      "publisher": "Princeton University",
+      "url": "https://cst.princeton.edu/people/subrahmanyan-chandrasekhar"
+    },
+    {
+      "title": "Research Profile - Subrahmanyan Chandrasekhar",
+      "publisher": "Lindau Nobel Laureate Meetings",
+      "url": "https://mediatheque.lindau-nobel.org/laureates/chandrasekhar/research-profile"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both agree: Cambridge study, white-dwarf limit (Princeton 1.44, Lindau about 1.5 so given as 'around one and a half'), Nobel 1983 for stellar structure and evolution. Left out sharing with William Fowler and Chicago 1937 (one source each), and the 1930 voyage at 19 and Eddington's criticism (Lindau only; nobelprize.org fetch was blocked)."
+},
+{
+  "id": "dyk-0846",
+  "topic": "eisteddfod-gorsedd-iolo-morganwg",
+  "title": "The Bardic Ceremony That Joined the Eisteddfod",
+  "cats": [
+    "cultures",
+    "history"
+  ],
+  "len": "short",
+  "location": "Carmarthen, Wales",
+  "date": "1819",
+  "hook": "Wales's national festival of poetry and music has a ceremony at its heart that was dreamed up by one man.",
+  "text": "Wales's national festival of poetry and music has a ceremony at its heart that was dreamed up by one man.\n\nThe Eisteddfod itself is old: the National Library of Wales says the first known one was hosted by Lord Rhys at Cardigan Castle in 1176. But the robed Gorsedd of the Bards is another story. Both the library and Museum Wales credit Iolo Morganwg with creating it, and say it was first joined to an eisteddfod in Carmarthen in 1819. Museum Wales even notes that its claims to great antiquity are doubtful. The first official National Eisteddfod followed at Aberdare in 1861, and the festival has run, with a few pauses, ever since.",
+  "question": "Would you fancy competing for the Chair for poetry, or the Crown?",
+  "sources": [
+    {
+      "title": "History of the National Eisteddfod",
+      "publisher": "National Library of Wales",
+      "url": "https://www.library.wales/discover-learn/education/learning-resources/the-national-eisteddfod-of-wales/history-of-the-national-eisteddfod"
+    },
+    {
+      "title": "Eisteddfod and Gorsedd join forces",
+      "publisher": "Museum Wales",
+      "url": "https://museum.wales/blog/1141/Eisteddfod-and-Gorsedd-join-forces/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both agree: Iolo Morganwg, Gorsedd joined eisteddfod at Carmarthen 1819, first National Eisteddfod Aberdare 1861. 1176 Cardigan from NLW only, attributed to it. Left out: pocket stones (museum only), 1792 Gorsedd date (NLW only), Primrose Hill (neither)."
+},
+{
+  "id": "dyk-0847",
+  "topic": "welsh-lovespoons-1667",
+  "title": "The Spoon You Give Instead of a Ring",
+  "cats": [
+    "love",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Wales",
+  "date": "1667 (oldest dated example at the museum)",
+  "hook": "In Wales, a carved wooden spoon has long been a love token.",
+  "text": "In Wales, a carved wooden spoon has long been a love token.\n\nThe People's Collection Wales dates lovespoons to at least the mid to late 1600s, and says the oldest one at St Fagans National Museum of History is dated 1667. Traditionally, they say, a suitor gave one to a sweetheart. Museum Wales adds that they were carved from a single piece of wood with simple tools, such as a pocket knife.\n\nThe symbols are said to carry meanings: a heart for love, chain links for faithfulness, keys for security. But the museum is honest that nobody is sure how the custom began, and that the meanings can be read in many ways.",
+  "question": "If you carved a spoon for someone, which symbol would you pick?",
+  "sources": [
+    {
+      "title": "Welsh lovespoons",
+      "publisher": "People's Collection Wales",
+      "url": "https://www.peoplescollection.wales/collections/434821"
+    },
+    {
+      "title": "Welsh love spoons",
+      "publisher": "Museum Wales",
+      "url": "https://museum.wales/blog/1033/Llwyau-caru/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both agree: oldest dated spoon at the museum is 1667; given by suitors to sweethearts as love tokens. Symbols and single-piece carving from Museum Wales only, hedged as \"said to\". Left out: eating-use claims, sailor myths (unsupported)."
 }
 ]);
