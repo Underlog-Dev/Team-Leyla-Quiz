@@ -59,5 +59,96 @@ DYK.add([
   "verified": "2026-12-30",
   "status": "verified",
   "notes": "Both pages agree: she worked at Harvard College Observatory examining photographic plates and found the period-luminosity relation of Cepheids, a standard candle for distances. Left out (single source or conflict): pay rates, 1,777 variables, Magellanic Cloud details, Nobel nomination, hearing loss (NWHM only); Hubble (neither page)."
+},
+{
+  "id": "dyk-0812",
+  "topic": "nellie-bly-around-the-world-1889-1890",
+  "title": "The Reporter Who Raced Around the World",
+  "cats": [
+    "history",
+    "business"
+  ],
+  "len": "short",
+  "location": "New York, USA, and around the world",
+  "date": "1889-1890",
+  "hook": "In 1889 a newspaper reporter set out to beat the fictional record from Jules Verne's Around the World in Eighty Days.",
+  "text": "In 1889 a newspaper reporter set out to beat the fictional record from Jules Verne's Around the World in Eighty Days.\n\nNellie Bly, writing for the New York World, sailed from Hoboken on the liner Augusta Victoria. Accounts say her bosses were reluctant to send a woman at all, and that she replied that if they sent a man, she would start the same day for another newspaper and beat him.\n\nOn the way she made a detour to Amiens in France to meet Verne himself. The whole journey took 72 days.",
+  "question": "Could you pack for a trip round the world in a single small bag?",
+  "sources": [
+    {
+      "title": "Nellie Bly's Record-Breaking Trip Around the World Was, to Her Surprise, a Race",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/nellie-blys-record-breaking-trip-around-world-was-to-her-surprise-race-180957910/"
+    },
+    {
+      "title": "Nellie's Milestones",
+      "publisher": "PBS American Experience",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/world-nellie-milestones"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: New York World, editors resisted sending a woman, her 'start the man... and beat him' reply, Augusta Victoria from Hoboken, meeting Verne at Amiens. The 72-day total is stated by Smithsonian and in the PBS series title, not in the PBS text. Left out: Bisland rival, Hong Kong, monkey, chartered train, Verne quote (Smithsonian only); luggage list, exact start date, itinerary (PBS only). 'Detour' is the story's wording for the Amiens trip."
+},
+{
+  "id": "dyk-0813",
+  "topic": "tollund-man-bog-body-denmark-1950",
+  "title": "The Man With the Face Preserved for Two Thousand Years",
+  "cats": [
+    "ancient",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Bjældskovdal bog, Jutland, Denmark",
+  "date": "1950",
+  "hook": "In 1950 some Danish peat cutters made a startling discovery: a man's face, so remarkably well preserved that his features were still clear.",
+  "text": "In 1950 some Danish peat cutters made a startling discovery: a man's face, so remarkably well preserved that his features were still clear.\n\nThe man had in fact died over two thousand years earlier, in the Iron Age, and the acidic, oxygen-poor bog had kept his body and features remarkably intact. He had a leather rope around his neck, and examination showed he had been hanged.\n\nWhy it happened is still debated. Researchers do not agree on whether he was a sacrifice, a punishment or something else.\n\nToday Tollund Man, named after the nearby village, is one of the most famous attractions at Silkeborg Museum in Denmark.",
+  "question": "What would you most want to ask someone from the Iron Age?",
+  "sources": [
+    {
+      "title": "He's the most famous of Europe's bog bodies. But who was Tollund Man?",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/tollund-man-bog-body-life-death"
+    },
+    {
+      "title": "Tollund Man and Elling Woman",
+      "publisher": "Museum Silkeborg",
+      "url": "https://www.museumsilkeborg.dk/Default.aspx?ID=593"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: found 1950 in Bjældskovdal bog, Jutland; Iron Age, roughly 2,350-2,400 years ago; leather rope around neck, died by hanging; face remarkably preserved; displayed at Silkeborg Museum. Peat cutters both; the police call was dropped as single-sourced. Left out (conflicts): exact age at death, radiocarbon range (405-380 BC vs about 350 BC), last meal (fish vs purely vegetarian). Why he died: NatGeo says unclear; no claim made."
+},
+{
+  "id": "dyk-0814",
+  "topic": "lindisfarne-viking-raid-793",
+  "title": "The Raid That Shocked Christian Europe",
+  "cats": [
+    "history",
+    "war",
+    "british"
+  ],
+  "len": "short",
+  "location": "Lindisfarne, Northumberland, England",
+  "date": "8 June 793",
+  "hook": "On 8 June 793, raiders from the sea struck one of the holiest places in Anglo-Saxon England.",
+  "text": "On 8 June 793, raiders from the sea struck one of the holiest places in Anglo-Saxon England.\n\nThe target was the church of St Cuthbert on Lindisfarne, off the Northumbrian coast. It was a sacred centre of the kingdom, which is why the attack landed like a thunderclap.\n\nThe scholar Alcuin, who was living in Charlemagne's circle in Francia, wrote to Lindisfarne's bishop, Higbald, and was appalled. He wrote that the church was spattered with the blood of the priests of God.\n\nIt showed Anglo-Saxon England that the sea could bring danger to even its most sacred places.",
+  "question": "Why do you think this one raid is remembered above all the others?",
+  "sources": [
+    {
+      "title": "Viking Raid on Lindisfarne",
+      "publisher": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid"
+    },
+    {
+      "title": "Vikings Attack Lindisfarne",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/node/56054"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: 8 June 793, church of St Cuthbert on Lindisfarne, Alcuin wrote letters to Higbald, shock because of the holy target. Sea arrival is History Today only (Alcuin said no one expected attack from the sea). The 'blood of the priests' quote is English Heritage only, attributed. The closing line is light framing, not a claim of 'first raid'. Left out: fate of monks, relic journey, Sicga, exact Alcuin location details."
 }
 ]);
