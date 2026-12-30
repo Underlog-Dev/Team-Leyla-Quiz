@@ -392,5 +392,66 @@ DYK.add([
   "verified": "2026-12-30",
   "status": "verified",
   "notes": "Both pages agree: 218 BC, 37 elephants, route still debated, soil/dung evidence points to Col de la Traversette, 16 days. Army size conflicts (70,000 men and 20,000 horses vs 30,000 soldiers and 15,000 horses) so no numbers given beyond elephants. Left out: elephant survivors, Cannae, snow tricks, Polybius quotes. Title of the History page is as fetched; Live Science describes the Col du Clapier as the most obvious route."
+},
+{
+  "id": "dyk-0823",
+  "topic": "boudica-revolt-iceni-ad-60",
+  "title": "The Queen Who Burned Three Roman Towns",
+  "cats": [
+    "british",
+    "history",
+    "war"
+  ],
+  "len": "short",
+  "location": "Colchester, London and St Albans, England",
+  "date": "AD 60-61",
+  "hook": "Around AD 60, a queen of the Iceni led a rebellion that left three Roman towns in Britain in flames.",
+  "text": "Around AD 60, a queen of the Iceni led a rebellion that left three Roman towns in Britain in flames.\n\nBoudica's husband, Prasutagus, ruled the Iceni in eastern Britain. When he died, the Romans moved in and seized Iceni lands, and accounts say Boudica was flogged and her daughters were attacked. The rebellion that followed burned Colchester, London and St Albans.\n\nArchaeologists have found burnt layers from the destruction, and the death toll is thought to have run into the tens of thousands. Roman sources do not agree on the exact figures.\n\nThe revolt was eventually put down by the Romans.",
+  "question": "Why do you think Boudica is still remembered when so many others are not?",
+  "sources": [
+    {
+      "title": "Boudica: Rebel queen of the Iceni",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/boudica-rebel-queen-iceni/"
+    },
+    {
+      "title": "Boudica's Revolt AD 60-61",
+      "publisher": "Warwick Classics Network, University of Warwick",
+      "url": "https://warwick.ac.uk/fac/arts/classics/warwickclassicsnetwork/romancoventry/resources/boudica/revolt"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "Both pages agree: Iceni, Prasutagus died, Romans seized land, Boudica flogged and daughters raped, Camulodunum (Colchester), London and Verulamium (St Albans) attacked and burned, a Roman victory at the end, dates around AD 60-61. Left out: exact year (Warwick discusses 60 vs 61 and 62 tablets), terms of the will (pages differ), casualty figures beyond 'tens of thousands' (London 'tens of thousands'; Warwick Tacitus about 70,000, Mattingly about 35,000), battle location, her death, the Cassius Dio quote (London only), burnt layer at London (London only) - the burnt-layer claim rests on both for Colchester."
+},
+{
+  "id": "dyk-0824",
+  "topic": "colditz-glider-goldfinch-plans",
+  "title": "The Glider Built Inside a Prison Castle",
+  "cats": [
+    "war",
+    "survival"
+  ],
+  "len": "quick",
+  "location": "Colditz Castle, Germany",
+  "date": "Second World War",
+  "hook": "Prisoners of war inside Colditz Castle once built a glider to fly themselves out.",
+  "text": "Prisoners of war inside Colditz Castle once built a glider to fly themselves out. It was designed by Flight Lieutenant Goldfinch, and the hand-drawn plans survive.",
+  "question": "Would you have trusted a homemade glider to get you home?",
+  "sources": [
+    {
+      "title": "Real-life escape attempts by Allied prisoners of war",
+      "publisher": "Imperial War Museums",
+      "url": "https://www.iwm.org.uk/history/second-world-war/bombing/real-life-escape-attempts-by-allied-prisoners-of-war"
+    },
+    {
+      "title": "Escaping Colditz",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/article/2791/escaping-colditz/"
+    }
+  ],
+  "verified": "2026-12-30",
+  "status": "verified",
+  "notes": "IWM confirms POWs built the glider at Colditz and holds hand-drawn plans; World History Encyclopedia names Goldfinch as designer and says the plans survive. The 1945 discovery by Allied troops is WHE only and was left out. Left out: build dates, materials, launch plan, replica flight, first name (IWM says Bill; WHE initials L. J. E.)."
 }
 ]);
