@@ -592,5 +592,160 @@ DYK.add([
   "verified": "2026-12-31",
   "status": "verified",
   "notes": "HRP + RMG: visit to Tilbury on 9 August 1588; Dudley involved; known as the Tilbury Speech; wording reported. HRP: wording survives in a 1623 letter by Dr Leonel Sharp written decades after; exact wording may differ. Univ. of Victoria: speech survives in several versions and its authenticity is debated. Left out: troop numbers, the breastplate legend (HRP calls it legend), and the full text."
+},
+{
+  "id": "dyk-0894",
+  "topic": "king-john-baggage-train-the-wash-1216",
+  "title": "The king who lost his baggage in the Wash",
+  "cats": [
+    "history",
+    "british",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "The Wash, Lincolnshire and Norfolk, England",
+  "date": "October 1216",
+  "hook": "In October 1216, King John lost part of his baggage train in the Wash, and he was dead within days.",
+  "text": "In October 1216, King John lost part of his baggage train in the Wash, and he was dead within days. The baggage tried to cross the tidal estuary and was caught by soft sand and the incoming tide. John himself was not lost with it, but he died at Newark that same month, around 18 or 19 October, and the sources we checked do not agree on the exact day. Medieval chroniclers described wagons, horses and treasure swallowed up, and the tale of the king's lost treasure has lasted ever since. What was in the baggage is debated, and searches over the years have not turned up a famous hoard.",
+  "question": "Do you think the treasure is still out there?",
+  "sources": [
+    {
+      "title": "King John's Lost Treasure",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/missing-pieces/king-johns-lost-treasure"
+    },
+    {
+      "title": "On the trail of King John",
+      "publisher": "University of Cambridge",
+      "url": "https://www.cam.ac.uk/node/152712"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: baggage lost in the Wash in October 1216; John not lost with it; he died at Newark the same month. History Today: chroniclers describe wagons and treasure swallowed, contents speculative, searches found little. Cambridge: lost at low tide in soft sand; school history remembers him as the king who lost his treasure. Left out: exact date of loss (12 October is Cambridge only), death date (18 vs 19 Oct), cause of death, and specific dig dates."
+},
+{
+  "id": "dyk-0895",
+  "topic": "black-bart-roberts-pirate-killed-1722",
+  "title": "The pirate who captured hundreds of ships",
+  "cats": [
+    "crime",
+    "history",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Cape Lopez, West Africa",
+  "date": "1722",
+  "hook": "Bartholomew Roberts, known as Black Bart, is said to have captured hundreds of ships, more than any other pirate of his time.",
+  "text": "Bartholomew Roberts, known as Black Bart, is said to have captured hundreds of ships, more than any other pirate of his time. Estimates vary: the Royal Museums Greenwich says well over 400 vessels, while the National Archives says simply \"hundreds\". His career ended in 1722 off Cape Lopez, on the coast of West Africa, in a fight with the Royal Navy ship HMS Swallow, commanded by Captain Chaloner Ogle. Roberts was killed by grapeshot to the throat. His crew threw his body overboard before they were captured. Fifteen of his men were later sentenced to hang.",
+  "question": "Would you rather be a pirate captain or a navy captain?",
+  "sources": [
+    {
+      "title": "Death of Bartholomew Roberts",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/maritime-history/pirates-bartholomew-roberts-chaloner-ogle-cup"
+    },
+    {
+      "title": "The fates of six real-life pirates of the Caribbean",
+      "publisher": "The National Archives (UK)",
+      "url": "https://blog.nationalarchives.gov.uk/fates-six-real-life-pirates-caribbean/"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: a very large haul (RMG well over 400, TNA hundreds); killed in 1722 at Cape Lopez by grapeshot to the throat in a fight with HMS Swallow under Chaloner Ogle; crew put his body overboard. Fifteen sentenced to hang is from TNA only, attributed in neutral wording. Left out: his pirate articles (single non-reputable source), the exact day, and the \"more than any other pirate\" claim is attributed as \"is said to have\"."
+},
+{
+  "id": "dyk-0896",
+  "topic": "jonathan-wild-thief-taker-general-1725",
+  "title": "London's most crooked crime-fighter",
+  "cats": [
+    "crime",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1725",
+  "hook": "Jonathan Wild called himself the Thief-Taker General while secretly running London's thieves.",
+  "text": "Jonathan Wild called himself the Thief-Taker General while secretly running London's thieves. He presented himself as an enemy of crime, handing criminals to the law and collecting rewards, while privately organising many of the thefts. In the end he was convicted under a law now known as Jonathan Wild's Act. He was hanged at Tyburn on 24 May 1725, with large crowds along the route from Newgate. His story inspired writers: Daniel Defoe wrote about him, and Henry Fielding satirised him.",
+  "question": "Who would you trust: the thief or the thief-taker?",
+  "sources": [
+    {
+      "title": "Execution of the Thief-Taker General",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/months-past/execution-thief-taker-general"
+    },
+    {
+      "title": "Digitizing the Hanging Court",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/digitizing-the-hanging-court-150729037/"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: styled himself Thief-Taker (Thief-Catcher) General while secretly organising London thefts; hanged 24 May 1725; Jonathan Wild's Act named in both (History Today gives 1718). Smithsonian: Tyburn, crowds from Newgate; Defoe and Fielding. Left out: the lace case details, laudanum, stone-throwing (single sources)."
+},
+{
+  "id": "dyk-0897",
+  "topic": "bonnie-clyde-ambush-louisiana-1934",
+  "title": "The end of the road for Bonnie and Clyde",
+  "cats": [
+    "crime",
+    "history",
+    "survival"
+  ],
+  "len": "quick",
+  "location": "Near Sailes, Louisiana, USA",
+  "date": "23 May 1934",
+  "hook": "Bonnie Parker and Clyde Barrow were ambushed and killed by lawmen on 23 May 1934.",
+  "text": "Bonnie Parker and Clyde Barrow were ambushed and killed by lawmen on 23 May 1934. Texas and Louisiana officers waited in the bushes beside a road near Sailes, Louisiana. When the couple drove up, they opened fire. The FBI says both died instantly.",
+  "question": "What do you think made their story so famous?",
+  "sources": [
+    {
+      "title": "Police kill famous outlaws Bonnie and Clyde",
+      "publisher": "History.com",
+      "url": "https://www.history.com/this-day-in-history/police-kill-famous-outlaws-bonnie-and-clyde"
+    },
+    {
+      "title": "Bonnie and Clyde",
+      "publisher": "FBI",
+      "url": "https://www.fbi.gov/history/famous-cases/bonnie-and-clyde"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: ambush on 23 May 1934 on a road near Sailes, Louisiana; Texas and Louisiana lawmen waited in bushes before dawn; officers opened fire as the couple drove up and killed them; FBI says both died instantly. Left out: time of day (64 Parishes says about 9:15 am), the 167-rounds figure (single source) and the Gibsland location (other source)."
+},
+{
+  "id": "dyk-0898",
+  "topic": "stede-bonnet-gentleman-pirate-1718",
+  "title": "The wealthy planter who became a pirate",
+  "cats": [
+    "crime",
+    "history",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Barbados and South Carolina",
+  "date": "1717-1718",
+  "hook": "Stede Bonnet was a wealthy Barbados planter who, with no experience of the sea, decided to become a pirate.",
+  "text": "Stede Bonnet was a wealthy Barbados planter who, with no experience of the sea, decided to become a pirate. In 1717 he bought and armed his own sloop, the Revenge. He sailed with the notorious Blackbeard, and lost command of his ship to him. In 1718 Colonel William Rhett of South Carolina captured Bonnet at the Cape Fear River after a battle. He was hanged on 10 December 1718. The sources we checked disagree on the month of his capture and on where he first met Blackbeard, so we have left those out.",
+  "question": "Would you swap a plantation for a pirate ship?",
+  "sources": [
+    {
+      "title": "The Gentleman Pirate",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/the-gentleman-pirate-159418520/"
+    },
+    {
+      "title": "Stede Bonnet",
+      "publisher": "South Carolina Encyclopedia, University of South Carolina",
+      "url": "https://scencyclopedia.org/sce/?p=6386"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: wealthy Barbados planter; bought and armed his own sloop Revenge in 1717 with no seafaring experience; sailed with Blackbeard who took command of Revenge; captured by Colonel William Rhett at the Cape Fear River after a battle; hanged 10 December 1718. Left out: capture month (August vs September), where he met Blackbeard, and the place of hanging."
 }
 ]);
