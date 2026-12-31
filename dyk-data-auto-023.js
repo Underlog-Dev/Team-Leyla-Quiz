@@ -151,5 +151,158 @@ DYK.add([
   "verified": "2026-12-31",
   "status": "verified",
   "notes": "Agreed: vendor aged 26, goods and scales confiscated, protest at governor's office, nationwide protests, Ben Ali ousted, wider Arab uprisings. Left out: the slap allegation (disputed), precise dates and method (single-source, sensitive)."
+},
+{
+  "id": "dyk-0977",
+  "topic": "ariane-5-maiden-flight-software-error",
+  "title": "A software error destroyed Ariane 5 on its first flight",
+  "cats": [
+    "butterfly",
+    "space",
+    "science"
+  ],
+  "len": "short",
+  "location": "Kourou, French Guiana",
+  "date": "4 June 1996",
+  "hook": "Europe's brand-new Ariane 5 rocket lasted only about 40 seconds on its maiden flight.",
+  "text": "Europe's brand-new Ariane 5 rocket lasted only about 40 seconds on its maiden flight.\n\nFlight 501 left Kourou in French Guiana on 4 June 1996. Shortly after launch the rocket lost its guidance and attitude information, veered off course and was destroyed. The inquiry board blamed specification and design errors in the software of the inertial reference system, and both of those units failed. It also found that testing had not been representative enough.\n\nThe inquiry report came out in July 1996. A small flaw in code had undone years of work.",
+  "question": "Does it surprise you that code can matter as much as engines?",
+  "sources": [
+    {
+      "title": "Ariane 501 - Presentation of Inquiry Board report",
+      "publisher": "European Space Agency",
+      "url": "https://www.esa.int/Newsroom/Press_Releases/Ariane_501_-_Presentation_of_Inquiry_Board_report"
+    },
+    {
+      "title": "...and some have said software isn't critical",
+      "publisher": "NASA Safety and Mission Assurance",
+      "url": "https://sma.nasa.gov/news/safety-messages/safety-message-item/and-some-have-said-software-isnt-critical"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: 4 June 1996 maiden flight from Kourou, loss of guidance, destroyed after about 40 s, cause in inertial reference system software, both units failed, report July 1996. Left out: costs, Cluster satellites, Ariane 4 software reuse and the 64-bit to 16-bit overflow (not confirmed by opened pages)."
+},
+{
+  "id": "dyk-0978",
+  "topic": "sylbaris-prison-cell-mont-pelee",
+  "title": "The prisoner who survived the destruction of Saint-Pierre",
+  "cats": [
+    "survival",
+    "butterfly"
+  ],
+  "len": "short",
+  "location": "Saint-Pierre, Martinique",
+  "date": "8 May 1902",
+  "hook": "One of the few people to survive the eruption of Mont Pelee owed his life to a night in jail.",
+  "text": "One of the few people to survive the eruption of Mont Pelee owed his life to a night in jail.\n\nOn 8 May 1902 the volcano destroyed the town of Saint-Pierre on Martinique. A man known as Ludger Sylbaris, whose real name was Louis-Auguste Cyparis, had been locked up after a fight or for being drunk and disorderly. Inside the thick-walled cell he survived the blast, though he was badly burned, and people who heard him found him four days later.\n\nHe was pardoned and later toured with the Barnum and Bailey circus. He was not the only survivor, but he became the best known. The tale that he was jailed for murder is probably a myth.",
+  "question": "Would a night in a cell ever count as the luckiest night of your life?",
+  "sources": [
+    {
+      "title": "The Prison Cell of Ludger Sylbaris",
+      "publisher": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/places/the-prison-cell-of-ludger-sylbaris-saint-pierre-martinique"
+    },
+    {
+      "title": "Le cachot de Cyparis",
+      "publisher": "Geological Society (Geoscientist, Oct 2010)",
+      "url": "https://www.geolsoc.org.uk/Geoscientist/Archive/October-2010/Le-cachot-de-Cyparis"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: 8 May 1902, name Sylbaris vs Louis-Auguste Cyparis, jailed after a fight/drunkenness, survived burned, found four days later, pardoned, toured with Barnum and Bailey, not the sole survivor. Left out: death toll (sources differ), cell details, temperature, death year. Murder charge labelled probable myth."
+},
+{
+  "id": "dyk-0979",
+  "topic": "hans-steininger-beard-1567",
+  "title": "The mayor said to have tripped on his own beard",
+  "cats": [
+    "deaths",
+    "legends",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Braunau am Inn, Austria",
+  "date": "1567",
+  "hook": "A town leader in Austria is said to have died because of his beard.",
+  "text": "A town leader in Austria is said to have died because of his beard.\n\nThe story goes that Hans Steininger, burgomaster of Braunau am Inn, kept an extraordinarily long beard. When a fire broke out in the town, he rushed out with it hanging loose, stepped on it, fell and broke his neck.\n\nBoth the legend and the beard live on. The beard was kept and is displayed in the town's museum, and its authenticity was examined and confirmed. His epitaph on the outside wall of the church shows him with that famous beard. The local sources present his death as a local tradition rather than hard documented history.",
+  "question": "Would you have kept a beard that long, or visited the barber?",
+  "sources": [
+    {
+      "title": "Visit a Beard That Killed Its Owner",
+      "publisher": "Atlas Obscura",
+      "url": "https://atlasobscura.com/articles/beard-braunau-steininger-hans"
+    },
+    {
+      "title": "Hans Steininger's grave",
+      "publisher": "Upper Austria Tourism",
+      "url": "https://guide.oberoesterreich.at/en/oesterreich-poi/detail/400270/hans-steininger-s-grave.html"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: burgomaster of Braunau, fire, tripped on beard, broke neck, beard preserved and authenticated, epitaph on church wall, both call it local tradition. Left out: beard length (sources differ), where he fell, exact date (one source), trimming claim."
+},
+{
+  "id": "dyk-0980",
+  "topic": "eben-byers-radithor-1932",
+  "title": "The golfer who drank radium water",
+  "cats": [
+    "deaths",
+    "science",
+    "business"
+  ],
+  "len": "short",
+  "location": "Pittsburgh and New York, USA",
+  "date": "1927-1932",
+  "hook": "In the 1920s a rich American golfer drank a bottled radium tonic, and it cost him his life.",
+  "text": "In the 1920s a rich American golfer drank a bottled radium tonic, and it cost him his life.\n\nEben Byers was a Pittsburgh industrialist and former US amateur golf champion. Radithor, made by William Bailey, was radium-laced water sold in half-ounce bottles for a dollar each. Byers began drinking it in late 1927 and carried on for around three years. His bones began to disintegrate, and holes appeared in his skull. He died in 1932 of radium poisoning.\n\nHis case drew national attention, and the Federal Trade Commission moved against Bailey's claims. Radithor is now a standard warning about miracle cures.",
+  "question": "What modern health fad do you think people will look back on in horror?",
+  "sources": [
+    {
+      "title": "Radithor (ca. 1928)",
+      "publisher": "Oak Ridge Associated Universities Health Physics Museum",
+      "url": "https://www.orau.org/health-physics-museum/collection/radioactive-quack-cures/pills-potions-and-other-miscellany/radithor.html"
+    },
+    {
+      "title": "Radium cures / health fad early 20th century",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/radium-cures-health-fad-early-20th-century"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: Byers, Pittsburgh golfer and industrialist, Radithor by Bailey at $1 per half-ounce bottle, began late 1927, bone disintegration, died 1932, FTC action. Left out: bottle counts, jaw details, age, exact death date."
+},
+{
+  "id": "dyk-0981",
+  "topic": "sherwood-anderson-toothpick-1941",
+  "title": "The novelist who died after swallowing a toothpick",
+  "cats": [
+    "deaths",
+    "ridiculous"
+  ],
+  "len": "quick",
+  "location": "Colon, Panama",
+  "date": "8 March 1941",
+  "hook": "The author of Winesburg, Ohio died of a swallowed toothpick.",
+  "text": "The author of Winesburg, Ohio died of a swallowed toothpick. Sherwood Anderson was on a trip to South America to write about labour conditions when he accidentally swallowed one. It led to peritonitis, and he died in Colon, Panama, on 8 March 1941. He is buried in Marion, Virginia.",
+  "question": "Who would have guessed a toothpick could end a literary career?",
+  "sources": [
+    {
+      "title": "Anderson, Sherwood (1876-1941)",
+      "publisher": "Encyclopedia Virginia, Virginia Humanities",
+      "url": "https://encyclopediavirginia.org/entries/anderson-sherwood-1876-1941/"
+    },
+    {
+      "title": "Anderson, Sherwood",
+      "publisher": "Dictionary of Virginia Biography, Library of Virginia",
+      "url": "https://www.lva.virginia.gov/collections/dvb/bio/anderson-sherwood"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: died 8 March 1941 in Colon, Panama, swallowed toothpick, peritonitis, on South American trip, buried Marion, Virginia. Ship name and where the toothpick was swallowed left out."
 }
 ]);
