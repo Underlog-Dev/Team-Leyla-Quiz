@@ -449,5 +449,155 @@ DYK.add([
   "verified": "2026-12-31",
   "status": "verified",
   "notes": "Both: began June 1783, about eight months, sulphurous haze over Europe, about 20% of Icelanders died, about 60% of livestock. Steingrimsson and red sun: NPR only (attributed). Cold winter: Rutgers only (attributed). Worldwide death figures, Egypt, Japan, French Revolution link left out as uncertain."
+},
+{
+  "id": "dyk-0937",
+  "topic": "lindbergh-spirit-of-st-louis-solo-1927",
+  "title": "Lindbergh's Flight With No Forward Window",
+  "cats": [
+    "history",
+    "survival"
+  ],
+  "len": "short",
+  "location": "New York to Paris",
+  "date": "20-21 May 1927",
+  "hook": "Did you know that Charles Lindbergh flew the Atlantic alone in a plane with no radio and no direct view straight ahead?",
+  "text": "Did you know that Charles Lindbergh flew the Atlantic alone in a plane with no radio and no direct view straight ahead?\n\nIn May 1927 he took off from Roosevelt Field, New York, aiming for Paris and a $25,000 prize offered by Raymond Orteig. PBS and History.com agree the flight took about 33 and a half hours and covered roughly 3,600 miles.\n\nThe Spirit of St. Louis carried its main fuel tank in front of the cockpit, so Lindbergh could not see directly forward. He had to look out of the side windows. He landed at Le Bourget Field outside Paris at 10:22 in the evening, and the sources differ over whether that was 20 or 21 May, so we will say it was across those two days.",
+  "question": "Could you have stayed awake for that long, alone?",
+  "sources": [
+    {
+      "title": "Lindbergh / Spirit of St. Louis",
+      "publisher": "PBS American Experience",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/lindbergh-spirit-st-louis"
+    },
+    {
+      "title": "Lindbergh lands in Paris",
+      "publisher": "History.com",
+      "url": "https://www.history.com/this-day-in-history/may-21/lindbergh-lands-in-paris"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: solo, Roosevelt Field to Le Bourget, about 33.5 hours, about 3,600 miles, Orteig Prize $25,000, no radio, fuel tank in front blocked forward view, landing 10:22pm. Landing date differs (20 vs 21 May local), so left as a range. Periscope left out (sources differ in wording)."
+},
+{
+  "id": "dyk-0938",
+  "topic": "red-baron-death-1918-who-fired",
+  "title": "Who Really Shot Down the Red Baron?",
+  "cats": [
+    "mysteries",
+    "war"
+  ],
+  "len": "short",
+  "location": "The Somme, France",
+  "date": "21 April 1918",
+  "hook": "Did you know that nobody can say for certain who fired the shot that killed the Red Baron?",
+  "text": "Did you know that nobody can say for certain who fired the shot that killed the Red Baron?\n\nManfred von Richthofen, the German fighter ace, was killed on 21 April 1918 over the Somme. The Royal Air Force pilot Roy Brown was officially credited, but the Australian War Memorial and PBS NOVA both note that Australian ground gunners are also candidates.\n\nNOVA reports that most recent analysts think Brown attacked too early to have caused the fatal wound, and that one machine gunner, Sergeant C. B. Popkin, best fits the evidence, although the range raises doubts. The Memorial adds that the accounts we have are later recollections, not contemporary records. The question may never be settled.",
+  "question": "Who would your money be on, the pilot or the gunners?",
+  "sources": [
+    {
+      "title": "Who killed the Red Baron?",
+      "publisher": "Australian War Memorial",
+      "url": "https://www.awm.gov.au/articles/blog/who-killed-the-red-baron-2"
+    },
+    {
+      "title": "How Did the Red Baron Die?",
+      "publisher": "PBS NOVA",
+      "url": "https://www.pbs.org/wgbh/nova/article/red-baron-theories"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: killed 21 April 1918 on the Somme, who fired is disputed, candidates Brown and Australian ground gunners. NOVA only: Brown too early, Popkin best fit, range doubts (attributed). AWM only: later recollections. Wound descriptions left out."
+},
+{
+  "id": "dyk-0939",
+  "topic": "sutton-hoo-ship-burial-1939-pretty-brown",
+  "title": "The Landowner, the Self-Taught Digger and the Ship Burial",
+  "cats": [
+    "british",
+    "ancient"
+  ],
+  "len": "short",
+  "location": "Suffolk, England",
+  "date": "1939",
+  "hook": "Did you know that one of Britain's greatest archaeological finds was dug up in 1939 by a self-taught excavator hired by a landowner?",
+  "text": "Did you know that one of Britain's greatest archaeological finds was dug up in 1939 by a self-taught excavator hired by a landowner?\n\nThe landowner was Edith Pretty, who owned the Suffolk estate at Sutton Hoo. The digger was Basil Brown, an amateur archaeologist. The British Museum says the ship burial there is the richest intact early medieval grave in Europe, dating from the early seventh century.\n\nIt is not certain who was buried there, and the Museum says the king cannot be named for certain, though Raedwald is a popular candidate. The National Trust notes that Pretty gave the finds to the nation, and she reportedly declined a CBE. They went to the British Museum.",
+  "question": "What do you think it feels like to uncover a ship that has been underground for 1,300 years?",
+  "sources": [
+    {
+      "title": "The Sutton Hoo ship-burial",
+      "publisher": "British Museum",
+      "url": "https://www.britishmuseum.org/explore/highlights/articles/k/the_sutton_hoo_ship-burial.aspx"
+    },
+    {
+      "title": "Digging the dirt at Sutton Hoo: the true story behind the dig",
+      "publisher": "National Trust",
+      "url": "https://www.nationaltrust.org.uk/visit/suffolk/sutton-hoo/digging-the-dirt-at-sutton-hoo-the-true-story-behind-the-dig"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: Edith Pretty landowner, Basil Brown amateur archaeologist, 1939, finds to British Museum. BM only: richest intact early medieval grave, early 7th century, king not certain, Raedwald popular candidate (attributed). NT only: gave collection to nation, declined CBE. Brown not credited as sole discoverer because NT says Charles Phillips took over mid-dig. 1,300 years in question is approximate from 7th century."
+},
+{
+  "id": "dyk-0940",
+  "topic": "mendel-pea-experiments-ignored-rediscovered-1900",
+  "title": "The Monk Whose Pea Plants Were Ignored for Decades",
+  "cats": [
+    "science",
+    "history"
+  ],
+  "len": "short",
+  "location": "Brno, now in the Czech Republic",
+  "date": "1856-1900",
+  "hook": "Did you know that the founder of genetics spent years growing pea plants and was largely ignored in his lifetime?",
+  "text": "Did you know that the founder of genetics spent years growing pea plants and was largely ignored in his lifetime?\n\nGregor Mendel, who worked at the Abbey of St Thomas in Brno, ran his pea experiments from 1856 to 1863, studying seven traits across around 28,000 plants, according to National Geographic and the John Innes Centre. He published his results in 1866.\n\nFew paid attention. Both sources say the work was largely overlooked until 1900, when three scientists, Hugo de Vries, Carl Correns and Erich von Tschermak, independently rediscovered it. National Geographic notes that the word \"genetics\" was not coined until 1905, long after Mendel's death in 1884.",
+  "question": "Can you think of any idea that was ahead of its time?",
+  "sources": [
+    {
+      "title": "How Gregor Mendel's pea plant experiments created modern genetics",
+      "publisher": "National Geographic",
+      "url": "https://nationalgeographic.com/science/article/gregor-mendel-genetics"
+    },
+    {
+      "title": "Gregor Mendel: the father of genetics",
+      "publisher": "John Innes Centre",
+      "url": "https://www.jic.ac.uk/research-impact/molecules-from-nature/impact/peas/the-history-of-pea-research-at-the-john-innes-centre/gregor-mendel-the-father-of-genetics/"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: 1856-1863 peas, seven traits, about 28,000 plants (NatGeo captions say almost 30,000, so given as around), published 1866, ignored, rediscovered 1900 by de Vries, Correns, von Tschermak independently. NatGeo only: Abbey of St Thomas Brno, genetics coined 1905, died 1884."
+},
+{
+  "id": "dyk-0941",
+  "topic": "salk-polio-vaccine-1955-patent-sun-quote",
+  "title": "\"Could You Patent the Sun?\"",
+  "cats": [
+    "science",
+    "business"
+  ],
+  "len": "short",
+  "location": "United States",
+  "date": "12 April 1955",
+  "hook": "Did you know that Jonas Salk, asked who owned the patent on his polio vaccine, reportedly replied: \"Could you patent the sun?\"",
+  "text": "Did you know that Jonas Salk, asked who owned the patent on his polio vaccine, reportedly replied: \"Could you patent the sun?\"\n\nOn 12 April 1955 the vaccine was declared safe, effective and potent. Smithsonian Magazine and History.com both say that on the same day the broadcaster Edward R. Murrow interviewed Salk and asked who owned the patent. Salk answered that the people did, and asked whether you could patent the sun.\n\nHistory.com adds some background: Salk pointed to the March of Dimes funding behind his work, and foundation lawyers looked into a patent but did not pursue it, partly because he was reluctant. The quote comes from the interview, as both pages report it.",
+  "question": "Would you have given the vaccine away?",
+  "sources": [
+    {
+      "title": "When fear of polio gripped the world",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/when-fear-polio-gripped-world-jonas-salk-determination-led-liberating-medical-breakthrough-180988798/"
+    },
+    {
+      "title": "8 Things You May Not Know About Jonas Salk and the Polio Vaccine",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/8-things-you-may-not-know-about-jonas-salk-and-the-polio-vaccine"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: 12 April 1955 declared safe effective potent, Murrow interview same day, patent question, Salk answer with sun line. Foundation lawyers and March of Dimes: History.com only. Quote attributed to the interview as reported by both pages; hedged with reportedly in hook."
 }
 ]);
