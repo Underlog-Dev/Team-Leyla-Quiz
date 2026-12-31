@@ -299,5 +299,155 @@ DYK.add([
   "verified": "2026-12-31",
   "status": "verified",
   "notes": "Both: gum at fence, handkerchief parachutes, wing wiggle nickname Uncle Wiggly Wings, superiors approved. Airlift June 1948 to Sept 1949: NWWII only. Children making parachutes: PBS only (attributed). Candy tonnage left out."
+},
+{
+  "id": "dyk-0932",
+  "topic": "harriet-tubman-escape-1849-combahee-raid-1863",
+  "title": "Harriet Tubman: Rescuer, Then Raid Leader",
+  "cats": [
+    "history",
+    "war"
+  ],
+  "len": "short",
+  "location": "Maryland and South Carolina",
+  "date": "1849-1863",
+  "hook": "Did you know that Harriet Tubman, famed for escaping slavery, later helped lead a Civil War raid that freed hundreds?",
+  "text": "Did you know that Harriet Tubman, famed for escaping slavery, later helped lead a Civil War raid that freed hundreds?\n\nTubman escaped from Maryland's Eastern Shore to Philadelphia in 1849. She did not stop there. The National Park Service and the US National Archives both describe how she went back to Maryland many times to guide others to freedom.\n\nIn June 1863 she worked with Colonel James Montgomery on the Combahee River Raid in South Carolina, helping Black soldiers strike plantations. Roughly 750 enslaved people were freed, according to the National Archives and the National Park Service. The two sources differ by a day on the date, so we will simply say June 1863.",
+  "question": "What do you think gave her the courage to go back, again and again?",
+  "sources": [
+    {
+      "title": "Harriet Tubman",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/hatu/learn/historyculture/htubman.htm"
+    },
+    {
+      "title": "Harriet Tubman",
+      "publisher": "US National Archives",
+      "url": "https://www.archives.gov/research/african-americans/individuals/harriet-tubman"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: escape 1849, many return trips, Combahee raid 1863 with Col. Montgomery, about 750 freed (NPS more than 750; Archives 750). Date differs (1 vs 2 June) so June 1863. Trip count and 70 rescued left out (NPS only). First woman to lead military action left out (uncited)."
+},
+{
+  "id": "dyk-0933",
+  "topic": "trinity-test-1945-new-mexico",
+  "title": "Trinity: The Desert Test That Began the Atomic Age",
+  "cats": [
+    "science",
+    "war"
+  ],
+  "len": "short",
+  "location": "Jornada del Muerto desert, New Mexico",
+  "date": "16 July 1945",
+  "hook": "Did you know that the world's first nuclear explosion was set off from a 100-foot tower in the New Mexico desert?",
+  "text": "Did you know that the world's first nuclear explosion was set off from a 100-foot tower in the New Mexico desert?\n\nThe test took place on 16 July 1945, at about half past five in the morning, in the Jornada del Muerto desert in what is now the White Sands Missile Range. The plutonium device was known as \"the Gadget\".\n\nThe US Department of Energy says J. Robert Oppenheimer gave the test the code name \"Trinity\", inspired by poetry by John Donne. The National Park Service notes that the test was not announced to the public until after the bombings of Hiroshima and Nagasaki in August. The two sources differ by a minute on the time, so \"about\" is the safest word.",
+  "question": "Would you have wanted to be there to see it?",
+  "sources": [
+    {
+      "title": "Trinity Site: World's First Nuclear Explosion",
+      "publisher": "US Department of Energy",
+      "url": "https://www.energy.gov/management/trinity-site-worlds-first-nuclear-explosion"
+    },
+    {
+      "title": "Trinity Site",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/places/000/trinity-site.htm"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: 16 July 1945, Jornada del Muerto, New Mexico, plutonium device the Gadget, 100 ft tower. Time 5:30 (DOE) vs 5:29 (NPS) so about. Codename origin DOE only, attributed. Not announced until after August bombings NPS only, attributed. Yield and quotes left out (Now I am become Death not on either page)."
+},
+{
+  "id": "dyk-0934",
+  "topic": "haiti-yellow-fever-napoleon-louisiana-purchase-1803",
+  "title": "How Yellow Fever Helped the US Buy Louisiana",
+  "cats": [
+    "butterfly",
+    "history"
+  ],
+  "len": "short",
+  "location": "Saint-Domingue (Haiti) and Paris",
+  "date": "1802-1803",
+  "hook": "Did you know that a mosquito-borne disease on a Caribbean island helped persuade Napoleon to sell Louisiana to the United States?",
+  "text": "Did you know that a mosquito-borne disease on a Caribbean island helped persuade Napoleon to sell Louisiana to the United States?\n\nFrance sent an army to Saint-Domingue, today's Haiti, but yellow fever badly weakened it. Monticello, the home of Thomas Jefferson, says the army was decimated by the fever, and the National Park Service says the costly struggle there led Napoleon to agree to sell.\n\nIn 1803 the United States paid $15 million for Louisiana, a vast territory of more than 800,000 square miles. Historians point to several causes, including the threat of a new war with Britain, so disease was not the only reason. But it is a striking example of a tiny insect changing the map of a continent.",
+  "question": "Can you think of another time a tiny thing changed the course of history?",
+  "sources": [
+    {
+      "title": "The Louisiana Purchase",
+      "publisher": "Monticello (Thomas Jefferson Foundation)",
+      "url": "https://www.monticello.org/the-louisiana-purchase"
+    },
+    {
+      "title": "Mosquitoes Contribute to Louisiana Purchase",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/articles/mosquitoes-contribute-to-louisiana-purchase.htm"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: French army in Saint-Domingue hurt by yellow fever, costly struggle preceded Napoleon decision to sell, $15 million 1803, area about 827-828k sq mi (given as more than 800,000). Threat of war with Britain: Monticello only (attributed). Not claimed that disease alone caused the sale. Haitian Revolution role beyond fighting left out."
+},
+{
+  "id": "dyk-0935",
+  "topic": "boll-weevil-monument-enterprise-alabama-1919",
+  "title": "The Town That Built a Monument to a Pest",
+  "cats": [
+    "business",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Enterprise, Alabama",
+  "date": "11 December 1919",
+  "hook": "Did you know that a town in Alabama put up a monument to thank the insect that wrecked its cotton crops?",
+  "text": "Did you know that a town in Alabama put up a monument to thank the insect that wrecked its cotton crops?\n\nThe boll weevil devastated cotton in the American South. In Enterprise, Alabama, farmers responded by diversifying, and the Library of Congress and the Encyclopedia of Alabama both mention peanuts, with advice from George Washington Carver. The town dedicated its monument on 11 December 1919.\n\nThe Encyclopedia of Alabama says the base thanks the boll weevil for being the \"Herald of Prosperity\". Here is a twist: the original 1919 statue was a woman holding a fountain. The weevil itself was only added to the monument in 1949.",
+  "question": "Can you think of a setback in your own life that ended up helping?",
+  "sources": [
+    {
+      "title": "Boll Weevil Honored (Today in History: December 11)",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/item/today-in-history/december-11/"
+    },
+    {
+      "title": "Boll Weevil Monument",
+      "publisher": "Encyclopedia of Alabama",
+      "url": "https://www.encyclopediaofalabama.org/article/boll-weevil-monument"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: monument erected 11 Dec 1919 by citizens of Enterprise, boll weevil devastated cotton, diversification, peanuts, Carver. Herald of Prosperity inscription, 1919 female figure, weevil added 1949: Encyclopedia of Alabama only (attributed). Inscription wording not on LoC page."
+},
+{
+  "id": "dyk-0936",
+  "topic": "laki-eruption-iceland-1783-haze-famine",
+  "title": "The Icelandic Eruption That Dimmed Europe's Sun",
+  "cats": [
+    "science",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Iceland and Europe",
+  "date": "1783-1784",
+  "hook": "Did you know that a volcanic eruption in Iceland in 1783 killed about a fifth of the population and sent a sulphurous haze across Europe?",
+  "text": "Did you know that a volcanic eruption in Iceland in 1783 killed about a fifth of the population and sent a sulphurous haze across Europe?\n\nThe Laki eruption began in June 1783 and lasted about eight months. Both a Rutgers University study and NPR report that a haze covered much of Europe that year, and that Iceland suffered terribly. About 20 per cent of its people died in the famine, and more than 60 per cent of its livestock were lost.\n\nNPR describes the priest Jon Steingrimsson watching the cloud arrive on 8 June 1783, with the sun looking red as though seen through smoked glass. Rutgers researchers also link the eruption to an unusually cold European winter that followed.",
+  "question": "Would you have known that a volcano could cause a famine thousands of miles away?",
+  "sources": [
+    {
+      "title": "Massive Laki volcano eruption led to unusually cold winter in Europe, Rutgers-led study says",
+      "publisher": "Rutgers University",
+      "url": "https://www.rutgers.edu/news/iceland-volcano-eruption-1783-84-did-not-spawn-extreme-heat-wave"
+    },
+    {
+      "title": "Laki eruption (transcript)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/transcripts/781181608"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: began June 1783, about eight months, sulphurous haze over Europe, about 20% of Icelanders died, about 60% of livestock. Steingrimsson and red sun: NPR only (attributed). Cold winter: Rutgers only (attributed). Worldwide death figures, Egypt, Japan, French Revolution link left out as uncertain."
 }
 ]);
