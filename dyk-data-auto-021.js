@@ -149,5 +149,155 @@ DYK.add([
   "verified": "2026-12-31",
   "status": "verified",
   "notes": "Both: 10 Jan 1927 Berlin premiere, heavy cuts, 16mm print at Museo del Cine Buenos Aires 2008, Murnau Foundation, 2010 premiere. Footage amount differs (25 vs about 30 mins) so given as range. Running times and costs left out. The line that a little is still missing comes from Bordwell blog only; softened."
+},
+{
+  "id": "dyk-0927",
+  "topic": "elizabeth-ii-ats-mechanic-1945",
+  "title": "The Princess Who Learned to Fix Lorries",
+  "cats": [
+    "rulers",
+    "war"
+  ],
+  "len": "short",
+  "location": "Camberley, Surrey",
+  "date": "1945",
+  "hook": "Did you know that the future Queen Elizabeth II trained as a lorry driver and mechanic in 1945?",
+  "text": "Did you know that the future Queen Elizabeth II trained as a lorry driver and mechanic in 1945?\n\nAs a teenager in the Second World War, Princess Elizabeth joined the Auxiliary Territorial Service. She trained at the ATS mechanical transport training centre at Camberley in Surrey, learning to drive and maintain vehicles, including heavy ones. The Imperial War Museums and the Australian War Memorial both say the course lasted around five months, with long days of about seven hours.\n\nShe was given the honorary rank of Junior Commander, and the press nicknamed her \"Princess Auto Mechanic\". The IWM adds that she returned to Windsor each evening.",
+  "question": "What practical skill would you most like to have learned when you were young?",
+  "sources": [
+    {
+      "title": "Why Queen Elizabeth signed up in the Second World War",
+      "publisher": "Imperial War Museums",
+      "url": "https://www.iwm.org.uk/history/why-queen-elizabeth-signed-up-in-the-second-world-war"
+    },
+    {
+      "title": "A princess at war",
+      "publisher": "Australian War Memorial",
+      "url": "https://www.awm.gov.au/articles/blog/queen-elizabeth-ii-and-the-second-world-war"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: Camberley ATS training centre, driving and maintenance incl heavy vehicles, about five months, seven-hour days, honorary Junior Commander. Start date conflicts (Feb vs March 1945) so left as 1945. Nickname and Windsor evenings are IWM only (attributed). Service number left out (AWM only)."
+},
+{
+  "id": "dyk-0928",
+  "topic": "franklin-expedition-erebus-terror-wrecks-found",
+  "title": "Two Ships Lost in the Arctic, Found 170 Years Later",
+  "cats": [
+    "mysteries",
+    "history"
+  ],
+  "len": "short",
+  "location": "Canadian Arctic",
+  "date": "1845-2016",
+  "hook": "Did you know that two Royal Navy ships that vanished in the Arctic in the 1840s were finally found in 2014 and 2016?",
+  "text": "Did you know that two Royal Navy ships that vanished in the Arctic in the 1840s were finally found in 2014 and 2016?\n\nIn 1845, Sir John Franklin sailed with HMS Erebus and HMS Terror to search for the North-West Passage. Parks Canada says there were 129 men aboard, and none of them was ever heard from again.\n\nDecades of searching followed. Parks Canada, working with Inuit knowledge, found Erebus in 2014, and Terror was found further north in 2016. Inuit knowledge played a part in the search. Until then, the ships had been missing for more than a century and a half.",
+  "question": "What do you think happened in those last years?",
+  "sources": [
+    {
+      "title": "The Wrecks of HMS Erebus and HMS Terror",
+      "publisher": "Parks Canada",
+      "url": "https://www.canada.ca/en/parks-canada/news/2017/09/the_wrecks_of_hmserebusandhmsterror.html"
+    },
+    {
+      "title": "HMS Erebus and Terror",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/discover/explore/hms-erebus-and-terror"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: 1845 departure, Erebus 2014, Terror 2016. 129 men Parks Canada only (attributed). Credit to Inuit knowledge: Parks Canada explicit; RMG lighter, softened. Last-sighting dates differ so left out. Fate of crew (lead, cannibalism) not supported, left out."
+},
+{
+  "id": "dyk-0929",
+  "topic": "sacagawea-corps-of-discovery-myths",
+  "title": "Sacagawea Was Not the Expedition's Guide",
+  "cats": [
+    "history",
+    "legends"
+  ],
+  "len": "short",
+  "location": "American West",
+  "date": "1804-1806",
+  "hook": "Did you know that Sacagawea, famous for helping Lewis and Clark, was not actually their guide?",
+  "text": "Did you know that Sacagawea, famous for helping Lewis and Clark, was not actually their guide?\n\nThe National Park Service says that idea is a mistake. What the evidence does show is that she was a Lemhi Shoshone woman who joined the Corps of Discovery with her husband, Toussaint Charbonneau, who had been hired as an interpreter. She gave birth to her son in February 1805 and set out with the expedition only a couple of months later, baby in tow.\n\nHer knowledge of Shoshone language helped when the explorers needed horses. National Geographic adds that she was the only woman and the youngest member of the party.",
+  "question": "Why do you think history prefers to simplify people into a single heroic job title?",
+  "sources": [
+    {
+      "title": "Sacagawea",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/lecl/learn/historyculture/sacagawea.htm"
+    },
+    {
+      "title": "Who was Sacagawea? Here's the real story",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/Sacagawea"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: Lemhi Shoshone, married to Charbonneau, son born Feb 1805, joined expedition spring 1805, helped with Shoshone horses. NPS: guide claim is a myth; NatGeo says she translated and guided, so wording hedged to NPS attribution. Only woman and youngest: NatGeo only (attributed). Death and how she came to Charbonneau left out (disputed)."
+},
+{
+  "id": "dyk-0930",
+  "topic": "muybridge-galloping-horse-1878-bet-legend",
+  "title": "The Galloping Horse and the Bet That Probably Never Happened",
+  "cats": [
+    "inventions",
+    "screen"
+  ],
+  "len": "short",
+  "location": "Palo Alto, California",
+  "date": "June 1878",
+  "hook": "Did you know that the famous story of a $25,000 bet about whether galloping horses leave the ground is probably a legend?",
+  "text": "Did you know that the famous story of a $25,000 bet about whether galloping horses leave the ground is probably a legend?\n\nIn June 1878, photographer Eadweard Muybridge photographed a horse in Palo Alto for the railroad magnate Leland Stanford. He lined up a row of cameras with trip wires that were triggered as the wheels of the cart passed over them. The pictures showed all four hooves off the ground at once.\n\nThe bet is the part to treat with care. Smithsonian Magazine calls it likely an exaggeration, and Stanford Magazine says virtually every serious historian has concluded there was no such wager. The photographs themselves, though, were real.",
+  "question": "Would you have guessed that a galloping horse always has one hoof on the ground?",
+  "sources": [
+    {
+      "title": "How a 19th-Century Photographer First Made a GIF of a Galloping Horse",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/how-19th-century-photographer-first-gif-galloping-horse-180970990/"
+    },
+    {
+      "title": "The Man Who Stopped Time",
+      "publisher": "Stanford Magazine",
+      "url": "https://stanfordmag.org/contents/the-man-who-stopped-time/"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: June 1878, Palo Alto, Stanford, twelve cameras with trip wires, four feet off ground, bet treated as legend. Number of cameras: 12 in both; one outside page said 24, ignored. Last clause (pointed the way to moving pictures) is general framing from Smithsonian title; kept modest."
+},
+{
+  "id": "dyk-0931",
+  "topic": "candy-bomber-halvorsen-berlin-airlift",
+  "title": "The Pilot Who Dropped Sweets on Berlin",
+  "cats": [
+    "war",
+    "love"
+  ],
+  "len": "short",
+  "location": "Berlin, Germany",
+  "date": "1948",
+  "hook": "Did you know that an American pilot dropped sweets by tiny parachute to the children of Berlin?",
+  "text": "Did you know that an American pilot dropped sweets by tiny parachute to the children of Berlin?\n\nDuring the Berlin Airlift of 1948 and 1949, the American pilot Gail Halvorsen met children at the fence of Tempelhof airfield and gave them his chewing gum. He told the children he would wiggle his wings so they could spot his plane. Soon he was dropping chocolate and gum attached to handkerchief parachutes.\n\nHis superiors, rather than stopping him, approved the idea. The children nicknamed him \"Uncle Wiggly Wings\". According to PBS, American children helped by making the little parachutes, and the project grew far beyond one pilot.",
+  "question": "Would a small kindness like that have mattered to you as a child?",
+  "sources": [
+    {
+      "title": "In Memoriam: Colonel Gail S. Halvorsen (1920-2022)",
+      "publisher": "The National WWII Museum",
+      "url": "https://www.nationalww2museum.org/about-us/notes-museum/memoriam-colonel-gail-s-halvorsen-usaf-ret-1920-2022"
+    },
+    {
+      "title": "Airlift: Gail Halvorsen",
+      "publisher": "PBS American Experience",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/airlift-gail-halvorsen"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: gum at fence, handkerchief parachutes, wing wiggle nickname Uncle Wiggly Wings, superiors approved. Airlift June 1948 to Sept 1949: NWWII only. Children making parachutes: PBS only (attributed). Candy tonnage left out."
 }
 ]);
