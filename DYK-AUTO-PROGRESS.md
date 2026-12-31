@@ -1,4 +1,5 @@
 # Did You Know? overnight progress (auto branch)
+RUNNING since 2026-12-31 23:44 UTC (run 23)
 IDLE, finished 2026-12-31 08:15 UTC (run 22). Next run number: 23. Next auto file: dyk-data-auto-023.js. Next id: dyk-0972.
 Total now: 753 verified (733 + 20 in run 22).
 Run 22 ids added (dyk-data-auto-022.js): dyk-0952 to dyk-0971: captain-of-koepenick-hoax-1906, mariner-1-venus-probe-1962-overbar, mad-as-a-hatter-mercury-felt-hats, south-sea-bubble-1720-newton-losses, dyatlov-pass-1959-nine-hikers, lanse-aux-meadows-norse-1021-tree-rings, feejee-mermaid-barnum-1842, ig-nobel-prizes-1991-laugh-then-think, mercator-projection-1569-navigation, goodyear-vulcanised-rubber-1839-1844, bakelite-baekeland-first-synthetic-plastic-1907, lloyds-coffee-house-tower-street-1688, catherine-the-great-horse-rumour-myth, george-iii-illness-porphyria-debated, beau-brummell-dandy-calais-1816, alexander-the-great-death-babylon-323-bc-theories, diners-club-card-1950-forgotten-wallet-story, tower-bridge-1894-bascules-bus-jump-1952, sagrada-familia-begun-1882-still-unfinished, van-gogh-one-painting-sold-claim-red-vineyard.
