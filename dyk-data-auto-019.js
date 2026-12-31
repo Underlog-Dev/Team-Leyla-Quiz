@@ -267,5 +267,165 @@ DYK.add([
   "verified": "2026-12-31",
   "status": "verified",
   "notes": "Both: written 6 Oct 1802 at Heiligenstadt, postscript 10 Oct; addressed to Carl and Johann; about his worsening deafness; found among his belongings after he died in 1827. Left out: the age he first noticed hearing loss and \"near Vienna\" removed from claims beyond the place name."
+},
+{
+  "id": "dyk-0884",
+  "topic": "bedlam-word-bethlem-hospital",
+  "title": "How a London hospital gave us the word bedlam",
+  "cats": [
+    "words",
+    "british",
+    "history"
+  ],
+  "len": "quick",
+  "location": "London, England",
+  "date": "c. 1402 onwards",
+  "hook": "The word \"bedlam\" comes from a real London hospital, the Hospital of St Mary of Bethlehem.",
+  "text": "The word \"bedlam\" comes from a real London hospital, the Hospital of St Mary of Bethlehem. Its name was shortened and altered over time into forms such as Bethlem and Bedlem. By about 1402 it was caring for people with mental illness. Gradually the word stopped meaning the hospital and came to mean any scene of uproar and confusion.",
+  "question": "Does your house ever feel like bedlam?",
+  "sources": [
+    {
+      "title": "Bedlam",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/bedlam"
+    },
+    {
+      "title": "bedlamite",
+      "publisher": "Online Etymology Dictionary",
+      "url": "https://www.etymonline.com/word/bedlamite"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: bedlam derives from the Hospital of St Mary of Bethlehem, London; name altered from Bethlehem (Bedlem/Bethlem); a hospital for the mentally ill by about 1402; meaning shifted to uproar and confusion. Left out: founding date and first-use dates, which appear in only one source each."
+},
+{
+  "id": "dyk-0885",
+  "topic": "sideburns-named-after-ambrose-burnside",
+  "title": "The general whose whiskers became sideburns",
+  "cats": [
+    "words",
+    "history",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "United States",
+  "date": "19th century",
+  "hook": "Sideburns are named after a Union general called Ambrose Burnside.",
+  "text": "Sideburns are named after a Union general called Ambrose Burnside. Burnside later went into politics, but he was remembered for his looks: thick whiskers down both cheeks, joined to a moustache, with a clean-shaven chin. The style was first called \"burnsides\". Over time the name was flipped around into \"sideburns\", with the \"side\" part pointing to the cheeks. Merriam-Webster and Mental Floss disagree on the year the new word first appeared, so we will say only that it was later in the nineteenth century.",
+  "question": "Could you carry off the look?",
+  "sources": [
+    {
+      "title": "The Hairy History of 'Sideburns'",
+      "publisher": "Merriam-Webster",
+      "url": "https://merriam-webster.com/wordplay/sideburns-meaning-origin"
+    },
+    {
+      "title": "Why is cheek facial hair called sideburns?",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/language/words/why-style-facial-hair-called-sideburns"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: Burnside a Union general who went into politics; style thick cheek whiskers joined to a moustache with clean chin; first called burnsides; reversed to sideburns with side meaning cheek. Left out: first-use year (1875 vs 1887)."
+},
+{
+  "id": "dyk-0886",
+  "topic": "trollope-pillar-box-jersey-1852",
+  "title": "The novelist who helped bring us the pillar box",
+  "cats": [
+    "everyday",
+    "british",
+    "inventions"
+  ],
+  "len": "quick",
+  "location": "Jersey, Channel Islands",
+  "date": "November 1852",
+  "hook": "The novelist Anthony Trollope, who also worked for the Post Office, helped bring the roadside pillar box to the British Isles.",
+  "text": "The novelist Anthony Trollope, who also worked for the Post Office, helped bring the roadside pillar box to the British Isles. In the 1850s he recommended putting letter boxes by the roadside, and the first ones went into use on Jersey in November 1852.",
+  "question": "Do you still post letters?",
+  "sources": [
+    {
+      "title": "The history of letter boxes",
+      "publisher": "The Postal Museum",
+      "url": "https://www.postalmuseum.org/?p=24940"
+    },
+    {
+      "title": "Postboxes listed",
+      "publisher": "Government of Jersey",
+      "url": "https://WWW.GOV.JE/News/2015/Pages/PostboxesListed.aspx"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: Trollope, a Post Office official in the 1850s, recommended roadside pillar boxes; first boxes in use in Jersey in November 1852. Left out: his exact job title, the word trial, and mainland dates."
+},
+{
+  "id": "dyk-0887",
+  "topic": "edinburgh-fringe-eight-uninvited-groups-1947",
+  "title": "The festival that nobody invited",
+  "cats": [
+    "british",
+    "cultures",
+    "history"
+  ],
+  "len": "short",
+  "location": "Edinburgh, Scotland",
+  "date": "1947",
+  "hook": "The Edinburgh Fringe began in 1947, when eight theatre groups turned up uninvited.",
+  "text": "The Edinburgh Fringe began in 1947, when eight theatre groups turned up uninvited. That was the first year of the Edinburgh International Festival, an arts festival launched after the war to help reconnect Europe. The eight groups put on shows of their own outside the official programme. The word \"fringe\" followed a year later: Robert Kemp, a Scottish writer, used it in 1948 in a piece about the drama on the edge of the official festival. The name stuck, and the Fringe grew far beyond those first eight groups.",
+  "question": "Have you ever gatecrashed something that turned out well?",
+  "sources": [
+    {
+      "title": "Fringe festival Edinburgh history",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/fringe-festival-edinburgh-history"
+    },
+    {
+      "title": "Edinburgh Fringe Festival facts",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/culture/edinburgh-fringe-festival-facts"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: eight uninvited groups in 1947 staged shows outside the official Edinburgh International Festival; Robert Kemp used the word fringe in 1948; the EIF began in 1947 after the war to reconnect Europe. Left out: whether Kemp was a journalist or dramatist (called a Scottish writer), the Festival Adjuncts name, and Scottish content of the lineup."
+},
+{
+  "id": "dyk-0888",
+  "topic": "ham-chimpanzee-mercury-redstone-2-1961",
+  "title": "The chimpanzee who flew to the edge of space",
+  "cats": [
+    "space",
+    "animals",
+    "history"
+  ],
+  "len": "short",
+  "location": "Cape Canaveral, Florida",
+  "date": "31 January 1961",
+  "hook": "On 31 January 1961, a chimpanzee called Ham was launched into space from Cape Canaveral.",
+  "text": "On 31 January 1961, a chimpanzee called Ham was launched into space from Cape Canaveral. His flight on a Redstone rocket, known as Mercury-Redstone 2, was suborbital, lasting about sixteen minutes with roughly six and a half minutes of weightlessness. He reached a height of around 157 miles. Ham splashed down in the Atlantic, and the capsule was damaged, but a helicopter lifted him out and he was in good shape. The recovery ship was USS Donner. In 1963 he moved to the National Zoo in Washington DC, then in 1980 to the North Carolina Zoo, where he lived until 1983, aged 26.",
+  "question": "Would you have trusted that rocket?",
+  "sources": [
+    {
+      "title": "The Astrochimps",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/article/0911astrochimps/"
+    },
+    {
+      "title": "Benchmarks: January 31, 1961: Ham the chimpanzee, first hominid in space",
+      "publisher": "EARTH Magazine",
+      "url": "https://www.earthmagazine.org/article/benchmarks-january-31-1961-ham-chimpanzee-first-hominid-space/"
+    },
+    {
+      "title": "Chimpanzee Ham with trainers",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/image-article/chimpanzee-ham-with-trainers"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both main pages: 31 Jan 1961, Cape Canaveral, Redstone/Mercury-Redstone 2, suborbital; about 16 min flight with about 6.5 min weightless; peak about 157 miles; Atlantic splashdown, damaged capsule, helicopter pick-up, USS Donner; fine afterwards; National Zoo 1963, North Carolina Zoo 1980, died 1983 aged 26. Left out: top speed (figures differ), g-forces, sinking claim (one source), burial details."
 }
 ]);
