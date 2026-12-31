@@ -309,5 +309,310 @@ DYK.add([
   "verified": "2026-12-31",
   "status": "verified",
   "notes": "Both: 1839 discovery, hot stove accident story told as tradition, about five years to perfect, 1844 US patent, died 1860. Debt: Lemelson (also WGBH, Inventors Hall of Fame) per research; Linda Hall silent. Hancock UK patent weeks earlier: Linda Hall (WGBH too). Stove detail and store venue differ, shown as such. Patent number and debt sum omitted."
+},
+{
+  "id": "dyk-0962",
+  "topic": "bakelite-baekeland-first-synthetic-plastic-1907",
+  "title": "Bakelite, the First Fully Synthetic Plastic",
+  "cats": [
+    "inventions",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Yonkers, New York, USA",
+  "date": "1907-1909",
+  "hook": "Did you know that the first fully synthetic plastic was made by a Belgian-born chemist in a laboratory in New York State?",
+  "text": "Did you know that the first fully synthetic plastic was made by a Belgian-born chemist in a laboratory in New York State?\n\nLeo Baekeland combined phenol and formaldehyde under heat and pressure in 1907, using a pressure vessel he called the Bakelizer. He announced the result in 1909, and the material was named Bakelite.\n\nThe Linda Hall Library and Guinness World Records both describe it as the first fully synthetic plastic. It was used for electrical insulation and radios, and both pages mention jewellery too. Guinness says its slogan promised a thousand uses.",
+  "question": "How many things around you right now are made of plastic?",
+  "sources": [
+    {
+      "title": "Scientist of the Day: Leo Baekeland",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/about/news/scientist-of-the-day/leo-baekeland/"
+    },
+    {
+      "title": "First fully synthetic plastic",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/636857-first-fully-synthetic-plastic"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: Belgian-born chemist in US, phenol+formaldehyde, heat and pressure 1907, Bakelizer, announced 1909, first (fully) synthetic plastic, electrical insulation, radios, jewellery. Slogan Guinness only (attributed). ACS landmark, patent dates left out (single-sourced). Say developed 1907, announced 1909."
+},
+{
+  "id": "dyk-0963",
+  "topic": "lloyds-coffee-house-tower-street-1688",
+  "title": "The Coffee House That Became Lloyd's",
+  "cats": [
+    "business",
+    "british"
+  ],
+  "len": "short",
+  "location": "Tower Street, London",
+  "date": "1688",
+  "hook": "Did you know that one of the world's great insurance markets started as a London coffee house?",
+  "text": "Did you know that one of the world's great insurance markets started as a London coffee house?\n\nEdward Lloyd's coffee house stood on Tower Street, and Lloyd's of London says it is first recorded in 1688. It became known for shipping news, and attracted ship people and the marine underwriters who insured their voyages.\n\nThe coffee house moved to Lombard Street in 1691, and Lloyd's List began in 1734. A breakaway group formed around 1769 to 1771, and the business later moved to the Royal Exchange in the 1770s.\n\nSo Lloyd's did not begin as an insurer: it was a coffee house where the insurers happened to gather.",
+  "question": "Where do you think business deals get done today?",
+  "sources": [
+    {
+      "title": "Coffee and commerce",
+      "publisher": "Lloyd's",
+      "url": "https://www.lloyds.com/about-lloyds/history/coffee-and-commerce"
+    },
+    {
+      "title": "Lloyd's of London",
+      "publisher": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/books/politics-and-business-magazines/lloyds-london"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: Tower Street coffee house, shipping intelligence, underwriters, Lombard Street 1691, Lloyd's List 1734, breakaway about 1769-71, Royal Exchange 1770s (1773 vs 1774). First recorded 1688: Lloyd's page; Encyclopedia.com says 1680s. Encyclopedia.com is a reference aggregator, a weaker second source."
+},
+{
+  "id": "dyk-0964",
+  "topic": "catherine-the-great-horse-rumour-myth",
+  "title": "Catherine the Great and the Horse Rumour",
+  "cats": [
+    "rulers",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Russia",
+  "date": "1762-1796",
+  "hook": "Did you know that the famous horse story about Catherine the Great is a myth?",
+  "text": "Did you know that the famous horse story about Catherine the Great is a myth?\n\nHistory.com and History Revealed both say she died in 1796 after a stroke, and that the horse rumour was untrue. History Revealed adds that her enemies spread it, and that European newspapers repeated the gossip.\n\nShe had come to the throne in 1762, overthrowing her husband, Peter III, with the backing of the army. He died shortly afterwards in captivity, and blame fell on her, but both pages treat her guilt as unproven.",
+  "question": "Why do you think the juiciest rumours about rulers last the longest?",
+  "sources": [
+    {
+      "title": "8 things you didn't know about Catherine the Great",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/8-things-you-didnt-know-about-catherine-the-great"
+    },
+    {
+      "title": "Did Catherine the Great really have sex with a horse?",
+      "publisher": "BBC History Revealed",
+      "url": "https://historyrevealed.com/period/georgian/did-catherine-the-great-have-sex-with-a-horse-myth-rumour-debunked"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: died 1796 after stroke, horse story false and spread by enemies (History Revealed adds newspapers), 1762 coup with army support, Peter III died soon after in captivity, her guilt unproven. Death-day details and Orlov omitted (pages differ)."
+},
+{
+  "id": "dyk-0965",
+  "topic": "george-iii-illness-porphyria-debated",
+  "title": "What Ailed King George III?",
+  "cats": [
+    "rulers",
+    "body"
+  ],
+  "len": "short",
+  "location": "Britain",
+  "date": "18th-19th centuries",
+  "hook": "Did you know that doctors still argue about what was wrong with King George III?",
+  "text": "Did you know that doctors still argue about what was wrong with King George III?\n\nIn the 1960s, Ida Macalpine and Richard Hunter proposed that he had a rare blood disorder called porphyria. Both PBS and History Today say experts later criticised that diagnosis, and a psychiatric explanation such as bipolar illness is now argued as a better fit.\n\nPBS says a 2005 hair test found high arsenic, but arsenic was a common medicine then, so he may simply have been prescribed it. Parliament made his son Prince Regent in 1811, and PBS says the cause cannot be settled for certain.",
+  "question": "How much can we ever diagnose from letters and hair left behind?",
+  "sources": [
+    {
+      "title": "What illness did King George III have?",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/health/what-illness-did-king-george-iii-have"
+    },
+    {
+      "title": "George III: A New Diagnosis",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/george-iii-new-diagnosis"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: Macalpine and Hunter porphyria proposal, criticised, psychiatric/bipolar explanation argued, contested. PBS only: mid-1960s, 2005 arsenic hair test, Regency 1811, cannot be certain. History Today page read only in part (excerpt). Presented as unresolved."
+},
+{
+  "id": "dyk-0966",
+  "topic": "beau-brummell-dandy-calais-1816",
+  "title": "Beau Brummell and the Plain Black Coat",
+  "cats": [
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "London and Calais",
+  "date": "1816",
+  "hook": "Did you know that the man who made plain, well-cut clothes fashionable ended his life in a French asylum?",
+  "text": "Did you know that the man who made plain, well-cut clothes fashionable ended his life in a French asylum?\n\nGeorge \"Beau\" Brummell was the great Regency dandy, famous for understated tailoring rather than flashy dress, and for his cravats. National Geographic and English Heritage both say he was close to the Prince of Wales, the future George IV, until the friendship ended around 1812 or 1813.\n\nGambling debts forced Brummell to flee to Calais in 1816. He died in 1840 in a paupers' asylum in Caen, according to English Heritage.",
+  "question": "Would you swap fame for good taste, if you had to choose?",
+  "sources": [
+    {
+      "title": "This 19th-century London dandy caused a style revolution",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/beau-brummell-nineteenth-century-fashion"
+    },
+    {
+      "title": "Beau Brummell blue plaque",
+      "publisher": "English Heritage",
+      "url": "https://english-heritage.org.uk/visit/blue-plaques/beau-brummell"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: plain tailoring, cravat, close to Prince of Wales then split, debts and flight to Calais 1816, died Caen asylum 1840. Break dated 1812 (NatGeo) vs 1813 (EH), shown as range. Paupers wording EH. Daily bath, age at death, fat friend line left out."
+},
+{
+  "id": "dyk-0967",
+  "topic": "alexander-the-great-death-babylon-323-bc-theories",
+  "title": "How Did Alexander the Great Die?",
+  "cats": [
+    "ancient",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Babylon",
+  "date": "323 BC",
+  "hook": "Did you know that nobody can say for certain what killed Alexander the Great?",
+  "text": "Did you know that nobody can say for certain what killed Alexander the Great?\n\nHe died in Babylon in 323 BC at about thirty-two. History.com and Smithsonian Magazine both describe a fever and abdominal pain, and say his body reportedly stayed fresh for six days. Smithsonian attributes that to Plutarch, who wrote centuries later.\n\nIn a paper around 2018, Katherine Hall of the University of Otago suggested Guillain-Barré syndrome, and argued he might have been declared dead too soon. Smithsonian reports critics who doubt the evidence, and the tomb has never been found.",
+  "question": "Which would you trust more: a theory from 2,300 years later or the old accounts?",
+  "sources": [
+    {
+      "title": "Alexander the Great's death: new cause suggested",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/alexander-the-great-death-cause-discovery"
+    },
+    {
+      "title": "Was Alexander the Great pronounced dead prematurely?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/was-alexander-great-pronounced-dead-prematurely-180971419/"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: died Babylon 323 BC about 32, fever and abdominal pain, body fresh six days (Smithsonian attributes to Plutarch), Katherine Hall Guillain-Barre theory, declared dead early argument. Hall paper year 2018 (History.com) vs 2019 coverage, so around 2018. Other causes single-sourced and left out. Critics Smithsonian only. Tomb not found Smithsonian only. Presented as unresolved."
+},
+{
+  "id": "dyk-0968",
+  "topic": "diners-club-card-1950-forgotten-wallet-story",
+  "title": "The Cardboard Card That Started It All",
+  "cats": [
+    "business",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "New York, USA",
+  "date": "1950",
+  "hook": "Did you know that the first charge card for restaurants was made of cardboard?",
+  "text": "Did you know that the first charge card for restaurants was made of cardboard?\n\nThe Diners Club card appeared around 1950, with Frank McNamara as the figure behind it. History.com says the story goes that he forgot his wallet at a New York restaurant in 1949 and thought of the idea, but it only calls this \"allegedly\", so treat it as a story rather than a fact.\n\nThe Christian Science Monitor says he predicted New York restaurants would accept it. The Smithsonian calls it one of the country's earliest charge cards.",
+  "question": "Do you think we will still carry cards in twenty years?",
+  "sources": [
+    {
+      "title": "When were credit cards invented?",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/when-were-credit-cards-invented"
+    },
+    {
+      "title": "How the credit card was born",
+      "publisher": "The Christian Science Monitor",
+      "url": "https://www.csmonitor.com/Business/Saving-Money/2017/0213/How-the-credit-card-was-born"
+    },
+    {
+      "title": "Diners Club credit card, 1957",
+      "publisher": "Smithsonian National Museum of American History",
+      "url": "https://si.edu/object/diners-club-credit-card-united-states-1957%3Anmah_1445317"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "History.com + CSM: card about 1950, cardboard, Frank McNamara, prediction restaurants would honour it. Smithsonian: early charge card, McNamara founded 1950; its 1957 object is paper and not used for the first card. Wallet story History.com only, labelled allegedly. Member numbers omitted."
+},
+{
+  "id": "dyk-0969",
+  "topic": "tower-bridge-1894-bascules-bus-jump-1952",
+  "title": "The Bus That Jumped Tower Bridge",
+  "cats": [
+    "british",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Tower Bridge, London",
+  "date": "1894 and 1952",
+  "hook": "Did you know that in 1952 a London bus driver jumped his bus across the gap in a rising Tower Bridge?",
+  "text": "Did you know that in 1952 a London bus driver jumped his bus across the gap in a rising Tower Bridge?\n\nTower Bridge opened on 30 June 1894, with the Prince of Wales taking part in the ceremony. Its middle sections are bascules, which lift to let tall ships through, and hydraulic machinery was part of the lifting system.\n\nThe London Museum and the Institution of Civil Engineers both say that in 1952 bus driver Albert Gunter was caught on a bascule as it began to rise. He kept going and jumped the gap. The London Museum adds that the passengers were unhurt, though Gunter broke a leg.",
+  "question": "Would you have had the nerve to put your foot down?",
+  "sources": [
+    {
+      "title": "London's mock-medieval marvel: Tower Bridge",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/tower-bridge/"
+    },
+    {
+      "title": "Tower Bridge",
+      "publisher": "Institution of Civil Engineers",
+      "url": "https://www.ice.org.uk/what-is-civil-engineering/what-do-civil-engineers-do/tower-bridge"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: opened 30 June 1894 with the Prince of Wales (ICE says Prince and Princess, so left as Prince of Wales taking part), bascules, hydraulics, 1952 Albert Gunter bus jump. Passengers unhurt and broken leg: London Museum only (attributed). Steam, bus number, compensation left out."
+},
+{
+  "id": "dyk-0970",
+  "topic": "sagrada-familia-begun-1882-still-unfinished",
+  "title": "The Church That Took Over 140 Years",
+  "cats": [
+    "history",
+    "ridiculous"
+  ],
+  "len": "quick",
+  "location": "Barcelona, Spain",
+  "date": "1882 onwards",
+  "hook": "Did you know that Barcelona's Sagrada Família has been under construction since 1882?",
+  "text": "Did you know that Barcelona's Sagrada Família has been under construction since 1882?\n\nSmithsonian Magazine and the Irish Times both give that start date. The Irish Times reported in 2024 that the main structure was targeted for 2026, the hundredth anniversary of Gaudí's death, with decoration expected to carry on afterwards.",
+  "question": "Would you wait that long for a finished building?",
+  "sources": [
+    {
+      "title": "From Casa Vicens to the Sagrada Família, Antoni Gaudí left an indelible mark on Barcelona",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/travel/from-casa-vicens-to-the-sagrada-familia-architect-antoni-gaudi-left-an-indelible-mark-on-barcelona-180988818/"
+    },
+    {
+      "title": "Sagrada Família church, started in 1882, will be completed in 2026",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/world/europe/2024/03/25/sagrada-familia-church-in-barcelona-will-be-completed-in-2026"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: construction began 1882, 2026 target linked to the Gaudi centenary. 2026 main-structure target and decoration to continue: Irish Times (March 2024) only, attributed as a report. Smithsonian says only the tower was completed, so no claim that the whole building is finished. Not checked whether the milestone was formally declared met."
+},
+{
+  "id": "dyk-0971",
+  "topic": "van-gogh-one-painting-sold-claim-red-vineyard",
+  "title": "Did Van Gogh Sell Only One Painting?",
+  "cats": [
+    "history",
+    "psychology"
+  ],
+  "len": "short",
+  "location": "France and Belgium",
+  "date": "1880s",
+  "hook": "Did you know that the famous claim that Van Gogh sold just one painting is not quite the whole story?",
+  "text": "Did you know that the famous claim that Van Gogh sold just one painting is not quite the whole story?\n\nThe Conversation says The Red Vineyard, bought by Anna Boch, is the only painting certainly known to have sold in his lifetime. The Art Newspaper says \"only one sold\" is often repeated but not entirely true, because there may have been a few other sales.\n\nEither way, the numbers were tiny against the nearly 1,000 paintings he made, so the main point holds: during his life he sold very little.",
+  "question": "What do you think changes a famous artist's worth after death?",
+  "sources": [
+    {
+      "title": "Why did Van Gogh fail to sell his work?",
+      "publisher": "The Art Newspaper",
+      "url": "https://theartnewspaper.com/2022/06/03/why-did-van-gogh-fail-to-sell-his-work"
+    },
+    {
+      "title": "Van Gogh Museum at 50: Vincent van Gogh and the art market",
+      "publisher": "The Conversation",
+      "url": "https://theconversation.com/van-gogh-museum-at-50-vincent-van-gogh-and-the-art-market-a-brief-history-197361"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Conversation: only documented sale The Red Vineyard to Anna Boch. Art Newspaper: one-sale claim often said but not entirely true, other possible sales, tiny against nearly 1,000 works. Van Gogh Museum page was unreadable so not cited; Art Newspaper and The Conversation are a newspaper and an academic-journalism site, not museum or archive sources. Phrase nearly 1,000 works is from Art Newspaper only, hedged."
 }
 ]);
