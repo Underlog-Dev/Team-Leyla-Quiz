@@ -427,5 +427,170 @@ DYK.add([
   "verified": "2026-12-31",
   "status": "verified",
   "notes": "Both main pages: 31 Jan 1961, Cape Canaveral, Redstone/Mercury-Redstone 2, suborbital; about 16 min flight with about 6.5 min weightless; peak about 157 miles; Atlantic splashdown, damaged capsule, helicopter pick-up, USS Donner; fine afterwards; National Zoo 1963, North Carolina Zoo 1980, died 1983 aged 26. Left out: top speed (figures differ), g-forces, sinking claim (one source), burial details."
+},
+{
+  "id": "dyk-0889",
+  "topic": "swan-upping-thames-five-day-census",
+  "title": "The royal swan count on the Thames",
+  "cats": [
+    "british",
+    "cultures",
+    "animals"
+  ],
+  "len": "short",
+  "location": "River Thames, England",
+  "date": "Every July",
+  "hook": "Every July, the swans of the River Thames are rounded up, counted and checked in a five-day ceremony called Swan Upping.",
+  "text": "Every July, the swans of the River Thames are rounded up, counted and checked in a five-day ceremony called Swan Upping. The Swan Uppers travel in rowing skiffs, led by the monarch's Swan Marker. Young swans, called cygnets, are caught, counted, weighed and checked for injuries. Two City of London livery companies, the Vintners and the Dyers, hold swan rights dating back to the fifteenth century, and their birds are ringed. Swans belonging to the Crown are left unmarked, because the Crown can claim unmarked mute swans on open water. Swans were once a prized banquet dish, and owners marked them by cutting patterns into the beak.",
+  "question": "Would you like to row along?",
+  "sources": [
+    {
+      "title": "Swan Upping",
+      "publisher": "The Royal Family (royal.uk)",
+      "url": "https://www.royal.uk/swans"
+    },
+    {
+      "title": "The fascinating history of British thrones and swans",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/fascinating-history-british-thrones-swans-180964249/"
+    },
+    {
+      "title": "Swans",
+      "publisher": "The Vintners' Company",
+      "url": "https://vintnershall.co.uk/swans/"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both main pages: annual five-day Thames census and conservation exercise; skiffs led by the Swan Marker; Vintners and Dyers hold swan rights from the 15th century; cygnets caught, counted, weighed, checked; livery birds ringed, Crown birds unmarked; Crown claim to unmarked mute swans; swans a banquet food and marked on the beak. Left out: exact year of the swan laws (1473, 1482 and 1483 given), route length, and population figures."
+},
+{
+  "id": "dyk-0890",
+  "topic": "doughnut-hole-hanson-gregory-own-account",
+  "title": "The captain who said he invented the doughnut hole",
+  "cats": [
+    "food",
+    "history",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "New England, United States",
+  "date": "1847 (by his own account)",
+  "hook": "Captain Hanson Gregory is often credited with inventing the doughnut hole, but the story rests on his own telling.",
+  "text": "Captain Hanson Gregory is often credited with inventing the doughnut hole, but the story rests on his own telling. In a later interview, Gregory, a New England sea captain, said that in 1847, when he was about sixteen, he cut out the middle of the dough aboard a ship because the centre came out greasy and raw. History.com notes that historians doubt the tale, and that holed pastries pre-date him. So he may have popularised an idea rather than invented it, and the exact date comes only from his own account. Even so, it remains one of the best-loved food origin stories.",
+  "question": "Would you still choose the one with the hole?",
+  "sources": [
+    {
+      "title": "Doughnuts invented",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/doughnuts-invented"
+    },
+    {
+      "title": "8 things you didn't know about doughnuts",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/8-things-didnt-know-doughnuts"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: Gregory, a New England sea captain, credited with the doughnut hole; the claim rests on his later interview; says 1847 aged about 16 aboard a ship; motive greasy or raw centres. History.com: historians doubt it and holed pastries pre-date him. Left out: pepper-box lid and ship's wheel details, interview year (1916 vs about 1900), Maine."
+},
+{
+  "id": "dyk-0891",
+  "topic": "dom-perignon-did-not-invent-champagne",
+  "title": "The monk who did not invent champagne",
+  "cats": [
+    "food",
+    "history",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Hautvillers, Champagne, France",
+  "date": "17th-18th centuries",
+  "hook": "Dom Pérignon did not invent champagne, whatever the legend says.",
+  "text": "Dom Pérignon did not invent champagne, whatever the legend says. He was a Benedictine monk and cellar master at the Abbey of Hautvillers, and his real skills lay in the vineyard and in winemaking, especially blending grapes. The myth that he created sparkling wine goes back to a later Hautvillers monk who wrote an account in the early 1820s. Meanwhile, English makers were already adding sugar to bottled wine to make it fizz, as described in a paper by Christopher Merret presented to the Royal Society. The bubbles, it seems, did not need a single inventor.",
+  "question": "Do you prefer your bubbles with a legend?",
+  "sources": [
+    {
+      "title": "Who put the bubbles in Champagne?",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/history-magazine/article/origin-champagne-france-bubbles"
+    },
+    {
+      "title": "Dom Perignon: Fact & Fiction",
+      "publisher": "GuildSomm (Guild of Sommeliers)",
+      "url": "https://www.guildsomm.com/public_content/features/articles/b/tom_stevenson/posts/dom-perignon"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: Benedictine monk and cellar master at Hautvillers; did not invent sparkling champagne; real work in the vineyard and blending; myth from a later Hautvillers monk writing in the 1820s; Merret's paper to the Royal Society and English sugar-adding. Left out: the monk's name (spellings differ), start date at Hautvillers, cork and glass claims, and Pérignon's dates."
+},
+{
+  "id": "dyk-0892",
+  "topic": "queen-victoria-eight-attempts-1840-1882",
+  "title": "Eight attempts on Queen Victoria",
+  "cats": [
+    "history",
+    "british",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Britain",
+  "date": "1840-1882",
+  "hook": "Queen Victoria survived eight attempts on her life between 1840 and 1882.",
+  "text": "Queen Victoria survived eight attempts on her life between 1840 and 1882. In 1840 Edward Oxford fired at her, and in 1842 John Francis did the same. Later that year John Bean aimed a pistol loaded with tobacco and pipe fragments rather than a proper bullet. In 1850 Robert Pate struck her with a cane, leaving her with a bruise. In 1882 Roderick Maclean fired at her at a railway station. No shot hit her, and none of the attackers killed her. They were not executed, and several were found to be insane.",
+  "question": "How would you have reacted?",
+  "sources": [
+    {
+      "title": "8 Times Queen Victoria Survived Attempted Assassinations",
+      "publisher": "History.com",
+      "url": "https://www.history.com/news/eight-times-queen-victoria-survived-attempted-assassinations"
+    },
+    {
+      "title": "Eight Assassination Attempts on Queen Victoria Just Made Her More Powerful",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/eight-assassination-attempts-queen-victoria-just-made-her-more-powerful-180963428/"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: eight attempts 1840-1882; Oxford 1840; Francis 1842; Bean 1842 pistol loaded with tobacco/pipe fragments; Pate 1850 cane, bruise/black eye; Maclean 1882 at a railway station; no shot hit her; none executed; several found insane. Left out: sentences, the seven-assassins count (Smithsonian only), and what happened to Oxford later."
+},
+{
+  "id": "dyk-0893",
+  "topic": "elizabeth-i-tilbury-1588-speech-reported",
+  "title": "The famous speech nobody wrote down at the time",
+  "cats": [
+    "history",
+    "british",
+    "rulers"
+  ],
+  "len": "short",
+  "location": "Tilbury, Essex, England",
+  "date": "9 August 1588",
+  "hook": "In August 1588, with a Spanish fleet threatening England, Queen Elizabeth I visited her troops at Tilbury on the Thames.",
+  "text": "In August 1588, with a Spanish fleet threatening England, Queen Elizabeth I visited her troops at Tilbury on the Thames. She arrived on 9 August, and her favourite Robert Dudley, Earl of Leicester, was closely involved: the pages we checked say he arranged the visit or was put in charge of the army. The speech she gave is known as the Tilbury Speech. Its best-known line, about having \"the heart and stomach of a king\", comes from a version written down decades later, in a letter of 1623. That means the exact words may differ from what she really said, even though the visit itself is well documented.",
+  "question": "Does a famous speech need to be word-perfect to matter?",
+  "sources": [
+    {
+      "title": "Elizabeth I: one of England's greatest orators",
+      "publisher": "Historic Royal Palaces",
+      "url": "https://www.hrp.org.uk/blog/elizabeth-i-one-of-england-s-greatest-orators/"
+    },
+    {
+      "title": "Queen Elizabeth I's speech to the troops at Tilbury",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/royal-history/queen-elizabeth-speech-troops-tilbury"
+    },
+    {
+      "title": "The Whore of Babylon: The Legacy of Tilbury",
+      "publisher": "University of Victoria Digital Renaissance Editions",
+      "url": "https://digitalrenaissance.uvic.ca/doc/WoB_Tilbury/"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "HRP + RMG: visit to Tilbury on 9 August 1588; Dudley involved; known as the Tilbury Speech; wording reported. HRP: wording survives in a 1623 letter by Dr Leonel Sharp written decades after; exact wording may differ. Univ. of Victoria: speech survives in several versions and its authenticity is debated. Left out: troop numbers, the breastplate legend (HRP calls it legend), and the full text."
 }
 ]);
