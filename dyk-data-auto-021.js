@@ -599,5 +599,155 @@ DYK.add([
   "verified": "2026-12-31",
   "status": "verified",
   "notes": "Both: 12 April 1955 declared safe effective potent, Murrow interview same day, patent question, Salk answer with sun line. Foundation lawyers and March of Dimes: History.com only. Quote attributed to the interview as reported by both pages; hedged with reportedly in hook."
+},
+{
+  "id": "dyk-0942",
+  "topic": "pioneer-plaque-sagan-drake-salzman",
+  "title": "The Message Bolted to Pioneer 10",
+  "cats": [
+    "space",
+    "science"
+  ],
+  "len": "short",
+  "location": "Beyond the solar system",
+  "date": "1972-1973",
+  "hook": "Did you know that two NASA probes carry a gold-anodised plaque, designed to tell any aliens who find it where they came from?",
+  "text": "Did you know that two NASA probes carry a gold-anodised plaque, designed to tell any aliens who find it where they came from?\n\nPioneer 10 was launched in March 1972 and Pioneer 11 followed in April 1973, each carrying a plate with the same kind of message. It was designed by Carl Sagan and Frank Drake, and the artwork was by Linda Salzman Sagan, according to the Smithsonian National Air and Space Museum and NASA.\n\nIt shows a man and a woman, a diagram of the solar system, and the Sun's position relative to 14 pulsars. A symbol for the hydrogen atom acts as a ruler. NASA says the plate is six inches by nine, made of aluminium.",
+  "question": "If you could add one thing to the plaque, what would it be?",
+  "sources": [
+    {
+      "title": "Pioneer carries a message across the stars",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://www.airandspace.si.edu/stories/editorial/pioneer-carries-message-across-stars"
+    },
+    {
+      "title": "Pioneer Odyssey (SP-349/396), Epilog",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-349/epilog.htm"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: designed by Sagan and Drake, Linda Salzman Sagan art, man and woman, hydrogen hyperfine symbol as unit, 14 pulsars, solar system diagram. Launch dates: NASM only (attributed in text structure). Size and material: NASA only (attributed). Gold-anodised aluminium from NASA page. Note science.nasa.gov page credits Sagan alone; not used."
+},
+{
+  "id": "dyk-0943",
+  "topic": "plague-doctor-beak-mask-de-lorme-17th-century",
+  "title": "The Plague Doctor's Beak Was Not Medieval",
+  "cats": [
+    "history",
+    "body"
+  ],
+  "len": "short",
+  "location": "France",
+  "date": "17th century",
+  "hook": "Did you know that the famous beaked plague doctor costume dates from the 1600s, not the Middle Ages?",
+  "text": "Did you know that the famous beaked plague doctor costume dates from the 1600s, not the Middle Ages?\n\nNational Geographic and Art UK both credit the outfit to Charles de Lorme (Art UK spells it Delorme), a French physician who served kings. The long beak was stuffed with aromatic and medicinal substances, because doctors of the time believed disease spread through bad air, called miasma.\n\nIt did not actually protect anyone. Art UK says outright that the costume is an early modern invention, not a medieval one, and dates its design to the 1619 plague outbreak in Paris. So the image you see in Black Death cartoons is a good deal younger than the Black Death.",
+  "question": "Which \"medieval\" image in your head might actually be much later?",
+  "sources": [
+    {
+      "title": "Why plague doctors wore those strange beaked masks",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/plague-doctors-beaked-masks-coronavirus"
+    },
+    {
+      "title": "Charles Delorme, French physician and inventor of the plague prevention costume",
+      "publisher": "Art UK",
+      "url": "https://batch.artuk.org/discover/stories/charles-delorme-french-physician-and-inventor-of-the-plague-prevention-costume"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: de Lorme credited, aromatics in beak, miasma theory, no real protection, 17th century. 1619 and not-medieval wording: Art UK only (attributed). Black Death dates differ so left out. Historian caution not stated by NatGeo, so attributed only to Art UK."
+},
+{
+  "id": "dyk-0944",
+  "topic": "hypatia-alexandria-415-library-myth",
+  "title": "Hypatia and the Library She Never Saved",
+  "cats": [
+    "ancient",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Alexandria, Egypt",
+  "date": "AD 415",
+  "hook": "Did you know that Hypatia of Alexandria, famous in films as the woman who tried to save the great library, lived long after the library's decline?",
+  "text": "Did you know that Hypatia of Alexandria, famous in films as the woman who tried to save the great library, lived long after the library's decline?\n\nHypatia was a Neoplatonist philosopher, mathematician and astronomer, and the daughter of the mathematician Theon. Smithsonian Magazine and National Geographic both link her to work on Ptolemy's Almagest.\n\nShe was killed by a Christian mob in Alexandria in 415, caught up in a power struggle between the archbishop Cyril and the prefect Orestes, who was her friend. Cyril's role is unproven. As for the library, both sources say its decline came long before: Caesar burned part of it in 48 BC, and National Geographic calls the film version fiction.",
+  "question": "Did you picture her as a library hero before today?",
+  "sources": [
+    {
+      "title": "Hypatia, Ancient Alexandria's Great Female Scholar",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/hypatia-ancient-alexandrias-great-female-scholar-10942888/"
+    },
+    {
+      "title": "Murder of Hypatia, philosopher of Alexandria",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/premium/article/murder-hypatia-philosopher-alexandria"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: philosopher/mathematician/astronomer, father Theon, Almagest link, killed by Christian mob, Cyril/Orestes struggle, Cyril role unproven, library declined earlier (Caesar 48 BC). Film called fiction: NatGeo only. Birth year, method of death left out (sources conflict). Year 415: Smithsonian says 415 or 416, so given as 415 per NatGeo."
+},
+{
+  "id": "dyk-0945",
+  "topic": "boston-tea-party-1773-342-chests",
+  "title": "342 Chests of Tea in Boston Harbour",
+  "cats": [
+    "history",
+    "butterfly"
+  ],
+  "len": "short",
+  "location": "Griffin's Wharf, Boston",
+  "date": "16 December 1773",
+  "hook": "Did you know that the Boston Tea Party saw 342 chests of tea tipped into the harbour in a single night?",
+  "text": "Did you know that the Boston Tea Party saw 342 chests of tea tipped into the harbour in a single night?\n\nOn 16 December 1773, men from the Sons of Liberty boarded three ships at Griffin's Wharf, the Dartmouth, the Eleanor and the Beaver, and emptied East India Company tea into Boston Harbour. The National Park Service and History.com both say they wore disguises meant to look like Native Americans.\n\nThe trigger was the Tea Act of May 1773, which let the Company sell tea in the colonies at a lower price. History.com adds that only a padlock was damaged and that one man, Francis Akeley, was arrested.",
+  "question": "Would you have joined them?",
+  "sources": [
+    {
+      "title": "Boston Tea Party in Real Time",
+      "publisher": "National Park Service",
+      "url": "https://home.nps.gov/articles/000/boston-tea-party-in-real-time.htm"
+    },
+    {
+      "title": "Boston Tea Party",
+      "publisher": "History.com",
+      "url": "https://www.history.com/topics/american-history/boston-tea-party"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: 16 Dec 1773, Griffins Wharf, three ships Dartmouth Eleanor Beaver, 342 chests, Tea Act May 1773, disguises. Padlock and Akeley: History.com only (attributed). Participant numbers conflict and left out. Tea Act details differ so kept to shared point (cheaper tea)."
+},
+{
+  "id": "dyk-0946",
+  "topic": "paul-revere-ride-1775-longfellow-others",
+  "title": "Paul Revere Never Made It to Concord",
+  "cats": [
+    "history",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Massachusetts",
+  "date": "18-19 April 1775",
+  "hook": "Did you know that Paul Revere, the hero of Longfellow's famous poem, never actually reached Concord on his midnight ride?",
+  "text": "Did you know that Paul Revere, the hero of Longfellow's famous poem, never actually reached Concord on his midnight ride?\n\nOn the night of 18 April 1775, Revere was stopped by a British patrol near Lincoln and captured. The American Battlefield Trust and Smithsonian Magazine both say that William Dawes also rode that night, and that a young doctor, Samuel Prescott, joined them and was the one who made it to Concord.\n\nLongfellow's poem turns the story into a lone hero's adventure. The Battlefield Trust adds that Revere did not shout \"the British are coming\". The Trust says his words were closer to \"the Regulars are coming out\".",
+  "question": "What other famous story do you think has been simplified like this?",
+  "sources": [
+    {
+      "title": "Paul Revere's Ride: Legends, Myths, and Realities",
+      "publisher": "American Battlefield Trust",
+      "url": "https://www.battlefields.org/learn/articles/paul-reveres-ride-legends-myths-and-realities"
+    },
+    {
+      "title": "Paul Revere wasn't the only midnight rider who dashed through the darkness to warn the patriots that the British were coming",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/paul-revere-wasnt-the-only-midnight-rider-who-dashed-through-the-darkness-to-warn-the-patriots-that-the-british-were-coming-180986446/"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: 18 April 1775, Revere stopped by patrol near Lincoln, never reached Concord, Dawes, Prescott reached Concord, lone-hero poem. Battlefield Trust only: Regulars wording."
 }
 ]);
