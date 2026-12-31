@@ -466,5 +466,251 @@ DYK.add([
   "verified": "2026-12-31",
   "status": "verified",
   "notes": "Agreed: 3 Dec 1967, Cape Town, Barnard, Washkansky, 18 days, pneumonia. Western Cape: Groote Schuur, Denise Darvall (struck by car, severe brain damage, father consented), about 9 hours, heart beat strongly. Columbia: Washkansky aged 53, donor 25, still considered successful, understanding of rejection limited, 1968 104 procedures 10 survivors. Left out: Kantrowitz and Shumway details."
+},
+{
+  "id": "dyk-0914",
+  "topic": "snow-white-one-big-oscar-seven-little-1939",
+  "title": "One Big Oscar and Seven Little Ones",
+  "cats": [
+    "screen",
+    "history"
+  ],
+  "len": "short",
+  "location": "Biltmore Hotel, Los Angeles, USA",
+  "date": "23 February 1939",
+  "hook": "When Walt Disney collected an Oscar for Snow White, he got eight statuettes in one go.",
+  "text": "When Walt Disney collected an Oscar for Snow White, he got eight statuettes in one go.\n\nThe film had been a huge hit, but it didn't fit any of the Academy's normal categories. So the Academy gave Disney a special award instead, for what it called a significant screen innovation which had charmed millions.\n\nAnd the trophy itself was a bit of fun. It was one standard-sized Oscar standing above seven miniature ones, one for each of the Dwarfs, lined up in descending order like a little staircase.\n\nThe child star Shirley Temple presented it at the ceremony, held at the Biltmore Hotel in Los Angeles on 23 February 1939.\n\nSo while other winners took home one golden figure, Disney went home with a whole family of them.",
+  "question": "Can you name all seven dwarfs without peeking?",
+  "sources": [
+    {
+      "title": "Snow White and the Seven Dwarfs Honorary Academy Award",
+      "publisher": "The Walt Disney Family Museum",
+      "url": "https://www.waltdisney.org/blog/snow-white-and-seven-dwarfs-honorary-academy-awardr"
+    },
+    {
+      "title": "The 11th Academy Awards (1939)",
+      "publisher": "Academy of Motion Picture Arts and Sciences (Oscars.org)",
+      "url": "https://oscars.org/oscars/ceremonies/1939"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both agree: Special Award for Snow White, one statuette plus seven miniatures, presented by Shirley Temple, 23 Feb 1939. Disney Family Museum page also says 1938 in one place (conflict) so only the Oscars.org date/venue used. Citation wording and Biltmore venue only from respective single sources (wording from museum; venue from Oscars.org) - wording hedged as \"what it called\"; Culhane/Capra anecdotes omitted."
+},
+{
+  "id": "dyk-0915",
+  "topic": "jurassic-park-dinosaur-sounds-baby-elephant-tortoise",
+  "title": "The Roar of a Baby Elephant",
+  "cats": [
+    "screen",
+    "animals"
+  ],
+  "len": "short",
+  "location": "San Francisco Bay Area, USA",
+  "date": "1993",
+  "hook": "The terrifying T. rex roar in Jurassic Park owes a lot to a baby elephant.",
+  "text": "The terrifying T. rex roar in Jurassic Park owes a lot to a baby elephant.\n\nSound designer Gary Rydstrom needed dinosaur voices that nobody had ever heard, so he built them from animals. The key high-pitched scream in the T. rex roar came from a baby elephant recorded at the San Francisco Zoo, layered with lower growls.\n\nThe Velociraptors were stranger still. Their sounds were stitched together from creatures including tortoises, horses and a goose. Rydstrom has said the barking is a mating tortoise, recorded at a marine park. And the gentle, singing calls of the long-necked Brachiosaurus? Donkeys.\n\nThe result won Rydstrom two Academy Awards for his work on the film.\n\nSo the most frightening noises in the film started off as zoo animals.",
+  "question": "If you had to build a dragon's voice from animals, which would you pick?",
+  "sources": [
+    {
+      "title": "Jurassic Bark: How Sound Design Changed Our Imaginations",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2013/04/13/177153801/jurassic-bark-how-sound-design-changed-our-imaginations"
+    },
+    {
+      "title": "Jurassic Park sound design: You'll never guess how the dinosaur sounds were made",
+      "publisher": "Slate",
+      "url": "https://slate.com/culture/2015/06/jurassic-park-sound-design-you-ll-never-guess-how-the-dinosaur-sounds-were-made.html"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: T. rex scream from baby elephant, raptors from tortoise/horse etc, Brachiosaurus donkeys, two Oscars. San Francisco Zoo only NPR; marine park (Marine World) only Slate (generic wording used); goose only Slate but mild; \"lower growls\" NPR (tiger-like low element). Oscar categories omitted (Slate says design and mixing; NPR gives none). Oscars.org page could not be opened."
+},
+{
+  "id": "dyk-0916",
+  "topic": "lost-order-191-cigars-antietam-1862",
+  "title": "The Battle Plan Wrapped Round Cigars",
+  "cats": [
+    "butterfly",
+    "war",
+    "history"
+  ],
+  "len": "short",
+  "location": "Near Frederick, Maryland, USA",
+  "date": "13 September 1862",
+  "hook": "In 1862 a few cigars helped decide the course of the American Civil War.",
+  "text": "In 1862 a few cigars helped decide the course of the American Civil War.\n\nRobert E. Lee had split his army into pieces and written out the plan in Special Order 191. A copy was left behind in a field near Frederick, Maryland. On 13 September, soldiers of the 27th Indiana found it wrapped around a couple of cigars. Accounts differ on whether there were two or three.\n\nA Union officer recognised the handwriting of Lee's staff officer, because he had once handled the man's bank cheques as a teller in Detroit. The orders were real.\n\nThe Union general George McClellan now knew Lee's army was divided. Four days later came the Battle of Antietam, where more than twenty thousand men were killed or wounded in a single day.\n\nA careless moment, and a bundle of tobacco, had changed everything.",
+  "question": "What do you think was the smallest thing that ever changed a battle?",
+  "sources": [
+    {
+      "title": "McClellan Gets A Hold of the Orders",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/articles/mcclellan-gets-a-hold-of-the-orders.htm"
+    },
+    {
+      "title": "Special Order 191: Lost and Found",
+      "publisher": "American Battlefield Trust",
+      "url": "https://www.battlefields.org/learn/articles/special-order-191-lost-and-found"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: found 13 Sept by 27th Indiana (Company F), Pittman recognised Chilton hand from Detroit bank work, Antietam 17 Sept with ~22,000 casualties (NPS 12,000+10,000+; ABT 22,717). Cigars: NPS two (Bloss letter), ABT three - hedged. McClellan quotes differ between pages so omitted. Who lost the order is disputed (ABT) - not claimed. Also read NPS \"The Special Orders are Written\" (same org)."
+},
+{
+  "id": "dyk-0917",
+  "topic": "pasteur-chicken-cholera-forgotten-culture-1879",
+  "title": "The Forgotten Chickens",
+  "cats": [
+    "butterfly",
+    "science",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "1879",
+  "hook": "A forgotten holiday task helped give the world its first laboratory-made vaccine.",
+  "text": "A forgotten holiday task helped give the world its first laboratory-made vaccine.\n\nIn 1879 Louis Pasteur was studying chicken cholera. Before a holiday, an assistant was meant to inject chickens with a fresh culture of the germ. The job was forgotten, and the culture sat around for about a month.\n\nWhen the chickens were finally injected with it, they only fell mildly ill, and they recovered. Then Pasteur tried them with a fresh, deadly batch, and they stayed healthy.\n\nPasteur realised that a weakened germ could protect against the real thing. He thought exposure to oxygen had weakened it. He called such weakened germs vaccines, a nod to the cowpox method of Edward Jenner.\n\nA month of neglect had turned into one of medicine's great ideas.",
+  "question": "Would you have thrown the old culture away?",
+  "sources": [
+    {
+      "title": "First Laboratory Vaccine (1879)",
+      "publisher": "History of Vaccines, College of Physicians of Philadelphia",
+      "url": "https://www.historyofvaccines.org/content/first-laboratory-vaccine"
+    },
+    {
+      "title": "The age of modern vaccines: An Abridged History of Vaccines, Part 2",
+      "publisher": "Gavi, the Vaccine Alliance",
+      "url": "https://www.gavi.org/vaccineswork/age-modern-vaccines-abridged-history-vaccines-part-2"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: 1879, chicken cholera, culture neglected over a holiday ~a month, chickens survived then resisted fresh germ. Oxygen explanation from History of Vaccines only (stated as Pasteur's view); Jenner link from Gavi (vaccination from vaccinia; Pasteur called them vaccines). Assistant unnamed; season omitted. Whether the \"forgotten\" story is polished retelling not claimed."
+},
+{
+  "id": "dyk-0918",
+  "topic": "liliuokalani-songs-written-in-captivity-1895",
+  "title": "The Queen Who Wrote Songs Under Guard",
+  "cats": [
+    "rulers",
+    "music",
+    "history"
+  ],
+  "len": "short",
+  "location": "Honolulu, Hawaiʻi",
+  "date": "1890s",
+  "hook": "Hawaiʻi's last monarch kept composing even after she lost her throne.",
+  "text": "Hawaiʻi's last monarch kept composing even after she lost her throne.\n\nLiliʻuokalani was a serious musician, with more than 200 works to her name, including the famous farewell song \"Aloha ʻOe\". After the monarchy was overthrown in 1893, she was confined at ʻIolani Palace, and the music carried on. A University of California, Santa Cruz page says she composed seven songs during her 1895 imprisonment, though only two have been published, one of them \"The Queen's Prayer\".\n\nThe Smithsonian adds a lovely detail: she is said to have published verses anonymously in a Hawaiian-language newspaper while confined, and a tune for them was set in 1895. So a queen who couldn't walk out of the palace still found a way to speak to her people.",
+  "question": "If you were locked up with only a pen and paper, would you write songs, or something else entirely?",
+  "sources": [
+    {
+      "title": "How Music Guided Hawaiʻi’s Last Ruler and Her People Through Crisis",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smithsonian-institution/how-music-hawaiis-last-ruler-guided-islands-people-through-crisis-180971783/"
+    },
+    {
+      "title": "Aloha Oe: Politics and Prison Songs of Liliuokalani",
+      "publisher": "University of California, Santa Cruz (Music Department)",
+      "url": "https://music.ucsc.edu/faculty_works/aloha-oe-politics-and-prison-songs-liliuokalani-0"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: overthrow 1893, confinement at Iolani Palace, songs composed while confined, Queen's Prayer. Smithsonian says house arrest after 1893 and 200+ works; UCSC says seven songs in 1895, two published. Left out: abdication (not in sources), exact date of Queen's Prayer."
+},
+{
+  "id": "dyk-0919",
+  "topic": "mongkut-predicted-eclipse-1868-malaria",
+  "title": "The King Who Predicted His Own Eclipse",
+  "cats": [
+    "rulers",
+    "science",
+    "deaths"
+  ],
+  "len": "short",
+  "location": "Siam (Thailand)",
+  "date": "August-October 1868",
+  "hook": "King Mongkut of Siam did his own astronomy, and in 1868 it paid off spectacularly.",
+  "text": "King Mongkut of Siam did his own astronomy, and in 1868 it paid off spectacularly.\n\nHe worked out that a solar eclipse would sweep across southern Siam in August 1868, and led a royal expedition to watch it. The Science History Institute says he even calculated how long totality would last, and that European observers there were impressed. The eclipse arrived just as he'd said.\n\nThe sad twist is that he caught malaria on the trip. Both sources agree the illness was fatal; the Science History Institute says a mosquito bite is the likely culprit, and that he died about six weeks later. History Today records that on 1 October 1868, knowing the end was near, he asked to be turned onto his right side, as the Buddha is said to have lain.\n\nA king who read the sky correctly, undone by an insect.",
+  "question": "Would you risk a long journey to see a once-in-a-lifetime eclipse?",
+  "sources": [
+    {
+      "title": "The Eclipse That Killed a King and May Have Saved a Kingdom",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/stories/magazine/the-eclipse-that-killed-a-king-and-may-have-saved-a-kingdom/"
+    },
+    {
+      "title": "Death of the King of Siam",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/months-past/death-king-siam"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: Mongkut predicted the August 1868 eclipse, led an expedition, caught malaria, died 1868. Single-sourced and hedged/omitted: exact totality time (disputed by French per SHI), location Wakor, last words (History Today only, omitted), and SHI's argument about Siam avoiding colonisation."
+},
+{
+  "id": "dyk-0920",
+  "topic": "suleiman-magnificent-poet-sultan",
+  "title": "The Sultan Who Wrote Poetry",
+  "cats": [
+    "rulers",
+    "love",
+    "history"
+  ],
+  "len": "short",
+  "location": "Ottoman Empire (Istanbul)",
+  "date": "1520-1566",
+  "hook": "Suleiman the Magnificent ruled one of the biggest empires on Earth, yet he spent his spare time writing poetry.",
+  "text": "Suleiman the Magnificent ruled one of the biggest empires on Earth, yet he spent his spare time writing poetry.\n\nHe reigned from 1520 to 1566, and the World History Encyclopedia says he began writing verse when he was still heir to the throne and kept composing for life. It calls his poetry perhaps the most intimate part of his legacy.\n\nThe poems and the love story seem to go together. PBS says he wrote love poetry to his favourite wife, Hurrem, and that court artists copied and illuminated the poems. The World History Encyclopedia adds that he stayed devoted to her for most of his life, which was unusual for Ottoman rulers, and he is buried near her tomb by the Suleimaniye mosque.\n\nNot bad for a man best known for armies and laws.",
+  "question": "Have you ever written a poem for someone you love?",
+  "sources": [
+    {
+      "title": "Suleyman the Magnificent",
+      "publisher": "PBS (Empires: Islam)",
+      "url": "https://www.pbs.org/empires/islam/profilessuleyman.html"
+    },
+    {
+      "title": "Suleiman the Magnificent",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Suleiman_the_Magnificent/"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: reign 1520-66, lifelong poetry, relationship with Hurrem. PBS only: pen name Muhibbi, poems to Hurrem, illuminated by court artists (stated with attribution). WHE only: began as heir, buried near her. Britannica could not be opened."
+},
+{
+  "id": "dyk-0921",
+  "topic": "harvard-adult-development-study-relationships-1938",
+  "title": "The 80-Year Study That Found What Keeps Us Healthy",
+  "cats": [
+    "psychology",
+    "love",
+    "body"
+  ],
+  "len": "short",
+  "location": "Harvard University, Massachusetts",
+  "date": "1938 onwards",
+  "hook": "One of the longest studies of human life ever run began in 1938 and reached a surprisingly simple answer.",
+  "text": "One of the longest studies of human life ever run began in 1938 and reached a surprisingly simple answer.\n\nResearchers at Harvard followed two groups of young people: Harvard sophomores, and a second group of poorer Boston residents. Over decades they gathered interviews, medical checks and questionnaires, and later began studying the participants' children too.\n\nThe headline finding, reported by both the Harvard Gazette and the World Economic Forum, is that close relationships mattered more than money or fame. The people most satisfied in their relationships at age 50 turned out to be the healthiest at 80. The Gazette adds that this predicted health better than cholesterol levels at 50, and that director Robert Waldinger described loneliness as being as damaging as smoking or alcoholism.\n\nQuality of relationships, not the sheer number, was what counted.",
+  "question": "Who is the one person you could ring tonight and really talk to?",
+  "sources": [
+    {
+      "title": "Good genes are nice, but joy is better",
+      "publisher": "Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/story/2017/04/over-nearly-80-years-harvard-study-has-been-showing-how-to-live-a-healthy-and-happy-life/"
+    },
+    {
+      "title": "What one of the world’s longest studies tells us about happiness",
+      "publisher": "World Economic Forum",
+      "url": "https://weforum.org/agenda/2016/01/what-one-of-the-worlds-longest-studies-tells-us-about-happiness"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: start 1938, two groups, satisfaction at 50 predicts health at 80, relationships over money/fame. Gazette only: cholesterol comparison, loneliness quote. WEF only: quality over quantity, 724 total (omitted; Gazette calls second group 'residents'). Second-source weaker than ideal (not a university/museum); Health Affairs and study website could not be opened."
 }
 ]);
