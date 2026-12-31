@@ -453,5 +453,155 @@ DYK.add([
   "verified": "2026-12-31",
   "status": "verified",
   "notes": "Agreed: Vertigo first, Kane second in 2012, decade poll, about 846-850 voters. 34-vote gap and 5-vote earlier gap from BFI page; Al Jazeera is a news outlet, not an institution. Left out: Tokyo Story third and film count (single-source)."
+},
+{
+  "id": "dyk-0987",
+  "topic": "hollywood-sign-hollywoodland-1923",
+  "title": "The Hollywood sign began life as a property advert",
+  "cats": [
+    "history",
+    "business",
+    "screen"
+  ],
+  "len": "short",
+  "location": "Los Angeles, California, USA",
+  "date": "1923",
+  "hook": "The famous Hollywood sign originally said 'Hollywoodland', and it was an advertisement for houses.",
+  "text": "The famous Hollywood sign originally said 'Hollywoodland', and it was an advertisement for houses.\n\nIt was built in 1923 to promote a new housing development, backed by a group that included Los Angeles Times publisher Harry Chandler. In 1949 the Hollywood Chamber of Commerce took over its upkeep and the last four letters came down. The city had even considered tearing the sign down.\n\nIn 1978 it was rebuilt, paid for by donors who each funded one letter, at roughly 27,000 to 28,000 dollars apiece. A group headed by Hugh Hefner organised the fundraising, and Alice Cooper was among the donors.",
+  "question": "Did you know it was only meant to sell houses?",
+  "sources": [
+    {
+      "title": "90 Years Later: 8 Things You May Not Know About the Hollywood Sign",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/90-years-later-8-things-you-may-not-know-about-the-hollywood-sign"
+    },
+    {
+      "title": "The history of the Hollywood sign, from public nuisance to symbol of stardom",
+      "publisher": "USC Dornsife",
+      "url": "https://dornsife.usc.edu/news/stories/the-history-of-the-hollywood-sign-from-public-nuisance-to-symbol-of-stardom/"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: 1923 Hollywoodland, housing advert, Chandler backer, 1949 Chamber of Commerce and removal of \"land\", 1978 rebuild funded per letter (cost given as a range), Hefner and Alice Cooper. Left out: bulb counts (sources differ), height and build cost."
+},
+{
+  "id": "dyk-0988",
+  "topic": "oscar-statuette-gibbons-stanley-name-origin",
+  "title": "The Oscar statuette: who designed it, and who named it?",
+  "cats": [
+    "screen",
+    "words"
+  ],
+  "len": "short",
+  "location": "Los Angeles, USA",
+  "date": "1927-1939",
+  "hook": "Nobody is quite sure how the Oscar got its name.",
+  "text": "Nobody is quite sure how the Oscar got its name.\n\nThe statuette was conceived by MGM art director Cedric Gibbons and sculpted by Los Angeles sculptor George Stanley. The nickname 'Oscar' appeared in the columnist Sidney Skolsky's writing in 1934, and the Academy officially adopted it in 1939.\n\nA popular tale says the Academy librarian Margaret Herrick remarked that it looked like her 'Uncle Oscar'. The Academy itself does not confirm that, and NPR quotes doubt about it. So the design is well documented, while the name remains a mystery.",
+  "question": "What would you have called it?",
+  "sources": [
+    {
+      "title": "A Brief History of the Oscar",
+      "publisher": "Academy of Motion Picture Arts and Sciences",
+      "url": "https://www.oscars.org/sites/oscars/files/89aa_oscar_history.pdf"
+    },
+    {
+      "title": "And the Oscar goes to - wait, why is it called an Oscar?",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2026/03/13/nx-s1-5745780/academy-awards-oscars-name"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: Gibbons design, Stanley sculpted, Skolsky 1934, Academy adopted 1939, name origin uncertain, Herrick story unconfirmed. Dimensions, weights and the Bette Davis claim left out (single-source)."
+},
+{
+  "id": "dyk-0989",
+  "topic": "edison-phonograph-mary-had-a-little-lamb",
+  "title": "Edison's first recording was a nursery rhyme",
+  "cats": [
+    "inventions",
+    "music"
+  ],
+  "len": "short",
+  "location": "Menlo Park, New Jersey, USA",
+  "date": "1877",
+  "hook": "The first words Thomas Edison recorded and played back were a nursery rhyme.",
+  "text": "The first words Thomas Edison recorded and played back were a nursery rhyme.\n\nIn 1877 at Menlo Park, New Jersey, Edison was experimenting with a needle attached to a telephone receiver's diaphragm. His first test recording was 'Mary Had a Little Lamb', which he recorded and played back on a tinfoil cylinder.\n\nThe phonograph made him world famous, and public demonstrations helped earn him the nickname the 'Wizard of Menlo Park'. The precise date is uncertain, so it is safest to say simply 1877.",
+  "question": "What would you have chosen to record first?",
+  "sources": [
+    {
+      "title": "Mr. Edison's Phonograph (Today in History, Aug 12)",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/item/today-in-history/august-12/"
+    },
+    {
+      "title": "Edison's First Great Invention",
+      "publisher": "History.com",
+      "url": "https://www.history.com/this-day-in-history/edisons-first-great-invention"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: 1877, Menlo Park, needle and diaphragm, first test Mary Had a Little Lamb on tinfoil, Wizard of Menlo Park. Exact date and patent date left out."
+},
+{
+  "id": "dyk-0990",
+  "topic": "hendrix-monterey-pop-burned-stratocaster",
+  "title": "Hendrix set fire to his guitar at Monterey",
+  "cats": [
+    "music"
+  ],
+  "len": "short",
+  "location": "Monterey, California, USA",
+  "date": "18 June 1967",
+  "hook": "At the end of his set at the Monterey Pop Festival, Jimi Hendrix smashed his guitar and set it alight.",
+  "text": "At the end of his set at the Monterey Pop Festival, Jimi Hendrix smashed his guitar and set it alight.\n\nIt happened on 18 June 1967, and the guitar was a painted Fender Stratocaster. A fragment survives: it is credited to the Museum of Pop Culture in Seattle and has been shown at the Metropolitan Museum of Art in New York on loan. The Met describes it as part of the lower body with the jack, wiring and part of the control cavity.\n\nMoPOP quotes Hendrix calling the act a 'sacrifice'. Accounts differ on his motive, so it is hard to say why he really did it.",
+  "question": "Would you have burned your own instrument on stage?",
+  "sources": [
+    {
+      "title": "Fragment of Monterey Pop Stratocaster",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/780411"
+    },
+    {
+      "title": "Fender Stratocaster Guitar Fragment Smashed and Burned by Jimi Hendrix",
+      "publisher": "Museum of Pop Culture (MoPOP)",
+      "url": "https://mopop.emuseum.com/objects/9218/fender-stratocaster-guitar-fragment-smashed-and-burned-by-ji"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: 18 June 1967, Monterey Pop, painted Stratocaster smashed and burned, fragment survives at MoPOP and shown by the Met. Motive differs between pages so left open; lighter fluid, song name omitted. Hendrix quote is MoPOP only, kept as attributed, not verbatim."
+},
+{
+  "id": "dyk-0991",
+  "topic": "theremin-played-without-touching",
+  "title": "The theremin: an instrument you play without touching",
+  "cats": [
+    "music",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Russia and the USA",
+  "date": "About 1920",
+  "hook": "The theremin is played by waving your hands in the air.",
+  "text": "The theremin is played by waving your hands in the air.\n\nThe Russian engineer Lev Termen, known in the West as Leon Theremin, invented it around 1920. The player never touches it. Hand positions near two antennas control the pitch and the volume. In 1922 he demonstrated it to Lenin, who was impressed. He patented it in the United States in 1928.\n\nHe returned to the Soviet Union in 1938, and the sources say that he was reportedly held in a work camp or prison. The accounts of that period differ, so the details are uncertain.",
+  "question": "Could you play a tune with just your hands in the air?",
+  "sources": [
+    {
+      "title": "Theremin 100 years anniversary article",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/theremin-100-years-anniversary-instrument-music-history-180976437/"
+    },
+    {
+      "title": "Leon Theremin",
+      "publisher": "MIT Lemelson Center",
+      "url": "https://lemelson.mit.edu/resources/leon-theremin"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: invented about 1920, played without touching, two antennas for pitch and volume, Lenin demo 1922, US patent 1928, return to USSR 1938 reportedly detained. Exact invention date and details of detention left vague (sources differ)."
 }
 ]);
