@@ -304,5 +304,154 @@ DYK.add([
   "verified": "2026-12-31",
   "status": "verified",
   "notes": "Agreed: died 8 March 1941 in Colon, Panama, swallowed toothpick, peritonitis, on South American trip, buried Marion, Virginia. Ship name and where the toothpick was swallowed left out."
+},
+{
+  "id": "dyk-0982",
+  "topic": "spam-hormel-1937-name-contest",
+  "title": "Spam got its name from a 100 dollar contest",
+  "cats": [
+    "food",
+    "business"
+  ],
+  "len": "short",
+  "location": "Austin, Minnesota, USA",
+  "date": "1937",
+  "hook": "The name Spam was won in a contest, and the prize was 100 dollars.",
+  "text": "The name Spam was won in a contest, and the prize was 100 dollars.\n\nHormel launched the canned meat in 1937. An actor called Ken Daigneau won the prize for suggesting the name. Spam needed no refrigeration, which made it very handy for feeding troops during the Second World War.\n\nWhat the letters stand for is unclear, since guesses include 'spiced ham', and it may be that the name simply sounded catchy.",
+  "question": "Would you have thought of a better name for it?",
+  "sources": [
+    {
+      "title": "How Spam Went from Canned Necessity to American Icon",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/food/how-spam-went-canned-necessity-american-icon-180963916/"
+    },
+    {
+      "title": "SPAM",
+      "publisher": "MNopedia, Minnesota Historical Society",
+      "url": "https://www.mnhs.org/mnopedia/search/index/thing/spam"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: launched 1937 by Hormel, Daigneau won $100 for the name, no refrigeration needed, useful for WWII troops. Meaning of the name left unresolved. Sales figures and nepotism detail left out (single-source)."
+},
+{
+  "id": "dyk-0983",
+  "topic": "bubble-tea-two-taiwan-shops-claim-it",
+  "title": "Two Taiwanese tea shops both say they invented bubble tea",
+  "cats": [
+    "food",
+    "business"
+  ],
+  "len": "short",
+  "location": "Taichung and Tainan, Taiwan",
+  "date": "1980s",
+  "hook": "Bubble tea has two rival birthplaces, and a court case did not settle it.",
+  "text": "Bubble tea has two rival birthplaces, and a court case did not settle it.\n\nThe Chun Shui Tang tea room in Taichung and the Hanlin Tea Room in Tainan both claim to have invented the drink in the 1980s, which adds tapioca balls to tea. Hanlin's story is that its founder saw tapioca starch balls at a Tainan market and tried them in tea. Chun Shui Tang tells of adding them to tea during a staff session.\n\nThe shops fought a lawsuit lasting about a decade. In 2019 the court said bubble tea is not patented, so anyone can make it, and it did not have to decide who invented it. Neither origin story can be verified.",
+  "question": "Which origin story do you like better?",
+  "sources": [
+    {
+      "title": "What is boba? (bubble tea in Taiwan)",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/what-is-boba-bubble-tea-taiwan"
+    },
+    {
+      "title": "Taiwan bubble tea origins",
+      "publisher": "CNN Travel",
+      "url": "https://amp.cnn.com/cnn/travel/article/taiwan-bubble-tea-origins"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: two shops claim it, tapioca balls in tea, long lawsuit, 2019 ruling that it is not patented, claims unverifiable. Specific year, founders, lawsuit start left out (sources differ)."
+},
+{
+  "id": "dyk-0984",
+  "topic": "carrots-william-of-orange-myth",
+  "title": "Carrots were not made orange to honour William of Orange (a myth)",
+  "cats": [
+    "food",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Netherlands and Europe",
+  "date": "Myth about the 1500s-1600s",
+  "hook": "A popular tale says Dutch farmers bred orange carrots to honour William of Orange, but there is no solid evidence for it.",
+  "text": "A popular tale says Dutch farmers bred orange carrots to honour William of Orange, but there is no solid evidence for it.\n\nCarrots were domesticated roughly 5,000 years ago in the region of the Persian Plateau and Afghanistan, and those early ones were purple or yellow, not orange. Neither of the sources we checked found documents backing the royal tribute story. Historians still link the Dutch with developing the orange type we know now.\n\nSo it is best to treat the patriotic carrot as a legend, and the real story as a slow, messy process of breeding.",
+  "question": "Which food myth have you believed longest?",
+  "sources": [
+    {
+      "title": "Are carrots orange because of a Dutch revolutionary?",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/why-are-carrots-orange.html"
+    },
+    {
+      "title": "Carrot (Research Starters)",
+      "publisher": "EBSCO",
+      "url": "https://www.ebsco.com/research-starters/agriculture-and-agribusiness/carrot"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: royal-tribute story is a legend without documentary evidence; domesticated about 5,000 years ago; early carrots purple/yellow; Dutch linked to orange type. Medieval orange carrot dates conflict, left out."
+},
+{
+  "id": "dyk-0985",
+  "topic": "bloody-mary-harrys-bar-paris-claim",
+  "title": "A Paris bar claims the Bloody Mary, but nobody can prove it",
+  "cats": [
+    "food",
+    "history"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "1920s",
+  "hook": "Almost every famous cocktail has a squabble over who invented it, and the Bloody Mary is no different.",
+  "text": "Almost every famous cocktail has a squabble over who invented it, and the Bloody Mary is no different.\n\nHarry's Bar in Paris is the bar that claims it, putting the invention in the 1920s, and its own story says 1921. But the drinks historian David Wondrich calls that date unprovable with the evidence we have. There are several competing versions and many claimed parents.\n\nSo the honest answer is that the origin of the Bloody Mary is disputed.",
+  "question": "Would you take a recipe more seriously if its origin were proven?",
+  "sources": [
+    {
+      "title": "The birthplace of the Bloody Mary",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/the-birthplace-of-the-bloody-mary"
+    },
+    {
+      "title": "Bloody Mary history (transcript)",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/transcripts/1065626367"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: Harry's Bar Paris claims it, 1920s, origin disputed, many versions; NPR expert Wondrich says 1921 claim unprovable. Inventor name, \"Mary\" origin, other bars left out (single-source). Check NPR page title before publishing."
+},
+{
+  "id": "dyk-0986",
+  "topic": "vertigo-topples-citizen-kane-sight-and-sound-2012",
+  "title": "Vertigo knocked Citizen Kane off the top of the critics' poll",
+  "cats": [
+    "screen"
+  ],
+  "len": "short",
+  "location": "London, UK",
+  "date": "2012",
+  "hook": "For about fifty years Citizen Kane was named the greatest film ever made in the Sight and Sound critics' poll, until 2012.",
+  "text": "For about fifty years Citizen Kane was named the greatest film ever made in the Sight and Sound critics' poll, until 2012.\n\nThe poll is held once a decade. In the 2012 edition, run by the British Film Institute's magazine, Hitchcock's Vertigo came first and Kane dropped to second. Vertigo won by 34 votes, in a poll of about 850 critics, programmers and academics. In the previous poll the gap between the two films had been just five votes.\n\nVertigo's climb was slow: it moved up through the decades to reach the top. Kane actually got more than three times as many votes as it had before, and still lost.",
+  "question": "Which film would you put at number one?",
+  "sources": [
+    {
+      "title": "Chronicle of a fall foretold: analysis of the Greatest Films of All Time poll",
+      "publisher": "BFI (Sight and Sound)",
+      "url": "https://www.bfi.org.uk/sight-and-sound/polls/greatest-films-all-time/analysis"
+    },
+    {
+      "title": "UK poll picks 'Vertigo' as greatest film ever",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2012/8/2/uk-poll-picks-vertigo-as-greatest-film-ever"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: Vertigo first, Kane second in 2012, decade poll, about 846-850 voters. 34-vote gap and 5-vote earlier gap from BFI page; Al Jazeera is a news outlet, not an institution. Left out: Tokyo Story third and film count (single-source)."
 }
 ]);
