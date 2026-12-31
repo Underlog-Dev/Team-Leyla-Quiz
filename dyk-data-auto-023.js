@@ -603,5 +603,35 @@ DYK.add([
   "verified": "2026-12-31",
   "status": "verified",
   "notes": "Agreed: invented about 1920, played without touching, two antennas for pitch and volume, Lenin demo 1922, US patent 1928, return to USSR 1938 reportedly detained. Exact invention date and details of detention left vague (sources differ)."
+},
+{
+  "id": "dyk-0992",
+  "topic": "mendelssohn-revives-bach-st-matthew-passion",
+  "title": "A 20-year-old revived Bach's St Matthew Passion",
+  "cats": [
+    "music",
+    "history"
+  ],
+  "len": "short",
+  "location": "Berlin, Germany",
+  "date": "11 March 1829",
+  "hook": "Bach's great St Matthew Passion was almost forgotten until a 20-year-old brought it back.",
+  "text": "Bach's great St Matthew Passion was almost forgotten until a 20-year-old brought it back.\n\nOn 11 March 1829 in Berlin, Felix Mendelssohn conducted a revival of the work. It was the first public performance in almost a hundred years. He repeated it on 21 March 1829, which was Bach's birthday, and it was received with acclaim.\n\nThe revival is widely seen as helping to launch a new interest in Bach's music.",
+  "question": "Which forgotten masterpiece would you bring back?",
+  "sources": [
+    {
+      "title": "Mendelssohn Dusts Off an Old Classic (Composers Datebook)",
+      "publisher": "American Public Media / Your Classical",
+      "url": "https://www.yourclassical.org/episode/2005/03/11/mendelssohn-dusts-off-an-old-classic"
+    },
+    {
+      "title": "How Mendelssohn helped bring Bach's St Matthew Passion back to life",
+      "publisher": "Classical Music magazine",
+      "url": "https://www.classical-music.com/features/composers/how-mendelssohn-helped-bring-bachs-st-matthew-passion-back-to-life"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Agreed: Mendelssohn aged 20 conducted it in Berlin on 11 March 1829, first public performance in nearly a century, repeated 21 March. Venue name, cuts, choir size and audience figures left out (single-source). Second source is a magazine."
 }
 ]);
