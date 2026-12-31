@@ -749,5 +749,155 @@ DYK.add([
   "verified": "2026-12-31",
   "status": "verified",
   "notes": "Both: 18 April 1775, Revere stopped by patrol near Lincoln, never reached Concord, Dawes, Prescott reached Concord, lone-hero poem. Battlefield Trust only: Regulars wording."
+},
+{
+  "id": "dyk-0947",
+  "topic": "betsy-ross-first-flag-family-tradition-canby-1870",
+  "title": "Did Betsy Ross Really Sew the First Flag?",
+  "cats": [
+    "legends",
+    "history"
+  ],
+  "len": "short",
+  "location": "Philadelphia",
+  "date": "1776 and 1870",
+  "hook": "Did you know that the story of Betsy Ross sewing the first American flag rests on family memory, not official records?",
+  "text": "Did you know that the story of Betsy Ross sewing the first American flag rests on family memory, not official records?\n\nThe tale was presented in 1870 by her grandson, William J. Canby, to the Historical Society of Pennsylvania. In it, George Washington and a committee visit her, and she suggests five-pointed stars, by folding a piece of paper.\n\nNational Geographic says there is no credible evidence for it, and Canby's own paper relies on recollections from relatives. The Continental Congress resolution on the flag in 1777 names no designer. Ross did sew flags, but that she designed the first one is, at best, a family tradition.",
+  "question": "What family stories do you think might have grown in the telling?",
+  "sources": [
+    {
+      "title": "Betsy Ross likely didn't sew the first U.S. flag",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/betsy-ross-likely-didnt-sew-the-first-us-flag"
+    },
+    {
+      "title": "Betsy Ross and the American Flag: William Canby's 1870 paper",
+      "publisher": "Independence Hall Association (ushistory.org)",
+      "url": "https://www.ushistory.org/Betsy/more/canby.htm"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: story from grandson William Canby 1870, Washington/committee visit, five-pointed stars by folding paper, relies on family recollection not official records. 1777 resolution naming no designer: ushistory page only. No credible evidence and Ross sewed flags: NatGeo only (attributed). Hopkinson left out."
+},
+{
+  "id": "dyk-0948",
+  "topic": "gettysburg-address-envelope-myth",
+  "title": "Lincoln Did Not Scribble the Gettysburg Address on an Envelope",
+  "cats": [
+    "history",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Gettysburg, Pennsylvania",
+  "date": "19 November 1863",
+  "hook": "Did you know that Lincoln did not write the Gettysburg Address on the back of an envelope on the train?",
+  "text": "Did you know that Lincoln did not write the Gettysburg Address on the back of an envelope on the train?\n\nThe American Battlefield Trust says the story was popularised by a 1906 book, The Perfect Tribute, and that the surviving drafts show otherwise. The National Constitution Center says Lincoln worked on the remarks well before 19 November 1863, and that several drafts predate the day itself.\n\nFive manuscript copies are known. The Library of Congress holds two of them, the copies Lincoln gave to his secretaries John Nicolay and John Hay. The great speech was a carefully prepared piece of writing, not a last-minute scribble.",
+  "question": "Why do you think the envelope story caught on?",
+  "sources": [
+    {
+      "title": "Versions of the Gettysburg Address",
+      "publisher": "American Battlefield Trust",
+      "url": "https://www.battlefields.org/learn/articles/versions-gettysburg-address"
+    },
+    {
+      "title": "Myths and Mysteries About the Gettysburg Address",
+      "publisher": "National Constitution Center",
+      "url": "https://constitutioncenter.org/blog/myths-and-mysteries-about-the-gettysburg-address"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: envelope story is a myth. Battlefield Trust only: 1906 book. NCC only: worked well before, several drafts predate. Five copies and Nicolay/Hay copies: Battlefield Trust and Library of Congress page (opened). Word count and which copy was first left out."
+},
+{
+  "id": "dyk-0949",
+  "topic": "cutty-sark-tea-clipper-1869-greenwich",
+  "title": "Cutty Sark: The Ship That Survived a Fire",
+  "cats": [
+    "british",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Dumbarton to Greenwich",
+  "date": "1869-2007",
+  "hook": "Did you know that Cutty Sark, the famous tea clipper in Greenwich, caught fire in 2007 while being restored?",
+  "text": "Did you know that Cutty Sark, the famous tea clipper in Greenwich, caught fire in 2007 while being restored?\n\nThe ship was built in Scotland in 1869 for the China tea trade, and her first voyage was from London to Shanghai in 1870. Steam power and the Suez Canal then ended sail's dominance, and she moved to the Australian wool trade under Captain Richard Woodget.\n\nRoyal Museums Greenwich says the 2007 fire was less destructive because much of the ship's original fabric had been removed the year before. The London Museum adds that the fire spread across all three decks. She is now displayed at Greenwich.",
+  "question": "Have you ever stood beneath her hull?",
+  "sources": [
+    {
+      "title": "Ten things you should know",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/cutty-sark/history/ten-things-you-should-know"
+    },
+    {
+      "title": "What is the Cutty Sark?",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/cutty-sark/"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: built Scotland 1869, first voyage London-Shanghai Feb 1870, China tea trade then steam/Suez ended, Australian wool trade, Captain Woodget, 2007 fire, displayed at Greenwich. Original fabric removed 2006: RMG only. Fire across three decks and conservation work: London Museum only (attributed). Day of departure conflicts; left out. Vacuum cleaner cause left out."
+},
+{
+  "id": "dyk-0950",
+  "topic": "pocahontas-1617-gravesend-smith-story-doubtful",
+  "title": "Pocahontas: What We Know and What We Doubt",
+  "cats": [
+    "history",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Virginia and England",
+  "date": "1607-1617",
+  "hook": "Did you know that \"Pocahontas\" was a nickname, and that the famous story of her saving John Smith is doubted?",
+  "text": "Did you know that \"Pocahontas\" was a nickname, and that the famous story of her saving John Smith is doubted?\n\nEncyclopedia Virginia and History.com both say she was a daughter of Powhatan, and that she was also known as Matoaka and Amonute. She was captured by Captain Samuel Argall in 1613, married John Rolfe in 1614 and took the name Rebecca.\n\nShe travelled to England in 1616 and 1617, where she met King James I, and died around March 1617 at Gravesend. As for the rescue story, Smith first told it in 1624, and she was only about ten or eleven years old in 1607, so both sources treat it with doubt.",
+  "question": "How much of a famous story do you think is really true?",
+  "sources": [
+    {
+      "title": "Pocahontas (d. 1617)",
+      "publisher": "Encyclopedia Virginia",
+      "url": "https://encyclopediavirginia.org/entries/pocahontas-d-1617/"
+    },
+    {
+      "title": "5 Myths About Pocahontas",
+      "publisher": "History.com",
+      "url": "https://www.history.com/news/5-myths-about-pocahontas"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: Powhatan daughter, other names Matoaka/Amonute, nickname, captured 1613 by Argall, married Rolfe 1614 as Rebecca, England 1616-17, met James I, died March 1617 Gravesend, Smith rescue doubtful (first told 1624, she about 10-11 in 1607). Cause of death and poison rumours left out."
+},
+{
+  "id": "dyk-0951",
+  "topic": "henrietta-lacks-hela-cells-1951-johns-hopkins",
+  "title": "The Cells That Outlived Henrietta Lacks",
+  "cats": [
+    "body",
+    "science"
+  ],
+  "len": "short",
+  "location": "Baltimore, Maryland",
+  "date": "1951",
+  "hook": "Did you know that cells taken from a cancer patient in 1951 are still used in laboratories around the world?",
+  "text": "Did you know that cells taken from a cancer patient in 1951 are still used in laboratories around the world?\n\nHenrietta Lacks was treated for cervical cancer at Johns Hopkins in 1951 and died that year, aged 31. A biopsy went to the lab of Dr George Gey, and the cells became known as HeLa, after the first two letters of her first and last names.\n\nHopkins and the US National Human Genome Research Institute both say HeLa cells have been used in research, including work on the polio vaccine. NHGRI says they were used without her knowledge or approval. Hopkins says it never sold or profited from the cells, and that it could have, and should have, done more for her family.",
+  "question": "How do you think medicine should treat the people behind its breakthroughs?",
+  "sources": [
+    {
+      "title": "Honoring Henrietta",
+      "publisher": "Johns Hopkins Medicine",
+      "url": "https://www.hopkinsmedicine.org/henriettalacks"
+    },
+    {
+      "title": "HeLa timeline",
+      "publisher": "National Human Genome Research Institute (NIH)",
+      "url": "https://www.genome.gov/sites/default/files/media/files/2019-07/hela_timeline.pdf"
+    }
+  ],
+  "verified": "2026-12-31",
+  "status": "verified",
+  "notes": "Both: treated at Johns Hopkins 1951, died aged 31, biopsy to Dr Gey, HeLa from first two initials, used in polio vaccine and virus research. Without her knowledge: NHGRI only (attributed). Hopkins statements: Hopkins page only (attributed). Died 1951 per Hopkins (4 Oct); NIH OSP page said 1952 and was not used. Cells doubling and radium left out."
 }
 ]);
