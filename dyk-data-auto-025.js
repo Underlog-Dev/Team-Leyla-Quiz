@@ -565,5 +565,155 @@ DYK.add([
   "verified": "2027-01-01",
   "status": "verified",
   "notes": "Both agree: Liber Abaci 1202, introduced Hindu-Arabic numerals to Europe, practical business problems and algebra, rabbit problem and sequence, Pisa. \"Fibonacci\" later nickname is MacTutor only (hedged as later nickname - kept). Left out: Bugia, 1228 edition, birth/death, where rabbit problem sits, claims he invented the sequence."
+},
+{
+  "id": "dyk-1034",
+  "topic": "beefeaters-yeoman-warders-1485-tudor-tower",
+  "title": "Why Are the Tower of London Guards Called Beefeaters?",
+  "cats": [
+    "british",
+    "words"
+  ],
+  "len": "short",
+  "location": "Tower of London, England",
+  "date": "1485 and the Tudor period",
+  "hook": "The Yeoman Warders of the Tower of London are nicknamed Beefeaters, and nobody is certain why.",
+  "text": "The Yeoman Warders of the Tower of London are nicknamed Beefeaters, and nobody is certain why.\n\nThey trace their roots to the Yeomen of the Guard, the monarch's personal bodyguard, founded by Henry VII in 1485. The Tower's own operator says the Warders were introduced to the Tower in the Tudor period, so the date for guarding the Tower itself is a little less firm than 1485.\n\nAs for the nickname, one popular theory is that they were allowed as much beef as they could eat at the king's table. Forces News says the real origin of the word is unclear.\n\nWhatever the reason, the name has stuck for centuries.",
+  "question": "If you were given a nickname by history, what would you want it to be?",
+  "sources": [
+    {
+      "title": "Who are the Yeoman Warders?",
+      "publisher": "Forces News",
+      "url": "https://www.forcesnews.com/news/heritage/history/who-are-yeoman-warders"
+    },
+    {
+      "title": "The Yeoman Warders",
+      "publisher": "Historic Royal Palaces",
+      "url": "https://www.hrp.org.uk/tower-of-london/history-and-stories/the-yeoman-warders/"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Forces News: formed 1485 from Yeomen of the Guard, Beefeater origin unclear, popular beef theory. HRP: guarded Tower since Tudor period, introduced by Henry VIII; no 1485, no etymology. Date conflict handled by wording. Google Arts page opened by agent but may derive from HRP, so not cited. Left out: oath, recruitment rules."
+},
+{
+  "id": "dyk-1035",
+  "topic": "maypole-ban-1644-strand-maypole-1661",
+  "title": "The Giant Maypole Raised in London After the Puritans Banned Them",
+  "cats": [
+    "british",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "The Strand, London",
+  "date": "1644 and 1661",
+  "hook": "In 1644 Parliament banned maypoles, and once the monarchy returned London put up one of the tallest ever seen.",
+  "text": "In 1644 Parliament banned maypoles, and once the monarchy returned London put up one of the tallest ever seen.\n\nThe Puritan Parliament ordered them down, and the old maypole on the Strand, recorded by the chronicler John Stow as about 100 feet tall, was pulled down.\n\nAfter the Restoration of 1660, a much taller one was raised in the Strand in 1661. British History Online gives its height as 134 feet, and the London website Londonist puts it at over 40 metres, which is about the same thing.\n\nIt is a neat reminder that a village tradition can get tangled up in national politics.",
+  "question": "What harmless tradition would you hate to see banned?",
+  "sources": [
+    {
+      "title": "St Mary-le-Strand and the Maypole",
+      "publisher": "British History Online",
+      "url": "https://prod.british-history.ac.uk/node/37811"
+    },
+    {
+      "title": "London's Old Maypoles",
+      "publisher": "Londonist",
+      "url": "https://londonist.com/2013/05/london-maypoles"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: 1644 Parliamentary ban, Strand pole taken down (Stow ~100 ft), bigger pole raised 1661 after the Restoration, 134 ft/over 40 m. Left out: 14 April date, Clarges, later fate, Newton/telescope, claims about dancing itself. Note both pages say 1661, not 1660."
+},
+{
+  "id": "dyk-1036",
+  "topic": "ikea-1943-kamprad-17-name-initials-flat-pack-legend",
+  "title": "What the Name IKEA Actually Stands For",
+  "cats": [
+    "business",
+    "words"
+  ],
+  "len": "short",
+  "location": "Småland, Sweden",
+  "date": "1943",
+  "hook": "IKEA was founded in 1943 by a 17-year-old, and its name is made from his initials and two place names.",
+  "text": "IKEA was founded in 1943 by a 17-year-old, and its name is made from his initials and two place names.\n\nThe founder was Ingvar Kamprad. The \"I\" and \"K\" are his initials, the \"E\" is for Elmtaryd, the family farm, and the \"A\" is for Agunnaryd, his home parish or village. The IKEA Museum gives a registration date of 28 July 1943.\n\nThere is also a famous tale about flat-packing. In this story, a member of staff took the legs off a table so it would fit into a car without damage, and the company saw the potential. It is usually dated to the mid-1950s, but the sources disagree on the exact year, and the museum notes that self-assembly tables were already in the 1953 catalogue, so \"first\" is hard to prove.",
+  "question": "Which everyday object do you think has the best origin story?",
+  "sources": [
+    {
+      "title": "The birth of IKEA",
+      "publisher": "IKEA Museum",
+      "url": "https://ikeamuseum.com/en/explore/the-story-of-ikea/the-birth-of-ikea/"
+    },
+    {
+      "title": "Remembering Ikea founder Ingvar Kamprad: 5 defining furniture designs",
+      "publisher": "Design Week",
+      "url": "https://designweek.co.uk/remembering-ikea-founder-ingvar-kamprad-5-defining-furniture-designs"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: founded 1943 when Kamprad was 17, name = IK + Elmtaryd + Agunnaryd. Flat-pack table tale: Design Week (and Irish Times, opened as extra) for staffer removing legs; IKEA Museum for 1953 catalogue self-assembly items. Left out: firm year of table tale (1955/56/59), designer name (Lundgren, one source), \"first flat-pack\"."
+},
+{
+  "id": "dyk-1037",
+  "topic": "chartists-three-petitions-six-points-1838-1848",
+  "title": "The Chartists Lost Every Vote, and Won Most of What They Wanted",
+  "cats": [
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Britain",
+  "date": "1838 to 1848",
+  "hook": "The Chartists presented three huge petitions to Parliament, and Parliament rejected all three.",
+  "text": "The Chartists presented three huge petitions to Parliament, and Parliament rejected all three.\n\nTheir programme, the People's Charter of 1838, had six points: votes for all men, a secret ballot, annual parliamentary elections, equal-sized constituencies, pay for MPs, and no property qualification for MPs. The petitions went in during 1839, 1842 and 1848.\n\nThe 1848 petition claimed six million signatures, though critics counted closer to two million and said many names were forged.\n\nAnd yet the story does not end in failure. Many Chartist ideas later appeared in the Reform Acts of 1867 and 1884, and by 1918 five of the six points had been achieved. Only annual elections never arrived.",
+  "question": "Which of the six points do you think would have felt most radical at the time?",
+  "sources": [
+    {
+      "title": "What was Chartism?",
+      "publisher": "The National Archives (UK)",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/what-was-chartism/"
+    },
+    {
+      "title": "The Chartist movement (Living Heritage)",
+      "publisher": "UK Parliament",
+      "url": "https://webtest.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/chartists/overview/chartistmovement"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: three petitions 1839/42/48 all rejected, Six Points from 1838 People's Charter, many ideas later in Reform Acts of 1867 and 1884. 1848 signature claim/critics (National Archives only) and five-of-six by 1918 (Parliament only) kept as single-sourced but attributed. Left out: per-point adoption dates, exact 1848 count. Parliament URL is a test-subdomain copy of the Living Heritage page."
+},
+{
+  "id": "dyk-1038",
+  "topic": "andrea-doria-stockholm-collision-1956-rescue",
+  "title": "Fog, Radar and the Night Two Liners Collided Off Nantucket",
+  "cats": [
+    "survival",
+    "history"
+  ],
+  "len": "short",
+  "location": "Atlantic Ocean, off Nantucket, Massachusetts",
+  "date": "25 to 26 July 1956",
+  "hook": "On the night of 25 July 1956, two ocean liners collided in fog off Nantucket, and nearly everyone survived.",
+  "text": "On the night of 25 July 1956, two ocean liners collided in fog off Nantucket, and nearly everyone survived.\n\nThe Swedish liner Stockholm struck the Italian liner Andrea Doria on its starboard side. The Andrea Doria was carrying 1,706 passengers and crew. It sank at about ten o'clock the following morning, on 26 July.\n\nA flotilla of ships, including the Île de France and the damaged Stockholm itself, took part in the rescue. Of the Andrea Doria's 1,706 people, all but 46 were saved.\n\nBoth ships had radar, and exactly who was to blame has been disputed ever since.",
+  "question": "Would you want more technology on board, or fewer people relying on it?",
+  "sources": [
+    {
+      "title": "Ships collide off Nantucket",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/ships-collide-off-nantucket"
+    },
+    {
+      "title": "Andrea Doria sinking",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/history/andrea-doria-sinking"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: collision in fog night of 25 July 1956 off Nantucket, Stockholm bow into Andrea Doria starboard side, 1,706 aboard, sank 10:09am 26 July, flotilla including Ile de France and Stockholm, 46 deaths on Andrea Doria. Radar/blame: History.com says both had radar and cause disputed (one source, hedged). Left out: depth, list direction, Stockholm crew deaths, lifeboat counts, rescue claim wording."
 }
 ]);
