@@ -59,5 +59,95 @@ DYK.add([
   "verified": "2027-01-01",
   "status": "verified",
   "notes": "Both agree: Mexican, critically endangered in the wild, regrow limbs and organs. Organ list from NIGMS only. Wild habitat near Mexico City from NIGMS only (NatGeo says Mexico). Left out: 32 billion base pair genome and tiger salamander admixture (NIGMS only), retinoic acid/CYP26B1 detail (NatGeo only), lifespan, Xolotl god description (pages differ)."
+},
+{
+  "id": "dyk-1088",
+  "topic": "snowflake-bentley-first-snowflake-photo-1885",
+  "title": "The Vermont farmer who photographed snowflakes",
+  "cats": [
+    "inventions",
+    "science"
+  ],
+  "len": "short",
+  "location": "Jericho, Vermont, USA",
+  "date": "1885",
+  "hook": "Every snowflake is different, and we know how beautiful they are thanks to a Vermont farmer with a microscope and a camera.",
+  "text": "Every snowflake is different, and we know how beautiful they are thanks to a Vermont farmer with a microscope and a camera.\n\nWilson Bentley, born in 1865 and nicknamed \"Snowflake\" Bentley, lived in Jericho, Vermont all his life. He had been given a microscope as a teenager, and in 1885 he joined it to a camera and made the first successful photograph of a snowflake.\n\nHe kept going for the rest of his life. His pictures showed him that no two snowflakes he looked at were the same, and he took thousands of them. He died in 1931 of pneumonia, after walking out into one last blizzard.",
+  "question": "Would you brave a blizzard for a photograph?",
+  "sources": [
+    {
+      "title": "Wilson A. Bentley: Pioneering Photographer of Snowflakes",
+      "publisher": "Smithsonian Institution Archives",
+      "url": "https://siarchives.si.edu/node/34179"
+    },
+    {
+      "title": "\"Snowflake\" Bentley and the beauty of the first snow-crystal photographs",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/snowflake-bentley-and-the-beauty-of-the-first-snow-crystal-photographs"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Jericho Vermont, born 1865, died 1931 of pneumonia after a blizzard, first snowflake photo 1885 with microscope plus camera, nickname, found every flake unique, thousands of photos. Left out: exact dates (Guinness only), 5,000+ count (Smithsonian only), who gave the microscope (pages differ), co-author and book details, 1882 camera and 1903/1904 donation (single source or internally inconsistent). Uniqueness worded as what he found in his own collection."
+},
+{
+  "id": "dyk-1089",
+  "topic": "longyearbyen-svalbard-burial-ban-not-illegal-to-die",
+  "title": "The Arctic town where you are not allowed to be buried",
+  "cats": [
+    "deaths",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Longyearbyen, Svalbard, Norway",
+  "date": "Present day",
+  "hook": "You will often hear that it is illegal to die in Longyearbyen, but that is a myth; the real rule is about burial.",
+  "text": "You will often hear that it is illegal to die in Longyearbyen, but that is a myth; the real rule is about burial.\n\nThis Arctic town in Norway sits at 78 degrees north, where permafrost keeps the ground frozen. Bodies buried there do not decay as they would elsewhere. Atlas Obscura describes them as preserved, almost as if mummified.\n\nSo as a main rule, people cannot be buried in the local cemetery, and the body is instead taken to mainland Norway. The Governor of Svalbard's office has confirmed that dying is not against the law, and there are exceptions: people with a special connection to the town can have an urn placed in the cemetery.",
+  "question": "Would you expect a graveyard to be the thing that freezes shut in the Arctic?",
+  "sources": [
+    {
+      "title": "Longyearbyen",
+      "publisher": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/places/longyearbyen-norway"
+    },
+    {
+      "title": "It Is Against The Law To Die In This Town, For Very Good Reason (with update from the Governor of Svalbard's office)",
+      "publisher": "IFLScience",
+      "url": "https://www.iflscience.com/it-is-against-the-law-to-die-in-this-town-for-very-good-reason-46724"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: burial is not allowed in the town because permafrost preserves bodies; Atlas Obscura says bodies go to mainland Norway; IFLScience quotes the Governor of Svalbard communication adviser that it is not illegal to die, burial generally not allowed, urn exceptions for special connection. Left out: 1950 date (Atlas says law since 1950; IFLScience says only that the idea may have started then), Spanish flu material, births, claims about the ill being flown out. The myth is presented as a myth. Weaker pair: IFLScience is a science-news site."
+},
+{
+  "id": "dyk-1090",
+  "topic": "roosevelt-shot-milwaukee-1912-speech-in-pocket",
+  "title": "The president who finished his speech with a bullet in him",
+  "cats": [
+    "history",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Milwaukee, Wisconsin, USA",
+  "date": "14 October 1912",
+  "hook": "In 1912 Theodore Roosevelt was shot in the chest, then went on stage and gave his speech anyway.",
+  "text": "In 1912 Theodore Roosevelt was shot in the chest, then went on stage and gave his speech anyway.\n\nThe former president was campaigning in Milwaukee on 14 October when a man named John Schrank shot him as he left his hotel for the Auditorium. The bullet had first passed through a metal eyeglass case and his folded speech, which were in his pocket, and that is thought to have slowed it.\n\nRoosevelt insisted on speaking, and told the crowd that it takes more than a bullet to kill a bull moose. Only afterwards did he go for medical care. Doctors judged it safer not to operate, so he carried the bullet in his chest for the rest of his life.",
+  "question": "Would you have finished the speech, or gone straight to hospital?",
+  "sources": [
+    {
+      "title": "Glass Used by Teddy Roosevelt after Assassination Attempt",
+      "publisher": "Wisconsin Historical Society",
+      "url": "https://wisconsinhistory.org/Records/Article/CS2773"
+    },
+    {
+      "title": "Shot in the Chest 100 Years Ago, Teddy Roosevelt Kept On Talking",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/shot-in-the-chest-100-years-ago-teddy-roosevelt-kept-on-talking"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: 14 Oct 1912, Milwaukee, John Schrank, bullet absorbed by metal spectacle/eyeglass case and folded speech, Roosevelt spoke anyway with the bull moose remark (wording differs so paraphrased), bullet left in for life. Left out: length of speech (80 vs 90 minutes), gun type, exact pocket, bullet position (chest wall vs fourth rib), hospital names. The Library of Congress post was a taken-down page with no body, so not used. Note: the hotel-to-Auditorium detail is paraphrased from the event setting; both say the shooting occurred outside the Gilpatrick Hotel."
 }
 ]);
