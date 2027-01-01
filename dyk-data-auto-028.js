@@ -209,5 +209,95 @@ DYK.add([
   "verified": "2027-01-01",
   "status": "verified",
   "notes": "Both agree: named after Jean Nicot, 16th-century French ambassador to Portugal; 1560 tobacco introduced to French court; medicinal belief (Connexion: snuff sent to Catherine de Medici, Europeana: plants brought to court); nicotine named after the plant in early 19th century (Europeana: isolated 1828). Left out: ambassador dates (Europeana 1547-1574 vs Connexion 1559), Catherine de Medici detail (Connexion only), dictionary, Thevet rival claim, Dalechamps/Linnaeus naming, who coined nicotine (neither says). Weaker pair: Connexion is a newspaper magazine."
+},
+{
+  "id": "dyk-1093",
+  "topic": "jim-fixx-running-guru-died-running-1984",
+  "title": "The running guru who died on a run",
+  "cats": [
+    "body",
+    "deaths"
+  ],
+  "len": "short",
+  "location": "Vermont, USA",
+  "date": "July 1984",
+  "hook": "Jim Fixx wrote the book that helped start the jogging boom, and he died of a heart attack while out running.",
+  "text": "Jim Fixx wrote the book that helped start the jogging boom, and he died of a heart attack while out running.\n\nHis best-seller, The Complete Book of Running, came out in 1977. In July 1984 he collapsed and died while running, and it was a heart attack that killed him. An autopsy reported by the Associated Press found blockages in two of his heart arteries, and his father had also died young of a heart attack.\n\nThe lesson is not that running is dangerous. Doctors quoted in both articles say that endurance exercise lowers the risk of heart disease. But one cardiologist put it neatly: running does not make you invincible, and family history still matters.",
+  "question": "Would you have guessed that the man who got millions jogging had a family history like that?",
+  "sources": [
+    {
+      "title": "Running Doesn't Make You Invincible: Why Marathoners Can Still Get Heart Disease",
+      "publisher": "WBUR (Associated Press)",
+      "url": "https://www.wbur.org/commonhealth/2019/04/11/running-doesnt-make-you-invincible-why-marathoners-can-still-get-heart-disease"
+    },
+    {
+      "title": "On the anniversary of Jim Fixx's death, keep running",
+      "publisher": "Star Tribune",
+      "url": "https://www.startribune.com/on-the-anniversary-of-jim-fixx-s-death-keep-running/512965102"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: The Complete Book of Running 1977; died July 1984 while running; heart attack; running overall reduces risk of heart disease. Autopsy detail, father dying young, invincible quote from WBUR only; Star Tribune says genetically predisposed to heart disease, which fits. Left out: age 52 (WBUR only), Vermont road detail in the text is fine but from WBUR only (kept out), weight and smoking history (pages differ in detail). Weaker pair: Star Tribune is an opinion column; \"jogging boom\" phrase is a gloss on the best-seller status."
+},
+{
+  "id": "dyk-1094",
+  "topic": "curfew-word-cover-fire-disputed-origin",
+  "title": "Curfew: the fire-bell story behind the word is disputed",
+  "cats": [
+    "words",
+    "history"
+  ],
+  "len": "short",
+  "location": "Medieval Europe",
+  "date": "14th century",
+  "hook": "The word curfew is often said to come from a medieval bell telling people to cover their fires, but linguists do not all agree.",
+  "text": "The word curfew is often said to come from a medieval bell telling people to cover their fires, but linguists do not all agree.\n\nMerriam-Webster traces it to Anglo-French words meaning \"to cover\" and \"fire\", and says it was first about a bell rung in the evening. The word has been in English since the 14th century, and only later came to mean a rule about being out after a set hour.\n\nThen again, the Oxford University Press blog carries a linguist's argument that the fire explanation is a folk etymology. It also rejects the popular idea that William the Conqueror invented curfew as a cruel rule. So even a word we all use has a history that is still being argued over.",
+  "question": "Do you prefer the tidy fire-bell story, or the messier truth that nobody is sure?",
+  "sources": [
+    {
+      "title": "A Short History of \"Curfew\"",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/words-at-play/a-short-history-of-curfew"
+    },
+    {
+      "title": "A four-forked etymology: curfew",
+      "publisher": "Oxford University Press blog (Anatoly Liberman)",
+      "url": "https://blog.oup.com/2024/02/a-four-forked-etymology-curfew/"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Agree: word in English from the 14th century; modern sense of a time restriction came later; the cover-fire explanation is the usual one. Disagree: MW states it as settled, OUP calls it folk etymology (favours a crossroads theory, not stated in the story). William the Conqueror idea rejected by OUP only (MW silent). Written as a disputed origin. Left out: crossroads theory detail, bell times, 1320 spelling."
+},
+{
+  "id": "dyk-1095",
+  "topic": "mavis-batey-enigma-italian-navy-abwehr",
+  "title": "The codebreaker who cracked the \"impossible\" Abwehr Enigma",
+  "cats": [
+    "war",
+    "british"
+  ],
+  "len": "short",
+  "location": "Bletchley Park, England",
+  "date": "1941",
+  "hook": "Mavis Batey was a teenager when she started breaking enemy codes at Bletchley Park.",
+  "text": "Mavis Batey was a teenager when she started breaking enemy codes at Bletchley Park.\n\nBorn Mavis Lever, she worked in the Cottage as one of codebreaker Dilly Knox's \"girls\", and one account says she was 19 and halfway through a French and German degree. Her team broke an Italian naval Enigma message showing the navy was on alert for an action, with the words \"Today's the day minus three\". One account says this let the Royal Navy ambush an Italian attack at Matapan in 1941.\n\nShe also played a key role in breaking the German Abwehr Enigma, which had been thought impossible to crack. After the war she became a respected garden historian.",
+  "question": "Which is harder to imagine: cracking Enigma at 19, or then becoming an expert on gardens?",
+  "sources": [
+    {
+      "title": "Mavis Batey",
+      "publisher": "GCHQ",
+      "url": "https://www.gchq.gov.uk/person/mavis-batey"
+    },
+    {
+      "title": "Mavis Batey: code-breaker extraordinaire",
+      "publisher": "Talking Humanities, School of Advanced Study, University of London",
+      "url": "https://talkinghumanities.blogs.sas.ac.uk/2018/06/07/mavis-batey-code-breaker-extraordinaire/"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: worked with Dilly Knox, broke Italian naval message about readiness (\"D-3\" / \"Today's the day minus three\"), key role in breaking Abwehr Enigma. Matapan link, age 19, degree, garden historian career from the SAS blog only (GCHQ does not name Matapan). Phrased as \"one account\". \"Thought impossible\" is from the SAS blog. D-Day claim left out (GCHQ only in a meta description). Left out: post-war official history, 2013 death."
 }
 ]);
