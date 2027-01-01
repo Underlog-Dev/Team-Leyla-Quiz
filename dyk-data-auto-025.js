@@ -149,5 +149,155 @@ DYK.add([
   "verified": "2027-01-01",
   "status": "verified",
   "notes": "Both agree: stunt to boost L'Auto under Desgrange, idea from Lefèvre, start 1 July 1903 near Paris, about 60 riders, Garin a chimney sweep won, 20,000 francs, six stages. Left out: circulation figures (six-fold vs doubled), distance, duration, Garin nationality, trademark backstory."
+},
+{
+  "id": "dyk-1020",
+  "topic": "emily-davison-epsom-derby-1913",
+  "title": "The Suffragette and the King's Horse at the 1913 Derby",
+  "cats": [
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Epsom Downs, Surrey",
+  "date": "4 June 1913",
+  "hook": "On 4 June 1913, a suffragette stepped onto the course at the Epsom Derby and was struck by the King's horse.",
+  "text": "On 4 June 1913, a suffragette stepped onto the course at the Epsom Derby and was struck by the King's horse.\n\nEmily Wilding Davison went onto the track as the runners came round Tattenham Corner. The horse, Anmer, hit her and its jockey was thrown. She never regained consciousness and died four days later.\n\nShe was carrying two suffragette flags. Historians still disagree about what she intended: a protest, an attempt to attach a flag, or something else. Her return rail ticket, found among her belongings, is often pointed to as a sign she expected to get home.\n\nWhat she meant to do remains unclear, but the moment became one of the best-known images of the campaign for votes for women.",
+  "question": "Why do you think one moment can define a whole movement when so much of the story is uncertain?",
+  "sources": [
+    {
+      "title": "Emily Davison and the 1913 Epsom Derby",
+      "publisher": "The National Archives (UK)",
+      "url": "https://blog.nationalarchives.gov.uk/emily-davison-and-the-1913-epsom-derby/"
+    },
+    {
+      "title": "Emily Davison Injured at the Derby",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/node/50291"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: 4 June 1913 Epsom Derby, Tattenham Corner, struck by Anmer, never regained consciousness, died four days later, two WSPU flags, motive disputed, return ticket. Left out: jockey name (1 source), funeral, birth details, \"she could not identify the horse\" (contested), anything graphic."
+},
+{
+  "id": "dyk-1021",
+  "topic": "coopers-hill-cheese-rolling-brockworth",
+  "title": "The Race Down a Hill After a Rolling Cheese",
+  "cats": [
+    "british",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Cooper's Hill, Brockworth, Gloucestershire",
+  "date": "Spring Bank Holiday, annual tradition",
+  "hook": "Every spring, people throw themselves down a near-vertical hill in Gloucestershire chasing a round of cheese.",
+  "text": "Every spring, people throw themselves down a near-vertical hill in Gloucestershire chasing a round of cheese.\n\nAt Cooper's Hill in Brockworth, a Double Gloucester cheese is sent rolling down the slope and the competitors run, tumble and slide after it. Reports say the cheese can reach around 70 miles an hour, so catching it is rare. The first person to the bottom wins it.\n\nThe event has been treated as an official one and then, after safety worries about the crowds, an unofficial one, yet people have kept turning up. Nobody is sure how old the tradition is: the first recorded roll is said to be from the 1820s, and it may well be older.\n\nNo one seems to mind that it is steep, uneven and slightly dangerous.",
+  "question": "Would you run down that hill for a big round of cheese?",
+  "sources": [
+    {
+      "title": "Why People Risk Their Lives Chasing Cheese",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/travel/article/why-people-risk-their-lives-chasing-cheese"
+    },
+    {
+      "title": "Cooper's Hill Cheese-Rolling",
+      "publisher": "Atlas Obscura",
+      "url": "https://atlasobscura.com/places/coopers-hill-cheeserolling"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Cooper's Hill, Brockworth near Gloucester, Double Gloucester, about 70 mph, first to bottom wins, very steep, official event stopped around 2009/10 over safety but people carried on, origin unclear. Left out: cheese weight (8 vs 9 lb), exact year, 1826 first recorded roll stated hedged (one source: NatGeo), slope measurements, records."
+},
+{
+  "id": "dyk-1022",
+  "topic": "boat-race-1829-first-race-1877-dead-heat",
+  "title": "The Boat Race That Ended in a Dead Heat",
+  "cats": [
+    "sport",
+    "british"
+  ],
+  "len": "short",
+  "location": "Henley-on-Thames; later races on the Thames",
+  "date": "1829 and 1877",
+  "hook": "The Oxford and Cambridge Boat Race began with a challenge between two friends, and once ended in a dead heat.",
+  "text": "The Oxford and Cambridge Boat Race began with a challenge between two friends, and once ended in a dead heat.\n\nThe idea came from Charles Merivale of Cambridge and Charles Wordsworth of Oxford, who were friends. The first race took place on 10 June 1829 at Henley-on-Thames, and Oxford won easily.\n\nThe race has been run many times since, but in 1877 the result was recorded as a dead heat. It is described as the only dead heat in the race's history.",
+  "question": "Which would you rather have: a narrow loss, or a tie nobody can agree on?",
+  "sources": [
+    {
+      "title": "When Was the First Oxford and Cambridge Boat Race?",
+      "publisher": "History Hit",
+      "url": "https://www.historyhit.com/1829-first-oxford-cambridge-boat-race/"
+    },
+    {
+      "title": "10 June 1829: the first Oxford and Cambridge Boat Race",
+      "publisher": "MoneyWeek",
+      "url": "https://moneyweek.com/395229/10-june-1829-the-first-oxford-and-cambridge-boat-race"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Merivale (Cambridge) and Wordsworth (Oxford), 10 June 1829 at Henley, Oxford won easily, 1877 dead heat. MoneyWeek says only one dead heat; History Hit did not state this, so softened. Left out: crowd figure, Phelps judge story, course for 1877, challenge date."
+},
+{
+  "id": "dyk-1023",
+  "topic": "luddites-1811-skilled-workers-not-anti-technology",
+  "title": "The Luddites Were Not Simply Against Technology",
+  "cats": [
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Nottinghamshire, Yorkshire and Lancashire, England",
+  "date": "From 1811",
+  "hook": "We use \"Luddite\" to mean someone who hates technology, but the original Luddites were more specific than that.",
+  "text": "We use \"Luddite\" to mean someone who hates technology, but the original Luddites were more specific than that.\n\nThey were skilled textile workers, such as croppers, stocking-frame knitters and weavers, whose livelihoods were under pressure. The movement began in Nottinghamshire in 1811 and spread to Yorkshire, Lancashire and other areas, with different grievances in each place.\n\nThey targeted particular machines and the way they were being used, and high food prices and trade restrictions were part of the picture too. They acted in the name of \"Ned Ludd\", who is usually described as a mythical or legendary leader.\n\nHistorians also point out that they were not a national, organised political movement. The story is more about local workers fighting to protect their wages.",
+  "question": "Has \"Luddite\" ever been used about you, and was it fair?",
+  "sources": [
+    {
+      "title": "Rage against the machine",
+      "publisher": "University of Cambridge",
+      "url": "https://www.cam.ac.uk/research/news/rage-against-the-machine"
+    },
+    {
+      "title": "Luddite History",
+      "publisher": "Murray State University (Kevin Binfield)",
+      "url": "https://campus.murraystate.edu/academic/faculty/kBinfield/luddites/LudditeHistory.htm"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: skilled textile artisans, protest about machinery/how used threatening livelihoods, began Nottinghamshire 1811 and spread, Ned Ludd legendary, not simply anti-technology, not a national organised movement. Left out: end date, Rawfolds and Horsfall (Cambridge only), 1727 law (Murray only), specific Acts."
+},
+{
+  "id": "dyk-1024",
+  "topic": "colonel-sanders-corbin-kentucky-honorary-colonel-1935",
+  "title": "Colonel Sanders Was an Honorary Colonel",
+  "cats": [
+    "business",
+    "food"
+  ],
+  "len": "short",
+  "location": "Corbin, Kentucky, USA",
+  "date": "1930s",
+  "hook": "Colonel Sanders was not a colonel in any army: the title was an honour given by the state of Kentucky.",
+  "text": "Colonel Sanders was not a colonel in any army: the title was an honour given by the state of Kentucky.\n\nHarland Sanders had a string of jobs before he became famous, including railroad work, and he studied law by correspondence and practised for a while. He also served in the US Army as a young man, briefly, before leaving.\n\nIn Corbin, Kentucky, around 1930, he began serving meals at a service station, which grew into Sanders' Café. In 1935, Kentucky's governor Ruby Laffoon made him an honorary \"Kentucky Colonel\".\n\nSanders later embraced the title, and the white suit that went with it.",
+  "question": "What job title would you give yourself if nobody could check?",
+  "sources": [
+    {
+      "title": "8 Facts About the Real Colonel Sanders",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/8-facts-real-colonel-sanders-kfc"
+    },
+    {
+      "title": "Harland \"Colonel\" Sanders",
+      "publisher": "Paul College of Business, University of New Hampshire",
+      "url": "https://paulcollege.unh.edu/rosenberg/pioneers/harland-colonel-sanders"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: army service 1906/07, varied jobs incl. railroad, law by correspondence, Corbin service station meals c.1930 became Sanders' Café, honorary Kentucky Colonel 1935 by Gov. Laffoon, adopted name and white suit. Left out: exact café year (1929/30), Hines listing year, second commission year, shootout, birth details."
 }
 ]);
