@@ -154,5 +154,308 @@ DYK.add([
   "verified": "2027-01-01",
   "status": "verified",
   "notes": "Both agree: 1970 World Cup qualifiers, fan violence, ties cut 26 June, attack 14 July, 100 Hours War, OAS ceasefire, withdrawal by early August, football a trigger not root cause. Left out: death tolls (4,000-6,000 vs 2,000+ each side), displaced numbers, individual match scores (A inconsistent)."
+},
+{
+  "id": "dyk-1066",
+  "topic": "mary-ward-birr-steam-carriage-1869",
+  "title": "The Scientist Thrown From a Steam Car",
+  "cats": [
+    "deaths",
+    "science"
+  ],
+  "len": "short",
+  "location": "Birr, County Offaly, Ireland",
+  "date": "August 1869",
+  "hook": "In 1869, a pioneering microscope expert in Ireland became one of the earliest people known to have died in a road vehicle accident.",
+  "text": "In 1869, a pioneering microscope expert in Ireland became one of the earliest people known to have died in a road vehicle accident.\n\nMary Ward was forty-two and lived at Birr Castle. She was a gifted microscopist who drew her own illustrations. Her book, Sketches with the Microscope, was first printed in 1857, and it was reworked and reprinted in several editions, so it reached many more readers than she could have expected.\n\nThen, while riding in a steam-powered carriage with her husband aboard, she was thrown out as it turned and was fatally injured. She is often described as the first person killed in an accident involving a road vehicle, though that depends on how you define one.",
+  "question": "Would you have trusted a steam carriage in 1869?",
+  "sources": [
+    {
+      "title": "Mary Ward",
+      "publisher": "Linda Hall Library",
+      "url": "https://www.lindahall.org/mary-ward/"
+    },
+    {
+      "title": "\"Never again\": a look back on first automobile fatality that killed female scientist",
+      "publisher": "Guinness World Records",
+      "url": "https://guinnessworldrecords.com/news/2025/2/never-again-a-look-back-on-first-automobile-fatality-that-killed-female-scientist"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Mary Ward, Birr Castle, steam-powered road vehicle, thrown out and broke her neck, husband present, Sketches with the Microscope 1857 reworked into further editions. Left out: who built/owned the car, exact day (31 Aug inferred), passenger count, inquest, sales figures (B only). First-road-death claim hedged as both treat it as dependent on definition."
+},
+{
+  "id": "dyk-1067",
+  "topic": "bentham-auto-icon-ucl-myths",
+  "title": "The Philosopher Who Left Himself to Science",
+  "cats": [
+    "deaths",
+    "british"
+  ],
+  "len": "short",
+  "location": "University College London",
+  "date": "Nineteenth century",
+  "hook": "The philosopher Jeremy Bentham left instructions that his body should be used for dissection, and the result still sits in a cabinet at University College London.",
+  "text": "The philosopher Jeremy Bentham left instructions that his body should be used for dissection, and the result still sits in a cabinet at University College London.\n\nHis friend Thomas Southwood Smith carried out the wishes. Bentham's skeleton was dressed in his own clothes and topped with a wax head. His real head had been preserved separately, but the attempt left it too dark and gruesome to be displayed, so the wax one took its place.\n\nTwo stories about him are myths. UCL says students from King's College did not play football with his head. And the auto-icon does not attend every College Council meeting. It has appeared at only a few special ones. Bentham did not found UCL either.",
+  "question": "Would you leave your body to science in such an unusual way?",
+  "sources": [
+    {
+      "title": "10 things you didn't know about Jeremy Bentham",
+      "publisher": "University College London",
+      "url": "https://www.ucl.ac.uk/news/2020/feb/10-things-you-didnt-know-about-jeremy-bentham"
+    },
+    {
+      "title": "How Jeremy Bentham Finally Came to America, Nearly 200 Years After His Death",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/535814/jeremy-benthams-bones-how-dead-philosopher-got-be-display-new-york"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: body left for dissection to Southwood Smith, auto-icon of skeleton in his clothes with wax head, real head preserved separately and too gruesome to display, football myth false, Council-meeting myth false (few special meetings). \"Did not found UCL\" from UCL page only, phrased as inspiration. Left out: death date, where the real head is now, wax head theft, 1976 minutes, 1850 gift date. Text says the auto-icon sits in a cabinet at UCL; both say it is at UCL (location of cabinet differs between pages)."
+},
+{
+  "id": "dyk-1068",
+  "topic": "harold-holt-cheviot-beach-1967",
+  "title": "The Prime Minister Who Vanished at the Beach",
+  "cats": [
+    "mysteries",
+    "deaths"
+  ],
+  "len": "short",
+  "location": "Cheviot Beach, Victoria, Australia",
+  "date": "December 1967",
+  "hook": "In December 1967, Australia's prime minister went for a swim and was never seen again.",
+  "text": "In December 1967, Australia's prime minister went for a swim and was never seen again.\n\nHarold Holt was at Cheviot Beach, near Portsea in Victoria. He walked into the water, and his body was never found.\n\nA huge search followed. A police inquiry at the time judged it an accident. Even so, theories have multiplied over the decades, including a Chinese submarine, suicide, and a plot by the CIA. In 2005, Victoria's coroner formally found that he had drowned. A memorial service was later held, attended by Prince Charles and US President Lyndon Johnson.",
+  "question": "Why do you think a vanishing like this stirs up so many theories?",
+  "sources": [
+    {
+      "title": "Harold Holt's disappearance",
+      "publisher": "National Archives of Australia",
+      "url": "https://www.naa.gov.au/help-your-research/fact-sheets/harold-holts-disappearance"
+    },
+    {
+      "title": "The Prime Minister Who Disappeared",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/legacy_blog/the-prime-minister-who-disappeared/"
+    },
+    {
+      "title": "Disappearance of a Prime Minister",
+      "publisher": "Library of Congress",
+      "url": "https://blogs.loc.gov/law/2017/12/disappearance-of-a-prime-minister/"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "NAA and Smithsonian agree: swim at Cheviot Beach, never seen again, body never found, police concluded accident, memorial with Prince Charles and LBJ. Many theories from Smithsonian and LOC. 2005 coroner drowning finding from Smithsonian and LOC. Left out: search size, search duration (conflict), affair/spy claims, declaration-of-death timing. The sentence that there is no evidence for the theories is the writer's framing of unproven theories."
+},
+{
+  "id": "dyk-1069",
+  "topic": "owen-and-mzee-hippo-tortoise-haller-park",
+  "title": "The Baby Hippo Who Adopted a Giant Tortoise",
+  "cats": [
+    "animals",
+    "love"
+  ],
+  "len": "short",
+  "location": "Haller Park, Mombasa, Kenya",
+  "date": "December 2004",
+  "hook": "When a stranded baby hippo arrived at a Kenyan wildlife park in December 2004, he promptly picked a very unusual companion: a giant tortoise.",
+  "text": "When a stranded baby hippo arrived at a Kenyan wildlife park in December 2004, he promptly picked a very unusual companion: a giant tortoise.\n\nThe hippo calf, named Owen, was about a year old and had been separated from his herd near the Kenyan coast. After a rescue, he was taken to Haller Park, Mombasa. There he ran straight to Mzee, an Aldabra giant tortoise estimated at somewhere between 100 and 130 years old, and hid behind him, just as a young hippo would with its mother.\n\nMzee was startled at first, but soon accepted him. Within days they were eating and sleeping together and sharing a pond.\n\nYou may have heard Owen was swept away by the 2004 tsunami. That part is a myth, because he was seen with adult hippos before it happened.",
+  "question": "Would you have guessed a hippo and a tortoise could become friends?",
+  "sources": [
+    {
+      "title": "A hippo and tortoise tale",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2005/07/17/4754996/a-hippo-and-tortoise-tale"
+    },
+    {
+      "title": "Fact Check: Did a baby hippo befriend a tortoise",
+      "publisher": "Snopes",
+      "url": "https://www.snopes.com/fact-check/befriended-hippo"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Owen a stranded hippo calf about a year old found near Kenyan coast, taken to Haller Park Mombasa, Mzee an Aldabra giant tortoise 100-130 years old (NPR says 130), Owen hid behind him, Mzee accepted him, shared pond within days. Tsunami claim flagged as a myth (Snopes; NPR says heavy rains washed herd out before Christmas). Left out: rescue distance, Cleo, later moves, mother-son claims. Snopes is a fact-checker."
+},
+{
+  "id": "dyk-1070",
+  "topic": "ladies-of-llangollen-butler-ponsonby",
+  "title": "The Ladies of Llangollen",
+  "cats": [
+    "love",
+    "british"
+  ],
+  "len": "short",
+  "location": "Llangollen, Denbighshire, Wales",
+  "date": "1770s to 1831",
+  "hook": "Two Irish noblewomen left their families to set up home together in a small Welsh town, and it made them famous across the country.",
+  "text": "Two Irish noblewomen left their families to set up home together in a small Welsh town, and it made them famous across the country.\n\nEleanor Butler and Sarah Ponsonby met in Kilkenny in 1768. They later settled in Llangollen around 1780 and lived together for nearly fifty years. Their cottage, renamed Plas Newydd, was filled with carved oak, and their servant Mary Carryl lived with them.\n\nThe Ladies of Llangollen, as they became known, drew visitors from far and wide, including the Duke of Wellington, Lord Byron and Wordsworth. Eleanor died in 1829 and Sarah in 1831, and they are buried at St Collen's Church in Llangollen.\n\nHistorians still discuss what exactly their relationship was.",
+  "question": "Would you have dropped everything to follow a friend to Wales?",
+  "sources": [
+    {
+      "title": "Ladies of Llangollen",
+      "publisher": "Cadw (Welsh Government)",
+      "url": "https://cadw.gov.wales/ladies-llangollen"
+    },
+    {
+      "title": "The Ladies of Llangollen",
+      "publisher": "The National Archives (UK)",
+      "url": "https://blog.nationalarchives.gov.uk/the-ladies-of-llangollen/"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Butler and Ponsonby from Irish families, met in Kilkenny 1768, settled in Llangollen (c.1780 per Cadw), lived together nearly 50 years, Plas Newydd with carved oak, servant Mary Carryl, visitors incl. Wellington, Byron, Wordsworth, died within a couple of years (1829, 1831 from TNA). Left out: elopement details, pension, dog names, labelling them lovers (neither page does). Burial together at St Collen's from TNA; Cadw says nearby. Last line is a hedge, not a claim."
+},
+{
+  "id": "dyk-1071",
+  "topic": "loftus-palmer-smashed-verb-1974",
+  "title": "One Word That Changed What Witnesses Remembered",
+  "cats": [
+    "psychology"
+  ],
+  "len": "short",
+  "location": "University of Washington, Seattle, USA",
+  "date": "1974",
+  "hook": "In 1974, psychologists showed that changing a single word in a question could change what people thought they had seen.",
+  "text": "In 1974, psychologists showed that changing a single word in a question could change what people thought they had seen.\n\nElizabeth Loftus and John Palmer, at the University of Washington, showed students short films of car accidents. They then asked how fast the cars had been going, but varied the verb: some were asked about cars that \"smashed\" into each other, others about cars that \"hit\", \"bumped\", \"collided\" or \"contacted\". The \"smashed\" group gave the highest average speed, around 41 miles an hour, against about 32 for \"contacted\".\n\nIn a second experiment, a week later, people were asked if they had seen any broken glass. There was none. Yet 16 of 50 people who had heard \"smashed\" said yes, against 7 of 50 who had heard \"hit\".",
+  "question": "Would you trust your own memory of a crash?",
+  "sources": [
+    {
+      "title": "Reconstruction of Automobile Destruction (Loftus and Palmer, 1974)",
+      "publisher": "Journal of Verbal Learning and Verbal Behavior, via University of California, Irvine",
+      "url": "https://bpb-us-e2.wpmucdn.com/faculty.sites.uci.edu/dist/c/571/files/2024/08/LoftusPalmer_ReconstructionAuto_JVLVB1974.pdf"
+    },
+    {
+      "title": "Memory warrior (interview with Elizabeth Loftus)",
+      "publisher": "The Psychologist, British Psychological Society",
+      "url": "https://www.bps.org.uk/psychologist/interview-memory-warrior"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Paper: 45 students, film clips, verbs smashed 40.8 mph to contacted 31.8; experiment II 150 students, broken glass 16/50 smashed vs 7/50 hit vs 6/50 control. BPS confirms verbs and distorted estimates, Loftus at Washington context, no numbers. Numbers come from the paper only; BPS supports the finding. Left out: Palmer as undergraduate (BPS only), later career. Publisher for first source is a paper hosted by a university site, not independent of second; organisations differ (journal/UCI vs BPS)."
+},
+{
+  "id": "dyk-1072",
+  "topic": "thatcher-illusion-peter-thompson-york-1980",
+  "title": "The Upside-Down Face That Looks Normal",
+  "cats": [
+    "psychology",
+    "science"
+  ],
+  "len": "short",
+  "location": "University of York, England",
+  "date": "1980",
+  "hook": "In 1980, a scientist at the University of York published a short paper about an upside-down face that has baffled people ever since.",
+  "text": "In 1980, a scientist at the University of York published a short paper about an upside-down face that has baffled people ever since.\n\nPeter Thompson took a photograph of a face and flipped the eyes and mouth upside down while leaving the rest as it was. Viewed the right way up, the result looks grotesque. Turn the picture upside down, and it looks almost normal.\n\nHe used a portrait of Margaret Thatcher, so it became known as the Thatcher illusion. It suggests that the brain handles the features of a face in a special way, and it struggles when a face is inverted.\n\nThe effect is not just for grown-ups either. In one study, children as young as six noticed the oddness just as adults did.",
+  "question": "Can you picture the face before you turn it upside down?",
+  "sources": [
+    {
+      "title": "Illusion of the Week: The Margaret Thatcher Illusion, A Retrospective",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/blog/illusion-chasers/illusion-of-the-week-the-margaret-thatcher-illusion-a-retrospective/"
+    },
+    {
+      "title": "Thatcher's children: Development and the Thatcher illusion (Lewis, 2003)",
+      "publisher": "Cardiff University",
+      "url": "https://orca.cardiff.ac.uk/47997/1/Lewis%202003.pdf"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Thompson, 1980 Perception paper, eyes and mouth inverted, grotesque upright, normal-looking inverted. Children aged 6 and up saw illusion (Cardiff paper). Explanation hedged as \"suggests\" because it is debated. Left out: who made the first image. \"One-page\" from citation pages 483-484 (two pages); wording changed below if needed."
+},
+{
+  "id": "dyk-1073",
+  "topic": "zeigarnik-effect-unfinished-tasks-meta-analysis-2025",
+  "title": "The Zeigarnik Effect: Famous, But Does It Exist?",
+  "cats": [
+    "psychology"
+  ],
+  "len": "short",
+  "location": "Kurt Lewin's psychology group",
+  "date": "1927 and 2025",
+  "hook": "You may have heard that people remember unfinished tasks better than finished ones, but a recent review suggests it is not that simple.",
+  "text": "You may have heard that people remember unfinished tasks better than finished ones, but a recent review suggests it is not that simple.\n\nThe idea is called the Zeigarnik effect. It comes from the Russian psychologist Bluma Zeigarnik, who worked under Kurt Lewin, and whose 1927 study reported that interrupted tasks were recalled better. It has been used to explain everything from advertising to cliffhanger television.\n\nBut in 2025, researchers at the University of Bern pulled together dozens of studies. On the most common measure, they found no reliable difference at all, and they said the effect lacks universal validity. They also believe Zeigarnik's original figures were inflated.",
+  "question": "Have you ever been haunted by a half-finished job?",
+  "sources": [
+    {
+      "title": "Interruption, recall and resumption: a meta-analysis of the Zeigarnik and Ovsiankina effects",
+      "publisher": "University of Bern",
+      "url": "https://www.kog.psy.unibe.ch/e48276/e1785865/s41599-025-05000-w1_ger.pdf"
+    },
+    {
+      "title": "Zeigarnik effect (David Lavallee)",
+      "publisher": "The Psychologist, British Psychological Society",
+      "url": "https://www.bps.org.uk/research-digest/david-lavallee-zeigarnik-effect"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Zeigarnik, Lewin her supervisor, interrupted tasks recalled better, 1927 study (A), widely cited (B). Bern 2025 meta-analysis: most common measure ratio 0.99, no reliable difference, lacks universal validity, original values inflated (A only; B has no caveats). Left out: waiter anecdote, city, effect sizes. REVIEW: the 2025 findings rest on one page."
+},
+{
+  "id": "dyk-1074",
+  "topic": "dr-pepper-waco-1885-name-disputed",
+  "title": "Who Was the Original Dr Pepper?",
+  "cats": [
+    "food",
+    "business"
+  ],
+  "len": "short",
+  "location": "Waco, Texas, USA",
+  "date": "1885",
+  "hook": "Dr Pepper was created in a Texas drugstore in 1885, and nobody is completely sure who the doctor was meant to be.",
+  "text": "Dr Pepper was created in a Texas drugstore in 1885, and nobody is completely sure who the doctor was meant to be.\n\nThe drink was invented by pharmacist Charles Alderton at Morrison's Old Corner Drug Store in Waco. Customers first knew it simply as a \"Waco\". The name Dr Pepper came from the store's owner, Wade Morrison.\n\nAfter that, the stories pile up. A popular legend says he named it after the father of a girl he once loved in Virginia, but one account calls that mostly urban legend. Another says it honoured a real Dr Pepper he knew. Either way, the mystery has never been settled, and it is half the fun of the drink.",
+  "question": "Which origin story do you prefer?",
+  "sources": [
+    {
+      "title": "11 Things You Might Not Know About Dr Pepper",
+      "publisher": "Mental Floss",
+      "url": "https://mentalfloss.com/article/68316/11-things-you-might-not-know-about-dr-pepper"
+    },
+    {
+      "title": "Dr Pepper",
+      "publisher": "Texas Standard (Moody College of Communication, University of Texas at Austin)",
+      "url": "https://www.texasstandard.org/?p=30726"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Alderton, Morrison's Old Corner Drug Store, Waco, 1885, first called \"a Waco\", named by Wade Morrison, name origin disputed/unverified. Mental Floss calls the lost-love tale mostly urban legend; Texas Standard says \"the story goes\" of a would-be father-in-law in Virginia. Left out: 1904 World's Fair, 1963 court ruling, 23 flavours, formula vaults, oldest-soft-drink claim, punctuation date."
+},
+{
+  "id": "dyk-1075",
+  "topic": "sliced-bread-rohwedder-chillicothe-1928",
+  "title": "The Jeweller Who Gave Us Sliced Bread",
+  "cats": [
+    "everyday",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Chillicothe, Missouri, USA",
+  "date": "1928",
+  "hook": "Sliced bread, the thing people always compare new ideas to, was invented by a jeweller.",
+  "text": "Sliced bread, the thing people always compare new ideas to, was invented by a jeweller.\n\nOtto Rohwedder designed a machine that sliced a whole loaf in one go. The first commercially sliced loaves were sold in Chillicothe, Missouri, in 1928, baked at the Chillicothe Baking Company, which belonged to his friend Frank Bench.\n\nNot everyone was convinced. Bakers worried that pre-sliced bread would go stale, or fall apart. But shoppers liked the convenience, and by about 1930 sliced bread had spread across most of the United States. Chillicothe still calls itself the Home of Sliced Bread.",
+  "question": "What would you say is the best thing since sliced bread?",
+  "sources": [
+    {
+      "title": "Take a Look at the Patents Behind Sliced Bread",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/take-look-patents-behind-sliced-bread-180963870/"
+    },
+    {
+      "title": "Who Invented Sliced Bread?",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/who-invented-sliced-bread"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Rohwedder a jeweller, slicing machine, first commercially sliced loaves Chillicothe Missouri 1928, Chillicothe Baking Company owned by Frank Bench. Spread by about 1930 (A: towns over 25,000 by 1929; B: most towns by 1930). Bakers' doubts from B only; Home of Sliced Bread from A only. Left out: 6 July date, 1917 fire, 2000 percent sales, wartime ban."
 }
 ]);
