@@ -149,5 +149,65 @@ DYK.add([
   "verified": "2027-01-01",
   "status": "verified",
   "notes": "Both agree: 14 Oct 1912, Milwaukee, John Schrank, bullet absorbed by metal spectacle/eyeglass case and folded speech, Roosevelt spoke anyway with the bull moose remark (wording differs so paraphrased), bullet left in for life. Left out: length of speech (80 vs 90 minutes), gun type, exact pocket, bullet position (chest wall vs fourth rib), hospital names. The Library of Congress post was a taken-down page with no body, so not used. Note: the hotel-to-Auditorium detail is paraphrased from the event setting; both say the shooting occurred outside the Gilpatrick Hotel."
+},
+{
+  "id": "dyk-1091",
+  "topic": "silhouette-word-etienne-de-silhouette",
+  "title": "The word \"silhouette\" started as an insult to a finance minister",
+  "cats": [
+    "words",
+    "history"
+  ],
+  "len": "short",
+  "location": "France",
+  "date": "18th century",
+  "hook": "The word silhouette comes from the name of a French finance minister, and it was probably meant as a jab at how cheap he was.",
+  "text": "The word silhouette comes from the name of a French finance minister, and it was probably meant as a jab at how cheap he was.\n\nÉtienne de Silhouette served as France's finance minister in 1759, and he was known for his frugality. Dictionaries say that \"à la Silhouette\" came to mean something done on the cheap, and that plain black profile portraits were mockingly given his name as well.\n\nThe exact reason is not certain. One explanation is that the name mocked his petty economies, another points to his short time in office, and one dictionary adds that he himself was said to make cut-paper shadow portraits. Either way, a politician's unpopularity ended up as an everyday word for a dark outline.",
+  "question": "Can you think of another word that started life as a put-down?",
+  "sources": [
+    {
+      "title": "silhouette (n.)",
+      "publisher": "Online Etymology Dictionary (Etymonline)",
+      "url": "https://www.etymonline.com/word/Silhouette"
+    },
+    {
+      "title": "Silhouette",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/silhouette"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: named for Étienne de Silhouette, French finance minister (Etymonline 1759; MW controller general of finances); connection to frugality/\"on the cheap\"; origin hedged (Etymonline: \"usual reason... other theories\"; MW: \"perhaps\"). Left out: first English date (1792 vs 1783 conflict), birth year, Seven Years War, Basque family name. Cut-paper hobby is MW only and is worded as \"one dictionary adds... said to\"."
+},
+{
+  "id": "dyk-1092",
+  "topic": "nicotine-named-after-jean-nicot",
+  "title": "Nicotine is named after a French ambassador",
+  "cats": [
+    "words",
+    "history"
+  ],
+  "len": "short",
+  "location": "Lisbon, Portugal, and France",
+  "date": "1560",
+  "hook": "Nicotine is named after a real person, a 16th-century French ambassador called Jean Nicot.",
+  "text": "Nicotine is named after a real person, a 16th-century French ambassador called Jean Nicot.\n\nNicot was France's ambassador in Portugal. In 1560 he is credited with bringing tobacco to the French court, because it was believed to have medicinal value. The plant became linked with his name, and the chemical nicotine took its name from the plant when it was discovered in the early 19th century.\n\nSo a diplomat who thought he was passing on a remedy ended up with his name on one of the most famous addictive substances in the world. Accounts of his ambassadorship differ on the exact dates, so historians are careful about those.",
+  "question": "Would you want your name attached to a discovery like that?",
+  "sources": [
+    {
+      "title": "How did nicotine get its name?",
+      "publisher": "Europeana Foundation",
+      "url": "https://www.europeana.eu/stories/how-did-nicotine-get-its-name"
+    },
+    {
+      "title": "Did you know: Nicotine was named after a Frenchman",
+      "publisher": "Connexion France",
+      "url": "https://www.connexionfrance.com/article/Mag/French-Life/Did-you-know-Nicotine-was-named-after-a-Frenchman"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: named after Jean Nicot, 16th-century French ambassador to Portugal; 1560 tobacco introduced to French court; medicinal belief (Connexion: snuff sent to Catherine de Medici, Europeana: plants brought to court); nicotine named after the plant in early 19th century (Europeana: isolated 1828). Left out: ambassador dates (Europeana 1547-1574 vs Connexion 1559), Catherine de Medici detail (Connexion only), dictionary, Thevet rival claim, Dalechamps/Linnaeus naming, who coined nicotine (neither says). Weaker pair: Connexion is a newspaper magazine."
 }
 ]);
