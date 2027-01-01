@@ -607,5 +607,165 @@ DYK.add([
   "verified": "2027-01-01",
   "status": "verified",
   "notes": "Both agree: eight White Sox players accused of throwing 1919 World Series to Cincinnati, about $100,000, gamblers did not fully pay, acquitted August 1921, Landis banned all eight permanently, edict began \"Regardless of the verdict of juries\". Left out: \"Say it ain't so, Joe\" (neither page), Rothschild, confessions details, score, Weaver detail. \"Heavy favourites\" is an addition; REVIEW or remove."
+},
+{
+  "id": "dyk-1081",
+  "topic": "owney-postal-dog-albany-1888",
+  "title": "Owney, the Dog Who Rode the Mail",
+  "cats": [
+    "animals",
+    "history"
+  ],
+  "len": "short",
+  "location": "Albany, New York, USA",
+  "date": "1888 to 1897",
+  "hook": "In 1888, a scruffy stray wandered into a post office in Albany, New York, and ended up as the postal service's travelling mascot.",
+  "text": "In 1888, a scruffy stray wandered into a post office in Albany, New York, and ended up as the postal service's travelling mascot.\n\nThe dog, named Owney, was allowed to stay. Before long he was riding on mail wagons, and then on the Railway Post Office train cars, first around New York State and later across the country. The railway mail clerks adopted him, and they hung tags from the places he visited on his collar.\n\nOwney died in 1897, and his body was preserved. He is now part of the collection of the Smithsonian's National Postal Museum, and in 2011 the US Postal Service put him on a Forever stamp.",
+  "question": "Would you have let a stray ride your delivery van?",
+  "sources": [
+    {
+      "title": "Owney",
+      "publisher": "Smithsonian National Postal Museum",
+      "url": "https://postalmuseum.si.edu/owney"
+    },
+    {
+      "title": "Owney, the postal dog",
+      "publisher": "United States Postal Service",
+      "url": "https://facts.usps.com/owney-the-postal-dog/"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: stray wandered into Albany post office 1888, rode mail wagons then railway mail cars, clerks adopted him as mascot, tags on collar, died 1897, 2011 Forever stamp. Display at the Smithsonian postal museum is stated by the museum page and USPS (1911 gift, on display since 1993, B). Left out: cause and city of death (B only, and Toledo in neither), Wanamaker jacket, round-the-world trip, collar medals."
+},
+{
+  "id": "dyk-1082",
+  "topic": "bat-bomb-project-adams-fieser-1943",
+  "title": "The Plan to Firebomb Japan With Bats",
+  "cats": [
+    "war",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Carlsbad Army Air Field, New Mexico, USA",
+  "date": "1942 to 1943",
+  "hook": "During the Second World War, the United States seriously tried to build a weapon out of bats.",
+  "text": "During the Second World War, the United States seriously tried to build a weapon out of bats.\n\nThe idea came from a Pennsylvania dentist, Lytle Adams, who wrote to President Roosevelt in 1942. The plan was to attach a tiny incendiary device to each bat and release them from aircraft over Japan. The bats would roost in buildings, and the devices would set them alight. The chemist Louis Fieser developed the device, which had a timer.\n\nThen came a test at Carlsbad Army Air Field in New Mexico. Some bats carrying live incendiaries got loose, and the fires burned buildings at the base. The Army dropped the project soon afterwards.",
+  "question": "Would you have approved this plan?",
+  "sources": [
+    {
+      "title": "Kamikaze Bats",
+      "publisher": "Smithsonian Air & Space Magazine",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/kamikaze-bats-44775951/"
+    },
+    {
+      "title": "Bats Over Tokyo",
+      "publisher": "U.S. Army",
+      "url": "https://www.army.mil/article/6993/bats_over_tokyo"
+    },
+    {
+      "title": "Bat Bombs and Balloons on Fire",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/articles/batbombsandballoons.htm"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "All agree: Lytle Adams, dentist, letter to Roosevelt 1942, Fieser incendiary device with timer, bats to roost in Japanese buildings, bats with live incendiaries escaped at Carlsbad and burned buildings, Army dropped it. Left out: number of bats, how they escaped (sources differ), where bats came from, Navy takeover. Which buildings burned differs (barracks vs most buildings), left as \"buildings\"."
+},
+{
+  "id": "dyk-1083",
+  "topic": "denys-first-animal-blood-transfusion-paris-1667",
+  "title": "The Doctor Who Transfused Animal Blood Into People",
+  "cats": [
+    "body",
+    "history"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "1667",
+  "hook": "In 1667, a French doctor gave a boy a transfusion of animal blood, and it went on to get transfusions banned.",
+  "text": "In 1667, a French doctor gave a boy a transfusion of animal blood, and it went on to get transfusions banned.\n\nJean-Baptiste Denys used blood from a young sheep, or lamb, and the boy survived. It is often described as the first documented human transfusion.\n\nA second patient, a mentally ill man named Antoine Mauroy, died after a transfusion. Denys was accused of murder, but the court found he was not to blame for Mauroy's death. Still, it effectively banned further transfusions, and research stalled for roughly a century and a half.",
+  "question": "Would you have volunteered in 1667?",
+  "sources": [
+    {
+      "title": "350 Years Ago, a Doctor Performed the First Human Blood Transfusion. A Sheep Was Involved",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/350-years-ago-doctor-performed-first-human-blood-transfusion-sheep-was-involved-180963631/"
+    },
+    {
+      "title": "Blood Lust: The Early History of Transfusion",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/blog/guest-blog/blood-lust-the-early-history-of-transfusion/"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: 1667 Paris, Denys, animal blood into a boy who survived (sheep vs lamb), Mauroy died, Denys accused but court found him not responsible, transfusions effectively banned, research stopped until 19th century (B: about 150 years). Blood groups ~1900 from A only; \"explains why dangerous\" is a mild inference, REVIEW. Left out: exact date, butcher second transfusion, cause of Mauroy death. SciAm page is a guest blog."
+},
+{
+  "id": "dyk-1084",
+  "topic": "pepys-bladder-stone-operation-1658",
+  "title": "Pepys and the Operation He Celebrated Every Year",
+  "cats": [
+    "body",
+    "british"
+  ],
+  "len": "short",
+  "location": "Salisbury Court, London, England",
+  "date": "26 March 1658",
+  "hook": "Samuel Pepys survived an operation without anaesthetic in 1658, and he celebrated the anniversary for years afterwards.",
+  "text": "Samuel Pepys survived an operation without anaesthetic in 1658, and he celebrated the anniversary for years afterwards.\n\nOn 26 March 1658, the future diarist was treated for a bladder stone at the house of his cousin, Jane Turner, in Salisbury Court. The surgeon was Thomas Hollier, a stonecutter. The operation came long before anaesthetic, so speed was everything. The surgeon made a cut and removed the stone, and Pepys survived.\n\nHe was so grateful that he held a dinner every 26 March to mark the date. Those who came included close friends and Hollier himself.",
+  "question": "Would you have celebrated, too?",
+  "sources": [
+    {
+      "title": "On this day 26 March: Samuel Pepys lithotomy",
+      "publisher": "The Barbers' Company",
+      "url": "https://barberscompany.org/on-this-day-26-march-samuel-pepys-lithotomy/"
+    },
+    {
+      "title": "The Stonecutters of 17th-century London",
+      "publisher": "Urology News",
+      "url": "https://www.urologynews.uk.com/features/history-of-urology/post/the-stonecutters-of-17th-century-london"
+    },
+    {
+      "title": "Thomas Hollier",
+      "publisher": "British Association of Urological Surgeons",
+      "url": "https://www.baus.org.uk/museum/1/thomas_hollier"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Barbers' Company and Urology News agree: 26 March 1658, Jane Turner's house Salisbury Court, Thomas Hollier, Pepys survived, annual dinner. BAUS corroborates Hollier and the dinner with friends. Left out: tennis-ball size (no page supports), 35-day recovery, stone case, Hollier's 1657 record, patient restraint. \"One of the best-known\" softened from B saying he was a stonecutter; REVIEW."
+},
+{
+  "id": "dyk-1085",
+  "topic": "battle-of-los-angeles-1942-false-alarm",
+  "title": "The Night Los Angeles Fired at Nothing",
+  "cats": [
+    "war",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Los Angeles, California, USA",
+  "date": "24 to 25 February 1942",
+  "hook": "In February 1942, Los Angeles spent a night firing anti-aircraft guns at an enemy that was not there.",
+  "text": "In February 1942, Los Angeles spent a night firing anti-aircraft guns at an enemy that was not there.\n\nLate on 24 February, a radar warning set off air-raid sirens and a blackout across the city. Around three in the morning, anti-aircraft guns opened up on something in the sky, and fired roughly 1,400 shells over the following hours.\n\nNo enemy aircraft were ever found, and Japan later said none had flown over. The Navy Secretary, Frank Knox, called it a false alarm. Theories about what had been in the sky include weather balloons and smoke from the shellfire. It has gone down in history as the Battle of Los Angeles.",
+  "question": "What do you think the guns were really shooting at?",
+  "sources": [
+    {
+      "title": "World War II's Bizarre \"Battle of Los Angeles\"",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/world-war-iis-bizarre-battle-of-los-angeles"
+    },
+    {
+      "title": "The Battle of Los Angeles",
+      "publisher": "California State Military Museum",
+      "url": "https://www.militarymuseum.org/BattleofLA.html"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: night of 24-25 Feb 1942, radar alert, sirens, blackout, anti-aircraft fire about 3 am, 1,400-1,440 rounds, no enemy planes found and Japan later said none flew over, Knox called it a false alarm, balloons and smoke as possible causes. Left out: deaths (1 vs 5), radar timing conflicts, Stimson comments, friendly fire damage, Santa Barbara shelling. \"Nerves high after Pearl Harbor\" is background; REVIEW."
 }
 ]);
