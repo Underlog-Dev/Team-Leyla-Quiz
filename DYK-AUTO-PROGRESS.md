@@ -1,4 +1,5 @@
 # Did You Know? overnight progress (auto branch)
+RUNNING since 2027-01-01 01:45 UTC (run 24).
 IDLE, finished 2026-12-31 23:59 UTC (run 23). Next run number: 24. Next auto file: dyk-data-auto-024.js. Next id: dyk-0993.
 Total now: 774 verified (753 + 21 in run 23).
 Run 23 ids added (dyk-data-auto-023.js): dyk-0972 to dyk-0992: november-9-day-of-destiny-german-history, neptune-predicted-twice-independently-1846, swift-gulliver-two-moons-of-mars-1726, bismarck-rudder-swordfish-torpedo, bouazizi-fruit-cart-arab-spring, ariane-5-maiden-flight-software-error, sylbaris-prison-cell-mont-pelee, hans-steininger-beard-1567, eben-byers-radithor-1932, sherwood-anderson-toothpick-1941, spam-hormel-1937-name-contest, bubble-tea-two-taiwan-shops-claim-it, carrots-william-of-orange-myth, bloody-mary-harrys-bar-paris-claim, vertigo-topples-citizen-kane-sight-and-sound-2012, hollywood-sign-hollywoodland-1923, oscar-statuette-gibbons-stanley-name-origin, edison-phonograph-mary-had-a-little-lamb, hendrix-monterey-pop-burned-stratocaster, theremin-played-without-touching, mendelssohn-revives-bach-st-matthew-passion.
