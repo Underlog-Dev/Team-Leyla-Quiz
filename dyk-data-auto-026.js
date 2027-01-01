@@ -459,5 +459,220 @@ DYK.add([
   "verified": "2027-01-01",
   "status": "verified",
   "notes": "Both agree: civil marriage March 1796, he left for Italy within days, passionate letters, divorce late 1809 because no child and he needed an heir, married Marie-Louise who bore a son 1811, warm words at the ceremony, Josephine died May 1814. Malmaison named by History.com only; best and dearest friend quote by Smithsonian only (attributed). Left out: annulment date (Jan 1810), affairs, last words, age details."
+},
+{
+  "id": "dyk-1054",
+  "topic": "dunbars-number-150-friends-neocortex",
+  "title": "Where the '150 Friends' Number Really Comes From",
+  "cats": [
+    "psychology",
+    "science"
+  ],
+  "len": "short",
+  "location": "Oxford, England",
+  "date": "Early 1990s onwards",
+  "hook": "You may have heard that humans can only manage about 150 real relationships, a figure known as Dunbar's number.",
+  "text": "You may have heard that humans can only manage about 150 real relationships, a figure known as Dunbar's number.\n\nIt comes from the work of the anthropologist Robin Dunbar in the early 1990s. He noticed a link between brain size, specifically the neocortex, and group size in other primates, then extended the pattern to humans to predict a figure.\n\nThat makes it a statistical prediction, not a law of nature. Critics point out that other factors correlate with group size just as well, that leaping from monkeys and apes to people is shaky, and that human groups vary widely. A 2021 re-analysis in Biology Letters went further and argued that no specific limit can be drawn from the data at all.",
+  "question": "How many people could you really call a friend?",
+  "sources": [
+    {
+      "title": "Do we only have space for about 150 people in our lives?",
+      "publisher": "UNSW Sydney Newsroom",
+      "url": "https://www.unsw.edu.au/newsroom/news/2015/11/do-we-only-have-space-for-about-150-people-in-our-lives-"
+    },
+    {
+      "title": "'Dunbar's number' deconstructed",
+      "publisher": "Biology Letters (Royal Society), via PubMed Central",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8103230"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: about 150 from Dunbar's early-1990s (1992) work linking neocortex size to group size in primates, extrapolated to humans, a statistical prediction not a hard limit, criticisms (other factors correlate, primate-to-human extrapolation, human group variation). Conclusion that no limit can be derived is the 2021 paper only (attributed). Left out: hunter-gatherer band sizes, re-analysis estimate ranges, layered-circles model."
+},
+{
+  "id": "dyk-1055",
+  "topic": "mozart-effect-1993-rauscher-myth",
+  "title": "How 36 Students Launched the Mozart Effect",
+  "cats": [
+    "psychology",
+    "music"
+  ],
+  "len": "short",
+  "location": "USA",
+  "date": "1993 to 1998",
+  "hook": "The idea that listening to Mozart makes babies smarter began with a very short scientific paper in 1993.",
+  "text": "The idea that listening to Mozart makes babies smarter began with a very short scientific paper in 1993.\n\nPublished in the journal Nature, the study by Rauscher and colleagues involved just 36 college students. It measured one kind of spatial reasoning, not general intelligence, and the effect was small and short-lived, lasting only around ten to fifteen minutes according to NPR.\n\nThe media ran with it anyway. It became a commercial and cultural craze, and in 1998 the governor of Georgia, Zell Miller, arranged for classical music to be given to families of newborns.",
+  "question": "Do you think music makes you cleverer, or just happier?",
+  "sources": [
+    {
+      "title": "Fact or Fiction?: Babies Exposed to Classical Music End Up Smarter",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/fact-or-fiction-babies-ex/"
+    },
+    {
+      "title": "'Mozart Effect' Was Just What We Wanted To Hear",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2010/06/28/128104580/mozart-effect-was-just-what-we-wanted-to-hear"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: 1993 Nature paper (Rauscher), 36 college students, one spatial reasoning task not general intelligence, small short-lived effect, media hype, Georgia 1998 newborn music under Zell Miller. The 10-15 minute figure is NPR only (attributed). Left out: Rauscher's first name (spelled differently), IQ-point claims, Tennessee, meta-analyses, exact Georgia policy wording."
+},
+{
+  "id": "dyk-1056",
+  "topic": "baader-meinhof-frequency-illusion-name",
+  "title": "Why You Suddenly See Something Everywhere",
+  "cats": [
+    "psychology",
+    "words"
+  ],
+  "len": "short",
+  "location": "Minnesota, USA",
+  "date": "1994",
+  "hook": "Have you ever learned a new word and then seen it three times in a day?",
+  "text": "Have you ever learned a new word and then seen it three times in a day?\n\nThe feeling has a nickname: the Baader-Meinhof phenomenon. Psychology Today and Macquarie University both credit a man named Terry Mullen, who named it in 1994 in Minnesota, after he kept coming across the 1970s West German Baader-Meinhof gang in quick succession.\n\nPsychologists say nothing has actually become more common. The effect is really about noticing. Selective attention primes the mind to spot the new thing, and confirmation bias makes each extra sighting feel like proof that it is suddenly everywhere.",
+  "question": "What is the last thing you started noticing everywhere?",
+  "sources": [
+    {
+      "title": "Frequency Illusion",
+      "publisher": "Psychology Today",
+      "url": "https://www.psychologytoday.com/gb/basics/frequency-illusion"
+    },
+    {
+      "title": "What is the Baader Meinhof Phenomenon",
+      "publisher": "Macquarie University",
+      "url": "https://lighthouse.mq.edu.au/article/july-2020/What-is-the-Baader-Meinhof-Phenomenon"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Terry Mullen coined Baader-Meinhof phenomenon in 1994 in Minnesota after encountering the gang twice in quick succession; effect is noticing not more occurrences; causes selective attention and confirmation bias. Left out: Arnold Zwicky and the 2005 date for frequency illusion (disputed in one extra source), newspaper name, 24-hour detail. Macquarie page title not captured."
+},
+{
+  "id": "dyk-1057",
+  "topic": "eddie-gaedel-st-louis-browns-1951",
+  "title": "The Batter Who Was 3 Feet 7 Inches Tall",
+  "cats": [
+    "sport",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "St. Louis, Missouri, USA",
+  "date": "19 August 1951",
+  "hook": "On 19 August 1951, a 3 ft 7 in batter walked up to the plate for the St. Louis Browns.",
+  "text": "On 19 August 1951, a 3 ft 7 in batter walked up to the plate for the St. Louis Browns.\n\nEddie Gaedel had been signed by the team's owner, Bill Veeck, and sent in during the second game of a doubleheader against the Detroit Tigers. The Tigers' pitcher was Bob Cain, and Gaedel had been told not to swing.\n\nHe didn't. Cain threw four pitches, all of them balls, and Gaedel trotted to first base, where a pinch-runner replaced him. It was his only major-league plate appearance. His contract was later voided, and he never played again.",
+  "question": "Would you have swung?",
+  "sources": [
+    {
+      "title": "Bill Veeck, Eddie Gaedel and the Birth of a Legend",
+      "publisher": "National Baseball Hall of Fame",
+      "url": "https://baseballhall.org/discover-more/stories/inside-pitch/bill-veeck-eddie-gaedel-the-birth-of-a-legend"
+    },
+    {
+      "title": "Eddie Gaedel",
+      "publisher": "Society for American Baseball Research (SABR)",
+      "url": "https://sabr.org/bioproj/person/eddie-gaedel/"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: 19 Aug 1951, second game of doubleheader vs Tigers, 3 ft 7 in, St. Louis Browns owned by Bill Veeck, pitcher Bob Cain, walked on four pitches after being told not to swing, only plate appearance, replaced by a pinch-runner, contract voided. Left out: who the pinch-runner was, SABR-only details (contract value, insurance, his weight, league president voiding it)."
+},
+{
+  "id": "dyk-1058",
+  "topic": "christmas-pudding-stir-up-sunday-plum-pottage",
+  "title": "The Christmas Pudding That Started as a Savoury Dish",
+  "cats": [
+    "food",
+    "british"
+  ],
+  "len": "short",
+  "location": "England",
+  "date": "Medieval times to the 1800s",
+  "hook": "Christmas pudding did not start out as a dessert.",
+  "text": "Christmas pudding did not start out as a dessert.\n\nThe early versions were a savoury dish called plum pottage, made with meat, spices and dried fruit. In those days, plum meant dried fruit, and early recipes could include meat or stock.\n\nThe tradition of Stir-up Sunday comes from the Book of Common Prayer. On the last Sunday before Advent, families take turns to stir the mixture. Charles Dickens's A Christmas Carol, published in 1843, helped cement the pudding as a Christmas favourite.",
+  "question": "Do you stir it, and do you make a wish?",
+  "sources": [
+    {
+      "title": "The Holiday History of Christmas Pudding",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/the-holiday-history-of-christmas-pudding"
+    },
+    {
+      "title": "Christmas pudding history",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/holidays/christmas/christmas-pudding-history"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Stir-up Sunday is last Sunday before Advent with family taking turns stirring, name tied to Book of Common Prayer, early versions not the modern dessert (savoury plum pottage; plum meant dried fruit), Dickens 1843 helped make it a staple (History.com and SOAS support Dickens; Mental Floss page cited for the rest). Left out: 13 ingredients (unsupported), George I pudding king (rumour), Prince Albert, silver sixpence."
+},
+{
+  "id": "dyk-1059",
+  "topic": "birds-custard-alfred-bird-egg-free-elizabeth",
+  "title": "The Chemist Who Made Custard Without Eggs for His Wife",
+  "cats": [
+    "food",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Birmingham, England",
+  "date": "1800s",
+  "hook": "Alfred Bird was a Birmingham chemist whose wife Elizabeth could not eat eggs.",
+  "text": "Alfred Bird was a Birmingham chemist whose wife Elizabeth could not eat eggs.\n\nCustard is traditionally made with eggs, so Bird made her an egg-free version instead. That kitchen fix became a British pudding favourite.\n\nElizabeth also could not tolerate yeast, so he made a yeast-free raising powder for her too, which was baking powder. Both Grace's Guide and the Birmingham Civic Society date that to 1843.",
+  "question": "What is your favourite thing to pour custard over?",
+  "sources": [
+    {
+      "title": "Alfred Bird (1811-1878)",
+      "publisher": "Grace's Guide to British Industrial History",
+      "url": "https://www.gracesguide.co.uk/Alfred_Bird_%281811-1878%29"
+    },
+    {
+      "title": "Blue Plaque: Alfred Bird",
+      "publisher": "Birmingham Civic Society",
+      "url": "https://birminghamcivicsociety.org.uk/blue-plaque-alfred-bird/"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Alfred Bird Birmingham chemist, wife Elizabeth could not eat eggs and could not tolerate yeast, egg-free custard, yeast-free raising powder in 1843. Left out: 1837 custard date (Civic Society only), cornflour, Bull Street shop, marriage details."
+},
+{
+  "id": "dyk-1060",
+  "topic": "kit-kat-chocolate-crisp-1935-wartime-blue-wrapper",
+  "title": "The Kit Kat That Wore Blue in the War",
+  "cats": [
+    "food",
+    "business"
+  ],
+  "len": "short",
+  "location": "York, England",
+  "date": "1935 to 1937 and wartime",
+  "hook": "Rowntree's of York launched the Kit Kat in 1935, but not under that name.",
+  "text": "Rowntree's of York launched the Kit Kat in 1935, but not under that name. It was called Chocolate Crisp.\n\nIn 1937 it was renamed Kit Kat Chocolate Crisp, and the Chocolate Crisp part was dropped later.\n\nDuring the Second World War, a milk shortage meant the recipe changed to dark chocolate, and the wrapper switched from red to blue. Sources disagree on which year the change happened, so the date is best left out.",
+  "question": "Do you snap it, bite it, or nibble the chocolate off first?",
+  "sources": [
+    {
+      "title": "Kit Kat",
+      "publisher": "Grace's Guide to British Industrial History",
+      "url": "https://gracesguide.co.uk/Kit_Kat"
+    },
+    {
+      "title": "12 Snappy Facts About Kit Kat",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/69593/12-snappy-facts-about-kit-kat"
+    },
+    {
+      "title": "KITKAT Story",
+      "publisher": "Nestlé Canada",
+      "url": "https://www.madewithnestle.ca/kit-kat/history.html"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Grace's Guide and Mental Floss agree: Rowntree's 1935 Chocolate Crisp, renamed Kit Kat Chocolate Crisp 1937. Mental Floss and Nestlé Canada agree: wartime milk shortage, dark chocolate, blue wrapper. Left out: wartime year (1942 vs 1944), plain vs dark (Nestlé UK says plain), earlier 1911 trademark claim, two-finger version."
 }
 ]);
