@@ -1,4 +1,5 @@
 # Did You Know? overnight progress (auto branch)
+RUNNING since 2027-01-01 03:45 UTC (run 25)
 IDLE, finished 2027-01-01 02:20 UTC (run 24). Next run number: 25. Next auto file: dyk-data-auto-025.js. Next id: dyk-1015.
 Total now: 796 verified (774 + 22 in run 24).
 Run 24 ids added (dyk-data-auto-024.js): dyk-0993 to dyk-1014: sun-moon-same-size-eclipse-coincidence, hawking-galileo-einstein-dates, darwin-lincoln-born-same-day-1809, norad-false-alarm-46-cent-chip-1980, goldsboro-b52-one-switch-1961, elser-beer-hall-bomb-minutes-1939, apollo-13-oxygen-tank-ground-heaters-1970, charles-viii-france-low-doorway-amboise-1498, bobby-leach-niagara-orange-peel-1926, john-tyndall-wrong-bottle-1893, william-iii-molehill-1702, banana-split-latrobe-wilmington-dispute, buffalo-wings-earlier-than-anchor-bar, hamburger-origin-competing-claims, mgm-lion-five-lions-slats-jackie-leo, test-card-f-carole-hersee-bubbles-1967, bbc-television-1936-coin-toss-baird-marconi-emi, blade-runner-versions-voiceover-unicorn, guido-darezzo-staff-notation-ut-re-mi, paganini-il-cannone-guarneri-genoa, ravel-bolero-iberia-rights-fell-through, schubert-unfinished-symphony-four-decades-drawer.
