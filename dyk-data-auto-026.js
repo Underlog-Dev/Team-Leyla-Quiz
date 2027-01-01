@@ -309,5 +309,155 @@ DYK.add([
   "verified": "2027-01-01",
   "status": "verified",
   "notes": "Both agree: last captive thylacine died Hobart, Sept 1936; protection in 1936, 59 days earlier; cause uncertain, possibly exposure/neglect; Smithsonian reports the official locked-out account and cannot confirm it. Benjamin name: NMA says 2022 research shows it is a myth, Smithsonian uses it, so presented as doubtful. Left out: exact dates, zoo name (Beaumaris vs Hobart Zoo)."
+},
+{
+  "id": "dyk-1049",
+  "topic": "lemming-suicide-myth-white-wilderness-1958",
+  "title": "The Lemming Cliff Scene That Was Staged",
+  "cats": [
+    "animals",
+    "screen"
+  ],
+  "len": "short",
+  "location": "Alberta, Canada",
+  "date": "1958",
+  "hook": "The idea that lemmings leap off cliffs in mass suicide owes a lot to a Disney film, and the famous scene was staged.",
+  "text": "The idea that lemmings leap off cliffs in mass suicide owes a lot to a Disney film, and the famous scene was staged.\n\nIn the 1958 nature film White Wilderness, lemmings appear to hurl themselves into the sea. In reality it was filmed in Alberta, a landlocked province where lemmings do not naturally live. The lemmings were bought from Inuit children, and the sea was actually a river.\n\nThe truth is that lemmings do spread out when their numbers peak, and some drown while crossing water. But they do not deliberately kill themselves. A CBC investigation later exposed how the scene was made.",
+  "question": "What other animal \"facts\" do you wonder about now?",
+  "sources": [
+    {
+      "title": "Alaska Fish & Wildlife News: lemmings",
+      "publisher": "Alaska Department of Fish and Game",
+      "url": "https://www.adfg.alaska.gov/index.cfm%3Fadfg=wildlifenews.view_article&articles_id=56"
+    },
+    {
+      "title": "Lemming suicide myth",
+      "publisher": "McGill University Office for Science and Society",
+      "url": "https://www.mcgill.ca/oss/node/2587"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: 1958 Disney White Wilderness scene staged, filmed in landlocked Alberta, lemmings bought from Inuit children, sea was a river, CBC investigation exposed it, lemmings disperse and may drown but do not commit suicide. Left out: investigation year (1982 vs 1983), where lemmings came from, whether they were pushed or turned on a turntable (pages differ), Academy Award. McGill page exact title not captured."
+},
+{
+  "id": "dyk-1050",
+  "topic": "scrabble-alfred-butts-unemployed-architect",
+  "title": "The Unemployed Architect Who Invented Scrabble",
+  "cats": [
+    "inventions",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "USA",
+  "date": "1930s to 1950s",
+  "hook": "Scrabble was invented by an architect who had lost his job in the Great Depression.",
+  "text": "Scrabble was invented by an architect who had lost his job in the Great Depression.\n\nAlfred Mosher Butts tried out his word game under several names, including Criss-Cross Words, and at first it flopped. Then James Brunot took it on, refined it, and renamed it Scrabble.\n\nThe big break came in the early 1950s, when Macy's department store began stocking it and sales took off. According to the MIT Lemelson Center, Butts never got rich from it.",
+  "question": "What is the best word you have ever played?",
+  "sources": [
+    {
+      "title": "Alfred Butts",
+      "publisher": "MIT Lemelson Center",
+      "url": "https://lemelson.mit.edu/resources/alfred-butts"
+    },
+    {
+      "title": "Board Game, Scrabble",
+      "publisher": "The Strong National Museum of Play (via Google Arts & Culture)",
+      "url": "https://artsandculture.google.com/asset/board-game-scrabble/iAELUNKfuEh90g"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Alfred Mosher Butts, architect out of work in the Depression, earlier names incl. Criss-Cross Words, initial flop, James Brunot took it on and renamed it Scrabble, Macy's helped sales in early 1950s. Butts not getting rich is Lemelson only. Left out: exact years (Lemelson 1947 vs Strong 1948 for Brunot), Lexiko detail, sales numbers."
+},
+{
+  "id": "dyk-1051",
+  "topic": "yo-yo-pedro-flores-donald-duncan",
+  "title": "How a Filipino Toymaker Started America's Yo-Yo Craze",
+  "cats": [
+    "inventions",
+    "business"
+  ],
+  "len": "short",
+  "location": "California, USA",
+  "date": "1920s to 1930s",
+  "hook": "The word yo-yo is said to come from a Filipino word meaning come-come, and it was a Filipino immigrant who made the toy a hit in America.",
+  "text": "The word yo-yo is said to come from a Filipino word meaning come-come, and it was a Filipino immigrant who made the toy a hit in America.\n\nPedro Flores began making yo-yos in California in the 1920s. An American businessman, Donald F. Duncan, first saw one in 1928, and around 1929 to 1932 he took over Flores's business. Duncan went on to become the best-known yo-yo maker in the United States.\n\nFlores did not invent the toy itself. The Strong National Museum of Play notes that yo-yos appear on Greek pottery from around 500 BC.",
+  "question": "Can you walk the dog?",
+  "sources": [
+    {
+      "title": "Yo-Yo",
+      "publisher": "Smithsonian Institution",
+      "url": "https://www.si.edu/spotlight/yo-yo"
+    },
+    {
+      "title": "Duncan Yo-Yo",
+      "publisher": "The Strong National Museum of Play",
+      "url": "https://www.museumofplay.org/toys/duncan-yo-yo/"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Flores, a Filipino, made yo-yos in 1920s, word means come-come, Duncan first saw one in 1928, acquired Flores business c.1929-32, became leading US maker. Greek pottery c.500 BC is Strong only. California setting rests on Strong alone (Smithsonian page does not say). Left out: exact purchase date (1929 vs 1932), trademark, Hall of Fame."
+},
+{
+  "id": "dyk-1052",
+  "topic": "tabasco-sauce-avery-island-edmund-mcilhenny",
+  "title": "Tabasco: From a Pepper Crop in 1868 to a Sauce in 1869",
+  "cats": [
+    "food",
+    "business"
+  ],
+  "len": "short",
+  "location": "Avery Island, Louisiana, USA",
+  "date": "1868 to 1869",
+  "hook": "Tabasco sauce began with a pepper crop in 1868 on Avery Island, Louisiana, and it is still made there by the same family.",
+  "text": "Tabasco sauce began with a pepper crop in 1868 on Avery Island, Louisiana, and it is still made there by the same family.\n\nEdmund McIlhenny grew his first commercial pepper crop in 1868. The sauce itself came the following year: the company says he sent 658 bottles to grocers along the Gulf Coast in 1869.\n\nThe business is still family-owned and run on Avery Island. The sauce is aged in barrels, and the company says this can last up to three years today. According to 64 Parishes, Edmund's original process took far less time, with the mash aged for at least 30 days.",
+  "question": "How hot do you like your sauce?",
+  "sources": [
+    {
+      "title": "Tabasco Sauce",
+      "publisher": "64 Parishes (Louisiana Endowment for the Humanities)",
+      "url": "https://64parishes.org/tabasco"
+    },
+    {
+      "title": "The History of TABASCO Brand",
+      "publisher": "McIlhenny Company (TABASCO)",
+      "url": "https://www.tabasco.com/our-history/"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Edmund McIlhenny first commercial pepper crop 1868 on Avery Island, first bottles 1869, family-owned and run on Avery Island. Company page is not independent, so barrel ageing is attributed to the company and the 30-day original process to 64 Parishes only. Left out: the seed-source story (single-source, accounts differ), patent, export figures."
+},
+{
+  "id": "dyk-1053",
+  "topic": "napoleon-josephine-letters-divorce-1809",
+  "title": "Napoleon Wrote Her Passionate Letters, Then Divorced Her",
+  "cats": [
+    "love",
+    "history"
+  ],
+  "len": "short",
+  "location": "France and Italy",
+  "date": "1796 to 1814",
+  "hook": "Napoleon married Josephine in March 1796 and left for the Italian campaign within days.",
+  "text": "Napoleon married Josephine in March 1796 and left for the Italian campaign within days.\n\nFrom Italy he wrote her passionate letters. But the marriage produced no child, and by the end of 1809, with an heir needed, the couple divorced. He then married Marie-Louise of Austria, who gave birth to a son in 1811.\n\nEven so, at the divorce ceremony Napoleon spoke warmly of Josephine. Smithsonian Magazine quotes him calling her his best and dearest friend. She died in May 1814, at Malmaison.",
+  "question": "Is it better to have loved and lost, or to have never married at all?",
+  "sources": [
+    {
+      "title": "Napoleon and Joséphine",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/napoleon-josephine-bonaparte-love-story-marriage-divorce"
+    },
+    {
+      "title": "The real history behind Empress Josephine in Ridley Scott's Napoleon",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/the-real-history-behind-empress-josephine-in-ridley-scotts-napoleon-180983290/"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: civil marriage March 1796, he left for Italy within days, passionate letters, divorce late 1809 because no child and he needed an heir, married Marie-Louise who bore a son 1811, warm words at the ceremony, Josephine died May 1814. Malmaison named by History.com only; best and dearest friend quote by Smithsonian only (attributed). Left out: annulment date (Jan 1810), affairs, last words, age details."
 }
 ]);
