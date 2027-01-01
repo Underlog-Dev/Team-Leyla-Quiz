@@ -149,5 +149,165 @@ DYK.add([
   "verified": "2027-01-01",
   "status": "verified",
   "notes": "Both agree: 7 Feb 1910, HMS Dreadnought, Horace Cole, Virginia Stephen and Adrian, posed as Abyssinian royals, forged telegram from Hardinge (who denied sending it), Admiral May received them, Cole confessed next day, Admiralty angry but no charges. Left out: tour length, the Latin gibberish and anthem detail (single-source), party size and who wore what (pages differ), the caning rumour."
+},
+{
+  "id": "dyk-1044",
+  "topic": "tipus-tiger-mysore-automaton-vam",
+  "title": "Tipu's Tiger, the Organ That Growls",
+  "cats": [
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "Mysore, India, and London",
+  "date": "1790s and 1799",
+  "hook": "A life-size wooden tiger, made for a sultan, is mauling a European man, and it still makes noises when its hidden mechanism is played.",
+  "text": "A life-size wooden tiger, made for a sultan, is mauling a European man, and it still makes noises when its hidden mechanism is played.\n\nTipu Sultan, ruler of Mysore in southern India, had the machine made. Inside is an organ-style mechanism that produces roars and cries, while the victim's arm moves up and down.\n\nIn 1799, British forces took Seringapatam, Tipu was killed, and the tiger was shipped to Britain. Today it is one of the most popular objects at the Victoria and Albert Museum in London.",
+  "question": "Would you dare to turn the handle?",
+  "sources": [
+    {
+      "title": "Tipu's Tiger",
+      "publisher": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/articles/tipus-tiger"
+    },
+    {
+      "title": "Tipu's Tiger",
+      "publisher": "Smarthistory",
+      "url": "https://smarthistory.org/?p=34290"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: made for Tipu Sultan of Mysore, wooden tiger mauling prostrate European, hidden organ-style mechanism makes sounds and moves the man's arm, taken after British capture of Seringapatam 1799 (Tipu killed), now at the V&A. Left out: exact making date (V&A 1780s or 1790s, Smarthistory c.1793), East India Company museum display, who built the mechanism. 'Popular' is a light gloss from the V&A page, hedge-level."
+},
+{
+  "id": "dyk-1045",
+  "topic": "winstanley-eddystone-lighthouse-1703-great-storm",
+  "title": "The Lighthouse Builder Who Was Inside When the Storm Came",
+  "cats": [
+    "british",
+    "deaths"
+  ],
+  "len": "short",
+  "location": "Eddystone Rocks, off Plymouth, England",
+  "date": "1696 to 1703",
+  "hook": "Henry Winstanley built the first lighthouse on the Eddystone Rocks, and the sea eventually took it, with him inside.",
+  "text": "Henry Winstanley built the first lighthouse on the Eddystone Rocks, and the sea eventually took it, with him inside.\n\nThe rocks sit in open water off Plymouth and had wrecked countless ships. Work began in 1696, and during the war with France a French privateer carried Winstanley off to France in June 1697. Louis XIV is said to have ordered his release.\n\nThe lighthouse first shone in 1698. Winstanley soon strengthened and rebuilt it. Then came the Great Storm of 1703. The tower was destroyed, and Winstanley died along with it.",
+  "question": "Would you have stayed there overnight?",
+  "sources": [
+    {
+      "title": "A New Light on Eddystone",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/history-matters/new-light-eddystone"
+    },
+    {
+      "title": "Eddystone Lighthouse",
+      "publisher": "American Society of Civil Engineers",
+      "url": "https://asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/eddystone-lighthouse"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both (History Today and ASCE) agree: Winstanley built the first Eddystone lighthouse, completed 1698, strengthened/rebuilt soon after, destroyed in the 1703 storm, Winstanley died in it. Work start 1696 and the French capture in 1697 are from History Today and Trinity House, so hedged with said-to. Left out: exact storm date, height, whether he was asleep, his water theatre."
+},
+{
+  "id": "dyk-1046",
+  "topic": "bell-rock-lighthouse-oldest-sea-washed",
+  "title": "The Lighthouse Built on a Reef That Vanishes Twice a Day",
+  "cats": [
+    "british",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Bell Rock, off the coast of Angus, Scotland",
+  "date": "1810 to 1811",
+  "hook": "Bell Rock Lighthouse stands on a reef that is covered by the sea at high tide, and it has been standing for over two centuries.",
+  "text": "Bell Rock Lighthouse stands on a reef that is covered by the sea at high tide, and it has been standing for over two centuries.\n\nThe tower is about 35 metres tall, and the rock beneath it is roughly 16 feet under water at high tide. Robert Stevenson is described as its designer by several bodies, though the National Records of Scotland points out that John Rennie was chief engineer. The design followed the example of Smeaton's Eddystone tower.\n\nIt was completed in 1810 and first lit in February 1811. The Northern Lighthouse Board and the Institution of Civil Engineers both call it the world's oldest working sea-washed lighthouse.",
+  "question": "Would you fancy a night in the tower at high tide?",
+  "sources": [
+    {
+      "title": "Bell Rock",
+      "publisher": "Northern Lighthouse Board",
+      "url": "https://www.nlb.org.uk/?p=592"
+    },
+    {
+      "title": "The Bell Rock Lighthouse",
+      "publisher": "National Records of Scotland",
+      "url": "https://nrscotland.gov.uk/learning-and-events/for-the-safety-of-all-scotlands-lighthouses/the-bell-rock-lighthouse/"
+    },
+    {
+      "title": "Bell Rock Lighthouse and Smeaton's Tower",
+      "publisher": "Institution of Civil Engineers",
+      "url": "https://www.ice.org.uk/what-is-civil-engineering/what-do-civil-engineers-do/bell-rock-lighthouse-and-smeatons-tower"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Agreements: NLB and NRS: first lit Feb 1811, 115 ft (35 m), about 16 ft under water at high tide. NLB and ICE: world oldest working sea-washed lighthouse. ICE and NRS: Stevenson designed, Rennie involved, completed 1810, follows Smeaton Eddystone. Left out: distance offshore (ICE gives 11 or 12 miles), dates of contract and construction, any Stevenson/Rennie dispute (no page describes one)."
+},
+{
+  "id": "dyk-1047",
+  "topic": "lord-lucan-disappearance-1974-death-certificate-2016",
+  "title": "The Earl Who Vanished, and Was Declared Dead 42 Years Later",
+  "cats": [
+    "mysteries",
+    "crime"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "7 November 1974 to 2016",
+  "hook": "On 7 November 1974, the Earl of Lucan vanished on the same night that his children's nanny, Sandra Rivett, was killed.",
+  "text": "On 7 November 1974, the Earl of Lucan vanished on the same night that his children's nanny, Sandra Rivett, was killed.\n\nRivett was found dead at the family home in London. Lady Lucan was attacked too, but survived. A 1975 inquest found that Lucan had killed Rivett.\n\nLucan himself was never found. Decades passed with no confirmed sighting. Finally, in February 2016, the High Court issued a death certificate for him, 42 years after he disappeared. His son George Bingham wanted it so he could take his father's title as the Eighth Earl.\n\nWhat really happened to Lucan after that night has never been established.",
+  "question": "Do you think we will ever know what became of him?",
+  "sources": [
+    {
+      "title": "New twist in decades-old case of missing U.K. aristocrat",
+      "publisher": "CBS News",
+      "url": "https://cbsnews.com/news/lord-lucan-british-earl-missing-since-nanny-murdered-40-years-ago-declared-dead"
+    },
+    {
+      "title": "Presumption of death: a death certificate for Lord Lucan after 42 years",
+      "publisher": "Pennington's (law firm)",
+      "url": "https://penningtonslaw.com/news-publications/latest-news/2016/presumption-of-death-a-death-certificate-for-lord-lucan-after-42-years"
+    },
+    {
+      "title": "The mystery of Lord Lucan has fascinated people for more than 40 years",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/news/world/uk/the-mystery-of-lord-lucan-has-fascinated-people-for-more-than-40-years-1.2523067"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "CBS and Irish Times agree: vanished 7 Nov 1974, nanny Sandra Rivett killed, Lady Lucan attacked and survived, 1975 inquest. CBS and Pennington: High Court death declaration Feb 2016, son wanted it to succeed as earl. Left out: the 1999 claim (Pennington says only probate), any whereabouts theories, Rivett age, Lady Lucan later death."
+},
+{
+  "id": "dyk-1048",
+  "topic": "thylacine-protected-59-days-before-last-death-1936",
+  "title": "Protected Just Two Months Before the Last One Died",
+  "cats": [
+    "animals",
+    "history"
+  ],
+  "len": "short",
+  "location": "Hobart, Tasmania, Australia",
+  "date": "1936",
+  "hook": "In 1936, Tasmania finally protected the thylacine, but it was already far too late.",
+  "text": "In 1936, Tasmania finally protected the thylacine, but it was already far too late.\n\nThe thylacine, often called the Tasmanian tiger, had been hunted for years. The government's protection came in 1936, only 59 days before the last known captive animal died in Hobart, in September of that year.\n\nHow it died is uncertain. It may have suffered from exposure and neglect. The official account says a keeper forgot to lock it into its shelter, though Smithsonian Magazine says it cannot confirm this.\n\nThe last captive thylacine is often said to have been called Benjamin, but the National Museum of Australia says the name may be a myth, so it is best left out.",
+  "question": "What would you have done differently, if you could go back?",
+  "sources": [
+    {
+      "title": "Extinction of thylacine",
+      "publisher": "National Museum of Australia",
+      "url": "https://www.nma.gov.au/defining-moments/resources/extinction-of-thylacine"
+    },
+    {
+      "title": "Remembering Tasmanian Tiger 80 Years After It Became Extinct",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/remembering-tasmanian-tiger-80-years-after-it-became-extinct-180960358/"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: last captive thylacine died Hobart, Sept 1936; protection in 1936, 59 days earlier; cause uncertain, possibly exposure/neglect; Smithsonian reports the official locked-out account and cannot confirm it. Benjamin name: NMA says 2022 research shows it is a myth, Smithsonian uses it, so presented as doubtful. Left out: exact dates, zoo name (Beaumaris vs Hobart Zoo)."
 }
 ]);
