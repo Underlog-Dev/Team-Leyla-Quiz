@@ -457,5 +457,155 @@ DYK.add([
   "verified": "2027-01-01",
   "status": "verified",
   "notes": "Both agree: Rohwedder a jeweller, slicing machine, first commercially sliced loaves Chillicothe Missouri 1928, Chillicothe Baking Company owned by Frank Bench. Spread by about 1930 (A: towns over 25,000 by 1929; B: most towns by 1930). Bakers' doubts from B only; Home of Sliced Bread from A only. Left out: 6 July date, 1917 fire, 2000 percent sales, wartime ban."
+},
+{
+  "id": "dyk-1076",
+  "topic": "biro-laszlo-biro-ballpoint-raf",
+  "title": "The Journalist Who Invented the Biro",
+  "cats": [
+    "everyday",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Hungary, Argentina and Britain",
+  "date": "1930s to 1940s",
+  "hook": "The Biro was invented by a Hungarian journalist who was fed up with smudgy fountain pens.",
+  "text": "The Biro was invented by a Hungarian journalist who was fed up with smudgy fountain pens.\n\nLászló Bíró noticed that the ink used to print newspapers dried quickly, but it was too thick to flow through a fountain pen nib. So he replaced the nib with a tiny ball bearing that rolled the ink onto the page.\n\nDuring the Second World War, he and his brother fled Europe and settled in Argentina. There they met an English accountant, Henry Martin, who thought the military would want the pen. Martin demonstrated it to the RAF.",
+  "question": "Do you remember the first Biro you ever used?",
+  "sources": [
+    {
+      "title": "If You Like Ballpoint Pens, Thank the R.A.F.",
+      "publisher": "Smithsonian Air & Space Magazine",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/ballpoint-pens-RAF-180955537/"
+    },
+    {
+      "title": "The Origin Story of the Ballpoint Pen",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/64958/origin-story-ballpoint-pen"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Bíró a Hungarian journalist, quick-drying newspaper ink too thick for nib, tiny ball bearing, fled Europe in WWII to Argentina, met Henry Martin who saw military interest. Martin demonstrating to the RAF is B; Smithsonian covers the RAF order and British production. Left out: RAF order size, patent dates (1938 vs 1943), brother's role, Bic sale."
+},
+{
+  "id": "dyk-1077",
+  "topic": "barry-lyndon-zeiss-nasa-lens-candlelight",
+  "title": "The Moon Lens Kubrick Borrowed for Candlelit Scenes",
+  "cats": [
+    "screen",
+    "science"
+  ],
+  "len": "short",
+  "location": "Barry Lyndon film shoot, England and Ireland",
+  "date": "1970s",
+  "hook": "To film Barry Lyndon by candlelight, Stanley Kubrick used a lens that had been developed for NASA.",
+  "text": "To film Barry Lyndon by candlelight, Stanley Kubrick used a lens that had been developed for NASA.\n\nKubrick wanted the film's eighteenth-century interiors to look like the real thing, lit only by natural light and candles. The problem was that the film stock of the 1970s was too slow to cope with that little light.\n\nHis answer was a special 50mm Zeiss lens, developed for the Apollo space programme. It let in far more light than an ordinary camera lens. But it would not fit his Mitchell camera, so the camera had to be modified to take it.",
+  "question": "Could you tell the difference between candlelight and a studio lamp?",
+  "sources": [
+    {
+      "title": "Barry Lyndon",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/1068252/barry-lyndon"
+    },
+    {
+      "title": "Stanley Kubrick: the technology behind the art",
+      "publisher": "Science and Media Museum (Science Museum Group)",
+      "url": "https://blog.scienceandmediamuseum.org.uk/stanley-kubrick-the-technology-behind-the-art/"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Kubrick wanted natural and candle light, 1970s film too slow, Zeiss 50mm lens developed for NASA Apollo programme, Mitchell camera needed modifying. Left out: f/0.7 figure, 10 lenses made and 6/3/1 split (B and PetaPixel only), Oscar, Alcott details. TCM is a broadcaster."
+},
+{
+  "id": "dyk-1078",
+  "topic": "holst-the-planets-private-premiere-1918",
+  "title": "The Planets Was First Heard in Private",
+  "cats": [
+    "music",
+    "space"
+  ],
+  "len": "short",
+  "location": "Queen's Hall, London, England",
+  "date": "29 September 1918",
+  "hook": "Holst's The Planets is one of the best-loved pieces in classical music, but its first performance was not in front of a paying audience.",
+  "text": "Holst's The Planets is one of the best-loved pieces in classical music, but its first performance was not in front of a paying audience.\n\nHolst composed it between 1914 and 1916, beginning with Mars. The premiere took place on 29 September 1918 at the Queen's Hall in London, conducted by Adrian Boult, and it was a private occasion. The complete suite was not played in public until 15 November 1920, under Albert Coates.\n\nThere is no Pluto in the suite. It had not been discovered when Holst wrote the suite, and it was not found until 1930. The final movement, Neptune, ends with a hidden chorus of women's voices that fades into silence.",
+  "question": "Which planet is your favourite?",
+  "sources": [
+    {
+      "title": "The Planets",
+      "publisher": "Boston Symphony Orchestra",
+      "url": "https://www.bso.org/works/the-planets"
+    },
+    {
+      "title": "Holst: The Planets",
+      "publisher": "UC Davis Arts",
+      "url": "https://arts.ucdavis.edu/post/holst-planets"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: composed 1914-16 starting with Mars, private first performance 29 Sept 1918 at Queen's Hall under Boult, first public complete performance 15 Nov 1920 under Coates, Neptune ends with offstage women's chorus, Pluto not known. Pluto discovered 1930 (UC Davis). Left out: first public excerpts date (conflict), Gardiner gift, Colin Matthews Pluto, title Seven Pieces for Orchestra. \"Seven movements\" is consistent with no Pluto (Earth excluded); if doubtful, REVIEW."
+},
+{
+  "id": "dyk-1079",
+  "topic": "morecambe-wise-previn-grieg-1971",
+  "title": "Mr Preview and the Piano Concerto",
+  "cats": [
+    "screen",
+    "music"
+  ],
+  "len": "quick",
+  "location": "BBC Television, London",
+  "date": "1971",
+  "hook": "In 1971, the conductor André Previn joined Morecambe and Wise for a sketch that is still talked about today.",
+  "text": "In 1971, the conductor André Previn joined Morecambe and Wise for a sketch that is still talked about today. Eric Morecambe sat at the piano to play Grieg's Piano Concerto, with Previn conducting. It was so memorable that passers-by in London still shout \"Hey, Mr Preview!\" at him.",
+  "question": "Have you seen the sketch?",
+  "sources": [
+    {
+      "title": "André Previn on Morecambe and Wise is still the greatest classical music comedy sketch ever",
+      "publisher": "Classic FM",
+      "url": "https://classicfm.com/artists/andre-previn/guides/morecambe-wise-previn"
+    },
+    {
+      "title": "Mr Preview has a word with Eric Morecambe over Grieg",
+      "publisher": "BBC Music Magazine",
+      "url": "https://www.pressreader.com/uk/bbc-music-magazine/20221129/281801402952407"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: 1971, Previn on Morecambe and Wise, Eric played Grieg piano concerto with Previn conducting, passers-by shout \"Hey, Mr Preview\". Left out: famous right-notes line (B only), sketch length, 1963 version, how Previn felt (sources differ), Menuhin claim."
+},
+{
+  "id": "dyk-1080",
+  "topic": "black-sox-scandal-1919-world-series",
+  "title": "Eight Players Banned for Life: The Black Sox Scandal",
+  "cats": [
+    "sport",
+    "crime"
+  ],
+  "len": "short",
+  "location": "Chicago and Cincinnati, USA",
+  "date": "1919 to 1921",
+  "hook": "In 1919, eight baseball players were accused of deliberately losing the World Series for money.",
+  "text": "In 1919, eight baseball players were accused of deliberately losing the World Series for money.\n\nThe Chicago White Sox lost the series to Cincinnati. It later emerged that eight Chicago players, including the star \"Shoeless\" Joe Jackson, had been involved in a scheme with gamblers. The fix was reportedly worth about $100,000, but the gamblers did not pay the players in full.\n\nAt their trial in 1921, the players were found not guilty. It did not save them. Baseball's first commissioner, Judge Kenesaw Mountain Landis, banned all eight for life, declaring that this was so \"regardless of the verdict of juries\".",
+  "question": "Do you think the ban was fair?",
+  "sources": [
+    {
+      "title": "Black Sox Scandal",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/articles/black-sox-baseball-scandal-1919-world-series-chicago"
+    },
+    {
+      "title": "The Black Sox Scandal",
+      "publisher": "Society for American Baseball Research",
+      "url": "https://sabr.org/journal/article/the-black-sox-scandal/"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: eight White Sox players accused of throwing 1919 World Series to Cincinnati, about $100,000, gamblers did not fully pay, acquitted August 1921, Landis banned all eight permanently, edict began \"Regardless of the verdict of juries\". Left out: \"Say it ain't so, Joe\" (neither page), Rothschild, confessions details, score, Weaver detail. \"Heavy favourites\" is an addition; REVIEW or remove."
 }
 ]);
