@@ -299,5 +299,95 @@ DYK.add([
   "verified": "2027-01-01",
   "status": "verified",
   "notes": "Both agree: worked with Dilly Knox, broke Italian naval message about readiness (\"D-3\" / \"Today's the day minus three\"), key role in breaking Abwehr Enigma. Matapan link, age 19, degree, garden historian career from the SAS blog only (GCHQ does not name Matapan). Phrased as \"one account\". \"Thought impossible\" is from the SAS blog. D-Day claim left out (GCHQ only in a meta description). Left out: post-war official history, 2013 death."
+},
+{
+  "id": "dyk-1096",
+  "topic": "tuskegee-airmen-first-black-pilots-332nd",
+  "title": "The Tuskegee Airmen and the Red Tails",
+  "cats": [
+    "war",
+    "history"
+  ],
+  "len": "short",
+  "location": "Tuskegee, Alabama, USA",
+  "date": "1941-1946",
+  "hook": "Before the Tuskegee Airmen, no African American had ever been a United States military pilot.",
+  "text": "Before the Tuskegee Airmen, no African American had ever been a United States military pilot.\n\nThe first class began training at Tuskegee, Alabama, on 19 July 1941. Between 1941 and 1946, roughly 1,000 Black pilots were trained there, at a segregated base. Many went on to fly with the 332nd Fighter Group, escorting bombers over Italy and Germany. Their planes became known as the Red Tails, after their distinctive red paint.\n\nOne famous mission was a 1,600-mile round trip to Berlin in March 1945, for which the group earned a Distinguished Unit Citation. The National Park Service says they did not lose a single bomber on it.",
+  "question": "What do you think it took to keep going when the system was built against you?",
+  "sources": [
+    {
+      "title": "The Tuskegee Airmen",
+      "publisher": "US National Park Service",
+      "url": "https://www.nps.gov/articles/tuskair.htm"
+    },
+    {
+      "title": "Tuskegee Airmen fact sheet",
+      "publisher": "The National WWII Museum",
+      "url": "https://www.nationalww2museum.org/sites/default/files/2017-07/tuskegee-airmen.pdf"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: around 1,000 Black pilots trained at Tuskegee Alabama from 1941; 332nd Fighter Group; Distinguished Unit Citation for the Berlin mission. First-ever Black military pilots and Red Tails name: National WWII Museum only. 19 July 1941 and no bomber lost on that mission: NPS only. Left out: the wider claim of never losing a bomber, 15,000 sorties, medals counts, 16,000 total participants, 2007 medal (neither page)."
+},
+{
+  "id": "dyk-1097",
+  "topic": "shergar-kidnapped-1983-ballymany-stud",
+  "title": "The racehorse that vanished in 1983",
+  "cats": [
+    "crime",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "County Kildare, Ireland",
+  "date": "8 February 1983",
+  "hook": "On 8 February 1983, an armed gang took one of the most famous racehorses in the world, and he was never seen again.",
+  "text": "On 8 February 1983, an armed gang took one of the most famous racehorses in the world, and he was never seen again.\n\nShergar, a Derby winner, was kidnapped from the Aga Khan's Ballymany Stud in County Kildare. RTÉ reported that the groom's wife and seven children were held at gunpoint as the gang worked. Ransom demands followed, but the Irish Times calls them bogus, and the horse was never returned.\n\nHis remains have never been found, and a skull found in Kerry turned out to belong to a much younger animal. The likeliest explanation is that his kidnappers killed him, and the IRA has long been blamed, but decades of rumours mean the full truth is still not settled.",
+  "question": "Why do you think nobody has ever come forward with the real story?",
+  "sources": [
+    {
+      "title": "Shergar kidnapped",
+      "publisher": "RTÉ Archives",
+      "url": "https://www.rte.ie/archives/2018/0205/938511-shergar-kidnapped"
+    },
+    {
+      "title": "Shergar, 20 years gone but not forgotten",
+      "publisher": "The Irish Times",
+      "url": "https://www.irishtimes.com/news/shergar-20-years-gone-but-not-forgotten-1.348161"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: 8 Feb 1983, Ballymany Stud owned by the Aga Khan, Kildare, ransom demands, horse never found. Seven children detail from RTE only; skull found in Kerry from Irish Times only. IRA blame is from the Irish Times, stated there as presumed, body hedged (\"likelihood\"); worded as blamed. Left out: ransom amount, kidnapper count, Derby margin, syndicate of 34 owners, 1981 details (neither gives a consistent figure)."
+},
+{
+  "id": "dyk-1098",
+  "topic": "hatfield-mccoy-feud-hog-trial-1878",
+  "title": "The Hatfields and McCoys and the hog that started a feud",
+  "cats": [
+    "history",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Tug Fork, West Virginia and Kentucky, USA",
+  "date": "1860s-1890s",
+  "hook": "One of America's most famous family feuds is said to have had a hog at the centre of it.",
+  "text": "One of America's most famous family feuds is said to have had a hog at the centre of it.\n\nThe Hatfields lived largely in West Virginia and the McCoys in Kentucky, on opposite sides of the Tug Fork river. In 1878 a trial was held over a hog that a Hatfield was accused of stealing. Both the Census Bureau and the West Virginia Encyclopedia describe it as a key flashpoint, though the bad blood had deeper roots, including the Civil War and a dispute over timberland.\n\nThe violence peaked in the 1880s. In 1888 two McCoy children were killed in a raid. After Ellison Mounts was hanged on 18 February 1890, the fighting was largely over.",
+  "question": "Can you imagine a single hog ruining two families for a generation?",
+  "sources": [
+    {
+      "title": "The Hatfield-McCoy Feud",
+      "publisher": "e-WV: The West Virginia Encyclopedia (West Virginia Humanities Council)",
+      "url": "https://wvencyclopedia.org/entries/289"
+    },
+    {
+      "title": "History and the Census: The Hatfield & McCoy Feud",
+      "publisher": "US Census Bureau",
+      "url": "https://www.census.gov/about/history/stories/monthly/2022/january-2022.html"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: families on Tug Fork WV/KY; 1878 hog dispute; Civil War roots; timber (Devil Anse); 1888 raid killing McCoy children (e-WV names Calvin and Alifair; Census says two children); Ellison Mounts executed 18 Feb 1890. Left out: jury details (pages conflict), who led the raid (pages differ), total deaths (neither gives one), 2003 truce (Census only), Roseanna and Johnse, start year (1863 Census vs 1865 e-WV). \"Said to have\" hedges the hog claim. Weaker: Census page last 8,400 chars summarised, not verbatim."
 }
 ]);
