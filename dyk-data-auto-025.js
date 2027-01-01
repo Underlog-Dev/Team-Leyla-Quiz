@@ -447,5 +447,123 @@ DYK.add([
   "verified": "2027-01-01",
   "status": "verified",
   "notes": "Both agree: 1865 wood pulp mill at Tampere, Fredrik/Frederik Idestam, links with Finnish Rubber Works and Finnish Cable Works, merged 1967. Left out: paper mill and boots (neither page), how the firms became linked (sources conflict), first mobile claims."
+},
+{
+  "id": "dyk-1030",
+  "topic": "andes-flight-571-1972-72-days-rescue",
+  "title": "72 Days in the Andes",
+  "cats": [
+    "survival"
+  ],
+  "len": "short",
+  "location": "The Andes, on the Chile-Argentina border",
+  "date": "13 October to December 1972",
+  "hook": "In October 1972 a plane carrying a Uruguayan rugby team crashed in the Andes, and survivors spent 72 days in the mountains before help arrived.",
+  "text": "In October 1972 a plane carrying a Uruguayan rugby team crashed in the Andes, and survivors spent 72 days in the mountains before help arrived.\n\nThe Uruguayan Air Force aircraft went down on 13 October 1972. On board were 45 people, including members of the Old Christians rugby club, plus friends and family, on their way to a match in Chile. Sixteen were still alive at the end.\n\nTwo of the survivors, Nando Parrado and Roberto Canessa, trekked west towards Chile to find help. On 20 December they spotted a man on horseback across a river, and a note tied to a rock was thrown over to him.\n\nThat meeting led to the rescue of the rest.",
+  "question": "Could you have kept going when every sensible option had run out?",
+  "sources": [
+    {
+      "title": "Miracle in the Andes",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/news/miracle-andes-disaster-survival"
+    },
+    {
+      "title": "Flight 571 Andes crash true story",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/premium/article/flight-571-andes-crash-true-story"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: 13 Oct 1972 crash, Uruguayan Air Force plane, rugby team, 45 aboard, 16 survived, 72 days, Parrado and Canessa trekked west, 20 Dec saw man on horseback across river. Left out: rescue dates, helicopter counts, herdsman name (NatGeo only), anything graphic. The note/rock detail is History.com only but brief - softened."
+},
+{
+  "id": "dyk-1031",
+  "topic": "flight-1549-hudson-2009-all-aboard-survived",
+  "title": "Landing an Airliner on the Hudson River",
+  "cats": [
+    "survival"
+  ],
+  "len": "short",
+  "location": "Hudson River, New York, USA",
+  "date": "15 January 2009",
+  "hook": "On 15 January 2009, an airliner that had just taken off from New York lost both engines and landed on the Hudson River.",
+  "text": "On 15 January 2009, an airliner that had just taken off from New York lost both engines and landed on the Hudson River.\n\nThe Airbus A320 left LaGuardia airport and, less than two minutes later, hit a flock of Canada geese at about 2,750 feet. Both engines lost power. Captain Chesley \"Sully\" Sullenberger landed the aircraft on the river.\n\nThere were 155 people on board, 150 passengers and five crew, and every one of them survived. There were a few serious injuries and many minor ones.\n\nThe event became known as the \"Miracle on the Hudson\".",
+  "question": "Would you stay calm enough to follow the safety card?",
+  "sources": [
+    {
+      "title": "Sully Sullenberger performs \"Miracle on the Hudson\"",
+      "publisher": "HISTORY",
+      "url": "https://www.history.com/this-day-in-history/sully-sullenberger-performs-miracle-on-the-hudson"
+    },
+    {
+      "title": "Airbus SAS A320-214 (lessons learned)",
+      "publisher": "FAA",
+      "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N160US"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: 15 Jan 2009, A320 from LaGuardia, geese strike, both engines lost, Sullenberger landed on Hudson, 155 aboard (150 + 5), no deaths, some injuries. Left out: exact times, injury counts, distance, first officer. \"Miracle on the Hudson\" is the common name (HISTORY)."
+},
+{
+  "id": "dyk-1032",
+  "topic": "mendeleev-periodic-table-1869-predicted-gaps",
+  "title": "The Periodic Table With Gaps in It",
+  "cats": [
+    "science",
+    "inventions"
+  ],
+  "len": "short",
+  "location": "Russia",
+  "date": "1869",
+  "hook": "When Dmitri Mendeleev published his periodic table in 1869, he deliberately left gaps in it.",
+  "text": "When Dmitri Mendeleev published his periodic table in 1869, he deliberately left gaps in it.\n\nHe arranged the known elements, 63 at the time, by atomic weight, and he is said to have used cards, one per element, rather like a game of chemical solitaire. The tale that he dreamed the table is told in some accounts, but the evidence is thin, and the claim that he made it in a single day is probably an exaggeration.\n\nWhat is better documented is that he predicted elements that had not been found yet, such as what he called eka-aluminium, later identified as gallium in 1875, and eka-silicon, later identified as germanium in 1886.",
+  "question": "Would you dare to leave a blank and say \"something goes here\"?",
+  "sources": [
+    {
+      "title": "How the periodic table went from a sketch to an enduring masterpiece",
+      "publisher": "Science News",
+      "url": "https://www.sciencenews.org/article/periodic-table-history-chemical-elements-150-anniversary"
+    },
+    {
+      "title": "Mendeleyev Develops the Periodic Table of Elements",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://www.ebsco.com/research-starters/history/mendeleyev-develops-periodic-table-elements"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: 1869, gaps left for unknown elements, element cards, dream only in some accounts, eka-aluminium (gallium 1875), eka-silicon (germanium 1886). Left out: exact dates (Russian vs Gregorian, presentation date), scandium dates, predicted properties, debate over what won acceptance."
+},
+{
+  "id": "dyk-1033",
+  "topic": "fibonacci-liber-abaci-1202-rabbits",
+  "title": "The Rabbit Puzzle Behind the Fibonacci Numbers",
+  "cats": [
+    "science",
+    "history"
+  ],
+  "len": "short",
+  "location": "Pisa, Italy",
+  "date": "1202",
+  "hook": "The famous Fibonacci sequence comes from a puzzle about rabbits in a book published in 1202.",
+  "text": "The famous Fibonacci sequence comes from a puzzle about rabbits in a book published in 1202.\n\nThe book was Liber Abaci, by Leonardo of Pisa, who is now known as Fibonacci. It helped introduce the Hindu-Arabic numeral system, the numbers we use today, to Europe, and was full of practical problems for merchants as well as some algebra.\n\nThe rabbit puzzle asks how many pairs there would be after a year if one pair starts breeding in the second month, and no rabbits ever die. The answer runs 1, 1, 2, 3, 5, 8, 13, 21 and onwards, with each number the sum of the two before it.\n\nThe name \"Fibonacci\" was a later nickname.",
+  "question": "Can you spot the pattern before the next number comes up?",
+  "sources": [
+    {
+      "title": "Leonardo Pisano Fibonacci",
+      "publisher": "MacTutor, University of St Andrews",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/?level=1"
+    },
+    {
+      "title": "Leonardo Pisano Fibonacci",
+      "publisher": "Encyclopedia.com",
+      "url": "https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/leonardo-pisano-fibonacci"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Liber Abaci 1202, introduced Hindu-Arabic numerals to Europe, practical business problems and algebra, rabbit problem and sequence, Pisa. \"Fibonacci\" later nickname is MacTutor only (hedged as later nickname - kept). Left out: Bugia, 1228 edition, birth/death, where rabbit problem sits, claims he invented the sequence."
 }
 ]);
