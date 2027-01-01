@@ -430,5 +430,251 @@ DYK.add([
   "verified": "2027-01-01",
   "status": "verified",
   "notes": "Both agree: Lassen/Louis' Lunch 1900, Library of Congress recognition, rivals Athens TX (Fletcher Davis) and Seymour WI. 1880s dates from Marketplace. Left out: Nagreen, 1904 World's Fair, Hamburg NY, Mariani's etymology view. Pages c.2007."
+},
+{
+  "id": "dyk-1007",
+  "topic": "mgm-lion-five-lions-slats-jackie-leo",
+  "title": "The MGM lion was really five lions",
+  "cats": [
+    "screen",
+    "animals"
+  ],
+  "len": "short",
+  "location": "Hollywood, California, USA",
+  "date": "1920s onwards",
+  "hook": "The famous roaring lion at the start of MGM films wasn't one animal. It was five different lions over the years.",
+  "text": "The famous roaring lion at the start of MGM films wasn't one animal. It was five different lions over the years.\n\nThe first was Slats, who was born at Dublin Zoo and first appeared in the logo of Goldwyn Pictures, before MGM even existed. His trainer, Volney Phifer, looked after him, and when Slats died in 1936, Phifer buried him on his own farm.\n\nThe lion who introduced MGM's first sound film, White Shadows in the South Seas, in 1928 was called Jackie. Leo, the best-known of the five, has been in the logo since 1957. The designer, Howard Dietz, is said to have picked a lion to honour his old university, Columbia, whose teams are called the Lions.",
+  "question": "Did you picture the same lion roaring at the start of every MGM film?",
+  "sources": [
+    {
+      "title": "The Story of Hollywood's Most Famous Lion",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/mgms-first-lion-didnt-roar-180962852/"
+    },
+    {
+      "title": "The Life and Times of the MGM Lion",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/animals/cats/life-and-times-mgm-lion"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: five lions; Slats born Dublin Zoo, Goldwyn logo, Phifer, died 1936 buried on Phifer's farm; Jackie and White Shadows 1928; Dietz/Columbia Lions (hedged; Smithsonian attributes it to Mental Floss); Leo from 1957. Left out: Jackie's death/retirement (conflict), Slats never roared, other details single-source."
+},
+{
+  "id": "dyk-1008",
+  "topic": "test-card-f-carole-hersee-bubbles-1967",
+  "title": "The girl on the test card",
+  "cats": [
+    "screen",
+    "british"
+  ],
+  "len": "short",
+  "location": "BBC, United Kingdom",
+  "date": "1967",
+  "hook": "For decades, one of the most-seen faces on British television belonged to a girl playing noughts and crosses with a clown doll.",
+  "text": "For decades, one of the most-seen faces on British television belonged to a girl playing noughts and crosses with a clown doll.\n\nThe picture was the BBC's Test Card F, which first appeared in 1967. It showed eight-year-old Carole Hersee and a toy clown called Bubbles. It was shown when no programmes were on, so that engineers could tune sets. It was also the first British test card transmitted in colour.\n\nThe card was designed by Carole's father, George Hersee, who worked for the BBC. Versions of it were in use for about thirty years. Some estimates put Carole's total time on screen at about 70,000 hours.",
+  "question": "Did you ever sit and watch the test card, waiting for the programmes to start?",
+  "sources": [
+    {
+      "title": "Test Card F Generator (Electronic Test Card Generator)",
+      "publisher": "Science Museum Group",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8356187/test-card-f-generator-electronic-test-card-generator"
+    },
+    {
+      "title": "Curious Questions: Which person has spent the most time on TV?",
+      "publisher": "Country Life",
+      "url": "https://www.countrylife.co.uk/out-and-about/curious-questions-which-person-has-spent-the-most-time-on-tv-273670"
+    },
+    {
+      "title": "Remembering Test Card F and Carole Hersee, the test card girl",
+      "publisher": "Telly Spotting (KERA)",
+      "url": "https://tellyspotting.kera.org/2021/06/23/remembering-test-card-f-and-carole-hersee-the-test-card-girl/"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Three pages; core facts (Hersee, Bubbles, noughts and crosses, 1967) agreed by all; first colour card (Science Museum, KERA); father as designer and age 8 (Country Life, KERA); 70,000 hours as an estimate. Weaker: magazine and public-media blog."
+},
+{
+  "id": "dyk-1009",
+  "topic": "bbc-television-1936-coin-toss-baird-marconi-emi",
+  "title": "A coin toss opened BBC television",
+  "cats": [
+    "screen",
+    "british",
+    "inventions"
+  ],
+  "len": "quick",
+  "location": "Alexandra Palace, London",
+  "date": "2 November 1936",
+  "hook": "When the BBC television service opened in November 1936, a coin toss decided which of two rival systems would go first.",
+  "text": "When the BBC television service opened in November 1936, a coin toss decided which of two rival systems would go first. Baird's system won the toss, so the opening ceremony was first broadcast from its studio at Alexandra Palace. Marconi-EMI's all-electronic system then repeated it.",
+  "question": "Would you have backed the mechanical system or the electronic one?",
+  "sources": [
+    {
+      "title": "Opening Night of Television",
+      "publisher": "Google Arts & Culture (Alexandra Palace)",
+      "url": "https://artsandculture.google.com/exhibit/opening-night-of-television/OgLiGoPtscXvLw"
+    },
+    {
+      "title": "80 years ago: the opening of the British television service",
+      "publisher": "Science and Media Museum",
+      "url": "https://blog.scienceandmediamuseum.org.uk/80-years-ago-the-opening-of-the-british-television-service/"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: 2 Nov 1936 opening at Alexandra Palace, two systems, Baird won toss and went first, ceremony repeated from Marconi-EMI studio. Left out: alternating weeks, Baird dropped, named speakers."
+},
+{
+  "id": "dyk-1010",
+  "topic": "blade-runner-versions-voiceover-unicorn",
+  "title": "The many versions of Blade Runner",
+  "cats": [
+    "screen"
+  ],
+  "len": "short",
+  "location": "Los Angeles, USA",
+  "date": "1982-2007",
+  "hook": "Ridley Scott's Blade Runner exists in several different versions, and the one first shown in cinemas in 1982 wasn't the one he wanted.",
+  "text": "Ridley Scott's Blade Runner exists in several different versions, and the one first shown in cinemas in 1982 wasn't the one he wanted.\n\nAfter poor test screenings, the film's backers added a voice-over explaining the story, and a happier ending. The unicorn dream sequence was dropped. Scott didn't have control of that release, which got mixed reviews and did poorly at the box office.\n\nIn the early 1990s, a director's cut took out the voice-over and the happy ending and put the unicorn back. In 2007, Scott finally made a version he had full control over, called The Final Cut. The BFI counts at least seven edits along the way.",
+  "question": "Have you seen Blade Runner, and which version was it?",
+  "sources": [
+    {
+      "title": "Blade Runner: anatomy of a classic",
+      "publisher": "British Film Institute (BFI)",
+      "url": "https://www.bfi.org.uk/features/blade-runner-anatomy-classic"
+    },
+    {
+      "title": "Blade Runner (1982)",
+      "publisher": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/afi-top-100/021386/blade-runner-1982"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: voice-over, happy ending, missing unicorn in 1982 after poor test screenings; Scott lacked control; later cut reversed this; 2007 Final Cut. Director's cut year differs (1991/1992) so 'early 1990s'. 'Seven edits' BFI only, attributed. Left out: budget, Ford, workprint, international cut."
+},
+{
+  "id": "dyk-1011",
+  "topic": "guido-darezzo-staff-notation-ut-re-mi",
+  "title": "The Pope Who Summoned a Singing Teacher",
+  "cats": [
+    "music",
+    "history",
+    "words"
+  ],
+  "len": "short",
+  "location": "Arezzo and Rome, Italy",
+  "date": "c. 1028",
+  "hook": "Around the year 1028, a pope summoned a choirmaster to Rome to hear about a new way of teaching music.",
+  "text": "Around the year 1028, a pope summoned a choirmaster to Rome to hear about a new way of teaching music.\n\nThe choirmaster was Guido d'Arezzo, who worked in the cathedral at Arezzo in the early eleventh century. Pope John the Nineteenth had heard about his method and wanted to know more.\n\nGuido is generally credited with perfecting staff notation, in which notes sit on a few lines, four in his system, so that their pitch can be read at a glance. He also taught singers six syllables: ut, re, mi, fa, sol and la. They came from a hymn to Saint John, whose lines each began one note higher than the last.\n\nSome scholars see him less as a lone inventor than as a brilliant popularizer of ideas that were already around.",
+  "question": "Could you have learned a tune from just the syllables, without ever hearing it first?",
+  "sources": [
+    {
+      "title": "Musical Bodies: The Guidonian Hand",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/perspectives/musical-bodies-guidonian-hand"
+    },
+    {
+      "title": "Guido d'Arezzo",
+      "publisher": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/biography/guido-darezzo"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: early 11th c., Arezzo cathedral, four-line staff, syllables from hymn to St John, Pope John XIX c.1028. Met: developed staff; EBSCO: perfected and popularizer, hence wording. Left out: hymn title, Guidonian Hand, Rome visit outcome, birthplace, dates. EBSCO is a reference database."
+},
+{
+  "id": "dyk-1012",
+  "topic": "paganini-il-cannone-guarneri-genoa",
+  "title": "The Violin Called \"The Cannon\"",
+  "cats": [
+    "music",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Genoa, Italy",
+  "date": "Made 1743",
+  "hook": "Niccolò Paganini had a nickname for his favourite violin: \"my cannon\".",
+  "text": "Niccolò Paganini had a nickname for his favourite violin: \"my cannon\".\n\nHe chose it for the fullness and sheer volume of its sound. The instrument was made in 1743 by Giuseppe Guarneri, known as \"del Gesù\", and it came to Paganini in the port city of Livorno, though the exact story of how is uncertain. One tale says an admirer lent it to him after he lost his own violin, then could not bring himself to take it back.\n\nPaganini left the violin to his home city, Genoa, and it is still there, kept in the Palazzo Tursi. The winner of the Paganini violin competition traditionally gets to play it in concert, and it is occasionally lent to distinguished players.",
+  "question": "If you could borrow one historic instrument for an evening, which would you choose?",
+  "sources": [
+    {
+      "title": "Il Cannone (Violin of Niccolo Paganini)",
+      "publisher": "Musei di Genova",
+      "url": "https://museidigenova.it/en/violin-nicolo-paganini-0"
+    },
+    {
+      "title": "Paganini's violin: a guide to the great Italian violinist's treasured Il Cannone",
+      "publisher": "Classical Music magazine",
+      "url": "https://www.classical-music.com/features/instruments/paganinis-violin-il-cannone"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: del Gesu 1743, nickname for volume, bequest to Genoa, Palazzo Tursi, competition winner plays it, occasional loans. Acquisition differs so left uncertain; lent-then-given is a tale. Left out: 1802, repair, warm-up, guardianship dates."
+},
+{
+  "id": "dyk-1013",
+  "topic": "ravel-bolero-iberia-rights-fell-through",
+  "title": "Boléro Began as Something Else",
+  "cats": [
+    "music",
+    "history"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "1928",
+  "hook": "Ravel's Boléro only exists because another piece of music was unavailable.",
+  "text": "Ravel's Boléro only exists because another piece of music was unavailable.\n\nThe dancer Ida Rubinstein wanted new music for a ballet. Ravel planned to orchestrate pieces from Albéniz's piano work Iberia, but the rights to them were not available to him. So he wrote something original instead.\n\nThe result is built on a simple idea. A short tune is repeated over and over, eighteen times by one count, over a steady drum rhythm, and all that changes is the instruments and the volume, which swells from very quiet to very loud.\n\nRavel himself played the piece down, and he never pretended it was a complicated one.",
+  "question": "Have you ever made something brilliant by accident because your first plan fell through?",
+  "sources": [
+    {
+      "title": "7 facts about Boléro",
+      "publisher": "Berliner Philharmoniker",
+      "url": "https://berliner-philharmoniker.de/en/stories/7-facts-about-bolero"
+    },
+    {
+      "title": "What's the story behind Ravel's Boléro, and why is it so controversial?",
+      "publisher": "Classic FM",
+      "url": "https://www.classicfm.com/composers/ravel/bolero-story-why-controversial/"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: Rubinstein commission, Iberia rights problem, new piece, 18 repeats over constant drum with growing volume, Ravel dismissive. Left out: madman anecdote, Toscanini date, premiere date, running time."
+},
+{
+  "id": "dyk-1014",
+  "topic": "schubert-unfinished-symphony-four-decades-drawer",
+  "title": "The Symphony That Waited Forty Years",
+  "cats": [
+    "music",
+    "mysteries"
+  ],
+  "len": "short",
+  "location": "Vienna, Austria",
+  "date": "1822 to 1865",
+  "hook": "Schubert's Unfinished Symphony was written in 1822, but the public did not hear it until 1865.",
+  "text": "Schubert's Unfinished Symphony was written in 1822, but the public did not hear it until 1865.\n\nHe completed two movements and sketched a third, and the work stops there. The manuscript passed to his friend Anselm Hüttenbrenner, who kept it for roughly forty years.\n\nIn the 1860s the conductor Johann von Herbeck got hold of it, and it was finally performed in Vienna on 17 December 1865, forty-three years after it was written.\n\nThe music that survives is so complete in feeling that audiences have loved it as it stands.",
+  "question": "Would you have kept quiet about a masterpiece sitting on your shelf?",
+  "sources": [
+    {
+      "title": "Symphony No. 8 (Unfinished)",
+      "publisher": "Hollywood Bowl / LA Phil",
+      "url": "https://www.hollywoodbowl.com/works/symphony-no-8-unfinished"
+    },
+    {
+      "title": "Schubert's Unfinished Symphony",
+      "publisher": "Saskatoon Symphony Orchestra",
+      "url": "https://saskatoonsymphony.org/?p=7994"
+    }
+  ],
+  "verified": "2027-01-01",
+  "status": "verified",
+  "notes": "Both agree: 1822, two movements plus sketch, Hüttenbrenner kept manuscript ~40 years, Herbeck, Vienna 1865. 17 Dec from Hollywood Bowl only; 43 years Saskatoon. Hollywood Bowl says the Hüttenbrenners played a private two-piano arrangement, hence 'public'. Left out: rediscovery details, why he stopped."
 }
 ]);
