@@ -1,4 +1,5 @@
 # Did You Know? overnight progress (auto branch)
+RUNNING since 2027-01-02 05:46 UTC (run 31)
 IDLE, finished 2027-01-02 04:05 UTC (run 30). Next run number: 31. Next auto file: dyk-data-auto-031.js. Next id: dyk-1141.
 Total now: 922 verified (900 + 22 in run 30).
 Run 30 ids added (dyk-data-auto-030.js): dyk-1119 to dyk-1125: craft-escape-macon-philadelphia-1848, sophie-blanchard-fireworks-balloon-1819, hatton-garden-burglary-2015-older-gang, plot-to-steal-lincolns-body-1876, tom-thumb-lavinia-warren-wedding-1863, galois-duel-1832, mata-hari-executed-1917. dyk-1126 to dyk-1133: olympic-art-competitions-1912-1948, tug-of-war-olympics-1908-boots-protest, charlotte-cooper-1900-olympic-tennis-deaf, olympic-rings-coubertin-design, zatopek-helsinki-1952-treble, lords-third-ground-regents-canal-1814, riegels-wrong-way-run-1929-rose-bowl, stanley-cup-rideau-canal-1905-adventures. dyk-1134 to dyk-1140: poyais-gregor-macgregor-fake-country-1822, herbert-zelmyra-fisher-longest-marriage, rosie-ruiz-boston-marathon-1980, bamse-norwegian-sea-dog-montrose, hannah-twynnoy-tiger-malmesbury-1703, egas-moniz-lobotomy-nobel-prize-1949, lady-jane-franklin-searches-for-husband.
