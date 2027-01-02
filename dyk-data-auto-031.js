@@ -699,5 +699,45 @@ DYK.add([
   "verified": "2027-01-02",
   "status": "verified",
   "notes": "Agreed: discovered 19 Oct 2017 by Pan-STARRS1 (JPL, ESA, SciAm); Hawaii (JPL, SciAm); name and meaning 'messenger from afar arriving first' (JPL, ESA, SciAm; UH words it differently); designation 1I/2017 U1 (all four); comet then asteroid (ESA, SciAm); elongated (UH, ESA); about 44 km/s relative to Sun after passing (JPL, SciAm); 14 Oct pass at about 15 million miles / 24 million km (JPL, SciAm). Left out: size (JPL only), Weryk, Vega, composition, any non-gravitational acceleration (no page)."
+},
+{
+  "id": "dyk-1160",
+  "topic": "concorde-last-commercial-flights-october-2003",
+  "title": "Concorde: Crossing the Atlantic Faster Than the Sun Moves",
+  "cats": [
+    "inventions",
+    "british"
+  ],
+  "len": "short",
+  "location": "London Heathrow and New York",
+  "date": "24 October 2003",
+  "hook": "On 24 October 2003 the last Concorde from New York landed at Heathrow, ending a supersonic service that had run for 27 years.",
+  "text": "On 24 October 2003 the last Concorde from New York landed at Heathrow, ending a supersonic service that had run for 27 years.\n\nConcorde flew at about twice the speed of sound, which cut the trip between New York and London to roughly three and a half hours. British Airways and Air France were its only two airlines, and Air France had already retired its fleet in May 2003.\n\nTwo things hurt it. A Concorde crashed near Paris in July 2000, killing all 109 people on board. Then came the airline slump after 11 September 2001, and rising maintenance costs. British Airways brought the service to a close with celebrity passengers on that final flight from New York.",
+  "question": "Would you pay a small fortune to cross the Atlantic in three and a half hours?",
+  "sources": [
+    {
+      "title": "20 years ago, the supersonic passenger jet Concorde flew for the last time",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2023/11/24/1211551109/concorde-last-flight-2003"
+    },
+    {
+      "title": "The Concorde makes its final flight",
+      "publisher": "HISTORY (A&E Television Networks)",
+      "url": "https://www.history.com/this-day-in-history/october-24/the-concorde-makes-its-final-flight"
+    },
+    {
+      "title": "Concorde flies into history",
+      "publisher": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2003/10/25/concorde-flies-into-history"
+    },
+    {
+      "title": "Last Concorde flight",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/91113-last-concorde-flight"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed: last commercial arrival at Heathrow from New York 24 Oct 2003 (HISTORY, Guinness; Al Jazeera 'Friday' 25 Oct report); 27 years (Al Jazeera, Guinness); twice speed of sound (NPR, HISTORY, Al Jazeera); about 3.5 hours (NPR, HISTORY); BA and Air France (NPR, HISTORY); Air France retired May 2003 (HISTORY, Al Jazeera); July 2000 crash, 109 on board (NPR, HISTORY, Al Jazeera); costs (NPR, HISTORY, Al Jazeera); post-9/11 slump (NPR, Al Jazeera); celebrities on the final New York flight (Guinness, Al Jazeera). Left out: NPR's 26 Nov 2003 Heathrow to Bristol flight (conflicts with the others' 'final flight' wording), start date 1976, fares, speed in mph (HISTORY only), museum destinations (NPR only)."
 }
 ]);
