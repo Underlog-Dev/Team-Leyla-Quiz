@@ -479,5 +479,225 @@ DYK.add([
   "verified": "2027-01-02",
   "status": "verified",
   "notes": "Agreed (Country Life, ITV, KSL/AP): three counties; village outside them; PDO; Bell Inn trade in the 18th century (Country Life 1740s, KSL 18th century); 2013 bid by a cheese company rejected by Defra because only the pub could apply (ITV, KSL); Bells Blue (ITV, KSL); landlord Liam McGivern critical (ITV, KSL), landlord quote paraphrased. Left out: 1996 PDO date (single), Melton Mowbray origin dispute, post-Brexit status, UPI page failed to load."
+},
+{
+  "id": "dyk-1154",
+  "topic": "original-emoji-kurita-ntt-docomo-1999-moma",
+  "title": "The First Emoji Were Tiny 12-Pixel Pictures",
+  "cats": [
+    "inventions",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Japan",
+  "date": "1999",
+  "hook": "The very first emoji were drawn on a grid just twelve pixels wide, and now they sit in a modern art museum.",
+  "text": "The very first emoji were drawn on a grid just twelve pixels wide, and now they sit in a modern art museum.\n\nIn 1999 a designer named Shigetaka Kurita created a set of 176 emoji for NTT DOCOMO, a Japanese mobile phone company. Each one was drawn on a twelve-by-twelve pixel grid. The set included weather symbols, a heart and a range of facial expressions.\n\nIn 2016 NTT DOCOMO gave the original set to the Museum of Modern Art in New York, where it became part of the collection. Today the number of emoji in use runs into the thousands.",
+  "question": "Which of the original tiny pictures do you think you would use the most?",
+  "sources": [
+    {
+      "title": "Shigetaka Kurita. Emoji. 1998-1999",
+      "publisher": "The Museum of Modern Art (MoMA)",
+      "url": "https://www.moma.org/collection/works/196070"
+    },
+    {
+      "title": "The original set of emojis is now at the Museum of Modern Art",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/original-emojis-now-at-the-museum-of-modern-art"
+    },
+    {
+      "title": "Modern art, meet emojis",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/arts/modern-art-meet-emojis"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed (MoMA, CBS, PBS): 176 emoji, 1999, 12x12 pixel grid, Kurita for NTT DOCOMO, heart included; weather (MoMA, CBS); faces (MoMA, CBS); gift to MoMA (MoMA, CBS); acquisition reported October 2016 (CBS, PBS; MoMA object number 961.2016). Left out: why they were designed (no page says), devices (phones vs pagers differ), counts in use (dated figures differ), Zodiac/cats (CBS only)."
+},
+{
+  "id": "dyk-1155",
+  "topic": "lanse-aux-meadows-vikings-1021-tree-rings",
+  "title": "Tree Rings Pinned Down the Year the Vikings Were in Canada",
+  "cats": [
+    "history",
+    "science"
+  ],
+  "len": "short",
+  "location": "L'Anse aux Meadows, Newfoundland, Canada",
+  "date": "1021",
+  "hook": "Scientists have worked out the exact year Vikings were chopping wood in Newfoundland, and a burst of radiation from space helped them do it.",
+  "text": "Scientists have worked out the exact year Vikings were chopping wood in Newfoundland, and a burst of radiation from space helped them do it.\n\nAt L'Anse aux Meadows, researchers studied four pieces of wood that had been cut with metal tools. Three of them came from trees that were alive in the year 993, when a sudden spike of carbon-14 was recorded in tree rings around the world. By counting the rings that grew after that spike, the team showed the trees had been felled in 1021.\n\nThe study appeared in the journal Nature in October 2021. That puts Vikings in the Americas nearly 500 years before Columbus.",
+  "question": "Did you expect the answer to be hiding in a tree?",
+  "sources": [
+    {
+      "title": "Vikings lived in North America by at least the year 1021",
+      "publisher": "Science News",
+      "url": "https://www.sciencenews.org/article/vikings-north-america-date-newfoundland"
+    },
+    {
+      "title": "Researchers pinpoint when the Vikings came to Canada",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2021/10/21/1047797376/researchers-discovered-the-date-vikings-arrived-in-canada"
+    },
+    {
+      "title": "Ancient solar storm pinpoints Viking settlement in the Americas exactly 1,000 years ago",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/ancient-solar-storm-pinpoints-viking-settlement-americas-exactly-1000-years-ago"
+    },
+    {
+      "title": "Burst of New Evidence for Viking Travels",
+      "publisher": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/burst-of-new-evidence-for-viking-travels-149071/"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed (all four unless stated): 1021 felling year, 993 radiocarbon event, Nature, October 2021, four pieces of wood, metal tools (SN, NPR, NG), three carrying the 993 signal, counting rings outward from 993 (SN, NPR, NG). Pre-Columbus: NPR says nearly 500 years earlier; Science News gives Columbus as 1492. Left out: NPR's 'dip' (others say spike), 83/100 rings, species, 'only confirmed Norse site', 'earliest known European settlement' (single)."
+},
+{
+  "id": "dyk-1156",
+  "topic": "mind-the-gap-oswald-laurence-widow-embankment-2013",
+  "title": "The Widow Who Went to the Tube to Hear Her Husband",
+  "cats": [
+    "love",
+    "british"
+  ],
+  "len": "short",
+  "location": "Embankment station, London, England",
+  "date": "2012-2013",
+  "hook": "For years, a widow visited one London Underground station just to hear her late husband say \"Mind the gap\".",
+  "text": "For years, a widow visited one London Underground station just to hear her late husband say \"Mind the gap\".\n\nOswald Laurence was a theatre actor who recorded the announcement more than forty years ago. He died in 2007. His widow, Margaret McCollum, kept going to Embankment, the last station still playing his voice.\n\nThen, in November 2012, the recording vanished when the system was updated. She asked the Underground for a copy, and staff tracked the recording down and gave her one on CD. Early in 2013 the original announcement was restored at Embankment.",
+  "question": "Is there a voice you would travel across a city to hear?",
+  "sources": [
+    {
+      "title": "Mind the gap: the story of Embankment station's announcement",
+      "publisher": "London Transport Museum",
+      "url": "https://ltmuseum.co.uk/blog/mind-gap-story-embankment-stations-announcement"
+    },
+    {
+      "title": "'Mind the gap' voice restored",
+      "publisher": "ITV News",
+      "url": "https://itv.com/news/london/story/2013-03-08/mind-the-gap-voice-restored"
+    },
+    {
+      "title": "Mind the Gap announcer's widow brings back husband's voice on London's Tube",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/mind-the-gap-announcers-widow-brings-back-husbands-voice-on-londons-tube"
+    },
+    {
+      "title": "UK widow helps resurrect Mind the Gap recording",
+      "publisher": "HeraldNet (Associated Press)",
+      "url": "https://www.heraldnet.com/news/uk-widow-helps-resurrect-mind-the-gap-recording"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed: widow Margaret McCollum and actor Oswald Laurence (spelled Lawrence in CBS, HeraldNet) in all four; recording more than 40 years old (ITV, CBS, HeraldNet); died 2007 (LTM, HeraldNet); she visited Embankment after his death (all four); Embankment the last station playing it (ITV, CBS); removed in November with a system update (LTM 2012, CBS, HeraldNet); CD copy (ITV, HeraldNet); restored at Embankment (all four, early 2013). Left out: Peter Lodge and the original 1969 recording (LTM only), the letter (CBS only), Northern line and digitised tapes (LTM only), exact restoration date (reports differ between 8 and 20 March)."
+},
+{
+  "id": "dyk-1157",
+  "topic": "anne-boleyn-execution-1536-sword-not-axe",
+  "title": "Anne Boleyn Was Executed With a Sword, Not an Axe",
+  "cats": [
+    "british",
+    "rulers"
+  ],
+  "len": "quick",
+  "location": "Tower of London, England",
+  "date": "19 May 1536",
+  "hook": "When Anne Boleyn was executed in 1536, the method was a sword rather than the usual axe.",
+  "text": "When Anne Boleyn was executed in 1536, the method was a sword rather than the usual axe.\n\nIt happened at the Tower of London on 19 May 1536, and accounts describe it as a merciful, quick death that Henry VIII allowed. She had been accused of adultery, incest and treason.",
+  "question": "Would you call that mercy?",
+  "sources": [
+    {
+      "title": "Anne Boleyn",
+      "publisher": "Historic Royal Palaces (Hampton Court Palace)",
+      "url": "https://www.hrp.org.uk/hampton-court-palace/history-and-stories/anne-boleyn/"
+    },
+    {
+      "title": "Anne Boleyn is executed",
+      "publisher": "HISTORY (A&E Television Networks)",
+      "url": "https://www.history.com/this-day-in-history/may-19/anne-boleyn-is-executed"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed (HRP, HISTORY): 19 May 1536, Tower of London, sword instead of axe, Henry allowed it as mercy, swift clean death, charges of adultery, incest and treason. Left out: swordsman from Calais/France (HISTORY only, Smithsonian page could not be read), who asked for the sword (HRP says Anne requested; HISTORY does not), trial, last speech, burial."
+},
+{
+  "id": "dyk-1158",
+  "topic": "transit-of-venus-1769-cook-tahiti-endeavour",
+  "title": "Captain Cook Sailed to Tahiti to Watch Venus",
+  "cats": [
+    "space",
+    "history"
+  ],
+  "len": "short",
+  "location": "Tahiti, Pacific Ocean",
+  "date": "3 June 1769",
+  "hook": "Captain Cook's famous voyage to the Pacific began as a mission to watch a planet cross the Sun.",
+  "text": "Captain Cook's famous voyage to the Pacific began as a mission to watch a planet cross the Sun.\n\nOn 3 June 1769 Venus passed in front of the Sun, and the Royal Society wanted observations from the South Seas. Timing the crossing from far-apart places could show the distance to the Sun using a method proposed by Edmond Halley. Cook took HMS Endeavour to Tahiti, where the astronomer Charles Green helped observe it, and the naturalist Joseph Banks helped pay for the scientific party.\n\nTrouble struck when an important instrument, a quadrant, went missing, though it was recovered.",
+  "question": "Would you cross the world to watch a tiny dot cross the Sun?",
+  "sources": [
+    {
+      "title": "Science in the South Seas",
+      "publisher": "National Museum of Australia",
+      "url": "https://www.nma.gov.au/exhibitions/exploration-and-endeavour/science-in-south-seas"
+    },
+    {
+      "title": "Transit of Venus",
+      "publisher": "National Library of Australia",
+      "url": "https://www.library.gov.au/learn/digital-classroom/science-and-strategy-enlightenment/transit-venus"
+    },
+    {
+      "title": "Transit of Venus 1769",
+      "publisher": "US Naval Academy, Nimitz Library",
+      "url": "https://usna.edu/Library/sca/blog/posts/venus_1769.php"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed: 3 June 1769 (all three); Tahiti (all three); Royal Society sponsorship (all three); Halley's method for the distance to the Sun (NMA, USNA); quadrant went missing and was recovered (NMA, USNA); Green as astronomer (NLA, USNA); Banks paid for the party (NMA, NLA). Timing difficulty (NLA only) left out. Left out: 'black drop' term (no page), secret orders (NMA only), whether data were usable (NLA vs USNA), Cook's age."
+},
+{
+  "id": "dyk-1159",
+  "topic": "oumuamua-first-interstellar-visitor-2017",
+  "title": "'Oumuamua: The Visitor From Another Star",
+  "cats": [
+    "space",
+    "science"
+  ],
+  "len": "short",
+  "location": "Haleakala, Hawaii, and the Solar System",
+  "date": "19 October 2017",
+  "hook": "In 2017 astronomers in Hawaii spotted the first known object that had drifted into our Solar System from another star.",
+  "text": "In 2017 astronomers in Hawaii spotted the first known object that had drifted into our Solar System from another star.\n\nIt was found on 19 October by the Pan-STARRS1 telescope and was first announced as a comet, then reclassified as an asteroid when no coma was seen. It was named 'Oumuamua, a Hawaiian word suggesting a messenger from afar arriving first.\n\nIt was moving fast, at roughly 44 kilometres a second relative to the Sun after it passed, and it came within about 24 million kilometres of Earth on 14 October. Studies suggest it was extremely elongated, and its official designation, 1I/2017 U1, uses the letter I for interstellar.",
+  "question": "If a second visitor arrived, what would you want scientists to find out?",
+  "sources": [
+    {
+      "title": "Small Asteroid or Comet Visits from Beyond the Solar System",
+      "publisher": "NASA Jet Propulsion Laboratory",
+      "url": "https://www.jpl.nasa.gov/news/small-asteroid-or-comet-visits-from-beyond-the-solar-system"
+    },
+    {
+      "title": "An interstellar visitor unmasked",
+      "publisher": "University of Hawaii System News",
+      "url": "https://www.hawaii.edu/news/2017/11/20/an-interstellar-visitor-unmasked/"
+    },
+    {
+      "title": "'Oumuamua: the first interstellar object found in our Solar System",
+      "publisher": "ESA Near-Earth Object Coordination Centre",
+      "url": "https://neo.ssa.esa.int/-/-oumuamua-the-first-interstellar-object-found-in-our-solar-system"
+    },
+    {
+      "title": "Meet 'Oumuamua, the First-Ever Asteroid from Another Star",
+      "publisher": "Scientific American (SPACE.com)",
+      "url": "https://www.scientificamerican.com/article/meet-oumuamua-the-first-ever-asteroid-from-another-star/"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed: discovered 19 Oct 2017 by Pan-STARRS1 (JPL, ESA, SciAm); Hawaii (JPL, SciAm); name and meaning 'messenger from afar arriving first' (JPL, ESA, SciAm; UH words it differently); designation 1I/2017 U1 (all four); comet then asteroid (ESA, SciAm); elongated (UH, ESA); about 44 km/s relative to Sun after passing (JPL, SciAm); 14 Oct pass at about 15 million miles / 24 million km (JPL, SciAm). Left out: size (JPL only), Weryk, Vega, composition, any non-gravitational acceleration (no page)."
 }
 ]);
