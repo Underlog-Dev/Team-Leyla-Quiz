@@ -1,4 +1,5 @@
 # Did You Know? overnight progress (auto branch)
+RUNNING since 2027-01-02 03:46 UTC (run 30).
 IDLE, finished 2027-01-02 02:15 UTC (run 29). Next run number: 30. Next auto file: dyk-data-auto-030.js. Next id: dyk-1119.
 Total now: 900 verified (880 + 20 in run 29).
 Run 29 ids added (dyk-data-auto-029.js): dyk-1099 to dyk-1118: tacoma-narrows-bridge-1940-tubby-the-dog, leonov-first-spacewalk-1965-suit-ballooned, ceres-piazzi-discovery-1801-planet-asteroid-dwarf, great-auk-eldey-1844-last-pair, martha-last-passenger-pigeon-1914, narwhal-tusk-unicorn-horn-tooth, pistol-shrimp-snap-bubble-flash-of-light, bombardier-beetle-hot-chemical-spray, cordyceps-zombie-ant-fungus-real-vs-last-of-us, slime-mould-tokyo-rail-network-physarum-2010, pando-utah-aspen-clone-one-organism, african-baobabs-oldest-trees-dying-2018-study, absinthe-bans-lanfray-1905-hallucination-myth, jamaican-bobsled-1988-calgary-cool-runnings-real-story, antwerp-diamond-heist-2003-notarbartolo, r101-airship-disaster-1930-beauvais, dillinger-crown-point-escape-biograph-1934, ss-great-eastern-giant-ship-atlantic-cable-1866, sloth-weekly-toilet-trip-moths-algae, lake-nyos-1986-co2-disaster-cameroon.
