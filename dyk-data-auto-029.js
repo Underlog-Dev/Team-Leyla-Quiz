@@ -299,5 +299,155 @@ DYK.add([
   "verified": "2027-01-02",
   "status": "verified",
   "notes": "Both agree: single-celled Physarum polycephalum, oat flakes at Tokyo-area city positions, network resembled rail system, Tero at Hokkaido, no central planning, finds shortest path through maze. Science 2010 (SciAm: 22 Jan issue; NatGeo: Tero et al. 2010). Left out: 36 cities, \"no brain\" wording, topography detail."
+},
+{
+  "id": "dyk-1109",
+  "topic": "pando-utah-aspen-clone-one-organism",
+  "title": "One Tree That Is Really a Forest",
+  "cats": [
+    "animals",
+    "science"
+  ],
+  "len": "short",
+  "location": "Fishlake National Forest, Utah, USA",
+  "date": "Studied 2018",
+  "hook": "In Utah there is a whole forest of trembling aspen trees that is actually one single living organism.",
+  "text": "In Utah there is a whole forest of trembling aspen trees that is actually one single living organism.\n\nPando is a clone of quaking aspen in Fishlake National Forest. Every trunk is genetically identical and linked by a shared root system, covering roughly 106 acres and weighing an estimated 13 million pounds. It is often described as the largest organism on Earth, or possibly so.\n\nIts age is uncertain, though it is certainly very old, and it is in trouble. Utah State University researchers reported in 2018 that young shoots were not replacing old trees, with browsing by deer a key problem.",
+  "question": "Would you believe a whole grove could be one creature?",
+  "sources": [
+    {
+      "title": "Pando",
+      "publisher": "US Forest Service, Fishlake National Forest",
+      "url": "https://www.fs.usda.gov/r04/fishlake/recreation/explore-forest/pando"
+    },
+    {
+      "title": "First comprehensive assessment of Pando aspen clone reveals critical threats",
+      "publisher": "Utah State University",
+      "url": "https://www.usu.edu/today/story/first-comprehensive-assessment-of-pando-aspen-clone-reveals-critical-threats"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: one quaking aspen clone, Fishlake NF Utah, about 106 acres, about 13 million lb, largest organism or possibly so, age uncertain but very old, in decline. Deer browsing and 2018 date: USU only. Left out: stem count (40,000+ vs 47,000+ conflict), ice-age start (FS only), 80,000 years."
+},
+{
+  "id": "dyk-1110",
+  "topic": "african-baobabs-oldest-trees-dying-2018-study",
+  "title": "The Ancient Giants Falling Silent",
+  "cats": [
+    "animals",
+    "science"
+  ],
+  "len": "short",
+  "location": "Africa",
+  "date": "Study published 2018",
+  "hook": "Some of Africa's oldest and biggest baobab trees, which had stood for well over a thousand years, have been dying.",
+  "text": "Some of Africa's oldest and biggest baobab trees, which had stood for well over a thousand years, have been dying.\n\nA 2018 study in the journal Nature Plants reported that, over about twelve years, many of the oldest and largest African baobabs died or saw their oldest stems collapse. Smithsonian Magazine adds that the researchers had dated around sixty huge baobabs, with many of them more than 2,000 years old.\n\nThe cause is not certain. Drought and climate change are suspected, but other scientists say the sample of trees is small. Whatever the reason, it is an unsettling end for trees that have outlived empires.",
+  "question": "What do you think could be behind it?",
+  "sources": [
+    {
+      "title": "Sudden death of the oldest and largest African baobabs",
+      "publisher": "Nature Plants (Springer Nature)",
+      "url": "https://www.nature.com/articles/s41477-018-0170-5"
+    },
+    {
+      "title": "Something is killing Africa's largest baobab trees",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/smart-news/something-killing-africas-largest-baobab-trees-180969316/"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: over about 12 years many oldest/largest African baobabs died or oldest stems collapsed; cause uncertain. Left out: 9 of 13 and 5 of 6 counts (Nature Plants only; Smithsonian gives different framing). Drought/climate suspicion and dating of about 60 trees, 2,000+ years: Smithsonian only, attributed, with the caveat that some think dates underestimate."
+},
+{
+  "id": "dyk-1111",
+  "topic": "absinthe-bans-lanfray-1905-hallucination-myth",
+  "title": "The Green Spirit That Was Blamed for Too Much",
+  "cats": [
+    "food",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Switzerland and France",
+  "date": "1905-1915",
+  "hook": "Absinthe was banned across much of Europe and beyond, partly because of a belief that it drove people mad, a belief that has not stood up well.",
+  "text": "Absinthe was banned across much of Europe and beyond, partly because of a belief that it drove people mad, a belief that has not stood up well.\n\nIn 1905 a Swiss man named Jean Lanfray committed a terrible murder, and absinthe took the blame, even though he had also drunk large amounts of other alcohol. The crime fuelled bans, helped along by winemakers who saw absinthe as a rival. France banned it by 1915.\n\nThe spirit's villain was supposed to be thujone, a compound from wormwood. But when researchers analysed old pre-ban bottles in 2008, the thujone levels turned out to be much like those in modern absinthe. Both the Science History Institute and Scientific American conclude that alcohol was the real culprit, and the hallucination story is a myth.",
+  "question": "Had you heard that absinthe makes you see things?",
+  "sources": [
+    {
+      "title": "The Devil in a Little Green Bottle",
+      "publisher": "Science History Institute",
+      "url": "https://www.sciencehistory.org/stories/magazine/the-devil-in-a-little-green-bottle-a-history-of-absinthe/"
+    },
+    {
+      "title": "Evil Spirit? The Lore and Lure of Absinthe",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/blog/food-matters/evil-spirit-the-lore-and-lure-of-absinthe/"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: 1905 Lanfray murders prompted bans, winemakers saw rival, thujone blamed, 2008 study (Lachenmeier) found pre-ban thujone similar to modern, alcohol the real culprit, hallucinations a myth, France banned by 1915. Left out: US 1912 date and other countries (Science History Institute only), signature and percentage figures."
+},
+{
+  "id": "dyk-1112",
+  "topic": "jamaican-bobsled-1988-calgary-cool-runnings-real-story",
+  "title": "What Really Happened to the Jamaican Bobsled Team",
+  "cats": [
+    "sport",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Calgary, Canada",
+  "date": "1988",
+  "hook": "The film Cool Runnings made the Jamaican bobsled team famous, but the real story is a little different from the movie.",
+  "text": "The film Cool Runnings made the Jamaican bobsled team famous, but the real story is a little different from the movie.\n\nJamaica's first bobsled team, a tropical country newcomer, competed at the 1988 Winter Olympics in Calgary. Their four-man sled crashed during the competition. Olympics.com and FOX 13 both note that the famous film scene of the crew carrying the sled over the finish line did not happen that way. In real life the team got the sled to the finish on foot.\n\nOlympics.com says the film, released in 1993, invented a good deal of the story. Even so, the real team became much loved, and the tale of Jamaica at the Winter Games has lasted ever since.",
+  "question": "Which is your favourite underdog sporting story?",
+  "sources": [
+    {
+      "title": "Jamaican bobsleigh team 1988 and the movie Cool Runnings",
+      "publisher": "Olympics.com",
+      "url": "https://olympics.com/en/news/jamaican-bobsleigh-team-1988-winter-olympics"
+    },
+    {
+      "title": "Cool Runnings: The real story of the original Jamaican bobsled team",
+      "publisher": "FOX 13 Tampa Bay",
+      "url": "https://www.fox13news.com/news/cool-runnings-inspired-by-original-jamaican-bobsled-team"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: four-man sled crashed at Calgary 1988, film invented much, sled-carried-over-line scene not real, team walked/pushed sled to finish (wording left general). Left out: which run, corner, placings (conflict between pages), cause of crash (Olympics.com only), later Olympics."
+},
+{
+  "id": "dyk-1113",
+  "topic": "antwerp-diamond-heist-2003-notarbartolo",
+  "title": "The Vault That Was Not Supposed to Be Robbed",
+  "cats": [
+    "crime",
+    "history"
+  ],
+  "len": "short",
+  "location": "Antwerp, Belgium",
+  "date": "February 2003",
+  "hook": "In February 2003 thieves emptied dozens of safe-deposit boxes in the world's diamond capital, and a bag of rubbish helped to catch them.",
+  "text": "In February 2003 thieves emptied dozens of safe-deposit boxes in the world's diamond capital, and a bag of rubbish helped to catch them.\n\nThe target was a vault in Antwerp, Belgium, and the haul was valued at around 100 million dollars. The man at the centre was Leonardo Notarbartolo, an Italian who had posed as a diamond merchant. The thieves dumped rubbish in a wooded roadside area, and it led police to him.\n\nNational Geographic adds that the litter included discarded security footage and a half-eaten sandwich. Notarbartolo was convicted, but both National Geographic and History.com say the loot was never recovered.",
+  "question": "What do you think happened to the diamonds?",
+  "sources": [
+    {
+      "title": "The Antwerp diamond heist",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/culture/article/130509-diamond-heist-crime-jewel-thief"
+    },
+    {
+      "title": "Biggest jewel and diamond heists",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/biggest-jewel-diamond-heists"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: mid-Feb 2003, Antwerp, about $100 million, Notarbartolo (Italian posing as diamond merchant) convicted, loot never recovered, dumped rubbish led police to him. Sandwich/footage: National Geographic only, attributed. Left out: exact date (15-16 Feb vs 16 Feb), box counts (123 vs about 100), sentence length."
 }
 ]);
