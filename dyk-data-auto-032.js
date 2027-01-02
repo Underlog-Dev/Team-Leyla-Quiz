@@ -269,5 +269,260 @@ DYK.add([
   "verified": "2027-01-02",
   "status": "verified",
   "notes": "Agreed by all three: Moika Palace, Yusupov central, body found in the Neva days later, autopsy found shots and no poison (National Geographic: only alcohol), Yusupov account questioned; date 16-17 Dec Julian = 30 Dec Gregorian (NatGeo note reconciles OSU/Smithsonian). Drowning not confirmed (OSU, Smithsonian; NatGeo silent). Left out: number of shots (conflicting), invitation pretext, burial and disinterment (NatGeo only), Lazovert substitution claim (NatGeo only). PMC forensic paper could not be opened, not used."
+},
+{
+  "id": "dyk-1169",
+  "topic": "mr-potato-head-1952-first-toy-advertised-on-television",
+  "title": "Mr. Potato Head: The Toy That Started as Face Parts",
+  "cats": [
+    "business",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "Rhode Island, USA",
+  "date": "1952",
+  "hook": "Mr. Potato Head began life as a box of plastic face parts that you stuck into a real potato.",
+  "text": "Mr. Potato Head began life as a box of plastic face parts that you stuck into a real potato.\n\nThe inventor was George Lerner, who struggled at first to interest toy companies. The Hassenfeld brothers, whose firm later became Hasbro, took the idea on, and in 1952 it went on sale. Accounts say it was the first toy ever advertised on television, and in its first few months it is said to have earned the company more than 4 million dollars.\n\nThe real vegetable did not last. A plastic potato body arrived in 1964, and Mrs. Potato Head joined the family in 1953. Decades later Mr. Potato Head starred in the 1995 film Toy Story.\n\nSo a toy that needed a trip to the kitchen became a screen star.",
+  "question": "Would you have stuck the parts into a real potato, or a carrot?",
+  "sources": [
+    {
+      "title": "Mr. Potato Head",
+      "publisher": "PBS American Experience",
+      "url": "https://www.pbs.org/wgbh/americanexperience/features/mr-potato-head"
+    },
+    {
+      "title": "Mr. Potato Head, National Toy Hall of Fame",
+      "publisher": "The Strong National Museum of Play",
+      "url": "https://www.museumofplay.org/?p=2147"
+    },
+    {
+      "title": "Mr. Potato Head Funny-Face Kit",
+      "publisher": "Heinz History Center",
+      "url": "https://www.heinzhistorycenter.org/blog/collection-spotlight-mr-potato-head-funny-face-kit/"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed: Lerner inventor; sold as face parts for real potato/vegetables (PBS, Heinz); Hasbro via Hassenfeld brothers; first toy advertised on TV (all); 1952; over 4 million dollars in first months (PBS, Strong); Mrs. Potato Head 1953 (Strong, EBSCO); plastic body 1964 (Strong, Heinz, EBSCO); Toy Story 1995 (PBS, Strong, EBSCO). Left out: invention year (1949 vs others), exact TV ad date (three different dates), sales figures in units, pipe, price."
+},
+{
+  "id": "dyk-1170",
+  "topic": "burckhardt-petra-1812-disguise-goat-sacrifice",
+  "title": "The Explorer Who Fooled His Guides to See Petra",
+  "cats": [
+    "history",
+    "ancient"
+  ],
+  "len": "short",
+  "location": "Petra, Jordan",
+  "date": "22 August 1812",
+  "hook": "The man who revealed Petra to the Western world did it in disguise, by pretending he wanted to sacrifice a goat.",
+  "text": "The man who revealed Petra to the Western world did it in disguise, by pretending he wanted to sacrifice a goat.\n\nJohann Ludwig Burckhardt was a Swiss explorer, born in 1784, who had studied Arabic at Cambridge. He was really trying to reach the source of the Niger, and along the way he travelled as Sheikh Ibrahim ibn Abdallah, a Muslim scholar.\n\nNear the tomb of Aaron he said he had vowed to sacrifice a goat there, which gave him a reason to pass through the valley, where he glimpsed the rock-cut tombs of the Nabataean capital on 22 August 1812. He feared being unmasked, and left soon after.\n\nHe never found the Niger. He died in Cairo in 1817, aged just 32.",
+  "question": "Would you have had the nerve to keep up a disguise with a guide watching?",
+  "sources": [
+    {
+      "title": "The discovery of Petra",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/months-past/discovery-petra"
+    },
+    {
+      "title": "The man who discovered a lost wonder of the world",
+      "publisher": "University of Cambridge",
+      "url": "https://www.cam.ac.uk/research/news/the-man-who-discovered-a-lost-wonder-of-the-world"
+    },
+    {
+      "title": "Petra lost and found",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/history-magazine/article/petra"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed by all three: Swiss, born 1784, studied Arabic at Cambridge, 22 Aug 1812, disguise as Sheikh Ibrahim ibn Abdallah, goat sacrifice vow at Aaron's tomb, Niger goal never reached, died Cairo 1817 (age 32: History Today, National Geographic). Left out: cause of death (food poisoning vs dysentery), last European visitor (Crusaders vs Thetmar 1217), route, Banks title, whether the sacrifice was completed at which moment, sandstone and abandonment (National Geographic only)."
+},
+{
+  "id": "dyk-1171",
+  "topic": "contagious-yawning-cause-unknown-brain-cooling-idea",
+  "title": "Why Is Yawning Contagious? Nobody Is Certain",
+  "cats": [
+    "body",
+    "psychology"
+  ],
+  "len": "short",
+  "location": "Worldwide",
+  "date": "Present day",
+  "hook": "Nobody can fully explain why you might yawn just from reading about yawning.",
+  "text": "Nobody can fully explain why you might yawn just from reading about yawning.\n\nScientists still disagree on why we yawn at all, and why the habit spreads between people. What is known is that seeing a yawn, and often hearing one, can set you off.\n\nOne idea is that yawning helps cool the brain. In a 2007 study reported by Smithsonian, people with a warm pack on the forehead yawned far more than those with a cold one. Smithsonian also calls the old oxygen explanation a myth.\n\nAs for the contagious part, some researchers link it to mimicry or to mirror neurons, and the evidence for a link with empathy is mixed. It is not only humans: chimpanzees, and dogs watching their owners, seem to catch yawns too.",
+  "question": "Did you just yawn, and if so, who do you blame?",
+  "sources": [
+    {
+      "title": "Why is yawning contagious?",
+      "publisher": "Live Science",
+      "url": "https://www.livescience.com/human-behavior/why-is-yawning-contagious"
+    },
+    {
+      "title": "Why Do We Yawn and Why Is It Contagious?",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/why-do-we-yawn-and-why-is-it-contagious-3749674/"
+    },
+    {
+      "title": "Why are yawns contagious? We asked a scientist",
+      "publisher": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/amp/science/why-are-yawns-contagious-we-asked-a-scientist"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed by at least two of three: no settled cause; seeing (all) and hearing (Live Science, Smithsonian) a yawn triggers one; brain-cooling proposed as a hypothesis (all); mirror neurons or mimicry (Live Science, PBS; Smithsonian says mimicry); empathy evidence unclear (Live Science, Smithsonian); animals (Live Science dogs, Smithsonian chimps). Left out: percentages of people who catch yawns (40-60 vs 60-70 conflict), yawns per day (8 vs 20 conflict), lion study. The oxygen-myth claim is Smithsonian only and is attributed to it; the 2007 warm/cold pack detail is Smithsonian only, attributed. Scientific American page blocked by robots.txt."
+},
+{
+  "id": "dyk-1172",
+  "topic": "joan-of-arc-1429-orleans-burned-rouen-1431-overturned-1456",
+  "title": "Joan of Arc: From Orléans to a Retrial Decades Later",
+  "cats": [
+    "history",
+    "war"
+  ],
+  "len": "short",
+  "location": "France",
+  "date": "1429-1456",
+  "hook": "Joan of Arc was a teenager from the village of Domrémy who helped turn the Hundred Years' War, and was burned at the stake before she was twenty.",
+  "text": "Joan of Arc was a teenager from the village of Domrémy who helped turn the Hundred Years' War, and was burned at the stake before she was twenty.\n\nBorn around 1412, she said she began hearing voices at the age of thirteen. In 1429 she joined the effort that lifted the English siege of Orléans, and in July that year Charles VII was crowned at Reims.\n\nIn May 1430 she was captured by Burgundian forces and handed over to the English. She was tried at Rouen and burned there on 30 May 1431.\n\nThat was not the end. In 1456 a retrial overturned the verdict, and the trial was declared null. The Church made her a saint in 1920.",
+  "question": "What do you think gave a teenager from a tiny village the confidence to lead an army?",
+  "sources": [
+    {
+      "title": "How Joan of Arc turned the tide in the Hundred Years' War",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/history-magazine/article/joan-of-arc-warrior-heretic-saint-martyr"
+    },
+    {
+      "title": "Joan of Arc",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/Joan_of_Arc_/"
+    },
+    {
+      "title": "Why Joan of Arc Was Acquitted, 25 Years After Her Execution",
+      "publisher": "HISTORY (A+E Networks)",
+      "url": "https://www.history.com/articles/joan-of-arc-acquittal"
+    },
+    {
+      "title": "Joan of Arc",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/biographies/military/611528-joan-arc-biography-facts-quotes-death-and-sainthood"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed by at least two: born about 1412 in Domrémy (NatGeo, WHE, Mental Floss), voices at 13 (same three), Orléans lifted 1429, Charles VII crowned Reims July 1429, captured May 1430 by Burgundians and handed to the English, tried at Rouen, burned 30 May 1431 at Rouen (NatGeo, WHE, Mental Floss), retrial overturned 1456 (HISTORY, WHE, Mental Floss), canonised 1920 (all four), age 19 at burning (HISTORY, Mental Floss; text says before twenty). Left out: start year of visions (1424/1425), place of capture, sale price (Mental Floss only), retraction dates, who drove the retrial (conflict)."
+},
+{
+  "id": "dyk-1173",
+  "topic": "angkor-wat-never-lost-mouhot-monks-suryavarman-ii",
+  "title": "Angkor Wat Was Never Really Lost",
+  "cats": [
+    "ancient",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Cambodia",
+  "date": "12th century onwards",
+  "hook": "Angkor Wat is often described as a lost city found in the jungle, but the great temple itself was never truly abandoned.",
+  "text": "Angkor Wat is often described as a lost city found in the jungle, but the great temple itself was never truly abandoned.\n\nIt was built in the twelfth century under the Khmer king Suryavarman II as a Hindu temple, dedicated to Vishnu. Its five towers are said to echo the peaks of Mount Meru, and a wide moat surrounds it.\n\nWhen the Khmer kings moved away in the 1430s, Angkor Wat stayed in use, and Buddhist monks continued to look after it.\n\nThe explorer Henri Mouhot is often credited with bringing it to the West's attention, and his drawings and writing helped. Yet before him, some travellers even guessed it had been founded by Alexander the Great, which it definitely was not.",
+  "question": "If a place was never lost, can it really be rediscovered?",
+  "sources": [
+    {
+      "title": "Jewel of the Jungle",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/history/jewel-of-the-jungle-157472340/"
+    },
+    {
+      "title": "Angkor Wat, the world's biggest religious complex, is sacred to two faiths",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/history/history-magazine/article/angkor-wat-the-worlds-biggest-religious-complex-served-two-faiths"
+    },
+    {
+      "title": "Angkor Wat",
+      "publisher": "HISTORY (A+E Networks)",
+      "url": "https://www.history.com/articles/angkor-wat"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed: Suryavarman II, 12th century, Vishnu, originally Hindu (all), five towers and Mount Meru (Smithsonian, NatGeo; HISTORY), wide moat (all), Khmer move away 1430s (Smithsonian, NatGeo), never abandoned / kept in use (NatGeo, HISTORY), Buddhist monks (NatGeo, Smithsonian for ascetic monks staying behind), Mouhot as Western popularizer (all), Alexander the Great myth (Smithsonian, NatGeo 2016). Left out: Mouhot dates (1840s vs 1859/60 conflict), tower height (200 vs 70 feet), Buddhist conversion date, size figures, population, flag (NatGeo only)."
+},
+{
+  "id": "dyk-1174",
+  "topic": "medicinal-leeches-fda-cleared-2004-medical-devices",
+  "title": "Leeches Are Officially Medical Devices",
+  "cats": [
+    "body",
+    "science"
+  ],
+  "len": "short",
+  "location": "United States",
+  "date": "June 2004",
+  "hook": "In 2004 the US Food and Drug Administration cleared leeches to be sold as medical devices.",
+  "text": "In 2004 the US Food and Drug Administration cleared leeches to be sold as medical devices.\n\nThese are not a leftover from medieval medicine. Surgeons use them after operations such as reattaching a finger, an ear or a scalp, and after skin grafts. The small veins are too tiny to stitch back, so blood can pool in the tissue, and leeches help drain it.\n\nTheir saliva contains hirudin, an anticoagulant that keeps blood flowing while they feed, along with other substances that widen blood vessels.\n\nLeeching has a long past, stretching back to the ancient world, and it was hugely popular in the nineteenth century. It later fell from favour, then came back, this time as a precise tool.",
+  "question": "Would you let one near you if it saved your finger?",
+  "sources": [
+    {
+      "title": "Blood-Sucking Leeches: Quack Medicine or Medical Miracle?",
+      "publisher": "WebMD",
+      "url": "https://www.webmd.com/a-to-z-guides/features/blood-sucking-leeches-microsurgery"
+    },
+    {
+      "title": "Medicinal Leeches (510(k) clearance K040187)",
+      "publisher": "U.S. Food and Drug Administration",
+      "url": "https://www.fda.gov/media/188158/download"
+    },
+    {
+      "title": "Bloodletting: an early treatment used by barbers, surgeons",
+      "publisher": "Healio (HemOnc Today)",
+      "url": "https://www.healio.com/news/hematology-oncology/20120325/bloodletting-an-early-treatment-used-by-barbers-surgeons"
+    },
+    {
+      "title": "Leeches Approved as Medical Devices",
+      "publisher": "Pharmacy Times",
+      "url": "https://www.pharmacytimes.com/view/2005-11-5004"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed: 2004 FDA clearance as medical device (WebMD 2004, Healio June 2004, FDA letter 21 June 2004 is a 510(k) clearance, so text says cleared); hirudin anticoagulant (WebMD, Pharmacy Times, Healio); vasodilator and anticoagulant substances (WebMD, Pharmacy Times, FDA); use in reattachment and grafts (WebMD, Healio, Pharmacy Times, FDA); ancient use and 19th-century peak (all). Left out: France leech counts (35 vs 42 million), when leeching ended (conflicts), first modern use (1960 vs 1980s), single-use status (not stated)."
+},
+{
+  "id": "dyk-1175",
+  "topic": "honey-badger-cobra-venom-receptor-mutation-mongoose",
+  "title": "How the Honey Badger Shrugs Off Cobra Venom",
+  "cats": [
+    "animals",
+    "science"
+  ],
+  "len": "short",
+  "location": "Africa and Asia",
+  "date": "2015 study",
+  "hook": "The honey badger's famous toughness against snakes comes down to a tiny change in its biology.",
+  "text": "The honey badger's famous toughness against snakes comes down to a tiny change in its biology.\n\nCobra venom contains neurotoxins that attack a receptor on muscle cells, called the nicotinic acetylcholine receptor. A University of Minnesota team led by Danielle Drabeck found that in honey badgers this receptor has mutated so the venom cannot grip it properly.\n\nA later article in Nautilus describes it as a single amino acid change, and says mongooses have a similar protective trick. That helps explain why honey badgers can prey on venomous snakes, and the team noted that snakes are an excellent source of meat.\n\nNational Geographic adds that the honey badger eats almost anything, including honey and bee larvae, and argues its fearless reputation is hardly fair.",
+  "question": "Is it bravery, or just very good biology?",
+  "sources": [
+    {
+      "title": "Science Confirms: Honey Badger Don't Care",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/animals/science-confirms-honey-badger-dont-care"
+    },
+    {
+      "title": "How Skinks and Honey Badgers Fight Snake Venom",
+      "publisher": "Nautilus",
+      "url": "https://nautil.us/how-skinks-and-honey-badgers-fight-cobra-venom-1232756"
+    },
+    {
+      "title": "Honey Badger",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/animals/mammals/facts/honey-badger"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed: honey badgers resist cobra venom through a change at the receptor the venom targets (Mental Floss, Nautilus); mongooses share a version (both); honey and bee larvae in diet (National Geographic; Mental Floss mentions the bee-sting snack); reptiles in diet (National Geographic) and snakes as prey (Mental Floss). Left out: thick-skin claims (no page supports it for honey badgers), population status, range (lists differ), weights and home range (National Geographic only). San Diego Zoo page redirected and was not read. Nautilus honey badger line rests on a paper not opened, so wording is attributed and minimal."
 }
 ]);
