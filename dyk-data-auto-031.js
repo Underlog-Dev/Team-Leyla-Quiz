@@ -259,5 +259,225 @@ DYK.add([
   "verified": "2027-01-02",
   "status": "verified",
   "notes": "Agreed: Double Gloucester (all three), 70 mph and one-second head start (NG, AO), 200 yards (NG, AO), written record 1826 (NG, LP), no cash prize (AO, LP), injuries and medics (all three), unofficial now (NG, AO, LP), fake cheese in 2013 (NG, AO). Left out: cheese weight (8 vs 9 lb), hill height (600 vs 650 ft), official-status year (2009 vs 2010), 500-year claim (LP only), reasons for 2013 substitute (differ)."
+},
+{
+  "id": "dyk-1148",
+  "topic": "christmas-island-red-crab-migration-crab-bridges",
+  "title": "The Island Where Roads Close for Crabs",
+  "cats": [
+    "animals",
+    "cultures"
+  ],
+  "len": "short",
+  "location": "Christmas Island, Australia",
+  "date": "Every October or November",
+  "hook": "Every year on Australia's Christmas Island, the roads get closed so that millions of crabs can cross them.",
+  "text": "Every year on Australia's Christmas Island, the roads get closed so that millions of crabs can cross them.\n\nWhen the wet season begins, usually in October or November, red crabs leave the forest and march to the sea to breed. Males tend to set off first, and the females follow. Locals have built special crab bridges and tunnels to help them over the traffic, and the crabs still shut roads altogether.\n\nA female can release up to around 100,000 eggs into the ocean. The larvae spend about a month at sea, then the tiny baby crabs come ashore and head for the forest, ready to do the whole thing again.",
+  "question": "Would you rather build a bridge for a crab or explain to your boss why the road is shut?",
+  "sources": [
+    {
+      "title": "Christmas Island red crab",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/animals/invertebrates/c/christmas-island-red-crab/"
+    },
+    {
+      "title": "Why millions of red crabs are causing chaos on Christmas Island in Australia",
+      "publisher": "ITV News",
+      "url": "https://itv.com/news/2021-11-18/why-millions-of-red-crabs-are-causing-chaos-on-christmas-island"
+    },
+    {
+      "title": "The crabs who ate Christmas",
+      "publisher": "The Week",
+      "url": "https://theweek.com/uk/captured/740225/crabs-who-ate-christmas"
+    },
+    {
+      "title": "Christmas Island crabs",
+      "publisher": "RTE News",
+      "url": "https://www.rte.ie/news/newslens/2021/1118/1261739-christmas-island-crabs"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed: start with wet season, October or November (all four); road closures and crab bridges/tunnels (all four); up to about 100,000 eggs (ITV, RTE, The Week); eggs into the sea (NG, ITV, The Week); about a month before babies return (NG, ITV); males first (ITV, The Week). Left out: population (NG 120 million vs The Week 50 million), distance from Indonesia, lunar timing (NG only), migration length (The Week only)."
+},
+{
+  "id": "dyk-1149",
+  "topic": "ouija-board-kennard-novelty-patent-1891",
+  "title": "The Ouija Board Started as a Business Plan",
+  "cats": [
+    "everyday",
+    "history"
+  ],
+  "len": "short",
+  "location": "Baltimore, Maryland, USA",
+  "date": "1890-1891",
+  "hook": "The Ouija board, now a staple of horror films, began life as a novelty that businessmen hoped would sell well.",
+  "text": "The Ouija board, now a staple of horror films, began life as a novelty that businessmen hoped would sell well.\n\nIn 1890 a Baltimore businessman named Charles Kennard helped form the Kennard Novelty Company, with Baltimore lawyer Elijah Bond as an investor. Bond's patent was granted on 10 February 1891. The story goes that the patent office asked for a demonstration, and the board spelled out the name of the chief patent officer.\n\nThe name is said to have come from a medium, Helen Peters, Bond's sister-in-law, who told them the board said \"Ouija\" meant \"good luck\". Through the years it was mostly seen as harmless parlour fun. Accounts say that changed when the 1973 film The Exorcist made it look like a tool of the devil.",
+  "question": "Did the board really spell the officer's name, or did somebody simply know it?",
+  "sources": [
+    {
+      "title": "The Surprising History of the Ouija Board",
+      "publisher": "HISTORY (A&E Television Networks)",
+      "url": "https://www.history.com/articles/ouija-board-origins"
+    },
+    {
+      "title": "The Ouija board: the invention that named itself",
+      "publisher": "UK Intellectual Property Office (GOV.UK blog)",
+      "url": "https://ipo.blog.gov.uk/2025/10/30/the-ouija-board-the-invention-that-named-itself"
+    },
+    {
+      "title": "Investigating the History of the Ouija Board at The Strong Museum",
+      "publisher": "The Strong National Museum of Play",
+      "url": "https://www.museumofplay.org/blog/s-t-r-o-n-g-investigating-the-history-of-the-ouija-board-at-the-strong-museum/"
+    },
+    {
+      "title": "The Strange and Mysterious History of the Ouija Board",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/science-nature/the-strange-and-mysterious-history-of-the-ouija-board-5860627/"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed: Kennard Novelty Company formed 1890 (IPO, Smithsonian); Bond a Baltimore attorney/investor (History, IPO, Smithsonian); patent granted 10 Feb 1891 (History, Museum, Smithsonian); patent officer demonstration (History, IPO, Smithsonian); Helen Peters, sister-in-law, 'good luck' (History, IPO, Smithsonian) told as the founders' story; Exorcist 1973 shift (History, IPO, Smithsonian); harmless fun before that (History, Museum, Smithsonian). Left out: who truly invented it (Museum suggests Reiche), William Fuld's role (sources conflict), patent numbers, sales figures (Smithsonian only)."
+},
+{
+  "id": "dyk-1150",
+  "topic": "lava-lamp-edward-craven-walker-egg-timer-astro-lamp-1963",
+  "title": "The Lava Lamp Was Inspired by an Egg Timer",
+  "cats": [
+    "inventions",
+    "british"
+  ],
+  "len": "short",
+  "location": "England",
+  "date": "1948-1965",
+  "hook": "The lava lamp owes its existence to a homemade egg timer that a man spotted in a pub.",
+  "text": "The lava lamp owes its existence to a homemade egg timer that a man spotted in a pub.\n\nEdward Craven Walker, a former RAF pilot who also made naturist films, saw the timer in 1948: a shaker whose blobs rose as it heated up, timing an egg. He spent years refining the idea, and his company, Crestworth, launched it. It went on sale in 1963 as the Astro Lamp.\n\nThe principle is simple. Heat from a light beneath the lamp melts the wax, which rises, then cools and sinks again. The exact recipe is a secret. In 1965 American businessmen gained US rights to sell it as the Lava Lite, and the firm that later took over the British business is called Mathmos.",
+  "question": "Would you have spotted a future bestseller in a pub egg timer?",
+  "sources": [
+    {
+      "title": "Edward Walker",
+      "publisher": "MIT Lemelson Program",
+      "url": "https://lemelson.mit.edu/resources/edward-walker"
+    },
+    {
+      "title": "The Lava Lamp, a Groovy Invention From the 1960s",
+      "publisher": "HISTORY (A&E Television Networks)",
+      "url": "https://www.history.com/articles/lava-lamp-invention-origins-1960s"
+    },
+    {
+      "title": "The History of the Lava Lamp",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/arts-culture/the-history-of-the-lava-lamp-21201966/"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed: Walker invented it; egg timer in a pub/bar 1948 (Lemelson, HISTORY; Smithsonian pub, no date); RAF pilot and naturist films (Lemelson, HISTORY; Smithsonian nudist films); Crestworth, Astro Lamp, 1963 (Lemelson, HISTORY); 1965 US rights, Lava Lite (all three, rights scope differs so 'American businessmen gained US rights' kept vague); heat melts wax, rises and sinks (Lemelson, Smithsonian); secret recipe (all); Mathmos successor (HISTORY, Smithsonian). Left out: county of the pub (Hampshire vs Dorset), sales figures, patent date, Walker's job at Smithsonian ('accountant')."
+},
+{
+  "id": "dyk-1151",
+  "topic": "mechanical-turk-chess-automaton-kempelen-1770",
+  "title": "The Chess Robot With a Person Hidden Inside",
+  "cats": [
+    "inventions",
+    "history"
+  ],
+  "len": "short",
+  "location": "Vienna, Austria, and touring",
+  "date": "1770-1854",
+  "hook": "For decades, audiences believed a machine could beat them at chess, but a human was hiding inside the cabinet.",
+  "text": "For decades, audiences believed a machine could beat them at chess, but a human was hiding inside the cabinet.\n\nIn 1770 the inventor Wolfgang von Kempelen unveiled the Turk at the court of Maria Theresa in Vienna. A mechanical figure sat at a cabinet and played chess against volunteers. A chess player was hidden inside, steering the moves with levers.\n\nIt toured for generations, and Benjamin Franklin was among those who faced it in Paris in 1783. Napoleon is said to have tried to cheat against it in 1809. Later it belonged to the showman Johann Maelzel, who took it to America. The Turk was destroyed in a fire at a Philadelphia museum in 1854.",
+  "question": "Would you have spotted the trick, or happily played against the machine?",
+  "sources": [
+    {
+      "title": "Object of Intrigue: The Turk, a Mechanical Chess Player that Unsettled the World",
+      "publisher": "Atlas Obscura",
+      "url": "https://atlasobscura.com/articles/object-of-intrigue-the-turk"
+    },
+    {
+      "title": "How a Phony 18th-Century Chess Robot Fooled the World",
+      "publisher": "HISTORY (A&E Television Networks)",
+      "url": "https://www.history.com/articles/how-a-phony-18th-century-chess-robot-fooled-the-world"
+    },
+    {
+      "title": "Technical Marvels, Part 5: Chess Automatons",
+      "publisher": "Communications of the ACM (BLOG@CACM)",
+      "url": "https://cacm.acm.org/blogcacm/technical-marvels-part-5-chess-automatons"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed: 1770 Vienna, Maria Theresa's court (Atlas, HISTORY; CACM 1770), hidden human operator (all three), Paris 1783 with Franklin (Atlas, HISTORY), Napoleon 1809 (Atlas, HISTORY; told as 'said to'), Maelzel and US tour (Atlas, HISTORY), fire at Philadelphia Chinese Museum 1854 (Atlas, HISTORY). Levers inside the cabinet: HISTORY and Atlas. Left out: 1769 start, Maria Theresa's title (archduchess vs empress, so no title used), Maelzel's death, when the secret was revealed, Babbage. Britannica page failed to load."
+},
+{
+  "id": "dyk-1152",
+  "topic": "magawa-hero-rat-apopo-landmines-cambodia-pdsa-gold-medal",
+  "title": "The Rat That Won a Gold Medal for Bravery",
+  "cats": [
+    "animals",
+    "history"
+  ],
+  "len": "short",
+  "location": "Siem Reap, Cambodia",
+  "date": "September 2020",
+  "hook": "In 2020 a rat was awarded a gold medal for bravery, and he had earned it by sniffing out landmines.",
+  "text": "In 2020 a rat was awarded a gold medal for bravery, and he had earned it by sniffing out landmines.\n\nMagawa was an African giant pouched rat trained by the charity APOPO to detect explosives in Cambodia. Rats are light enough that they do not set off the mines they find, and they have a good sense of smell.\n\nBy the time the UK animal charity PDSA presented him with its Gold Medal in a virtual ceremony, Magawa had found 39 landmines and 28 other items of unexploded ordnance. He was the first rat to receive a PDSA award. The area he helped clear was about the size of 20 football pitches.",
+  "question": "Would you trust a rat with your life?",
+  "sources": [
+    {
+      "title": "Hero Rat Wins A Top Animal Award For Sniffing Out Land Mines",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2020/09/25/916892377/hero-rat-wins-a-top-animal-award-for-sniffing-out-landmines"
+    },
+    {
+      "title": "Magawa, PDSA Gold Medal",
+      "publisher": "PDSA (People's Dispensary for Sick Animals)",
+      "url": "https://www.pdsa.org.uk/what-we-do/animal-awards-programme/pdsa-gold-medal/magawa"
+    },
+    {
+      "title": "\"Hero rat\" awarded animal bravery medal for sniffing out dozens of landmines in Cambodia",
+      "publisher": "CBS News",
+      "url": "https://www.cbsnews.com/news/african-giant-pouched-rat-magawa-pdsa-gold-medal-sniffing-landmines/"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed (NPR 2020, PDSA, CBS): African giant pouched rat, APOPO, Cambodia, 39 mines and 28 items of UXO at the time of the award, area about 20 football pitches, first rat to receive PDSA award, virtual ceremony, too light to set off mines. Left out: later totals (NPR 2022 gives 71 and 38), career length (four/five/seven years conflict), retirement and death (NPR only), birth details (NPR only)."
+},
+{
+  "id": "dyk-1153",
+  "topic": "stilton-village-cannot-make-stilton-cheese-2013",
+  "title": "The Village That Cannot Make Its Own Cheese",
+  "cats": [
+    "food",
+    "british"
+  ],
+  "len": "short",
+  "location": "Stilton, Cambridgeshire, England",
+  "date": "October 2013",
+  "hook": "The village of Stilton is not allowed to make Stilton cheese.",
+  "text": "The village of Stilton is not allowed to make Stilton cheese.\n\nUnder its Protected Designation of Origin, Stilton can only be made in Derbyshire, Leicestershire and Nottinghamshire, and the village lies outside those counties. It earned its name in the eighteenth century, when the Bell Inn became famous for selling the cheese to passing travellers.\n\nIn 2013 a local cheese company asked to amend the rules to include the village. The government department Defra turned it down, saying it could only consider an application from the pub itself. The Bell's blue-veined cheese has to be sold as Bells Blue, and the landlord called it ridiculous.",
+  "question": "Would you be annoyed if your town's famous food was banned from it?",
+  "sources": [
+    {
+      "title": "Curious Questions: Why doesn't Stilton cheese come from Stilton?",
+      "publisher": "Country Life",
+      "url": "https://www.countrylife.co.uk/food-drink/curious-questions-why-doesnt-stilton-cheese-come-from-stilton-234121"
+    },
+    {
+      "title": "Stilton's bid to make Stilton fails",
+      "publisher": "ITV News",
+      "url": "https://itv.com/news/2013-10-22/stiltons-bid-to-make-stilton-fails"
+    },
+    {
+      "title": "UK town Stilton told it can't make Stilton cheese",
+      "publisher": "KSL.com (Associated Press)",
+      "url": "https://www.ksl.com/article/27356051"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed (Country Life, ITV, KSL/AP): three counties; village outside them; PDO; Bell Inn trade in the 18th century (Country Life 1740s, KSL 18th century); 2013 bid by a cheese company rejected by Defra because only the pub could apply (ITV, KSL); Bells Blue (ITV, KSL); landlord Liam McGivern critical (ITV, KSL), landlord quote paraphrased. Left out: 1996 PDO date (single), Melton Mowbray origin dispute, post-Brexit status, UPI page failed to load."
 }
 ]);
