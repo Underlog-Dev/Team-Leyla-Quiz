@@ -211,5 +211,249 @@ DYK.add([
   "verified": "2027-01-02",
   "status": "verified",
   "notes": "Both agree: born Zelle 1876 in the Netherlands, Paris dancer from 1905 with a made-up exotic persona, courtesan to powerful men, arrested Feb 1917, convicted July 1917, shot 15 Oct 1917 near Paris (Vincennes per HISTORY), refused blindfold, spy status disputed, trial weak, possible scapegoat theory (hedged as a view). Left out: first name variants (Gertrude vs Geertruida), specific death tolls blamed on her (TIME: 50,000; HISTORY: thousands), the tank charge, the intercepted-message claim (TIME only), German exculpation in 1930, body donation, the \"blanks\" myth, marriage details. Caveat: TIME article is a 2017 feature and HISTORY is a short daily entry."
+},
+{
+  "id": "dyk-1126",
+  "topic": "olympic-art-competitions-1912-1948",
+  "title": "When Painters and Poets Won Olympic Medals",
+  "cats": [
+    "history",
+    "sport",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Stockholm to London",
+  "date": "1912-1948",
+  "hook": "For decades, you could win an Olympic medal without breaking a sweat, by painting a picture or writing a poem.",
+  "text": "For decades, you could win an Olympic medal without breaking a sweat, by painting a picture or writing a poem.\n\nFrom the 1912 Games in Stockholm to the 1948 Games in London, the Olympics held art competitions in architecture, literature, music, painting and sculpture. The big rule was that every entry had to be inspired by sport.\n\nThe idea came from Pierre de Coubertin, the founder of the modern Games, who spent years pushing for it. Around 150 medals were handed out in all. But the Olympic authorities later decided the artists were mostly professionals, and the contests were swapped for non-medal exhibitions. Those medals have since been removed from the official Olympic record.",
+  "question": "If there were an Olympic art event today, what sporting moment would you paint?",
+  "sources": [
+    {
+      "title": "A brush with gold: art competitions at the Olympics",
+      "publisher": "Science Museum Group",
+      "url": "https://blog.sciencemuseum.org.uk/a-brush-with-gold-art-competitions-at-the-olympics/"
+    },
+    {
+      "title": "When the Olympics Awarded Medals to Artists",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/olympics-medals-to-artists/"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: Coubertin proposed; five categories; entries inspired by sport; 151 medals (so \"around 150\"); competitions replaced by non-medal exhibition after 1948; medals no longer in official record. Science Museum: 1912-1948 ran, IOC worry about professionals (1952 decision). Scientific American: Brundage opposed professionalism; its own \"1912 to 1952\" range conflicts, so 1912-1948 used (both say scrapped after 1948). Omitted single-sourced winners (Knight, Winans, Copley, Ode to Sport)."
+},
+{
+  "id": "dyk-1127",
+  "topic": "tug-of-war-olympics-1908-boots-protest",
+  "title": "The Olympic Tug of War and the Boots Row",
+  "cats": [
+    "sport",
+    "british",
+    "history"
+  ],
+  "len": "short",
+  "location": "London, England",
+  "date": "1908",
+  "hook": "Tug of war used to be an Olympic sport, and at the 1908 Games in London it ended in an argument about boots.",
+  "text": "Tug of war used to be an Olympic sport, and at the 1908 Games in London it ended in an argument about boots.\n\nThe event appeared at the Olympics from 1900 to 1920. In 1908 the American team lost its first match to a team of Liverpool policemen, and protested that the Liverpudlians were wearing illegal boots.\n\nThe police side had a cheeky answer. They offered to pull again in bare feet. The Americans did not take them up on it and pulled out of the competition, and Great Britain went on to take all three medals.\n\nAfter the 1920 Games in Antwerp, tug of war was dropped from the Olympic programme for good.",
+  "question": "Would you fancy your chances in a bare-footed tug of war?",
+  "sources": [
+    {
+      "title": "Why Tug of War Used to Be an Olympic Sport",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/sports/olympics/tug-war-used-be-olympic-sport"
+    },
+    {
+      "title": "Olympic tug of war and its controversial demise",
+      "publisher": "Canadian Olympic Committee",
+      "url": "https://olympic.ca/2014/07/22/olympic-tug-of-war-and-its-controversial-demise/"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: event 1900-1920; 1908 US protest over Liverpool Police boots; barefoot offer; Americans withdrew; Britain took all three medals; dropped after 1920. Left out: gold-medal team identity (Mental Floss captions differ), 1906 Games appearance (only one source), team sizes, 1912 disqualification, Olympedia detail that the protest was disallowed (third source, consistent)."
+},
+{
+  "id": "dyk-1128",
+  "topic": "charlotte-cooper-1900-olympic-tennis-deaf",
+  "title": "The Olympic Champion Who Could Not Hear the Ball",
+  "cats": [
+    "sport",
+    "british"
+  ],
+  "len": "short",
+  "location": "Paris, France",
+  "date": "1900",
+  "hook": "Charlotte Cooper won Olympic gold at tennis in 1900 without ever being handed a medal.",
+  "text": "Charlotte Cooper won Olympic gold at tennis in 1900 without ever being handed a medal.\n\nThe Paris Games of 1900 were the first where women could compete, and Cooper, an English player, beat Hélène Prévost of France in the final of the tennis. Medals were not awarded at the Olympics until 1904, so she went home with no medal at the time.\n\nShe was also a Wimbledon star, winning five singles titles and reaching the final every year from 1895 to 1902.\n\nAll the more remarkable is that she became deaf at the age of 26, so she played much of her career without hearing the ball.",
+  "question": "How would you judge a fast rally if you could not hear the ball?",
+  "sources": [
+    {
+      "title": "History Makers: Charlotte Cooper",
+      "publisher": "Lawn Tennis Association",
+      "url": "https://www.lta.org.uk/news/2021/july/history-makers-charlotte-cooper/"
+    },
+    {
+      "title": "Blast from the past: A winner without a medal",
+      "publisher": "Olympics.com (IOC)",
+      "url": "https://olympics.com/en/news/blast-from-the-past-a-winner-without-a-medal"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: 1900 Paris singles win over Prévost; no medals until 1904; five Wimbledon singles titles; deaf at 26. Left out: \"first female Olympic champion\"/first disabled champion (Olympics.com does not say it), 1908 age record (pages disagree on wording), 1895 final wording (LTA typo), \"never heard a ball after 1895\" (single source), mixed doubles gold. \"Played much of her career\" hedged because Olympics.com says all but one title won without hearing while LTA gives different timing."
+},
+{
+  "id": "dyk-1129",
+  "topic": "olympic-rings-coubertin-design",
+  "title": "Where the Olympic Rings Really Came From",
+  "cats": [
+    "history",
+    "sport",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "France",
+  "date": "1913-1920",
+  "hook": "The five Olympic rings were not dreamed up in ancient Greece; they were sketched by the Games' modern founder, Pierre de Coubertin, just before the First World War.",
+  "text": "The five Olympic rings were not dreamed up in ancient Greece; they were sketched by the Games' modern founder, Pierre de Coubertin, just before the First World War.\n\nThe design is thought to have been inspired by the logo of a French sports union, which had two interlocked rings. Coubertin described his five rings as standing for the five continents united by Olympism. The colours, blue, yellow, black, green and red, sit on a white background, and together they were meant to include the colours found on national flags around the world.\n\nThe war cancelled the 1916 Games, so the rings did not appear at an Olympics until Antwerp in 1920.",
+  "question": "Did you think the rings were ancient too?",
+  "sources": [
+    {
+      "title": "In 1913, Pierre de Coubertin designed one of the world's most famous symbols",
+      "publisher": "International Olympic Committee (Olympics.com)",
+      "url": "https://olympics.com/ioc/news/in-1913-pierre-de-coubertin-designed-one-of-the-world-s-most-famous-symbols"
+    },
+    {
+      "title": "What Do the Olympic Rings Mean?",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/sports/olympics/what-do-olympic-rings-mean"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: Coubertin designed it; likely inspired by USFSA two-ring logo; five continents meaning; five colours on white; first Games use Antwerp 1920 (1916 cancelled). Left out: exact first appearance (IOC says July 1913 letterhead, Mental Floss says letter after Stockholm 1912; used \"just before the First World War\"), Delphi stone myth and colour-continent non-link (Mental Floss only), flag at Sorbonne 1914 (IOC only). Not stated as a colour-per-continent story."
+},
+{
+  "id": "dyk-1130",
+  "topic": "zatopek-helsinki-1952-treble",
+  "title": "The Runner Who Tried the Marathon for the First Time at the Olympics",
+  "cats": [
+    "sport",
+    "legends"
+  ],
+  "len": "short",
+  "location": "Helsinki, Finland",
+  "date": "1952",
+  "hook": "At the 1952 Olympics in Helsinki, Emil Zátopek won the 5,000 metres, the 10,000 metres and then ran his very first marathon and won that too.",
+  "text": "At the 1952 Olympics in Helsinki, Emil Zátopek won the 5,000 metres, the 10,000 metres and then ran his very first marathon and won that too.\n\nZátopek took the 10,000 metres first, then the 5,000, and each time set an Olympic record. The marathon came last.\n\nIn it, he stuck close to Britain's Jim Peters, the favourite. Accounts say that when Zátopek asked how the pace was, Peters told him it was too slow. Zátopek then sped away and won in another Olympic record. The Helsinki crowd chanted his name as he went.",
+  "question": "Would you dare run a marathon for the first time in an Olympic final?",
+  "sources": [
+    {
+      "title": "Emil Zatopek and the Olympic treble in Helsinki 1952",
+      "publisher": "World Athletics",
+      "url": "https://worldathletics.org/news/feature/emil-zatopek-olympic-treble-helsinki-1952"
+    },
+    {
+      "title": "Zátopek completes incredible long-distance treble",
+      "publisher": "Olympics.com (IOC)",
+      "url": "https://olympics.com/en/news/zatopek-completes-incredible-long-distance-treble"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: 1952 Helsinki golds at 10,000m, 5,000m and marathon (his marathon debut); Olympic records; followed Peters; \"pace too slow\" exchange (hedged \"accounts say\"). Left out: finishing time, Dana Zátopková's javelin gold, dates, when he caught Peters, Peters' retirement (single-sourced)."
+},
+{
+  "id": "dyk-1131",
+  "topic": "lords-third-ground-regents-canal-1814",
+  "title": "The Canal That Gave Cricket Its Home",
+  "cats": [
+    "butterfly",
+    "sport",
+    "british"
+  ],
+  "len": "short",
+  "location": "St John's Wood, London",
+  "date": "1814",
+  "hook": "Lord's Cricket Ground is in its present spot partly because of a canal.",
+  "text": "Lord's Cricket Ground is in its present spot partly because of a canal.\n\nThomas Lord, the man behind the name, actually had three grounds. His first was at Dorset Square, his second was a little way north, and his third is the one cricket fans know today, in St John's Wood.\n\nThe second ground turned out to be in the path of the planned Regent's Canal. Parliament had approved it, so Lord had to look elsewhere and ended up with the site that became the present Lord's. The first match there was played in 1814, when the Marylebone Cricket Club beat Hertfordshire.\n\nSo the home of cricket owes a lot to a piece of canal engineering.",
+  "question": "What famous place near you exists because of a planning decision?",
+  "sources": [
+    {
+      "title": "1814: MCC beat Hertfordshire in the first match at Lord's",
+      "publisher": "Lord's / MCC",
+      "url": "https://www.lords.org/lords/our-history/father-time-wall/1814-mcc-beat-hertfordshire-in-the-first-match-at"
+    },
+    {
+      "title": "Lord's ground history",
+      "publisher": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com/ci/content/ground/57131.html"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: three grounds, first at Dorset Square (also British History Online, a third opened page, confirms), second ground affected by Regent's Canal legislation, present ground followed, first match there 1814 MCC v Hertfordshire (BHO also). Left out: dates of the moves (sources differ: Cricinfo says Lord moved to second ground in 1811, lords.org says opened 1809), compensation, turf-moving detail, explosion at tavern, whether Lord bought or leased. \"Had to look elsewhere\" is cautious paraphrase; Cricinfo implies rather than states it. REVIEW: Cricinfo wording \"implies\"; claim \"partly because\" hedged."
+},
+{
+  "id": "dyk-1132",
+  "topic": "riegels-wrong-way-run-1929-rose-bowl",
+  "title": "The Rose Bowl Run in the Wrong Direction",
+  "cats": [
+    "sport",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Pasadena, California, USA",
+  "date": "1 January 1929",
+  "hook": "In the 1929 Rose Bowl, a California player picked up a fumble, found a gap and sprinted towards the wrong end zone.",
+  "text": "In the 1929 Rose Bowl, a California player picked up a fumble, found a gap and sprinted towards the wrong end zone.\n\nRoy Riegels, the captain-elect of the team, scooped up the loose ball in the game against Georgia Tech and set off towards his own goal line. A teammate chased him and eventually stopped him, only just short of it.\n\nBy then the damage was done. Reports say the mistake set up the margin by which Georgia Tech won the match.",
+  "question": "What is the most embarrassing thing you have done in front of a crowd?",
+  "sources": [
+    {
+      "title": "Great run, wrong way",
+      "publisher": "Sports Illustrated Vault",
+      "url": "https://vault.si.com/vault/1955/01/03/great-run-wrong-way"
+    },
+    {
+      "title": "Sport: Tenth Anniversary",
+      "publisher": "Time",
+      "url": "https://content.time.com/time/subscriber/article/0,33009,771365,00.html"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: New Year 1929 Rose Bowl, Riegels (California captain-elect) recovered a fumble and ran the wrong way, was stopped by a teammate near his own goal line, and the mistake set up Georgia Tech's winning margin. Left out: distance (SI says 62 yards, Time says 75), score 8-7 and safety (Time only), teammate name Benny Lom (SI only), nickname. Note SI says \"captain-elect and center\"."
+},
+{
+  "id": "dyk-1133",
+  "topic": "stanley-cup-rideau-canal-1905-adventures",
+  "title": "The Stanley Cup's Very Bad Days Out",
+  "cats": [
+    "sport",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Ottawa and Montreal, Canada",
+  "date": "1905 and 1924",
+  "hook": "The Stanley Cup, the great prize of ice hockey, has been kicked into a canal and left on a roadside.",
+  "text": "The Stanley Cup, the great prize of ice hockey, has been kicked into a canal and left on a roadside.\n\nIn 1905, after winning it, the Ottawa Silver Seven players kicked the trophy into the Rideau Canal. It was found the next day.\n\nIn 1924, the Montreal Canadiens were having car trouble on their way to a celebration. The Cup was set down at the roadside, and nobody noticed it was missing for a while. Accounts differ on the details, but the team went back and it was recovered.\n\nFor a prize that is about as revered as sporting trophies get, it has had some very careless moments.",
+  "question": "What is the silliest thing you have done to celebrate a win?",
+  "sources": [
+    {
+      "title": "Stanley Cup",
+      "publisher": "The Canadian Encyclopedia (Historica Canada)",
+      "url": "https://thecanadianencyclopedia.ca/en/article/stanley-cup"
+    },
+    {
+      "title": "Stanley Cup has strange and colorful past",
+      "publisher": "NHL.com",
+      "url": "https://nhl.com/news/stanley-cup-has-strange-and-colorful-past"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: 1905 Ottawa Silver Seven kicked Cup into Rideau Canal, found the next day; 1924 Montreal Canadiens left Cup by the road while dealing with car trouble, and recovered it later. Left out: exact 1924 details (snowbank/flat tire vs stalled Model T on curb, recovery timing), flower-pot story and 1962 theft (NHL only), price ($48.67, NHL only), Lord Stanley 1892 (CE only), Harry Smith name (NHL only). Used \"kicked\" (CE says drop-kicked, NHL says kicked)."
 }
 ]);
