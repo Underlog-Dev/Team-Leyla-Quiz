@@ -455,5 +455,215 @@ DYK.add([
   "verified": "2027-01-02",
   "status": "verified",
   "notes": "Both agree: 1905 Ottawa Silver Seven kicked Cup into Rideau Canal, found the next day; 1924 Montreal Canadiens left Cup by the road while dealing with car trouble, and recovered it later. Left out: exact 1924 details (snowbank/flat tire vs stalled Model T on curb, recovery timing), flower-pot story and 1962 theft (NHL only), price ($48.67, NHL only), Lord Stanley 1892 (CE only), Harry Smith name (NHL only). Used \"kicked\" (CE says drop-kicked, NHL says kicked)."
+},
+{
+  "id": "dyk-1134",
+  "topic": "poyais-gregor-macgregor-fake-country-1822",
+  "title": "The man who sold a country that did not exist",
+  "cats": [
+    "crime",
+    "history"
+  ],
+  "len": "short",
+  "location": "London, Edinburgh and the Mosquito Coast",
+  "date": "1820s",
+  "hook": "In the early 1820s a Scottish adventurer sold land in a country that was never real.",
+  "text": "In the early 1820s a Scottish adventurer sold land in a country that was never real.\n\nGregor MacGregor claimed that a local ruler had handed him a huge stretch of the Mosquito Coast, in Central America, and he called it Poyais. Back in Britain he promoted the place as a rich and welcoming land, and sold plots to people who wanted a fresh start.\n\nIn 1822 more than two hundred settlers sailed out on the strength of his promises. They found no thriving capital and no paradise, just jungle and disease. Most of them died. MacGregor, meanwhile, had left for France, and he later ended his days in Venezuela, where he had a military pension.",
+  "question": "Would you have packed your bags for a country you had only read about in a brochure?",
+  "sources": [
+    {
+      "title": "The Con Man Who Invented His Own Country",
+      "publisher": "History.com",
+      "url": "https://www.history.com/articles/the-con-man-who-invented-his-own-country"
+    },
+    {
+      "title": "Gregor MacGregor's Swindle: The Country That Never Existed",
+      "publisher": "HowStuffWorks",
+      "url": "https://history.howstuffworks.com/historical-figures/gregor-macgregors-swindle-country-never-existed.htm"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: Scottish; 1820 land claim on Mosquito Coast from a local ruler; sold land/bonds in Britain; settlers sailed 1822 (about 240-250 on ships); found empty jungle; heavy death toll from tropical disease; he fled to France; died in Venezuela (1845) with a military pension. Left out: exact death toll (two-thirds vs three-quarters), sums raised, ship names, capital name, the ruler named, his arrests. Weak spot: HowStuffWorks page is a podcast summary with a garbled area figure, so only its overlapping facts were used."
+},
+{
+  "id": "dyk-1135",
+  "topic": "herbert-zelmyra-fisher-longest-marriage",
+  "title": "The couple who stayed married for 86 years",
+  "cats": [
+    "love",
+    "everyday"
+  ],
+  "len": "short",
+  "location": "North Carolina, USA",
+  "date": "2009-2011",
+  "hook": "Herbert and Zelmyra Fisher were married for more than 86 years, a world record.",
+  "text": "Herbert and Zelmyra Fisher were married for more than 86 years, a world record.\n\nThey grew up together in North Carolina, and when they were very old they were recognised by Guinness World Records for the longest marriage. When people asked for a secret, they did not claim to have a magic formula. Guinness describes them as best friends who grew up together, and their advice boiled down to treating people well and talking to each other.\n\nHerbert died in February 2011, which ended the marriage.",
+  "question": "Is it the big gestures or the daily habits that keep a friendship going that long?",
+  "sources": [
+    {
+      "title": "World's longest marriages: secrets to a happy relationship",
+      "publisher": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/news/2022/1/worlds-longest-marriages-secrets-to-a-happy-relationship-690269"
+    },
+    {
+      "title": "Couple Maintains World Record for Longest Marriage",
+      "publisher": "AARP",
+      "url": "https://www.aarp.org/relationships/love-sex/info-08-2009/couple-maintains-world-record-for-longest-marriage.html"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: Herbert and Zelmyra Fisher, North Carolina, grew up together, 86-year record marriage, no single secret claimed, Herbert died February 2011. Text says more than 86 years only. Advice summarised from both pages (Guinness: respect, support, communicate; AARP: treat everyone right, know how to talk to people). Left out: wedding date and ages (Guinness only), Zelmyra death 2013 (AARP only), children and grandchildren counts (Guinness only), religion quote."
+},
+{
+  "id": "dyk-1136",
+  "topic": "rosie-ruiz-boston-marathon-1980",
+  "title": "The woman who \"won\" the Boston Marathon",
+  "cats": [
+    "sport",
+    "crime"
+  ],
+  "len": "short",
+  "location": "Boston, Massachusetts, USA",
+  "date": "21 April 1980",
+  "hook": "In 1980 a runner crossed the Boston Marathon finish line first, and nobody could find her on the course.",
+  "text": "In 1980 a runner crossed the Boston Marathon finish line first, and nobody could find her on the course.\n\nRosie Ruiz was announced as the women's winner with a time of 2 hours 31 minutes 56 seconds, which was remarkably fast. But the organisers were suspicious. She did not appear in the race photographs until the very end, and accounts say she joined the race about a mile from the finish.\n\nEight days later she was stripped of the title, and Canada's Jacqueline Gareau was named the winner. Ruiz always insisted she had won fairly. Investigators also concluded she had taken the subway during the New York City Marathon.",
+  "question": "What would you have said if someone asked you to describe mile 20 of a race you had not run?",
+  "sources": [
+    {
+      "title": "Rosie Ruiz fakes Boston Marathon win",
+      "publisher": "History.com",
+      "url": "https://www.history.com/this-day-in-history/rosie-ruiz-fakes-boston-marathon-win"
+    },
+    {
+      "title": "Rosie Ruiz, the woman who rode the Green Line to Boston Marathon infamy",
+      "publisher": "WGBH (GBH News, AP story)",
+      "url": "https://www.wgbh.org/news/local/2019-08-09/rosie-ruiz-the-woman-who-rode-the-green-line-to-boston-marathon-infamy"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: 21 April 1980; time 2:31:56; absent from photos until near the end; joined about a mile from the finish (WGBH attributes this to two Harvard students); stripped of the title eight days later; Jacqueline Gareau declared winner; Ruiz maintained she won fairly; NYC Marathon subway finding. Left out: the Green Line claim (not confirmed by WGBH body), her motive, the questioning details beyond what WGBH says (training and pace answers from WGBH only, kept as reported), Gareau time, her death."
+},
+{
+  "id": "dyk-1137",
+  "topic": "bamse-norwegian-sea-dog-montrose",
+  "title": "Bamse, the sea dog of Montrose",
+  "cats": [
+    "war",
+    "love"
+  ],
+  "len": "short",
+  "location": "Montrose, Scotland",
+  "date": "1940-1944",
+  "hook": "During the Second World War, a huge St Bernard served as a crew member on a Norwegian minesweeper.",
+  "text": "During the Second World War, a huge St Bernard served as a crew member on a Norwegian minesweeper.\n\nBamse lived aboard the Thorodd, a former whale-catcher under the command of Erling Hafto, which swept for mines off the east coast of Scotland from 1940 and was based at Montrose. The dog looked out for his fellow crew, and accounts say he became a mascot for Norwegian forces well beyond his own ship.\n\nHe died of heart failure in July 1944 and was buried in the sand dunes beside the South Esk estuary at Montrose. Montrose still remembers him.",
+  "question": "Can you think of another animal that earned a proper military funeral?",
+  "sources": [
+    {
+      "title": "Montrose sea dog Bamse 80th anniversary",
+      "publisher": "The Courier (Dundee)",
+      "url": "https://thecourier.co.uk/fp/news/angus-mearns/5025138/montrose-sea-dog-bamse-80th-anniversary"
+    },
+    {
+      "title": "Rebecca's War Dog of the Week: Bamse, the St. Bernard brave bear of the sea",
+      "publisher": "Foreign Policy",
+      "url": "https://foreignpolicy.com/2010/03/26/rebeccas-war-dog-of-the-week-bamse-the-st-bernard-brave-bear-of-the-sea/"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: St Bernard; ship Thorodd, master Erling Hafto; minesweeper from 1940 based at Montrose; died July 1944 of heart failure; buried in dunes by South Esk estuary; became mascot of Norwegian forces. Left out: rescue anecdotes and funeral details (Foreign Policy only, author calls bus/pub stories hard to believe), PDSA medal and statue (Courier only), weight. Weak spot: Foreign Policy is a blog post drawing on Montrose Heritage Trust and a book. Anniversary gatherings left out (Courier only)."
+},
+{
+  "id": "dyk-1138",
+  "topic": "hannah-twynnoy-tiger-malmesbury-1703",
+  "title": "Hannah Twynnoy and the Malmesbury tiger",
+  "cats": [
+    "deaths",
+    "british"
+  ],
+  "len": "short",
+  "location": "Malmesbury, Wiltshire",
+  "date": "23 October 1703",
+  "hook": "In a churchyard in Malmesbury there is a gravestone for a woman killed by a tiger in 1703.",
+  "text": "In a churchyard in Malmesbury there is a gravestone for a woman killed by a tiger in 1703.\n\nHannah Twynnoy died on 23 October 1703, aged 33 according to her headstone, and she lies in Malmesbury Abbey's churchyard. Accounts describe her as a young woman who worked as a servant or barmaid. A travelling menagerie had a tiger, and it killed her.\n\nHer epitaph tells the story in verse, and it blames a fierce tiger. She is possibly the first person in Britain killed by one.",
+  "question": "Would you have wanted to see a tiger in a pub yard?",
+  "sources": [
+    {
+      "title": "Hannah Twynnoy",
+      "publisher": "Athelstan Museum, Malmesbury",
+      "url": "https://athelstanmuseum.org.uk/malmesbury-history/people/hannah-twynnoy/"
+    },
+    {
+      "title": "Malmesbury's tiger woman has place in history",
+      "publisher": "Wiltshire Gazette and Herald",
+      "url": "https://www.thisiswiltshire.co.uk/news/1709606.malmesburys_tiger_woman_has_place_in_history/"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: died 23 Oct 1703 aged 33 per headstone; buried at Malmesbury Abbey; killed by a tiger from a menagerie; epitaph about a fierce tiger; \"possibly\" the first person killed by a tiger in Britain/England. Job hedged (servant at the White Lion per Athelstan Museum, citing a history written about a century later; barmaid per the Gazette). Left out: that she was teasing the tiger (one source, late account), the name of the inn, the Hullavington plaque. The inn, the stone's funder and the teasing were left out as single-sourced. Atlas Obscura page could not be opened (permission blocked)."
+},
+{
+  "id": "dyk-1139",
+  "topic": "egas-moniz-lobotomy-nobel-prize-1949",
+  "title": "The Nobel Prize for the lobotomy",
+  "cats": [
+    "psychology",
+    "science"
+  ],
+  "len": "short",
+  "location": "Portugal and the United States",
+  "date": "1935-1949",
+  "hook": "The doctor who developed the lobotomy won a Nobel Prize for it in 1949.",
+  "text": "The doctor who developed the lobotomy won a Nobel Prize for it in 1949.\n\nEgas Moniz, a Portuguese neurologist, began operating on patients with mental illness in 1935 by cutting connections in the front of the brain. The American doctor Walter Freeman then became its best-known champion in the United States, and his version of the operation spread widely.\n\nThe operation did not last. Side effects such as apathy and flattened emotions became widely known, and when new drugs such as chlorpromazine arrived in the 1950s, doctors had a different way to treat patients. Even the Nobel Prize website now describes the work as controversial.",
+  "question": "How do you think we judge a prize that later looks so uncomfortable?",
+  "sources": [
+    {
+      "title": "Controversial Psychosurgery Resulted in a Nobel Prize",
+      "publisher": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/1949/moniz/article/"
+    },
+    {
+      "title": "A Lobotomy Timeline",
+      "publisher": "NPR",
+      "url": "https://www.npr.org/2005/11/16/5014576/a-lobotomy-timeline"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed by NobelPrize.org, NPR and a third page opened (PBS A Science Odyssey): Moniz Nobel 1949; first operations 1935-36 (NPR/PBS: November 1935, Nobel: introduced 1936, so \"began 1935\" is from NPR/PBS); Freeman promoted it in the US; decline in the 1950s with chlorpromazine (Nobel: 1952, NPR: 1954, so left as \"the 1950s\"). Apathy and emotional flattening from NobelPrize.org. Left out: patient numbers (sources conflict), ice-pick method, who shared the prize, Freeman's death/ban. Last sentence relies on the NobelPrize.org article title (Controversial Psychosurgery)."
+},
+{
+  "id": "dyk-1140",
+  "topic": "lady-jane-franklin-searches-for-husband",
+  "title": "Lady Franklin refused to stop searching",
+  "cats": [
+    "love",
+    "history"
+  ],
+  "len": "short",
+  "location": "Arctic Canada and London",
+  "date": "1845-1850s",
+  "hook": "When Sir John Franklin's Arctic ships vanished, his wife Jane would not let the search end.",
+  "text": "When Sir John Franklin's Arctic ships vanished, his wife Jane would not let the search end.\n\nHis two ships, Erebus and Terror, sailed in 1845 and were never seen again. Lady Franklin pressed the Admiralty to send search parties, and when official interest faded she paid for more herself. She helped to fit out five search ships between 1850 and 1857.\n\nThe last was the yacht Fox, commanded by Leopold McClintock, which finally found written evidence of what had happened to the men. It was not the happy ending she had hoped for, but after years of searching, she had an answer.",
+  "question": "How long would you keep looking for someone you loved?",
+  "sources": [
+    {
+      "title": "Jane Franklin: a remarkable woman",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/maritime-history/jane-franklin-remarkable-woman"
+    },
+    {
+      "title": "Franklin Search",
+      "publisher": "The Canadian Encyclopedia",
+      "url": "https://thecanadianencyclopedia.ca/en/article/franklin-search"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: Erebus and Terror sailed 1845 (RMG explicit; CE implies via the search); Jane lobbied the Admiralty; five ships fitted out between 1850 and 1857 with her financial help; Fox under McClintock found written evidence; she used her own money. Left out: the year of the note (1859, CE only), contents of the note, RMG-only medal and statue details, her spending totals, her death date. Removed the historians-credit-her claim (Canadian Encyclopedia only)."
 }
 ]);
