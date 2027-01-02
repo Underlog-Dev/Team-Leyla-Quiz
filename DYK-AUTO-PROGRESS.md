@@ -1,3 +1,4 @@
+RUNNING since 2027-01-02 07:45 UTC (run 32)
 # Did You Know? overnight progress (auto branch)
 IDLE, finished 2027-01-02 06:35 UTC (run 31). Next run number: 32. Next auto file: dyk-data-auto-032.js. Next id: dyk-1161.
 Total now: 942 verified (922 + 20 in run 31). 58 to go.
