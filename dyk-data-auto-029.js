@@ -449,5 +449,155 @@ DYK.add([
   "verified": "2027-01-02",
   "status": "verified",
   "notes": "Both agree: mid-Feb 2003, Antwerp, about $100 million, Notarbartolo (Italian posing as diamond merchant) convicted, loot never recovered, dumped rubbish led police to him. Sandwich/footage: National Geographic only, attributed. Left out: exact date (15-16 Feb vs 16 Feb), box counts (123 vs about 100), sentence length."
+},
+{
+  "id": "dyk-1114",
+  "topic": "r101-airship-disaster-1930-beauvais",
+  "title": "The Airship That Ended a Dream",
+  "cats": [
+    "history",
+    "survival"
+  ],
+  "len": "short",
+  "location": "Beauvais, France",
+  "date": "5 October 1930",
+  "hook": "In 1930 Britain's great hope for long-distance air travel crashed into a French hillside on its first overseas flight.",
+  "text": "In 1930 Britain's great hope for long-distance air travel crashed into a French hillside on its first overseas flight.\n\nThe R101 was a giant government airship, and on 5 October 1930 it came down near Beauvais, in France, during a storm. The hydrogen that kept it aloft caught fire. Aboard was Lord Thomson, the Air Minister, who had championed the project, and most of those on board lost their lives.\n\nMuseums Victoria notes that the disaster brought an end to British plans for an imperial airship service. History.com records that the airship had struggled in the storm after leaving England.",
+  "question": "Would you have boarded an airship full of hydrogen?",
+  "sources": [
+    {
+      "title": "Blimp crashes in France",
+      "publisher": "History.com",
+      "url": "https://www.history.com/this-day-in-history/october-5/blimp-crashes-in-france"
+    },
+    {
+      "title": "R101 airship disaster",
+      "publisher": "Museums Victoria",
+      "url": "https://collections.museumsvictoria.com.au/articles/3620"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: 5 Oct 1930, near Beauvais France, storm, Lord Thomson (Air Minister) aboard, most aboard died. Left out: death toll (History.com all but seven survived vs MV 48 of 54 died), ballast and altitude details (History.com only). End of imperial airship plans: Museums Victoria only, attributed. Hydrogen fire: History.com, hedged in wording."
+},
+{
+  "id": "dyk-1115",
+  "topic": "dillinger-crown-point-escape-biograph-1934",
+  "title": "John Dillinger and the Lady in Orange",
+  "cats": [
+    "crime",
+    "history"
+  ],
+  "len": "short",
+  "location": "Crown Point, Indiana and Chicago, USA",
+  "date": "March and July 1934",
+  "hook": "John Dillinger made headlines with a jailbreak in March 1934, and four months later the \"lady in red\" led to his death, except she was wearing orange.",
+  "text": "John Dillinger made headlines with a jailbreak in March 1934, and four months later the \"lady in red\" led to his death, except she was wearing orange.\n\nOn 3 March 1934 Dillinger escaped from the Crown Point jail in Indiana, locking up guards and taking two submachine guns, along with fellow prisoner Herbert Youngblood. His weapon is famous as a carved wooden pistol, though its true origins have long been argued over.\n\nOn 22 July 1934 he went to see the film Manhattan Melodrama at the Biograph Theater in Chicago with Anna Sage. The press nicknamed her the lady in red, but both History.com and the Mob Museum say her dress was orange. Dillinger was shot in an alley as he tried to flee.",
+  "question": "Did you know the famous lady in red was not wearing red?",
+  "sources": [
+    {
+      "title": "Dillinger gunned down",
+      "publisher": "History.com",
+      "url": "https://www.history.com/this-day-in-history/july-22/dillinger-gunned-down"
+    },
+    {
+      "title": "John Dillinger's wooden gun and death mask",
+      "publisher": "The Mob Museum",
+      "url": "https://themobmuseum.org/blog/john-dillingers-wooden-gun-and-death-mask-preserve-notorious-moments-in-his-life"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: Crown Point escape 3 Mar 1934, guards locked up, two submachine guns, Youngblood escaped too; 22 July 1934 Biograph Theater with Anna Sage, Manhattan Melodrama, orange dress, shot in alley while fleeing. Wooden gun origin: sources differ (smuggled real gun vs woodworker), so stated as disputed. Left out: bounty, agent numbers, autopsy details, doubts about identity of the dead man."
+},
+{
+  "id": "dyk-1116",
+  "topic": "ss-great-eastern-giant-ship-atlantic-cable-1866",
+  "title": "The Giant Ship That Found Its Calling as a Cable Layer",
+  "cats": [
+    "inventions",
+    "history"
+  ],
+  "len": "short",
+  "location": "Atlantic Ocean",
+  "date": "1858-1866",
+  "hook": "The SS Great Eastern was so enormous for its time that she found her greatest success laying a cable across the Atlantic.",
+  "text": "The SS Great Eastern was so enormous for its time that she found her greatest success laying a cable across the Atlantic.\n\nLaunched in 1858 and designed with Isambard Kingdom Brunel, she was the biggest ship of her day, planned to carry around 4,000 passengers. Royal Museums Greenwich says nothing else afloat matched her size for roughly half a century.\n\nHer real success came later. An attempt to lay a telegraph cable across the Atlantic failed in 1865, but in 1866 the Great Eastern completed it, linking Ireland and Newfoundland, and the World History Encyclopedia agrees.",
+  "question": "What would you have named a ship that big?",
+  "sources": [
+    {
+      "title": "SS Great Eastern",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://rmg.co.uk/collections/objects/rmgc-object-14853"
+    },
+    {
+      "title": "SS Great Eastern",
+      "publisher": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/SS_Great_Eastern/"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: launched 1858, biggest ship of her day, designed for about 4,000 passengers, 1865 cable attempt failed, 1866 succeeded Ireland to Newfoundland. \"Half a century\" from RMG only, attributed. Passenger-ship finances not claimed; left out launch deaths, boiler explosion, dimensions, scrapping date (conflicts)."
+},
+{
+  "id": "dyk-1117",
+  "topic": "sloth-weekly-toilet-trip-moths-algae",
+  "title": "The Sloth's Risky Weekly Toilet Trip",
+  "cats": [
+    "animals",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Central and South America",
+  "date": "Ongoing",
+  "hook": "Sloths spend almost their whole lives in the trees, yet about once a week they climb all the way down just to go to the toilet.",
+  "text": "Sloths spend almost their whole lives in the trees, yet about once a week they climb all the way down just to go to the toilet.\n\nNational Geographic and Scientific American both explain that moths live in the sloth's fur and lay their eggs in the dung, so the descent may be part of a three-way relationship. Algae also grows in the fur, and sloths eat it.\n\nA sloth uses very little energy, and Scientific American calls its digestion the slowest of any mammal. National Geographic adds that the trips are dangerous: in a Costa Rica study, more than half of documented sloth deaths happened on these descents.",
+  "question": "Would you climb down a tree for a weekly visit to the loo?",
+  "sources": [
+    {
+      "title": "Why sloths poop on the ground, and what moths have to do with it",
+      "publisher": "National Geographic",
+      "url": "https://www.nationalgeographic.com/animals/article/sloth-poop-moth-relationship"
+    },
+    {
+      "title": "Why sloths leave the trees to defecate",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/why-sloths-leave-the-trees-to-defecate/"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: about weekly descent to defecate, moths live in fur and lay eggs in dung, algae in fur that sloths eat, very slow, low energy. Slowest digestion: SciAm only, attributed. Deaths on trips: NatGeo only, attributed. Left out: moth counts, calorie share, study year."
+},
+{
+  "id": "dyk-1118",
+  "topic": "lake-nyos-1986-co2-disaster-cameroon",
+  "title": "The Lake That Breathed Out",
+  "cats": [
+    "survival",
+    "science"
+  ],
+  "len": "short",
+  "location": "Lake Nyos, Cameroon",
+  "date": "21 August 1986",
+  "hook": "In 1986 a crater lake in Cameroon suddenly released a huge cloud of carbon dioxide that flowed into nearby villages.",
+  "text": "In 1986 a crater lake in Cameroon suddenly released a huge cloud of carbon dioxide that flowed into nearby villages.\n\nThe event happened on the night of 21 August 1986 at Lake Nyos. Carbon dioxide is heavier than air, so the gas hugged the ground and rolled downhill, killing around 1,700 people, with some accounts putting the toll nearer 2,000, as well as thousands of livestock.\n\nHistory.com and Scientific American both note that a smaller, similar event at nearby Lake Monoun in 1984 had killed 37 people. Scientists later worked on ways to release the gas from such lakes safely.",
+  "question": "Did you know a lake could do that?",
+  "sources": [
+    {
+      "title": "Gas cloud kills Cameroon villagers",
+      "publisher": "History.com",
+      "url": "https://www.history.com/this-day-in-history/august-21/gas-cloud-kills-cameroon-villagers"
+    },
+    {
+      "title": "August 21, 1986: the Lake Nyos catastrophe",
+      "publisher": "Scientific American",
+      "url": "https://www.scientificamerican.com/blog/history-of-geology/august-21-1986-the-lake-nyos-catastrophe/"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Both agree: 21 Aug 1986, about 9:30 pm, Cameroon, CO2 from crater lake, heavier than air, more than 1,700 dead plus livestock, Monoun 1984 killed 37. Toll given as around 1,700 to nearly 2,000 (conflict stated as range). Left out: gas volumes, trigger (uncertain), village names. Degassing efforts: Scientific American only, hedged."
 }
 ]);
