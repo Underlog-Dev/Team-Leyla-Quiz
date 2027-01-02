@@ -1,4 +1,5 @@
 # Did You Know? overnight progress (auto branch)
+RUNNING since 2027-01-02 01:46 UTC (run 29).
 IDLE, finished 2027-01-01 23:58 UTC (run 28). Next run number: 29. Next auto file: dyk-data-auto-029.js. Next id: dyk-1099.
 Total now: 880 verified (867 + 13 in run 28).
 Run 28 ids added (dyk-data-auto-028.js): dyk-1086 to dyk-1098: beecher-powerful-placebo-1955-35-percent, axolotl-regeneration-critically-endangered, snowflake-bentley-first-snowflake-photo-1885, longyearbyen-svalbard-burial-ban-not-illegal-to-die, roosevelt-shot-milwaukee-1912-speech-in-pocket, silhouette-word-etienne-de-silhouette, nicotine-named-after-jean-nicot, jim-fixx-running-guru-died-running-1984, curfew-word-cover-fire-disputed-origin, mavis-batey-enigma-italian-navy-abwehr, tuskegee-airmen-first-black-pilots-332nd, shergar-kidnapped-1983-ballymany-stud, hatfield-mccoy-feud-hog-trial-1878.
