@@ -524,5 +524,185 @@ DYK.add([
   "verified": "2027-01-02",
   "status": "verified",
   "notes": "Agreed: honey badgers resist cobra venom through a change at the receptor the venom targets (Mental Floss, Nautilus); mongooses share a version (both); honey and bee larvae in diet (National Geographic; Mental Floss mentions the bee-sting snack); reptiles in diet (National Geographic) and snakes as prey (Mental Floss). Left out: thick-skin claims (no page supports it for honey badgers), population status, range (lists differ), weights and home range (National Geographic only). San Diego Zoo page redirected and was not read. Nautilus honey badger line rests on a paper not opened, so wording is attributed and minimal."
+},
+{
+  "id": "dyk-1176",
+  "topic": "pony-express-1860-1861-ten-days-telegraph-ended-it",
+  "title": "The Pony Express: Ten Days Across America, Then Gone",
+  "cats": [
+    "history",
+    "business"
+  ],
+  "len": "short",
+  "location": "St. Joseph, Missouri to California, USA",
+  "date": "April 1860 - October 1861",
+  "hook": "The Pony Express could carry a letter from Missouri to California in about ten days, yet it lasted only around eighteen months.",
+  "text": "The Pony Express could carry a letter from Missouri to California in about ten days, yet it lasted only around eighteen months.\n\nIt began in April 1860, run by the firm of Russell, Majors and Waddell. Riders raced from St. Joseph, Missouri, handing over to fresh riders at relay stations, and the mail rode in a leather saddle cover with four pockets. Riders were made to swear on a Bible or take an oath not to fight or use bad language.\n\nSending a letter was costly. It started at 5 dollars for half an ounce, and later fell to 1 dollar. The fastest run is said to have carried Lincoln's inaugural address across in seven days and seventeen hours in March 1861.\n\nThen the telegraph arrived. The transcontinental line was finished in October 1861, and the Pony Express closed within days.",
+  "question": "Would you have taken a job that meant riding day and night at full gallop?",
+  "sources": [
+    {
+      "title": "History & Culture, Pony Express National Historic Trail",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/poex/learn/historyculture/index.htm"
+    },
+    {
+      "title": "Moving the Mail: The Pony Express",
+      "publisher": "Smithsonian National Postal Museum",
+      "url": "https://postalmuseum.si.edu/moving-the-mail-the-pony-express"
+    },
+    {
+      "title": "10 Things You May Not Know About the Pony Express",
+      "publisher": "HISTORY (A+E Networks)",
+      "url": "https://www.history.com/articles/10-things-you-may-not-know-about-the-pony-express"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed by at least two of NPS, Smithsonian (two si.edu pages count as one) and HISTORY: April 1860 start, October 1861 end, St. Joseph Missouri start, about 10 days (NPS, HISTORY, Smithsonian), Lincoln address 7 days 17 hours (HISTORY, Smithsonian), $5 per half ounce then $1 (Smithsonian, HISTORY), four-pocket mochila (all), Bible or loyalty oath (Smithsonian, HISTORY), Russell Majors and Waddell (all), telegraph ended it (all). Left out: route length (1,800 vs 1,966 vs 2,000 miles), rider pay (NPS vs HISTORY conflict), rider numbers, finances, contract status (conflict), 18 vs 19 months (text says around eighteen)."
+},
+{
+  "id": "dyk-1177",
+  "topic": "beatrix-potter-self-published-250-peter-rabbit-1901-fungi-herdwick",
+  "title": "Beatrix Potter: Rabbits, Fungi and Sheep",
+  "cats": [
+    "british",
+    "science"
+  ],
+  "len": "short",
+  "location": "London and the Lake District, England",
+  "date": "1866-1943",
+  "hook": "Beatrix Potter was rejected by publishers, so she printed Peter Rabbit herself.",
+  "text": "Beatrix Potter was rejected by publishers, so she printed Peter Rabbit herself.\n\nAfter several refusals she paid for 250 copies in 1901. The next year Frederick Warne and Company took it on, and it made enough money for her to buy Hill Top Farm in the Lake District in 1905. She even patented a Peter Rabbit doll, in 1903.\n\nShe was also a serious student of fungi. A paper of hers on how spores germinate was read to the Linnean Society in 1897, though not by her, because women were not allowed in the room.\n\nLater she bred prize-winning Herdwick sheep. When she died in 1943 she left around 4,000 acres and more than a dozen farms to the National Trust.",
+  "question": "Which of her many sides surprises you most, the scientist or the sheep breeder?",
+  "sources": [
+    {
+      "title": "A potted biography of Beatrix Potter",
+      "publisher": "National Trust",
+      "url": "https://www.nationaltrust.org.uk/article-1356396009885"
+    },
+    {
+      "title": "15 Fascinating Facts About Beatrix Potter",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/literature/authors/15-things-you-might-not-know-about-beatrix-potter"
+    },
+    {
+      "title": "Birth of Beatrix Potter",
+      "publisher": "History Today",
+      "url": "https://www.historytoday.com/archive/months-past/birth-beatrix-potter"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed: 250 copies privately printed (National Trust, Mental Floss), 1901 (History Today, Mental Floss), Warne 1902 (all), Hill Top bought with profits 1905 (National Trust, Mental Floss), doll patented 1903 (National Trust, Mental Floss), fungi paper read to Linnean Society 1897 not by her (History Today, Mental Floss, Countryfile), women not allowed, Herdwick prize-winning (all), left about 4,000 acres and 14 (National Trust body, Mental Floss) or 15 (National Trust intro) farms, so text says more than a dozen; died 1943. Left out: year of the Noel Moore letter (1893 vs 1897 conflict), Herdwick presidency detail, sales figures."
+},
+{
+  "id": "dyk-1178",
+  "topic": "princes-in-the-tower-1483-bones-1674-never-proved",
+  "title": "The Princes in the Tower: Two Boys Who Vanished",
+  "cats": [
+    "mysteries",
+    "rulers"
+  ],
+  "len": "short",
+  "location": "Tower of London, England",
+  "date": "1483",
+  "hook": "Two young sons of a king vanished in 1483, and more than five hundred years later nobody has proved what happened to them.",
+  "text": "Two young sons of a king vanished in 1483, and more than five hundred years later nobody has proved what happened to them.\n\nEdward IV died in April 1483, leaving two young boys. They were taken to the Tower of London, their uncle Richard became King Richard III, and the boys were never seen again.\n\nRichard is the leading suspect, though the Duke of Buckingham and Henry VII have also been named. The best-known murder story comes from Sir Thomas More, written decades afterwards.\n\nIn 1674 workmen found child-sized bones beneath a staircase, and they were later reburied in Westminster Abbey. An examination in 1933 is called inconclusive, and requests to test the bones again have been refused.\n\nEven now, it has never been proved that they were murdered.",
+  "question": "Do you think the answer is sitting in that urn in Westminster Abbey?",
+  "sources": [
+    {
+      "title": "The Princes in the Tower",
+      "publisher": "Historic Royal Palaces",
+      "url": "https://hrp.org.uk/tower-of-london/history-and-stories/the-princes-in-the-tower/"
+    },
+    {
+      "title": "The Princes in the Tower: British Royal History's Most Tantalizing Murder Mystery",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/history/royalty/princes-in-the-tower-mystery"
+    },
+    {
+      "title": "The mystery of the princes in the tower: what really happened?",
+      "publisher": "Sky HISTORY",
+      "url": "https://www.history.co.uk/articles/the-mystery-of-the-princes-in-the-tower-what-really-happened"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed by at least two of HRP, Mental Floss, Sky HISTORY: Edward IV died April 1483 (Mental Floss, Sky HISTORY), boys held at the Tower (all), Richard III leading suspect, Buckingham and Henry VII named (all), More main source written decades later (all), bones found 1674 beneath a staircase and reburied in Westminster Abbey (all), 1933 exam contested or inconclusive (Mental Floss, Sky HISTORY), re-examination refused (Mental Floss, Sky HISTORY), never proved murdered or by whom (all). Note: the HRP pages were truncated and only a summary was read, so HRP supports only the broad points. Left out: exact last-seen date (summer vs autumn conflict), Richard's accession date, find location, More interval (30 vs 40 years), ages, Tyrrell story."
+},
+{
+  "id": "dyk-1179",
+  "topic": "tamagotchi-1996-bandai-yokoi-maita-egg-watch",
+  "title": "Tamagotchi: The Egg Watch That Could Die",
+  "cats": [
+    "everyday",
+    "ridiculous"
+  ],
+  "len": "short",
+  "location": "Japan",
+  "date": "November 1996",
+  "hook": "The Tamagotchi was a tiny egg-shaped toy that needed feeding, cleaning and attention, and if you ignored it, it could die.",
+  "text": "The Tamagotchi was a tiny egg-shaped toy that needed feeding, cleaning and attention, and if you ignored it, it could die.\n\nThe Japanese toy maker Bandai put it on sale in Japan in November 1996. Akihiro Yokoi and Aki Maita are credited with creating it, and the name blends the Japanese word for egg, tamago, with a version of the word watch. It began as a wristwatch idea before becoming an egg.\n\nIt reached the United States in May 1997. A well-cared-for pet lived about twelve days, and in Japan a neglected one was shown with a tombstone, though Western versions chose a softer ending, saying it had gone home to its planet.\n\nSchools found them distracting, and some are reported to have banned them. In 1997 the creators won an Ig Nobel Prize.",
+  "question": "Did you ever keep a digital pet alive, or did yours meet a sad end?",
+  "sources": [
+    {
+      "title": "Tamagotchi (World Video Game Hall of Fame)",
+      "publisher": "The Strong National Museum of Play",
+      "url": "https://www.museumofplay.org/games/tamagotchi/"
+    },
+    {
+      "title": "Keeping Tamagotchi Alive",
+      "publisher": "Smithsonian Magazine",
+      "url": "https://www.smithsonianmag.com/innovation/keeping-tamagotchi-alive-180979264/"
+    },
+    {
+      "title": "A Brief History of the Tamagotchi",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/fun/toys/tamagotchi-history"
+    },
+    {
+      "title": "Tamagotchi: Japan's Pioneering Virtual Pet",
+      "publisher": "Nippon.com",
+      "url": "https://www.nippon.com/en/articles/-/57632"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed: Bandai, Yokoi and Maita, name egg + watch, Japan November 1996 (Mental Floss, Nippon.com; Strong says 1996), egg shape, feeding and neglect can kill it, about 12 days (Strong, Smithsonian), tombstone in Japan vs home planet in US (Smithsonian, Mental Floss), wristwatch idea first (Strong, Smithsonian, Mental Floss), US release May 1997 (Smithsonian, Mental Floss), 1997 Ig Nobel (Smithsonian, Nippon.com), school bans (Strong, Nippon.com). Left out: all sales figures (conflict), who had the idea first (conflict), first-day US sales (conflict), lifespan extremes."
+},
+{
+  "id": "dyk-1180",
+  "topic": "roald-dahl-raf-crash-1940-washington-attache-gremlins",
+  "title": "Roald Dahl: Fighter Pilot Before Chocolate Factories",
+  "cats": [
+    "war",
+    "survival"
+  ],
+  "len": "short",
+  "location": "North Africa, Greece and Washington DC",
+  "date": "1939-1943",
+  "hook": "Before he wrote about chocolate factories, Roald Dahl crash-landed a fighter plane in the desert and fractured his skull.",
+  "text": "Before he wrote about chocolate factories, Roald Dahl crash-landed a fighter plane in the desert and fractured his skull.\n\nHe joined the RAF in 1939 and trained as a pilot. On 19 September 1940, heading for a forward landing strip, he could not find it, ran low on fuel and came down on rough ground. He was badly injured, but recovered enough to fly Hurricanes over Greece in 1941.\n\nThe headaches and blackouts that followed left him unfit to fly, and in 1942 he was posted to the British Embassy in Washington as an assistant air attaché. There the novelist C. S. Forester helped him turn his crash into a magazine story for the Saturday Evening Post.\n\nIn 1943 came his first children's book, The Gremlins. He is also said to have had links with British intelligence in the United States.",
+  "question": "Would you have guessed a war hero wrote Charlie and the Chocolate Factory?",
+  "sources": [
+    {
+      "title": "When Roald Dahl Spied on the United States",
+      "publisher": "HISTORY (A+E Networks)",
+      "url": "https://www.history.com/articles/when-roald-dahl-spied-on-the-united-states"
+    },
+    {
+      "title": "Roald Dahl's Wartime Adventures",
+      "publisher": "HistoryNet",
+      "url": "https://www.historynet.com/roald-dahls-wartime-adventures.htm"
+    },
+    {
+      "title": "Roald Dahl: His RAF career",
+      "publisher": "Royal Air Force Benevolent Fund",
+      "url": "https://www.rafbf.org/news-and-blogs/roald-dahl-raf-career"
+    }
+  ],
+  "verified": "2027-01-02",
+  "status": "verified",
+  "notes": "Agreed by at least two: joined RAF 1939 (HistoryNet, RAF BF, Biography.com), crash 19 Sept 1940 (HistoryNet, RAF BF; HISTORY says Sept 1940), skull fracture (HISTORY, HistoryNet, Biography), Hurricanes over Greece 1941 (all), headaches and blackouts ended flying (HISTORY, Biography, HistoryNet), Washington assistant air attaché 1942 (HISTORY, HistoryNet, Biography), Forester and Saturday Evening Post (all), The Gremlins 1943 (HISTORY, HistoryNet, Biography), British intelligence link (HISTORY hedged, HistoryNet, Biography). Left out: crash country (Egyptian vs Libyan desert), hospital stay length, Disney outcome reasons, Syria service, birth year. HISTORY and Biography.com share a parent company so treated as related; HistoryNet and RAF BF are independent."
 }
 ]);
